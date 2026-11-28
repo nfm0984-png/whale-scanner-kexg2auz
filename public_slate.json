@@ -1,8 +1,44 @@
 {
   "source": "whale",
-  "ts": 1795906766,
-  "updatedAt": "Sat Nov 28 \u00b7 2:59 PM PT",
+  "ts": 1795907040,
+  "updatedAt": "Sat Nov 28 \u00b7 3:04 PM PT",
   "picks": [
+    {
+      "ticker": "KXNBAGAME-26NOV28BKNCHA-CHA",
+      "yesNo": "Yes",
+      "side": "Hornets",
+      "game": "Charlotte Hornets vs Brooklyn Nets",
+      "startTs": 1795906800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV28BKNCHA-BKN",
+      "yesNo": "Yes",
+      "side": "Nets",
+      "game": "Charlotte Hornets vs Brooklyn Nets",
+      "startTs": 1795906800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV28BKNCHA-CHA8",
+      "yesNo": "Yes",
+      "side": "Charlotte wins by over 7.5 points",
+      "game": "Charlotte Hornets vs Brooklyn Nets",
+      "startTs": 1795906800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV28BKNCHA-214",
+      "yesNo": "No",
+      "side": "Under 213.5",
+      "game": "Charlotte Hornets vs Brooklyn Nets",
+      "startTs": 1795906800,
+      "bt": "total",
+      "n": 3
+    },
     {
       "ticker": "KXNBAGAME-26NOV28PHIHOU-HOU",
       "yesNo": "Yes",
@@ -56,24 +92,6 @@
       "startTs": 1795914000,
       "bt": "total",
       "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV28BKNCHA-CHA",
-      "yesNo": "Yes",
-      "side": "Hornets",
-      "game": "Charlotte Hornets vs Brooklyn Nets",
-      "startTs": 1795906800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBATOTAL-26NOV28BKNCHA-214",
-      "yesNo": "No",
-      "side": "Under 213.5",
-      "game": "Charlotte Hornets vs Brooklyn Nets",
-      "startTs": 1795906800,
-      "bt": "total",
-      "n": 3
     },
     {
       "ticker": "KXNHLGAME-26NOV28CGYNYR-NYR",
@@ -148,42 +166,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28SCARCLEM-SCAR",
-      "yesNo": "Yes",
-      "side": "South Carolina",
-      "game": "South Carolina vs Clemson",
-      "startTs": 1795896000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28SCARCLEM-SCAR6",
-      "yesNo": "No",
-      "side": "Clemson +5.5",
-      "game": "South Carolina vs Clemson",
-      "startTs": 1795896000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28SCARCLEM-SCAR8",
-      "yesNo": "Yes",
-      "side": "South Carolina wins by over 7.5 points",
-      "game": "South Carolina vs Clemson",
-      "startTs": 1795896000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28SCARCLEM-44",
-      "yesNo": "Yes",
-      "side": "Over 43.5",
-      "game": "South Carolina vs Clemson",
-      "startTs": 1795896000,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNHLGAME-26NOV28SJCOL-COL",
       "yesNo": "Yes",
       "side": "Avalanche",
@@ -238,6 +220,15 @@
       "n": 1
     },
     {
+      "ticker": "KXMLSGAME-26NOV28CINNSH-NSH",
+      "yesNo": "Yes",
+      "side": "Nashville SC not to win",
+      "game": "FC Cincinnati vs Nashville SC",
+      "startTs": 1795908600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFSPREAD-26NOV28DUKEWAKE-WAKE14",
       "yesNo": "Yes",
       "side": "Wake Forest wins by over 13.5 points",
@@ -253,6 +244,24 @@
       "game": "Wake Forest Demon Deacons vs Duke Blue Devils",
       "startTs": 1795897800,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26NOV28SCARCLEM-SCAR",
+      "yesNo": "Yes",
+      "side": "South Carolina",
+      "game": "Clemson Tigers vs South Carolina Gamecocks",
+      "startTs": 1795896600,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28SCARCLEM-44",
+      "yesNo": "Yes",
+      "side": "Over 43.5",
+      "game": "Clemson Tigers vs South Carolina Gamecocks",
+      "startTs": 1795896600,
+      "bt": "total",
       "n": 1
     },
     {
@@ -280,15 +289,6 @@
       "game": "UAB vs North Texas",
       "startTs": 1795899600,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28USCUCLA-46",
-      "yesNo": "Yes",
-      "side": "Over 45.5",
-      "game": "UCLA Bruins vs USC Trojans",
-      "startTs": 1795897800,
-      "bt": "total",
       "n": 1
     },
     {
@@ -391,6 +391,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26NOV28MASSBGSU-MASS",
+      "yesNo": "Yes",
+      "side": "UMass",
+      "game": "UMass vs Bowling Green",
+      "startTs": 1795897800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28MASSBGSU-BGSU4",
+      "yesNo": "Yes",
+      "side": "Bowling Green wins by over 3.5 points",
+      "game": "UMass vs Bowling Green",
+      "startTs": 1795897800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26NOV290200FLYMGLZ-FLY",
       "yesNo": "Yes",
       "side": "FlyQuest",
@@ -409,24 +427,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28KUOKST-OKST",
-      "yesNo": "Yes",
-      "side": "Oklahoma State",
-      "game": "Arkansas State Red Wolves vs Troy Trojans",
-      "startTs": 1795896000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28TXSTUSU-53",
-      "yesNo": "No",
-      "side": "Under 52.5",
-      "game": "Arkansas State Red Wolves vs Troy Trojans",
-      "startTs": 1795896000,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26NOV28ASUARIZ-ASU",
       "yesNo": "Yes",
       "side": "Arizona State",
@@ -436,7 +436,7 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28ASUARIZ-ASU",
+      "ticker": "KXNCAAFGAME-26NOV28ASUARIZ-ARIZ",
       "yesNo": "Yes",
       "side": "Arizona",
       "game": "Arizona Wildcats vs Arizona State Sun Devils",
@@ -496,6 +496,24 @@
       "game": "Sacramento Kings vs Minnesota Timberwolves",
       "startTs": 1796004000,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SCARCLEM-SCAR6",
+      "yesNo": "No",
+      "side": "Clemson +5.5",
+      "game": "South Carolina vs Clemson",
+      "startTs": 1795896000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SCARCLEM-SCAR8",
+      "yesNo": "Yes",
+      "side": "South Carolina wins by over 7.5 points",
+      "game": "South Carolina vs Clemson",
+      "startTs": 1795896000,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -607,18 +625,18 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU3",
+      "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU5",
       "yesNo": "No",
-      "side": "Stanford Cardinal +2.5",
+      "side": "Stanford Cardinal +4.5",
       "game": "Stanford Cardinal vs SMU Mustangs",
       "startTs": 1795897800,
       "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU5",
+      "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU3",
       "yesNo": "No",
-      "side": "Stanford Cardinal +4.5",
+      "side": "Stanford Cardinal +2.5",
       "game": "Stanford Cardinal vs SMU Mustangs",
       "startTs": 1795897800,
       "bt": "spread",
@@ -661,20 +679,20 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28MASSBGSU-MASS",
-      "yesNo": "Yes",
-      "side": "UMass",
-      "game": "Bowling Green Falcons vs Massachusetts Minutemen",
-      "startTs": 1795897800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXEPLGAME-26NOV29BRINEW-BRI",
       "yesNo": "Yes",
       "side": "Brighton & Hove Albion FC to win",
       "game": "Brighton & Hove Albion FC vs Newcastle United FC",
       "startTs": 1795961100,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26NOV28KUOKST-OKST",
+      "yesNo": "Yes",
+      "side": "Oklahoma State",
+      "game": "Arkansas State Red Wolves vs Troy Trojans",
+      "startTs": 1795896000,
       "bt": "moneyline",
       "n": 1
     },
@@ -733,10 +751,19 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26NOV28OKLAMIZZ-MIZZ11",
+      "yesNo": "No",
+      "side": "Oklahoma +10.5",
+      "game": "Oklahoma vs Missouri",
+      "startTs": 1795900500,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFTOTAL-26NOV28OKLAMIZZ-46",
       "yesNo": "Yes",
       "side": "Over 45.5",
-      "game": "Missouri Tigers vs Oklahoma Sooners",
+      "game": "Oklahoma vs Missouri",
       "startTs": 1795900500,
       "bt": "total",
       "n": 1
@@ -819,6 +846,42 @@
       "side": "Warriors",
       "game": "Golden State Warriors vs LA Clippers",
       "startTs": 1796002200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28TXSTUSU-53",
+      "yesNo": "No",
+      "side": "Under 52.5",
+      "game": "Maryland Terrapins vs Penn State Nittany Lions",
+      "startTs": 1795897800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28USCUCLA-USC4",
+      "yesNo": "No",
+      "side": "UCLA Bruins +3.5",
+      "game": "UCLA Bruins vs USC Trojans",
+      "startTs": 1795897800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28USCUCLA-USC7",
+      "yesNo": "No",
+      "side": "UCLA Bruins +6.5",
+      "game": "UCLA Bruins vs USC Trojans",
+      "startTs": 1795897800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26NOV28UABUNT-UNT",
+      "yesNo": "Yes",
+      "side": "North Texas",
+      "game": "North Texas Mean Green vs UAB Blazers",
+      "startTs": 1795899600,
       "bt": "moneyline",
       "n": 1
     },
