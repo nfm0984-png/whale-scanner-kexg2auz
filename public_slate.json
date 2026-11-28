@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795885824,
-  "updatedAt": "Sat Nov 28 \u00b7 9:10 AM PT",
+  "ts": 1795886129,
+  "updatedAt": "Sat Nov 28 \u00b7 9:15 AM PT",
   "picks": [
     {
       "ticker": "KXLALIGAGAME-26NOV28ELCATM-ATM",
@@ -47,15 +47,6 @@
       "startTs": 1795885200,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXSERIEATOTAL-26NOV28TORLAZ-3",
-      "yesNo": "No",
-      "side": "Under 2.5",
-      "game": "Torino vs Lazio",
-      "startTs": 1795885200,
-      "bt": "total",
-      "n": 1
     },
     {
       "ticker": "KXLALIGAGAME-26NOV28RMAALA-RMA",
@@ -184,47 +175,11 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28CMUBALL-CMU4",
-      "yesNo": "Yes",
-      "side": "Central Michigan wins by over 3.5 points",
-      "game": "Central Michigan vs Ball State",
-      "startTs": 1795885200,
-      "bt": "spread",
-      "n": 2
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28CMUBALL-CMU4",
-      "yesNo": "No",
-      "side": "State +3.5",
-      "game": "Central Michigan vs Ball State",
-      "startTs": 1795885200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
       "yesNo": "Yes",
       "side": "Cleveland wins by over 4.5 points",
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
-      "yesNo": "Yes",
-      "side": "Louisville",
-      "game": "Kentucky Wildcats vs Louisville Cardinals",
-      "startTs": 1795885200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28LOUUK-LOU3",
-      "yesNo": "No",
-      "side": "Kentucky Wildcats +2.5",
-      "game": "Kentucky Wildcats vs Louisville Cardinals",
-      "startTs": 1795885200,
       "bt": "spread",
       "n": 1
     },
@@ -265,6 +220,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26NOV28CMUBALL-CMU4",
+      "yesNo": "Yes",
+      "side": "Central Michigan wins by over 3.5 points",
+      "game": "Central Michigan vs Ball State",
+      "startTs": 1795885200,
+      "bt": "spread",
+      "n": 2
+    },
+    {
       "ticker": "KXNBAGAME-26NOV28PHIHOU-PHI",
       "yesNo": "Yes",
       "side": "76ers",
@@ -299,6 +263,15 @@
       "startTs": 1795887000,
       "bt": "spread",
       "n": 1
+    },
+    {
+      "ticker": "KXELITESERIENTOTAL-26NOV28RBKMFK-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Rosenborg BK vs Molde FK - More Markets",
+      "startTs": 1795885200,
+      "bt": "total",
+      "n": 2
     },
     {
       "ticker": "KXNCAAFGAME-26NOV28OKLAMIZZ-MIZZ",
@@ -418,12 +391,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28NAVYCHAR-52",
+      "ticker": "KXBUNDESLIGAGAME-26NOV28VFBSGE-SGE",
       "yesNo": "Yes",
-      "side": "Over 51.5",
-      "game": "Charlotte 49ers vs Navy Midshipmen",
-      "startTs": 1795885200,
-      "bt": "total",
+      "side": "Eintracht Frankfurt to win",
+      "game": "VfB Stuttgart vs Eintracht Frankfurt",
+      "startTs": 1795887000,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -589,6 +562,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
+      "yesNo": "Yes",
+      "side": "Louisville",
+      "game": "Kentucky Wildcats vs Louisville Cardinals",
+      "startTs": 1795885200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXLIGAMXGAME-26NOV28AMEMON-AME",
       "yesNo": "Yes",
       "side": "CF Am\u00e9rica to win",
@@ -643,12 +625,30 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFTOTAL-26NOV28NAVYCHAR-52",
+      "yesNo": "Yes",
+      "side": "Over 51.5",
+      "game": "Charlotte 49ers vs Navy Midshipmen",
+      "startTs": 1795885200,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFTOTAL-26NOV28JVSTDEL-58",
       "yesNo": "Yes",
       "side": "Over 57.5",
       "game": "Delaware Blue Hens vs Jacksonville State Gamecocks",
       "startTs": 1795897800,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290530PVIMP-PV",
+      "yesNo": "Yes",
+      "side": "PVISION",
+      "game": "Counter-Strike: Imperial vs PVISION",
+      "startTs": 1795948200,
+      "bt": "moneyline",
       "n": 1
     },
     {
