@@ -1,22 +1,22 @@
 {
   "source": "whale",
-  "ts": 1795904654,
-  "updatedAt": "Sat Nov 28 \u00b7 2:24 PM PT",
+  "ts": 1795904960,
+  "updatedAt": "Sat Nov 28 \u00b7 2:29 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26NOV28ORLWAS-WAS",
       "yesNo": "Yes",
       "side": "Wizards",
-      "game": "Magic vs Wizards",
+      "game": "Washington Wizards vs Orlando Magic",
       "startTs": 1795903200,
       "bt": "moneyline",
-      "n": 3
+      "n": 4
     },
     {
       "ticker": "KXNBASPREAD-26NOV28ORLWAS-ORL3",
       "yesNo": "No",
       "side": "Wizards +2.5",
-      "game": "Magic vs Wizards",
+      "game": "Washington Wizards vs Orlando Magic",
       "startTs": 1795903200,
       "bt": "spread",
       "n": 1
@@ -139,15 +139,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28SMUSTAN-STAN",
-      "yesNo": "Yes",
-      "side": "Stanford",
-      "game": "Stanford Cardinal vs SMU Mustangs",
-      "startTs": 1795897800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU4",
       "yesNo": "No",
       "side": "Stanford Cardinal +3.5",
@@ -160,15 +151,6 @@
       "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU3",
       "yesNo": "No",
       "side": "Stanford Cardinal +2.5",
-      "game": "Stanford Cardinal vs SMU Mustangs",
-      "startTs": 1795897800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU5",
-      "yesNo": "No",
-      "side": "Stanford Cardinal +4.5",
       "game": "Stanford Cardinal vs SMU Mustangs",
       "startTs": 1795897800,
       "bt": "spread",
@@ -202,33 +184,6 @@
       "n": 2
     },
     {
-      "ticker": "KXNHLTOTAL-26NOV28TBFLA-7",
-      "yesNo": "No",
-      "side": "Under 6.5",
-      "game": "Florida Panthers vs Tampa Bay Lightning",
-      "startTs": 1795906800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLTOTAL-26NOV28TBFLA-7",
-      "yesNo": "Yes",
-      "side": "Over 6.5",
-      "game": "Florida Panthers vs Tampa Bay Lightning",
-      "startTs": 1795906800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLTOTAL-26NOV28TBFLA-6",
-      "yesNo": "Yes",
-      "side": "Over 5.5",
-      "game": "Florida Panthers vs Tampa Bay Lightning",
-      "startTs": 1795906800,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
       "yesNo": "Yes",
       "side": "Cleveland wins by over 4.5 points",
@@ -236,6 +191,15 @@
       "startTs": 1796001600,
       "bt": "spread",
       "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26NOV28UVAVT-UVA",
+      "yesNo": "Yes",
+      "side": "Virginia",
+      "game": "Virginia Tech Hokies vs Virginia Cavaliers",
+      "startTs": 1795896000,
+      "bt": "moneyline",
+      "n": 3
     },
     {
       "ticker": "KXNCAAFGAME-26NOV28WASHORE-ORE",
@@ -298,33 +262,6 @@
       "game": "Deportivo vs Barcelona",
       "startTs": 1795965300,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28DUKEWAKE-WAKE15",
-      "yesNo": "Yes",
-      "side": "Wake Forest wins by over 14.5 points",
-      "game": "Wake Forest Demon Deacons vs Duke Blue Devils",
-      "startTs": 1795897800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28DUKEWAKE-WAKE5",
-      "yesNo": "No",
-      "side": "Duke Blue Devils +4.5",
-      "game": "Wake Forest Demon Deacons vs Duke Blue Devils",
-      "startTs": 1795897800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28DUKEWAKE-WAKE17",
-      "yesNo": "Yes",
-      "side": "Wake Forest wins by over 16.5 points",
-      "game": "Wake Forest Demon Deacons vs Duke Blue Devils",
-      "startTs": 1795897800,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -400,6 +337,42 @@
       "n": 1
     },
     {
+      "ticker": "KXNHLTOTAL-26NOV28TBFLA-6",
+      "yesNo": "Yes",
+      "side": "Over 5.5",
+      "game": "Florida Panthers vs Tampa Bay Lightning",
+      "startTs": 1795906800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLTOTAL-26NOV28TBFLA-7",
+      "yesNo": "Yes",
+      "side": "Over 6.5",
+      "game": "Florida Panthers vs Tampa Bay Lightning",
+      "startTs": 1795906800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SCARCLEM-SCAR15",
+      "yesNo": "No",
+      "side": "Clemson +14.5",
+      "game": "South Carolina vs Clemson",
+      "startTs": 1795896000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28SCARCLEM-44",
+      "yesNo": "Yes",
+      "side": "Over 43.5",
+      "game": "South Carolina vs Clemson",
+      "startTs": 1795896000,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26NOV290200FLYMGLZ-FLY",
       "yesNo": "Yes",
       "side": "FlyQuest",
@@ -418,6 +391,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26NOV28KUOKST-OKST",
+      "yesNo": "Yes",
+      "side": "Oklahoma State",
+      "game": "Arkansas State Red Wolves vs Troy Trojans",
+      "startTs": 1795896000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28KUOKST-OKST6",
+      "yesNo": "Yes",
+      "side": "Oklahoma St. wins by over 5.5 points",
+      "game": "Arkansas State Red Wolves vs Troy Trojans",
+      "startTs": 1795896000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFGAME-26NOV28ASUARIZ-ASU",
       "yesNo": "Yes",
       "side": "Arizona State",
@@ -427,7 +418,7 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28ASUARIZ-ASU",
+      "ticker": "KXNCAAFGAME-26NOV28ASUARIZ-ARIZ",
       "yesNo": "Yes",
       "side": "Arizona",
       "game": "Arizona Wildcats vs Arizona State Sun Devils",
@@ -499,6 +490,33 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26NOV28DUKEWAKE-WAKE15",
+      "yesNo": "Yes",
+      "side": "Wake Forest wins by over 14.5 points",
+      "game": "Wake Forest Demon Deacons vs Duke Blue Devils",
+      "startTs": 1795897800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28DUKEWAKE-WAKE17",
+      "yesNo": "Yes",
+      "side": "Wake Forest wins by over 16.5 points",
+      "game": "Wake Forest Demon Deacons vs Duke Blue Devils",
+      "startTs": 1795897800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28DUKEWAKE-WAKE5",
+      "yesNo": "No",
+      "side": "Duke Blue Devils +4.5",
+      "game": "Wake Forest Demon Deacons vs Duke Blue Devils",
+      "startTs": 1795897800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26NOV290100MIBRNIP-MIBR",
       "yesNo": "Yes",
       "side": "MIBR",
@@ -533,15 +551,6 @@
       "startTs": 1795912200,
       "bt": "spread",
       "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26NOV28UVAVT-UVA",
-      "yesNo": "Yes",
-      "side": "Virginia",
-      "game": "Virginia Tech Hokies vs Virginia Cavaliers",
-      "startTs": 1795896000,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXNBAGAME-26NOV28BKNCHA-CHA",
@@ -580,6 +589,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26NOV28MSURUTG-RUTG",
+      "yesNo": "Yes",
+      "side": "Rutgers",
+      "game": "Rutgers Scarlet Knights vs Michigan State Spartans",
+      "startTs": 1795900500,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXEPLGAME-26NOV29BRINEW-BRI",
       "yesNo": "Yes",
       "side": "Brighton & Hove Albion FC to win",
@@ -589,11 +607,20 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28KUOKST-OKST",
+      "ticker": "KXNFLGAME-26NOV29NYGIND-NYG",
       "yesNo": "Yes",
-      "side": "Oklahoma State",
-      "game": "Arkansas State Red Wolves vs Troy Trojans",
-      "startTs": 1795896000,
+      "side": "Giants",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29ATLMIN-MIN",
+      "yesNo": "Yes",
+      "side": "Vikings",
+      "game": "Minnesota Vikings vs Atlanta Falcons",
+      "startTs": 1795975200,
       "bt": "moneyline",
       "n": 1
     },
@@ -697,15 +724,6 @@
       "n": 1
     },
     {
-      "ticker": "KXBOLPDIVGAME-26NOV28GUAUVI-UVI",
-      "yesNo": "Yes",
-      "side": "FC Universitario not to win",
-      "game": "Club Guabir\u00e1 vs FC Universitario",
-      "startTs": 1795900500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26NOV290200TLNAVI-NAVI",
       "yesNo": "Yes",
       "side": "Natus Vincere",
@@ -757,15 +775,6 @@
       "game": "BYU Cougars vs Cincinnati Bearcats",
       "startTs": 1795897800,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28MSURUTG-RUTG4",
-      "yesNo": "No",
-      "side": "Michigan State Spartans +3.5",
-      "game": "Rutgers Scarlet Knights vs Michigan State Spartans",
-      "startTs": 1795900500,
-      "bt": "spread",
       "n": 1
     },
     {
