@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795888977,
-  "updatedAt": "Sat Nov 28 \u00b7 10:02 AM PT",
+  "ts": 1795889265,
+  "updatedAt": "Sat Nov 28 \u00b7 10:07 AM PT",
   "picks": [
     {
       "ticker": "KXLALIGAGAME-26NOV28RMAALA-RMA",
@@ -11,6 +11,15 @@
       "startTs": 1795896000,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXLALIGAGAME-26NOV28RMAALA-ALA",
+      "yesNo": "Yes",
+      "side": "Deportivo Alav\u00e9s not to win",
+      "game": "Real Madrid vs Alav\u00e9s",
+      "startTs": 1795896000,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXLALIGASPREAD-26NOV28RMAALA-RMA3",
@@ -140,7 +149,7 @@
     },
     {
       "ticker": "KXSERIEAGAME-26NOV28TORLAZ-LAZ",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "SS Lazio not to win",
       "game": "Torino vs Lazio",
       "startTs": 1795885200,
@@ -184,33 +193,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28LSUARK-LSU15",
-      "yesNo": "No",
-      "side": "Arkansas Razorbacks +14.5",
-      "game": "Arkansas Razorbacks vs LSU Tigers",
-      "startTs": 1795887900,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28LSUARK-50",
-      "yesNo": "Yes",
-      "side": "Over 49.5",
-      "game": "Arkansas Razorbacks vs LSU Tigers",
-      "startTs": 1795887900,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28ILLNW-NW5",
-      "yesNo": "Yes",
-      "side": "Northwestern wins by over 4.5 points",
-      "game": "Northwestern Wildcats vs Illinois Fighting Illini",
-      "startTs": 1795887000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFSPREAD-26NOV28CMUBALL-CMU4",
       "yesNo": "Yes",
       "side": "Central Michigan wins by over 3.5 points",
@@ -235,6 +217,24 @@
       "game": "Chicago Bulls vs Indiana Pacers",
       "startTs": 1795914000,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXMLSGAME-26NOV28CLTCHI-CHI",
+      "yesNo": "Yes",
+      "side": "Chicago Fire FC to win",
+      "game": "Charlotte FC vs Chicago Fire FC",
+      "startTs": 1795887000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXMLSTOTAL-26NOV28CLTCHI-4",
+      "yesNo": "Yes",
+      "side": "Over 3.5",
+      "game": "Charlotte FC vs Chicago Fire FC",
+      "startTs": 1795887000,
+      "bt": "total",
       "n": 1
     },
     {
@@ -280,6 +280,15 @@
       "game": "Florida Panthers vs Tampa Bay Lightning",
       "startTs": 1795906800,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28ILLNW-NW5",
+      "yesNo": "Yes",
+      "side": "Northwestern wins by over 4.5 points",
+      "game": "Northwestern Wildcats vs Illinois Fighting Illini",
+      "startTs": 1795887000,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -404,15 +413,6 @@
       "yesNo": "Yes",
       "side": "Aston Villa FC to win",
       "game": "Ipswich Town FC vs Aston Villa FC",
-      "startTs": 1795887000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXMLSGAME-26NOV28CLTCHI-CHI",
-      "yesNo": "Yes",
-      "side": "Chicago Fire FC to win",
-      "game": "Charlotte FC vs Chicago Fire FC",
       "startTs": 1795887000,
       "bt": "moneyline",
       "n": 1
@@ -571,6 +571,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFTOTAL-26NOV28LSUARK-50",
+      "yesNo": "Yes",
+      "side": "Over 49.5",
+      "game": "Arkansas Razorbacks vs LSU Tigers",
+      "startTs": 1795887900,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXLIGAMXGAME-26NOV28AMEMON-AME",
       "yesNo": "Yes",
       "side": "CF Am\u00e9rica to win",
@@ -634,11 +643,11 @@
       "n": 1
     },
     {
-      "ticker": "KXLALIGA2GAME-26NOV28EIBBUR-TIE",
-      "yesNo": "No",
-      "side": "NO DRAW",
-      "game": "Eibar vs Burgos",
-      "startTs": 1795887000,
+      "ticker": "KXCS2GAME-26NOV281300HAVUPRE-HAVU",
+      "yesNo": "Yes",
+      "side": "HAVU",
+      "game": "Counter-Strike: Prestige vs HAVU",
+      "startTs": 1795888800,
       "bt": "moneyline",
       "n": 1
     },
