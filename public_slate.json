@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795888075,
-  "updatedAt": "Sat Nov 28 \u00b7 9:47 AM PT",
+  "ts": 1795888365,
+  "updatedAt": "Sat Nov 28 \u00b7 9:52 AM PT",
   "picks": [
     {
       "ticker": "KXLALIGAGAME-26NOV28RMAALA-RMA",
@@ -76,33 +76,6 @@
       "n": 1
     },
     {
-      "ticker": "KXMLSGAME-26NOV28CLTCHI-CHI",
-      "yesNo": "Yes",
-      "side": "Chicago Fire FC not to win",
-      "game": "Charlotte FC vs Chicago Fire FC",
-      "startTs": 1795887000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXMLSGAME-26NOV28CLTCHI-CHI",
-      "yesNo": "Yes",
-      "side": "Chicago Fire FC to win",
-      "game": "Charlotte FC vs Chicago Fire FC",
-      "startTs": 1795887000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXMLSTOTAL-26NOV28CLTCHI-4",
-      "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Charlotte FC vs Chicago Fire FC",
-      "startTs": 1795887000,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU8",
       "yesNo": "No",
       "side": "Stanford Cardinal +7.5",
@@ -145,6 +118,15 @@
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXBUNDESLIGAGAME-26NOV28VFBSGE-VFB",
+      "yesNo": "Yes",
+      "side": "VfB Stuttgart to win",
+      "game": "VfB Stuttgart vs Eintracht Frankfurt",
+      "startTs": 1795887000,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -193,21 +175,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28LSUARK-LSU15",
-      "yesNo": "No",
-      "side": "Arkansas Razorbacks +14.5",
-      "game": "Arkansas Razorbacks vs LSU Tigers",
-      "startTs": 1795887900,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28LSUARK-50",
+      "ticker": "KXNCAAFSPREAD-26NOV28ILLNW-NW5",
       "yesNo": "Yes",
-      "side": "Over 49.5",
-      "game": "Arkansas Razorbacks vs LSU Tigers",
-      "startTs": 1795887900,
-      "bt": "total",
+      "side": "Northwestern wins by over 4.5 points",
+      "game": "Northwestern Wildcats vs Illinois Fighting Illini",
+      "startTs": 1795887000,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -283,12 +256,21 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
+      "ticker": "KXNCAAFSPREAD-26NOV28LSUARK-LSU15",
+      "yesNo": "No",
+      "side": "Arkansas Razorbacks +14.5",
+      "game": "Arkansas Razorbacks vs LSU Tigers",
+      "startTs": 1795887900,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28LSUARK-50",
       "yesNo": "Yes",
-      "side": "Louisville",
-      "game": "Kentucky Wildcats vs Louisville Cardinals",
-      "startTs": 1795885200,
-      "bt": "moneyline",
+      "side": "Over 49.5",
+      "game": "Arkansas Razorbacks vs LSU Tigers",
+      "startTs": 1795887900,
+      "bt": "total",
       "n": 1
     },
     {
@@ -307,15 +289,6 @@
       "game": "Arizona Wildcats vs Arizona State Sun Devils",
       "startTs": 1795917600,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28BCMIA-54",
-      "yesNo": "No",
-      "side": "Under 53.5",
-      "game": "Miami Hurricanes vs Boston College Eagles",
-      "startTs": 1795885200,
-      "bt": "total",
       "n": 1
     },
     {
@@ -382,12 +355,12 @@
       "n": 1
     },
     {
-      "ticker": "KXLIGUE1TOTAL-26NOV28ANGRCL-6",
-      "yesNo": "No",
-      "side": "Under 5.5",
-      "game": "Angers vs Lens",
-      "startTs": 1795882500,
-      "bt": "total",
+      "ticker": "KXMLSGAME-26NOV28CLTCHI-CHI",
+      "yesNo": "Yes",
+      "side": "Chicago Fire FC to win",
+      "game": "Charlotte FC vs Chicago Fire FC",
+      "startTs": 1795887000,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -544,6 +517,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
+      "yesNo": "Yes",
+      "side": "Louisville",
+      "game": "Kentucky Wildcats vs Louisville Cardinals",
+      "startTs": 1795885200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXLIGAMXGAME-26NOV28AMEMON-AME",
       "yesNo": "Yes",
       "side": "CF Am\u00e9rica to win",
@@ -567,15 +549,6 @@
       "side": "Flames +4.5",
       "game": "Liberty Flames vs UNCW Seahawks",
       "startTs": 1795896000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28ILLNW-NW5",
-      "yesNo": "Yes",
-      "side": "Northwestern wins by over 4.5 points",
-      "game": "Northwestern Wildcats vs Illinois Fighting Illini",
-      "startTs": 1795887000,
       "bt": "spread",
       "n": 1
     },
