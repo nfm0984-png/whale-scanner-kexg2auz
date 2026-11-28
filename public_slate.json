@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795884629,
-  "updatedAt": "Sat Nov 28 \u00b7 8:50 AM PT",
+  "ts": 1795884933,
+  "updatedAt": "Sat Nov 28 \u00b7 8:55 AM PT",
   "picks": [
     {
       "ticker": "KXLALIGAGAME-26NOV28ELCATM-ATM",
@@ -95,7 +95,7 @@
     },
     {
       "ticker": "KXSERIEAGAME-26NOV28TORLAZ-LAZ",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "SS Lazio not to win",
       "game": "Torino vs Lazio",
       "startTs": 1795885200,
@@ -118,6 +118,33 @@
       "game": "UCLA Bruins vs USC Trojans",
       "startTs": 1795897800,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXMLSGAME-26NOV28CLTCHI-CHI",
+      "yesNo": "Yes",
+      "side": "Chicago Fire FC not to win",
+      "game": "Charlotte FC vs Chicago Fire FC",
+      "startTs": 1795887000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXMLSGAME-26NOV28CLTCHI-CHI",
+      "yesNo": "Yes",
+      "side": "Chicago Fire FC to win",
+      "game": "Charlotte FC vs Chicago Fire FC",
+      "startTs": 1795887000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXMLSTOTAL-26NOV28CLTCHI-4",
+      "yesNo": "Yes",
+      "side": "Over 3.5",
+      "game": "Charlotte FC vs Chicago Fire FC",
+      "startTs": 1795887000,
+      "bt": "total",
       "n": 1
     },
     {
@@ -166,22 +193,13 @@
       "n": 1
     },
     {
-      "ticker": "KXMLSGAME-26NOV28CLTCHI-CHI",
-      "yesNo": "Yes",
-      "side": "Chicago Fire FC not to win",
-      "game": "Charlotte FC vs Chicago Fire FC",
-      "startTs": 1795887000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXMLSGAME-26NOV28CLTCHI-CHI",
-      "yesNo": "Yes",
-      "side": "Chicago Fire FC to win",
-      "game": "Charlotte FC vs Chicago Fire FC",
-      "startTs": 1795887000,
-      "bt": "moneyline",
-      "n": 1
+      "ticker": "KXELITESERIENTOTAL-26NOV28RBKMFK-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Rosenborg BK vs Molde FK - More Markets",
+      "startTs": 1795885200,
+      "bt": "total",
+      "n": 2
     },
     {
       "ticker": "KXNFLGAME-26NOV29SEASF-SF",
@@ -265,15 +283,6 @@
       "n": 1
     },
     {
-      "ticker": "KXELITESERIENTOTAL-26NOV28RBKMFK-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Rosenborg BK vs Molde FK - More Markets",
-      "startTs": 1795885200,
-      "bt": "total",
-      "n": 2
-    },
-    {
       "ticker": "KXNCAAFGAME-26NOV28OKLAMIZZ-MIZZ",
       "yesNo": "Yes",
       "side": "Missouri",
@@ -314,6 +323,15 @@
       "yesNo": "No",
       "side": "Miami Hurricanes +24.5",
       "game": "Miami Hurricanes vs Boston College Eagles",
+      "startTs": 1795885200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28LOUUK-LOU3",
+      "yesNo": "No",
+      "side": "Kentucky Wildcats +2.5",
+      "game": "Kentucky Wildcats vs Louisville Cardinals",
       "startTs": 1795885200,
       "bt": "spread",
       "n": 1
@@ -415,15 +433,6 @@
       "game": "Dallas Stars vs Utah Mammoth",
       "startTs": 1795914000,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26NOV28MUNBRE-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Manchester United FC vs Brentford FC - More Markets",
-      "startTs": 1795878000,
-      "bt": "total",
       "n": 1
     },
     {
@@ -634,21 +643,21 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLSPREAD-26NOV28LEECOV-LEE3",
-      "yesNo": "No",
-      "side": "Coventry City +2.5",
-      "game": "Leeds United vs Coventry City",
-      "startTs": 1795878000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26NOV281300HAVUPRE-HAVU",
       "yesNo": "Yes",
       "side": "HAVU",
       "game": "Counter-Strike: Prestige vs HAVU",
       "startTs": 1795888800,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26NOV28MUNBRE-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Manchester United FC vs Brentford FC - More Markets",
+      "startTs": 1795878000,
+      "bt": "total",
       "n": 1
     },
     {
