@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795895289,
-  "updatedAt": "Sat Nov 28 \u00b7 11:48 AM PT",
+  "ts": 1795895591,
+  "updatedAt": "Sat Nov 28 \u00b7 11:53 AM PT",
   "picks": [
     {
       "ticker": "KXLALIGAGAME-26NOV28RMAALA-RMA",
@@ -29,6 +29,15 @@
       "startTs": 1795896000,
       "bt": "spread",
       "n": 2
+    },
+    {
+      "ticker": "KXLALIGATOTAL-26NOV28RMAALA-4",
+      "yesNo": "Yes",
+      "side": "Over 3.5",
+      "game": "Real Madrid vs Alav\u00e9s",
+      "startTs": 1795896000,
+      "bt": "total",
+      "n": 1
     },
     {
       "ticker": "KXNBAGAME-26NOV28ORLWAS-WAS",
@@ -76,13 +85,22 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
+      "ticker": "KXSERIEAGAME-26NOV28INTGEN-INT",
       "yesNo": "Yes",
-      "side": "Louisville",
-      "game": "Kentucky Wildcats vs Louisville Cardinals",
-      "startTs": 1795885200,
+      "side": "FC Internazionale Milano to win",
+      "game": "Internazionale vs Genoa",
+      "startTs": 1795895100,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXSERIEAGAME-26NOV28INTGEN-INT",
+      "yesNo": "Yes",
+      "side": "FC Internazionale Milano not to win",
+      "game": "Internazionale vs Genoa",
+      "startTs": 1795895100,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXNBAGAME-26NOV28PHIHOU-HOU",
@@ -109,6 +127,24 @@
       "game": "UCLA Bruins vs USC Trojans",
       "startTs": 1795897800,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
+      "yesNo": "Yes",
+      "side": "Louisville",
+      "game": "Kentucky Wildcats vs Louisville Cardinals",
+      "startTs": 1795885200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28LOUUK-LOU3",
+      "yesNo": "No",
+      "side": "Kentucky Wildcats +2.5",
+      "game": "Kentucky Wildcats vs Louisville Cardinals",
+      "startTs": 1795885200,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -166,24 +202,6 @@
       "n": 1
     },
     {
-      "ticker": "KXSERIEAGAME-26NOV28INTGEN-INT",
-      "yesNo": "Yes",
-      "side": "FC Internazionale Milano not to win",
-      "game": "Internazionale vs Genoa",
-      "startTs": 1795895100,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEAGAME-26NOV28INTGEN-INT",
-      "yesNo": "Yes",
-      "side": "FC Internazionale Milano to win",
-      "game": "Internazionale vs Genoa",
-      "startTs": 1795895100,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26NOV28UABUNT-UNT",
       "yesNo": "Yes",
       "side": "North Texas",
@@ -205,6 +223,15 @@
       "ticker": "KXNCAAFSPREAD-26NOV28UABUNT-UNT4",
       "yesNo": "No",
       "side": "UAB +3.5",
+      "game": "UAB vs North Texas",
+      "startTs": 1795899600,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28UABUNT-UNT3",
+      "yesNo": "Yes",
+      "side": "North Texas wins by over 2.5 points",
       "game": "UAB vs North Texas",
       "startTs": 1795899600,
       "bt": "spread",
@@ -346,12 +373,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28ARMYRICE-RICE",
-      "yesNo": "Yes",
-      "side": "Rice",
-      "game": "Rice Owls vs Army Black Knights",
-      "startTs": 1795892400,
-      "bt": "moneyline",
+      "ticker": "KXNCAAFSPREAD-26NOV28NMSUMTU-MTU14",
+      "yesNo": "No",
+      "side": "Vanderbilt Commodores +13.5",
+      "game": "Vanderbilt Commodores vs Tennessee Volunteers",
+      "startTs": 1795910400,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -436,20 +463,20 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28BCMIA-MIA25",
-      "yesNo": "No",
-      "side": "Miami Hurricanes +24.5",
-      "game": "Miami Hurricanes vs Boston College Eagles",
-      "startTs": 1795885200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26NOV290530ASTFUT-AST",
       "yesNo": "Yes",
       "side": "Astralis",
       "game": "Counter-Strike: FUT Esports vs Astralis",
       "startTs": 1795948200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290100NEMI100T-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: 100 Thieves vs Nemiga",
+      "startTs": 1795932000,
       "bt": "moneyline",
       "n": 1
     },
@@ -553,15 +580,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAMBTOTAL-26NOV28GASOUNCA-158",
-      "yesNo": "Yes",
-      "side": "Over 157.5",
-      "game": "Gardner-Webb Runnin' Bulldogs vs North Carolina Central Eagles",
-      "startTs": 1795888800,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFSPREAD-26NOV28MASSBGSU-BGSU4",
       "yesNo": "Yes",
       "side": "Bowling Green wins by over 3.5 points",
@@ -577,6 +595,15 @@
       "game": "Colgate Raiders vs Vermont Catamounts",
       "startTs": 1795888800,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28BCMIA-MIA25",
+      "yesNo": "No",
+      "side": "Miami Hurricanes +24.5",
+      "game": "Miami Hurricanes vs Boston College Eagles",
+      "startTs": 1795885200,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -631,15 +658,6 @@
       "game": "Delaware Blue Hens vs Jacksonville State Gamecocks",
       "startTs": 1795897800,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290100NEMI100T-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: 100 Thieves vs Nemiga",
-      "startTs": 1795932000,
-      "bt": "moneyline",
       "n": 1
     },
     {
