@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795885221,
-  "updatedAt": "Sat Nov 28 \u00b7 9:00 AM PT",
+  "ts": 1795885528,
+  "updatedAt": "Sat Nov 28 \u00b7 9:05 AM PT",
   "picks": [
     {
       "ticker": "KXLALIGAGAME-26NOV28ELCATM-ATM",
@@ -18,6 +18,33 @@
       "side": "Over 3.5",
       "game": "Elche CF vs Club Atl\u00e9tico de Madrid",
       "startTs": 1795887000,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEAGAME-26NOV28TORLAZ-LAZ",
+      "yesNo": "Yes",
+      "side": "SS Lazio to win",
+      "game": "Torino vs Lazio",
+      "startTs": 1795885200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEAGAME-26NOV28TORLAZ-LAZ",
+      "yesNo": "No",
+      "side": "SS Lazio not to win",
+      "game": "Torino vs Lazio",
+      "startTs": 1795885200,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXSERIEATOTAL-26NOV28TORLAZ-3",
+      "yesNo": "No",
+      "side": "Under 2.5",
+      "game": "Torino vs Lazio",
+      "startTs": 1795885200,
       "bt": "total",
       "n": 1
     },
@@ -81,33 +108,6 @@
       "side": "Over 6.5",
       "game": "Pittsburgh Penguins vs Toronto Maple Leafs",
       "startTs": 1795910400,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEAGAME-26NOV28TORLAZ-LAZ",
-      "yesNo": "Yes",
-      "side": "SS Lazio to win",
-      "game": "Torino vs Lazio",
-      "startTs": 1795885200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEAGAME-26NOV28TORLAZ-LAZ",
-      "yesNo": "Yes",
-      "side": "SS Lazio not to win",
-      "game": "Torino vs Lazio",
-      "startTs": 1795885200,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXSERIEATOTAL-26NOV28TORLAZ-3",
-      "yesNo": "No",
-      "side": "Under 2.5",
-      "game": "Torino vs Lazio",
-      "startTs": 1795885200,
       "bt": "total",
       "n": 1
     },
@@ -604,6 +604,15 @@
       "game": "Liberty Flames vs UNCW Seahawks",
       "startTs": 1795896000,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGAPORTUGALGAME-26NOV28ARORAV-TIE",
+      "yesNo": "Yes",
+      "side": "DRAW",
+      "game": "FC Arouca vs Rio Ave FC",
+      "startTs": 1795879800,
+      "bt": "moneyline",
       "n": 1
     },
     {
