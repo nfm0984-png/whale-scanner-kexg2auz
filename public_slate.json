@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795888673,
-  "updatedAt": "Sat Nov 28 \u00b7 9:57 AM PT",
+  "ts": 1795888977,
+  "updatedAt": "Sat Nov 28 \u00b7 10:02 AM PT",
   "picks": [
     {
       "ticker": "KXLALIGAGAME-26NOV28RMAALA-RMA",
@@ -121,6 +121,15 @@
       "n": 2
     },
     {
+      "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
+      "yesNo": "Yes",
+      "side": "Louisville",
+      "game": "Kentucky Wildcats vs Louisville Cardinals",
+      "startTs": 1795885200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
       "yesNo": "Yes",
       "side": "Cleveland wins by over 4.5 points",
@@ -131,7 +140,7 @@
     },
     {
       "ticker": "KXSERIEAGAME-26NOV28TORLAZ-LAZ",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "SS Lazio not to win",
       "game": "Torino vs Lazio",
       "startTs": 1795885200,
@@ -172,6 +181,24 @@
       "game": "South Carolina vs Clemson",
       "startTs": 1795896000,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28LSUARK-LSU15",
+      "yesNo": "No",
+      "side": "Arkansas Razorbacks +14.5",
+      "game": "Arkansas Razorbacks vs LSU Tigers",
+      "startTs": 1795887900,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28LSUARK-50",
+      "yesNo": "Yes",
+      "side": "Over 49.5",
+      "game": "Arkansas Razorbacks vs LSU Tigers",
+      "startTs": 1795887900,
+      "bt": "total",
       "n": 1
     },
     {
@@ -256,15 +283,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
-      "yesNo": "Yes",
-      "side": "Louisville",
-      "game": "Kentucky Wildcats vs Louisville Cardinals",
-      "startTs": 1795885200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFSPREAD-26NOV28DAYTNTC-TNTC14",
       "yesNo": "No",
       "side": "Vanderbilt Commodores +13.5",
@@ -310,15 +328,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28LSUARK-LSU15",
-      "yesNo": "No",
-      "side": "Arkansas Razorbacks +14.5",
-      "game": "Arkansas Razorbacks vs LSU Tigers",
-      "startTs": 1795887900,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26NOV28WASHORE-ORE",
       "yesNo": "Yes",
       "side": "Oregon",
@@ -355,6 +364,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26NOV290530ASTFUT-AST",
+      "yesNo": "Yes",
+      "side": "Astralis",
+      "game": "Counter-Strike: FUT Esports vs Astralis",
+      "startTs": 1795948200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26NOV290100NEMI100T-NEMI",
       "yesNo": "Yes",
       "side": "Nemiga",
@@ -378,6 +396,15 @@
       "side": "Rangers",
       "game": "New York Rangers vs Calgary Flames",
       "startTs": 1795910400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV28IPSAVL-AVL",
+      "yesNo": "Yes",
+      "side": "Aston Villa FC to win",
+      "game": "Ipswich Town FC vs Aston Villa FC",
+      "startTs": 1795887000,
       "bt": "moneyline",
       "n": 1
     },
