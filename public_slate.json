@@ -1,35 +1,8 @@
 {
   "source": "whale",
-  "ts": 1795886596,
-  "updatedAt": "Sat Nov 28 \u00b7 9:23 AM PT",
+  "ts": 1795886954,
+  "updatedAt": "Sat Nov 28 \u00b7 9:29 AM PT",
   "picks": [
-    {
-      "ticker": "KXLALIGAGAME-26NOV28RMAALA-RMA",
-      "yesNo": "Yes",
-      "side": "Real Madrid CF to win",
-      "game": "Real Madrid vs Alav\u00e9s",
-      "startTs": 1795896000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXLALIGAGAME-26NOV28RMAALA-ALA",
-      "yesNo": "Yes",
-      "side": "Deportivo Alav\u00e9s not to win",
-      "game": "Real Madrid vs Alav\u00e9s",
-      "startTs": 1795896000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGASPREAD-26NOV28RMAALA-RMA3",
-      "yesNo": "No",
-      "side": "Markets +2.5",
-      "game": "Real Madrid vs Alav\u00e9s",
-      "startTs": 1795896000,
-      "bt": "spread",
-      "n": 2
-    },
     {
       "ticker": "KXLALIGAGAME-26NOV28ELCATM-ATM",
       "yesNo": "Yes",
@@ -47,6 +20,24 @@
       "startTs": 1795887000,
       "bt": "moneyline",
       "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26NOV28RMAALA-RMA",
+      "yesNo": "Yes",
+      "side": "Real Madrid CF to win",
+      "game": "Real Madrid vs Alav\u00e9s",
+      "startTs": 1795896000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXLALIGASPREAD-26NOV28RMAALA-RMA3",
+      "yesNo": "No",
+      "side": "Markets +2.5",
+      "game": "Real Madrid vs Alav\u00e9s",
+      "startTs": 1795896000,
+      "bt": "spread",
+      "n": 2
     },
     {
       "ticker": "KXSERIEAGAME-26NOV28TORLAZ-LAZ",
@@ -175,24 +166,6 @@
       "n": 2
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28CMUBALL-CMU4",
-      "yesNo": "Yes",
-      "side": "Central Michigan wins by over 3.5 points",
-      "game": "Central Michigan vs Ball State",
-      "startTs": 1795885200,
-      "bt": "spread",
-      "n": 2
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28CMUBALL-CMU4",
-      "yesNo": "No",
-      "side": "State +3.5",
-      "game": "Central Michigan vs Ball State",
-      "startTs": 1795885200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
       "yesNo": "Yes",
       "side": "Cleveland wins by over 4.5 points",
@@ -238,6 +211,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26NOV28CMUBALL-CMU4",
+      "yesNo": "Yes",
+      "side": "Central Michigan wins by over 3.5 points",
+      "game": "Central Michigan vs Ball State",
+      "startTs": 1795885200,
+      "bt": "spread",
+      "n": 2
+    },
+    {
       "ticker": "KXNBAGAME-26NOV28PHIHOU-PHI",
       "yesNo": "Yes",
       "side": "76ers",
@@ -253,6 +235,24 @@
       "game": "Chicago Bulls vs Indiana Pacers",
       "startTs": 1795914000,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGUE1TOTAL-26NOV28ANGRCL-6",
+      "yesNo": "No",
+      "side": "Under 5.5",
+      "game": "Angers vs Lens",
+      "startTs": 1795882500,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGUE1TOTAL-26NOV28ANGRCL-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Angers vs Lens",
+      "startTs": 1795882500,
+      "bt": "total",
       "n": 1
     },
     {
@@ -410,7 +410,7 @@
     },
     {
       "ticker": "KXMLSGAME-26NOV28HOUSJ-SJ",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "San Jose Earthquakes not to win",
       "game": "Houston Dynamo FC vs San Jose Earthquakes",
       "startTs": 1795894200,
@@ -667,15 +667,6 @@
       "game": "Como vs Juventus",
       "startTs": 1795981500,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGUE1TOTAL-26NOV28ANGRCL-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Angers vs Lens",
-      "startTs": 1795882500,
-      "bt": "total",
       "n": 1
     }
   ]
