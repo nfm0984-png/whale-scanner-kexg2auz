@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795903564,
-  "updatedAt": "Sat Nov 28 \u00b7 2:06 PM PT",
+  "ts": 1795903869,
+  "updatedAt": "Sat Nov 28 \u00b7 2:11 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26NOV28ORLWAS-WAS",
@@ -160,6 +160,15 @@
       "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU3",
       "yesNo": "No",
       "side": "Stanford Cardinal +2.5",
+      "game": "Stanford Cardinal vs SMU Mustangs",
+      "startTs": 1795897800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU5",
+      "yesNo": "No",
+      "side": "Stanford Cardinal +4.5",
       "game": "Stanford Cardinal vs SMU Mustangs",
       "startTs": 1795897800,
       "bt": "spread",
@@ -427,6 +436,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFTOTAL-26NOV28JVSTDEL-58",
+      "yesNo": "Yes",
+      "side": "Over 57.5",
+      "game": "Delaware Blue Hens vs Jacksonville State Gamecocks",
+      "startTs": 1795897800,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26NOV29LALMEM-MEM",
       "yesNo": "Yes",
       "side": "Grizzlies",
@@ -508,7 +526,7 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28UVAVT-VT",
+      "ticker": "KXNCAAFGAME-26NOV28UVAVT-UVA",
       "yesNo": "Yes",
       "side": "Virginia",
       "game": "Virginia Tech Hokies vs Virginia Cavaliers",
@@ -706,12 +724,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28JVSTDEL-58",
+      "ticker": "KXBOLPDIVGAME-26NOV28GUAUVI-UVI",
       "yesNo": "Yes",
-      "side": "Over 57.5",
-      "game": "Delaware Blue Hens vs Jacksonville State Gamecocks",
-      "startTs": 1795897800,
-      "bt": "total",
+      "side": "FC Universitario not to win",
+      "game": "Club Guabir\u00e1 vs FC Universitario",
+      "startTs": 1795900500,
+      "bt": "moneyline",
       "n": 1
     },
     {
