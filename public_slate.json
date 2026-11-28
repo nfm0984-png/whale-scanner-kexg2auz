@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795904960,
-  "updatedAt": "Sat Nov 28 \u00b7 2:29 PM PT",
+  "ts": 1795905265,
+  "updatedAt": "Sat Nov 28 \u00b7 2:34 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26NOV28ORLWAS-WAS",
@@ -139,42 +139,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU4",
-      "yesNo": "No",
-      "side": "Stanford Cardinal +3.5",
-      "game": "Stanford Cardinal vs SMU Mustangs",
-      "startTs": 1795897800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU3",
-      "yesNo": "No",
-      "side": "Stanford Cardinal +2.5",
-      "game": "Stanford Cardinal vs SMU Mustangs",
-      "startTs": 1795897800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28SMUSTAN-62",
-      "yesNo": "No",
-      "side": "Under 61.5",
-      "game": "Stanford Cardinal vs SMU Mustangs",
-      "startTs": 1795897800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28SMUSTAN-60",
-      "yesNo": "No",
-      "side": "Under 59.5",
-      "game": "Stanford Cardinal vs SMU Mustangs",
-      "startTs": 1795897800,
-      "bt": "total",
-      "n": 2
-    },
-    {
       "ticker": "KXNHLGAME-26NOV28SJCOL-COL",
       "yesNo": "Yes",
       "side": "Avalanche",
@@ -200,6 +164,24 @@
       "startTs": 1795896000,
       "bt": "moneyline",
       "n": 3
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28UABUNT-UNT4",
+      "yesNo": "No",
+      "side": "UAB +3.5",
+      "game": "UAB vs North Texas",
+      "startTs": 1795899600,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28UABUNT-UNT11",
+      "yesNo": "No",
+      "side": "UAB +10.5",
+      "game": "UAB vs North Texas",
+      "startTs": 1795899600,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXNCAAFGAME-26NOV28WASHORE-ORE",
@@ -427,6 +409,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26NOV28JVSTDEL-JVST",
+      "yesNo": "Yes",
+      "side": "Jacksonville State",
+      "game": "Delaware Blue Hens vs Jacksonville State Gamecocks",
+      "startTs": 1795897800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFTOTAL-26NOV28JVSTDEL-58",
       "yesNo": "Yes",
       "side": "Over 57.5",
@@ -451,6 +442,42 @@
       "game": "Memphis Grizzlies vs Los Angeles Lakers",
       "startTs": 1795986000,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV29MINSAC-SAC",
+      "yesNo": "Yes",
+      "side": "Kings",
+      "game": "Sacramento Kings vs Minnesota Timberwolves",
+      "startTs": 1796004000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV29MINSAC-MIN",
+      "yesNo": "Yes",
+      "side": "Timberwolves",
+      "game": "Sacramento Kings vs Minnesota Timberwolves",
+      "startTs": 1796004000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TENNVAN-TENN14",
+      "yesNo": "No",
+      "side": "Vanderbilt Commodores +13.5",
+      "game": "Vanderbilt Commodores vs Tennessee Volunteers",
+      "startTs": 1795910400,
+      "bt": "spread",
+      "n": 2
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28TENNVAN-44",
+      "yesNo": "No",
+      "side": "Under 43.5",
+      "game": "Vanderbilt Commodores vs Tennessee Volunteers",
+      "startTs": 1795910400,
+      "bt": "total",
       "n": 1
     },
     {
@@ -481,27 +508,9 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28UABUNT-UNT4",
+      "ticker": "KXNCAAFSPREAD-26NOV28DUKEWAKE-WAKE21",
       "yesNo": "No",
-      "side": "UAB +3.5",
-      "game": "UAB vs North Texas",
-      "startTs": 1795899600,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28DUKEWAKE-WAKE15",
-      "yesNo": "Yes",
-      "side": "Wake Forest wins by over 14.5 points",
-      "game": "Wake Forest Demon Deacons vs Duke Blue Devils",
-      "startTs": 1795897800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28DUKEWAKE-WAKE17",
-      "yesNo": "Yes",
-      "side": "Wake Forest wins by over 16.5 points",
+      "side": "Duke Blue Devils +20.5",
       "game": "Wake Forest Demon Deacons vs Duke Blue Devils",
       "startTs": 1795897800,
       "bt": "spread",
@@ -562,6 +571,42 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26NOV28SMUSTAN-STAN",
+      "yesNo": "Yes",
+      "side": "Stanford",
+      "game": "Stanford Cardinal vs SMU Mustangs",
+      "startTs": 1795897800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU4",
+      "yesNo": "No",
+      "side": "Stanford Cardinal +3.5",
+      "game": "Stanford Cardinal vs SMU Mustangs",
+      "startTs": 1795897800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU3",
+      "yesNo": "No",
+      "side": "Stanford Cardinal +2.5",
+      "game": "Stanford Cardinal vs SMU Mustangs",
+      "startTs": 1795897800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU5",
+      "yesNo": "No",
+      "side": "Stanford Cardinal +4.5",
+      "game": "Stanford Cardinal vs SMU Mustangs",
+      "startTs": 1795897800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNHLTOTAL-26NOV28NYIPHI-6",
       "yesNo": "No",
       "side": "Under 5.5",
@@ -589,20 +634,20 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28MSURUTG-RUTG",
-      "yesNo": "Yes",
-      "side": "Rutgers",
-      "game": "Rutgers Scarlet Knights vs Michigan State Spartans",
-      "startTs": 1795900500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXEPLGAME-26NOV29BRINEW-BRI",
       "yesNo": "Yes",
       "side": "Brighton & Hove Albion FC to win",
       "game": "Brighton & Hove Albion FC vs Newcastle United FC",
       "startTs": 1795961100,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26NOV28ALVAAND-ALVA",
+      "yesNo": "Yes",
+      "side": "Luis Carlos Alvarez",
+      "game": "San Salvador: Luis Carlos Alvarez vs Lucas Da Silva",
+      "startTs": 1795896600,
       "bt": "moneyline",
       "n": 1
     },
@@ -715,11 +760,11 @@
       "n": 1
     },
     {
-      "ticker": "KXLIGAPORTUGALGAME-26NOV28VITESA-ESA",
-      "yesNo": "Yes",
-      "side": "CF Estrela da Amadora not to win",
-      "game": "Vit\u00f3ria SC vs CF Estrela da Amadora",
-      "startTs": 1795897800,
+      "ticker": "KXBOLPDIVGAME-26NOV28GUAUVI-UVI",
+      "yesNo": "No",
+      "side": "FC Universitario not to win",
+      "game": "Club Guabir\u00e1 vs FC Universitario",
+      "startTs": 1795900500,
       "bt": "moneyline",
       "n": 1
     },
@@ -760,12 +805,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV29MINSAC-MIN",
-      "yesNo": "Yes",
-      "side": "Timberwolves",
-      "game": "Sacramento Kings vs Minnesota Timberwolves",
-      "startTs": 1796004000,
-      "bt": "moneyline",
+      "ticker": "KXNCAAFTOTAL-26NOV28TXSTUSU-53",
+      "yesNo": "No",
+      "side": "Under 52.5",
+      "game": "Arkansas State Red Wolves vs Troy Trojans",
+      "startTs": 1795896000,
+      "bt": "total",
       "n": 1
     },
     {
@@ -778,21 +823,30 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28MSURUTG-RUTG2",
+      "ticker": "KXNCAAFGAME-26NOV28UABUNT-UNT",
+      "yesNo": "Yes",
+      "side": "North Texas",
+      "game": "North Texas Mean Green vs UAB Blazers",
+      "startTs": 1795899600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28MSURUTG-RUTG4",
       "yesNo": "No",
-      "side": "Michigan State Spartans +1.5",
+      "side": "Michigan State Spartans +3.5",
       "game": "Rutgers Scarlet Knights vs Michigan State Spartans",
       "startTs": 1795900500,
       "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28TENNVAN-44",
+      "ticker": "KXNCAAFSPREAD-26NOV28MSURUTG-RUTG2",
       "yesNo": "No",
-      "side": "Under 43.5",
-      "game": "Vanderbilt Commodores vs Tennessee Volunteers",
-      "startTs": 1795910400,
-      "bt": "total",
+      "side": "Michigan State Spartans +1.5",
+      "game": "Rutgers Scarlet Knights vs Michigan State Spartans",
+      "startTs": 1795900500,
+      "bt": "spread",
       "n": 1
     },
     {
