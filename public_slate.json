@@ -1,16 +1,61 @@
 {
   "source": "whale",
-  "ts": 1795880522,
-  "updatedAt": "Sat Nov 28 \u00b7 7:42 AM PT",
+  "ts": 1795883265,
+  "updatedAt": "Sat Nov 28 \u00b7 8:27 AM PT",
   "picks": [
     {
-      "ticker": "KXBUNDESLIGATOTAL-26NOV28HSVBMU-4",
+      "ticker": "KXEPLGAME-26NOV28MUNBRE-MUN",
       "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Hamburger SV vs FC Bayern M\u00fcnchen - More Markets",
-      "startTs": 1795876200,
-      "bt": "total",
-      "n": 3
+      "side": "Manchester United FC to win",
+      "game": "Manchester United FC vs Brentford FC",
+      "startTs": 1795878000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV28MUNBRE-MUN",
+      "yesNo": "Yes",
+      "side": "Manchester United FC not to win",
+      "game": "Manchester United FC vs Brentford FC",
+      "startTs": 1795878000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV28MUNBRE-BRE",
+      "yesNo": "Yes",
+      "side": "Brentford FC not to win",
+      "game": "Manchester United FC vs Brentford FC",
+      "startTs": 1795878000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV28MUNBRE-BRE",
+      "yesNo": "Yes",
+      "side": "Brentford FC to win",
+      "game": "Manchester United FC vs Brentford FC",
+      "startTs": 1795878000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV28MUNBRE-TIE",
+      "yesNo": "No",
+      "side": "NO DRAW",
+      "game": "Manchester United FC vs Brentford FC",
+      "startTs": 1795878000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2GAME-26NOV281000PARI1WIN-PARI",
+      "yesNo": "Yes",
+      "side": "PARIVISION",
+      "game": "1win vs PARIVISION",
+      "startTs": 1795878000,
+      "bt": "moneyline",
+      "n": 2
     },
     {
       "ticker": "KXLALIGAGAME-26NOV28RMAALA-RMA",
@@ -40,29 +85,38 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26NOV28MUNBRE-MUN",
+      "ticker": "KXNHLGAME-26NOV28TORPIT-PIT",
       "yesNo": "Yes",
-      "side": "Manchester United FC to win",
-      "game": "Manchester United FC vs Brentford FC",
-      "startTs": 1795878000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXEPLGAME-26NOV28MUNBRE-BRE",
-      "yesNo": "Yes",
-      "side": "Brentford FC not to win",
-      "game": "Manchester United FC vs Brentford FC",
-      "startTs": 1795878000,
+      "side": "Penguins",
+      "game": "Pittsburgh Penguins vs Toronto Maple Leafs",
+      "startTs": 1795910400,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28USCUCLA-USC",
+      "ticker": "KXNHLGAME-26NOV28TORPIT-TOR",
       "yesNo": "Yes",
-      "side": "USC",
-      "game": "UCLA Bruins vs USC Trojans",
-      "startTs": 1795897800,
+      "side": "Maple Leafs",
+      "game": "Pittsburgh Penguins vs Toronto Maple Leafs",
+      "startTs": 1795910400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLTOTAL-26NOV28TORPIT-7",
+      "yesNo": "Yes",
+      "side": "Over 6.5",
+      "game": "Pittsburgh Penguins vs Toronto Maple Leafs",
+      "startTs": 1795910400,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV28ORLWAS-WAS",
+      "yesNo": "Yes",
+      "side": "Wizards",
+      "game": "Washington Wizards vs Orlando Magic",
+      "startTs": 1795903200,
       "bt": "moneyline",
       "n": 1
     },
@@ -94,42 +148,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26NOV29SEASF-SF",
-      "yesNo": "Yes",
-      "side": "49ers",
-      "game": "San Francisco 49ers vs Seattle Seahawks",
-      "startTs": 1795987500,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV28ORLWAS-WAS",
-      "yesNo": "Yes",
-      "side": "Wizards",
-      "game": "Washington Wizards vs Orlando Magic",
-      "startTs": 1795903200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28CMUBALL-CMU4",
-      "yesNo": "Yes",
-      "side": "Central Michigan wins by over 3.5 points",
-      "game": "Central Michigan vs Ball State",
-      "startTs": 1795885200,
-      "bt": "spread",
-      "n": 2
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28CMUBALL-CMU4",
-      "yesNo": "No",
-      "side": "State +3.5",
-      "game": "Central Michigan vs Ball State",
-      "startTs": 1795885200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU8",
       "yesNo": "No",
       "side": "Stanford Cardinal +7.5",
@@ -155,6 +173,60 @@
       "startTs": 1795897800,
       "bt": "total",
       "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28CMUBALL-CMU4",
+      "yesNo": "Yes",
+      "side": "Central Michigan wins by over 3.5 points",
+      "game": "Central Michigan vs Ball State",
+      "startTs": 1795885200,
+      "bt": "spread",
+      "n": 2
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28CMUBALL-CMU4",
+      "yesNo": "No",
+      "side": "State +3.5",
+      "game": "Central Michigan vs Ball State",
+      "startTs": 1795885200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26NOV28USCUCLA-USC",
+      "yesNo": "Yes",
+      "side": "USC",
+      "game": "UCLA Bruins vs USC Trojans",
+      "startTs": 1795897800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26NOV28ELCATM-ATM",
+      "yesNo": "Yes",
+      "side": "Club Atl\u00e9tico de Madrid not to win",
+      "game": "Elche CF vs Club Atl\u00e9tico de Madrid",
+      "startTs": 1795887000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGATOTAL-26NOV28ELCATM-4",
+      "yesNo": "Yes",
+      "side": "Over 3.5",
+      "game": "Elche CF vs Club Atl\u00e9tico de Madrid",
+      "startTs": 1795887000,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29SEASF-SF",
+      "yesNo": "Yes",
+      "side": "49ers",
+      "game": "San Francisco 49ers vs Seattle Seahawks",
+      "startTs": 1795987500,
+      "bt": "moneyline",
+      "n": 2
     },
     {
       "ticker": "KXNCAAFGAME-26NOV28MICHOSU-OSU",
@@ -184,21 +256,12 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2GAME-26NOV281000PARI1WIN-PARI",
+      "ticker": "KXNBAGAME-26NOV28PHIHOU-PHI",
       "yesNo": "Yes",
-      "side": "PARIVISION",
-      "game": "1win vs PARIVISION",
-      "startTs": 1795878000,
+      "side": "76ers",
+      "game": "Houston Rockets vs Philadelphia 76ers",
+      "startTs": 1795915800,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLTOTAL-26NOV28TORPIT-7",
-      "yesNo": "Yes",
-      "side": "Over 6.5",
-      "game": "Pittsburgh Penguins vs Toronto Maple Leafs",
-      "startTs": 1795910400,
-      "bt": "total",
       "n": 1
     },
     {
@@ -220,6 +283,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26NOV28ILLNW-NW5",
+      "yesNo": "Yes",
+      "side": "Northwestern wins by over 4.5 points",
+      "game": "Northwestern Wildcats vs Illinois Fighting Illini",
+      "startTs": 1795887000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXELITESERIENTOTAL-26NOV28RBKMFK-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Rosenborg BK vs Molde FK - More Markets",
+      "startTs": 1795885200,
+      "bt": "total",
+      "n": 2
+    },
+    {
       "ticker": "KXNCAAFGAME-26NOV28OKLAMIZZ-MIZZ",
       "yesNo": "Yes",
       "side": "Missouri",
@@ -238,12 +319,30 @@
       "n": 1
     },
     {
-      "ticker": "KXLALIGAGAME-26NOV28ELCATM-ATM",
-      "yesNo": "Yes",
-      "side": "Club Atl\u00e9tico de Madrid not to win",
-      "game": "Elche CF vs Club Atl\u00e9tico de Madrid",
-      "startTs": 1795887000,
-      "bt": "moneyline",
+      "ticker": "KXEPLSPREAD-26NOV28LEECOV-LEE3",
+      "yesNo": "No",
+      "side": "Coventry City +2.5",
+      "game": "Leeds United vs Coventry City",
+      "startTs": 1795878000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26NOV28LEECOV-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Leeds United vs Coventry City",
+      "startTs": 1795878000,
+      "bt": "total",
+      "n": 2
+    },
+    {
+      "ticker": "KXEPLTOTAL-26NOV28LEECOV-5",
+      "yesNo": "No",
+      "side": "Under 4.5",
+      "game": "Leeds United vs Coventry City",
+      "startTs": 1795878000,
+      "bt": "total",
       "n": 1
     },
     {
@@ -265,12 +364,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV28PHIHOU-PHI",
+      "ticker": "KXNCAAFSPREAD-26NOV28UABUNT-UNT4",
       "yesNo": "Yes",
-      "side": "76ers",
-      "game": "Houston Rockets vs Philadelphia 76ers",
-      "startTs": 1795915800,
-      "bt": "moneyline",
+      "side": "North Texas wins by over 3.5 points",
+      "game": "UAB vs North Texas",
+      "startTs": 1795899600,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -289,15 +388,6 @@
       "game": "Houston Texans vs Baltimore Ravens",
       "startTs": 1795975200,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28CONNWYO-CONN4",
-      "yesNo": "No",
-      "side": "Wyoming Cowboys +3.5",
-      "game": "Wyoming Cowboys vs UConn Huskies",
-      "startTs": 1795885200,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -329,7 +419,7 @@
     },
     {
       "ticker": "KXMLSGAME-26NOV28HOUSJ-SJ",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "San Jose Earthquakes not to win",
       "game": "Houston Dynamo FC vs San Jose Earthquakes",
       "startTs": 1795894200,
@@ -364,33 +454,6 @@
       "n": 1
     },
     {
-      "ticker": "KXSERIEATOTAL-26NOV28FROPAR-4",
-      "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Frosinone vs Parma",
-      "startTs": 1795874400,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXELITESERIENTOTAL-26NOV28BOGKFU-5",
-      "yesNo": "No",
-      "side": "Under 4.5",
-      "game": "FK Bod\u00f8/Glimt vs KFUM-Kameratene Oslo - More Markets",
-      "startTs": 1795878000,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-AME",
-      "yesNo": "Yes",
-      "side": "CF Am\u00e9rica to win",
-      "game": "Am\u00e9rica vs Monterrey",
-      "startTs": 1795921800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXLALIGAGAME-26NOV30ESPGET-ESP",
       "yesNo": "Yes",
       "side": "RCD Espanyol de Barcelona to win",
@@ -406,15 +469,6 @@
       "game": "Borussia Dortmund vs Bayer Leverkusen",
       "startTs": 1795977000,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28UABUNT-UNT4",
-      "yesNo": "Yes",
-      "side": "North Texas wins by over 3.5 points",
-      "game": "UAB vs North Texas",
-      "startTs": 1795899600,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -436,6 +490,15 @@
       "n": 1
     },
     {
+      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-AME",
+      "yesNo": "Yes",
+      "side": "CF Am\u00e9rica to win",
+      "game": "Am\u00e9rica vs Monterrey",
+      "startTs": 1795921800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAMBGAME-26NOV29COLGMRMK-COLG",
       "yesNo": "Yes",
       "side": "Colgate Raiders",
@@ -450,15 +513,6 @@
       "side": "Flames +4.5",
       "game": "Liberty Flames vs UNCW Seahawks",
       "startTs": 1795896000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28ILLNW-NW5",
-      "yesNo": "Yes",
-      "side": "Northwestern wins by over 4.5 points",
-      "game": "Northwestern Wildcats vs Illinois Fighting Illini",
-      "startTs": 1795887000,
       "bt": "spread",
       "n": 1
     },
@@ -487,6 +541,24 @@
       "game": "Cincinnati Bengals vs New Orleans Saints",
       "startTs": 1795975200,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV281300HAVUPRE-HAVU",
+      "yesNo": "Yes",
+      "side": "HAVU",
+      "game": "Counter-Strike: Prestige vs HAVU",
+      "startTs": 1795888800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28CONNWYO-CONN4",
+      "yesNo": "No",
+      "side": "Wyoming Cowboys +3.5",
+      "game": "Wyoming Cowboys vs UConn Huskies",
+      "startTs": 1795885200,
+      "bt": "spread",
       "n": 1
     },
     {
