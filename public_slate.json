@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795889454,
-  "updatedAt": "Sat Nov 28 \u00b7 10:10 AM PT",
+  "ts": 1795889729,
+  "updatedAt": "Sat Nov 28 \u00b7 10:15 AM PT",
   "picks": [
     {
       "ticker": "KXLALIGAGAME-26NOV28RMAALA-RMA",
@@ -13,6 +13,15 @@
       "n": 2
     },
     {
+      "ticker": "KXLALIGAGAME-26NOV28RMAALA-ALA",
+      "yesNo": "Yes",
+      "side": "Deportivo Alav\u00e9s not to win",
+      "game": "Real Madrid vs Alav\u00e9s",
+      "startTs": 1795896000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXLALIGASPREAD-26NOV28RMAALA-RMA3",
       "yesNo": "No",
       "side": "Markets +2.5",
@@ -20,15 +29,6 @@
       "startTs": 1795896000,
       "bt": "spread",
       "n": 2
-    },
-    {
-      "ticker": "KXLALIGAGAME-26NOV28ELCATM-ATM",
-      "yesNo": "Yes",
-      "side": "Club Atl\u00e9tico de Madrid not to win",
-      "game": "Elche CF vs Club Atl\u00e9tico de Madrid",
-      "startTs": 1795887000,
-      "bt": "moneyline",
-      "n": 3
     },
     {
       "ticker": "KXLALIGASPREAD-26NOV28ELCATM-ATM2",
@@ -130,6 +130,15 @@
       "n": 2
     },
     {
+      "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
+      "yesNo": "Yes",
+      "side": "Louisville",
+      "game": "Kentucky Wildcats vs Louisville Cardinals",
+      "startTs": 1795885200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
       "yesNo": "Yes",
       "side": "Cleveland wins by over 4.5 points",
@@ -189,15 +198,6 @@
       "side": "Clemson +7.5",
       "game": "South Carolina vs Clemson",
       "startTs": 1795896000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28ILLNW-NW5",
-      "yesNo": "Yes",
-      "side": "Northwestern wins by over 4.5 points",
-      "game": "Northwestern Wildcats vs Illinois Fighting Illini",
-      "startTs": 1795887000,
       "bt": "spread",
       "n": 1
     },
@@ -307,6 +307,24 @@
       "game": "Florida Panthers vs Tampa Bay Lightning",
       "startTs": 1795906800,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXELITESERIENTOTAL-26NOV28RBKMFK-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Rosenborg BK vs Molde FK - More Markets",
+      "startTs": 1795885200,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28ILLNW-NW5",
+      "yesNo": "Yes",
+      "side": "Northwestern wins by over 4.5 points",
+      "game": "Northwestern Wildcats vs Illinois Fighting Illini",
+      "startTs": 1795887000,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -427,15 +445,6 @@
       "n": 1
     },
     {
-      "ticker": "KXELITESERIENTOTAL-26NOV28RBKMFK-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Rosenborg BK vs Molde FK - More Markets",
-      "startTs": 1795885200,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXMLSGAME-26NOV28HOUSJ-SJ",
       "yesNo": "No",
       "side": "San Jose Earthquakes not to win",
@@ -487,15 +496,6 @@
       "game": "Borussia Dortmund vs Bayer Leverkusen",
       "startTs": 1795977000,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28MICHOSU-38",
-      "yesNo": "Yes",
-      "side": "Over 37.5",
-      "game": "Ohio State Buckeyes vs Michigan Wolverines",
-      "startTs": 1795885200,
-      "bt": "total",
       "n": 1
     },
     {
@@ -568,15 +568,6 @@
       "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
       "startTs": 1795924800,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
-      "yesNo": "Yes",
-      "side": "Louisville",
-      "game": "Kentucky Wildcats vs Louisville Cardinals",
-      "startTs": 1795885200,
-      "bt": "moneyline",
       "n": 1
     },
     {
