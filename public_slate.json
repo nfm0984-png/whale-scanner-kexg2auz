@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795902672,
-  "updatedAt": "Sat Nov 28 \u00b7 1:51 PM PT",
+  "ts": 1795902974,
+  "updatedAt": "Sat Nov 28 \u00b7 1:56 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26NOV28ORLWAS-WAS",
@@ -19,42 +19,6 @@
       "game": "Magic vs Wizards",
       "startTs": 1795903200,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGAGAME-26NOV28RMAALA-ALA",
-      "yesNo": "Yes",
-      "side": "Deportivo Alav\u00e9s not to win",
-      "game": "Real Madrid vs Alav\u00e9s",
-      "startTs": 1795896000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXLALIGAGAME-26NOV28RMAALA-ALA",
-      "yesNo": "Yes",
-      "side": "Deportivo Alav\u00e9s to win",
-      "game": "Real Madrid vs Alav\u00e9s",
-      "startTs": 1795896000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGATOTAL-26NOV28RMAALA-4",
-      "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Real Madrid vs Alav\u00e9s",
-      "startTs": 1795896000,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGATOTAL-26NOV28RMAALA-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Real Madrid vs Alav\u00e9s",
-      "startTs": 1795896000,
-      "bt": "total",
       "n": 1
     },
     {
@@ -175,24 +139,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28SMUSTAN-62",
-      "yesNo": "No",
-      "side": "Under 61.5",
-      "game": "Stanford Cardinal vs SMU Mustangs",
-      "startTs": 1795897800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28SMUSTAN-60",
-      "yesNo": "No",
-      "side": "Under 59.5",
-      "game": "Stanford Cardinal vs SMU Mustangs",
-      "startTs": 1795897800,
-      "bt": "total",
-      "n": 2
-    },
-    {
       "ticker": "KXNCAAFGAME-26NOV28SCARCLEM-SCAR",
       "yesNo": "Yes",
       "side": "South Carolina",
@@ -229,6 +175,78 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU4",
+      "yesNo": "No",
+      "side": "Stanford Cardinal +3.5",
+      "game": "Stanford Cardinal vs SMU Mustangs",
+      "startTs": 1795897800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU3",
+      "yesNo": "No",
+      "side": "Stanford Cardinal +2.5",
+      "game": "Stanford Cardinal vs SMU Mustangs",
+      "startTs": 1795897800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28SMUSTAN-62",
+      "yesNo": "No",
+      "side": "Under 61.5",
+      "game": "Stanford Cardinal vs SMU Mustangs",
+      "startTs": 1795897800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28SMUSTAN-60",
+      "yesNo": "No",
+      "side": "Under 59.5",
+      "game": "Stanford Cardinal vs SMU Mustangs",
+      "startTs": 1795897800,
+      "bt": "total",
+      "n": 2
+    },
+    {
+      "ticker": "KXNCAAFGAME-26NOV28UABUNT-UNT",
+      "yesNo": "Yes",
+      "side": "North Texas",
+      "game": "UAB vs North Texas",
+      "startTs": 1795899600,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28UABUNT-UNT4",
+      "yesNo": "Yes",
+      "side": "North Texas wins by over 3.5 points",
+      "game": "UAB vs North Texas",
+      "startTs": 1795899600,
+      "bt": "spread",
+      "n": 2
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28UABUNT-UNT2",
+      "yesNo": "Yes",
+      "side": "North Texas wins by over 1.5 points",
+      "game": "UAB vs North Texas",
+      "startTs": 1795899600,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28UABUNT-UNT3",
+      "yesNo": "Yes",
+      "side": "North Texas wins by over 2.5 points",
+      "game": "UAB vs North Texas",
+      "startTs": 1795899600,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNHLGAME-26NOV28SJCOL-COL",
       "yesNo": "Yes",
       "side": "Avalanche",
@@ -243,24 +261,6 @@
       "side": "Cleveland wins by over 4.5 points",
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28UABUNT-UNT4",
-      "yesNo": "Yes",
-      "side": "North Texas wins by over 3.5 points",
-      "game": "UAB vs North Texas",
-      "startTs": 1795899600,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28UABUNT-UNT4",
-      "yesNo": "No",
-      "side": "UAB +3.5",
-      "game": "UAB vs North Texas",
-      "startTs": 1795899600,
       "bt": "spread",
       "n": 1
     },
@@ -486,33 +486,6 @@
       "side": "Auburn Tigers +11.5",
       "game": "Alabama Crimson Tide vs Auburn Tigers",
       "startTs": 1795912200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28ULLGAST-ULL5",
-      "yesNo": "Yes",
-      "side": "Louisiana wins by over 4.5 points",
-      "game": "Louisiana vs Georgia State",
-      "startTs": 1795892400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28ULLGAST-ULL7",
-      "yesNo": "Yes",
-      "side": "Louisiana wins by over 6.5 points",
-      "game": "Louisiana vs Georgia State",
-      "startTs": 1795892400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28ULLGAST-ULL4",
-      "yesNo": "Yes",
-      "side": "Louisiana wins by over 3.5 points",
-      "game": "Louisiana vs Georgia State",
-      "startTs": 1795892400,
       "bt": "spread",
       "n": 1
     },
@@ -793,6 +766,15 @@
       "game": "Rice Owls vs Army Black Knights",
       "startTs": 1795892400,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26NOV28MSURUTG-RUTG",
+      "yesNo": "Yes",
+      "side": "Rutgers",
+      "game": "Rutgers Scarlet Knights vs Michigan State Spartans",
+      "startTs": 1795900500,
+      "bt": "moneyline",
       "n": 1
     },
     {
