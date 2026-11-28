@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795889265,
-  "updatedAt": "Sat Nov 28 \u00b7 10:07 AM PT",
+  "ts": 1795889454,
+  "updatedAt": "Sat Nov 28 \u00b7 10:10 AM PT",
   "picks": [
     {
       "ticker": "KXLALIGAGAME-26NOV28RMAALA-RMA",
@@ -11,15 +11,6 @@
       "startTs": 1795896000,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXLALIGAGAME-26NOV28RMAALA-ALA",
-      "yesNo": "Yes",
-      "side": "Deportivo Alav\u00e9s not to win",
-      "game": "Real Madrid vs Alav\u00e9s",
-      "startTs": 1795896000,
-      "bt": "moneyline",
-      "n": 1
     },
     {
       "ticker": "KXLALIGASPREAD-26NOV28RMAALA-RMA3",
@@ -46,6 +37,15 @@
       "game": "Elche CF vs Club Atl\u00e9tico de Madrid",
       "startTs": 1795887000,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGATOTAL-26NOV28ELCATM-6",
+      "yesNo": "No",
+      "side": "Under 5.5",
+      "game": "Elche CF vs Club Atl\u00e9tico de Madrid",
+      "startTs": 1795887000,
+      "bt": "total",
       "n": 1
     },
     {
@@ -130,15 +130,6 @@
       "n": 2
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
-      "yesNo": "Yes",
-      "side": "Louisville",
-      "game": "Kentucky Wildcats vs Louisville Cardinals",
-      "startTs": 1795885200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
       "yesNo": "Yes",
       "side": "Cleveland wins by over 4.5 points",
@@ -146,15 +137,6 @@
       "startTs": 1796001600,
       "bt": "spread",
       "n": 1
-    },
-    {
-      "ticker": "KXSERIEAGAME-26NOV28TORLAZ-LAZ",
-      "yesNo": "No",
-      "side": "SS Lazio not to win",
-      "game": "Torino vs Lazio",
-      "startTs": 1795885200,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXSERIEATOTAL-26NOV28TORLAZ-3",
@@ -175,6 +157,24 @@
       "n": 2
     },
     {
+      "ticker": "KXNCAAFGAME-26NOV28NAVYCHAR-NAVY",
+      "yesNo": "Yes",
+      "side": "Navy",
+      "game": "Charlotte 49ers vs Navy Midshipmen",
+      "startTs": 1795885200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28NAVYCHAR-52",
+      "yesNo": "Yes",
+      "side": "Over 51.5",
+      "game": "Charlotte 49ers vs Navy Midshipmen",
+      "startTs": 1795885200,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFGAME-26NOV28SCARCLEM-SCAR",
       "yesNo": "Yes",
       "side": "South Carolina",
@@ -190,6 +190,33 @@
       "game": "South Carolina vs Clemson",
       "startTs": 1795896000,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28ILLNW-NW5",
+      "yesNo": "Yes",
+      "side": "Northwestern wins by over 4.5 points",
+      "game": "Northwestern Wildcats vs Illinois Fighting Illini",
+      "startTs": 1795887000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28LSUARK-LSU15",
+      "yesNo": "No",
+      "side": "Arkansas Razorbacks +14.5",
+      "game": "Arkansas Razorbacks vs LSU Tigers",
+      "startTs": 1795887900,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28LSUARK-50",
+      "yesNo": "Yes",
+      "side": "Over 49.5",
+      "game": "Arkansas Razorbacks vs LSU Tigers",
+      "startTs": 1795887900,
+      "bt": "total",
       "n": 1
     },
     {
@@ -283,15 +310,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28ILLNW-NW5",
-      "yesNo": "Yes",
-      "side": "Northwestern wins by over 4.5 points",
-      "game": "Northwestern Wildcats vs Illinois Fighting Illini",
-      "startTs": 1795887000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFSPREAD-26NOV28DAYTNTC-TNTC14",
       "yesNo": "No",
       "side": "Vanderbilt Commodores +13.5",
@@ -364,15 +382,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28NAVYCHAR-52",
-      "yesNo": "Yes",
-      "side": "Over 51.5",
-      "game": "Charlotte 49ers vs Navy Midshipmen",
-      "startTs": 1795885200,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26NOV290530ASTFUT-AST",
       "yesNo": "Yes",
       "side": "Astralis",
@@ -405,15 +414,6 @@
       "side": "Rangers",
       "game": "New York Rangers vs Calgary Flames",
       "startTs": 1795910400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26NOV28IPSAVL-AVL",
-      "yesNo": "Yes",
-      "side": "Aston Villa FC to win",
-      "game": "Ipswich Town FC vs Aston Villa FC",
-      "startTs": 1795887000,
       "bt": "moneyline",
       "n": 1
     },
@@ -571,12 +571,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28LSUARK-50",
+      "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
       "yesNo": "Yes",
-      "side": "Over 49.5",
-      "game": "Arkansas Razorbacks vs LSU Tigers",
-      "startTs": 1795887900,
-      "bt": "total",
+      "side": "Louisville",
+      "game": "Kentucky Wildcats vs Louisville Cardinals",
+      "startTs": 1795885200,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -648,6 +648,15 @@
       "side": "HAVU",
       "game": "Counter-Strike: Prestige vs HAVU",
       "startTs": 1795888800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV28IPSAVL-AVL",
+      "yesNo": "Yes",
+      "side": "Aston Villa FC to win",
+      "game": "Ipswich Town FC vs Aston Villa FC",
+      "startTs": 1795887000,
       "bt": "moneyline",
       "n": 1
     },
