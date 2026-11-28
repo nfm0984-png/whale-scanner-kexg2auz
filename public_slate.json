@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795888365,
-  "updatedAt": "Sat Nov 28 \u00b7 9:52 AM PT",
+  "ts": 1795888673,
+  "updatedAt": "Sat Nov 28 \u00b7 9:57 AM PT",
   "picks": [
     {
       "ticker": "KXLALIGAGAME-26NOV28RMAALA-RMA",
@@ -20,6 +20,15 @@
       "startTs": 1795896000,
       "bt": "spread",
       "n": 2
+    },
+    {
+      "ticker": "KXLALIGAGAME-26NOV28ELCATM-ATM",
+      "yesNo": "Yes",
+      "side": "Club Atl\u00e9tico de Madrid not to win",
+      "game": "Elche CF vs Club Atl\u00e9tico de Madrid",
+      "startTs": 1795887000,
+      "bt": "moneyline",
+      "n": 3
     },
     {
       "ticker": "KXLALIGASPREAD-26NOV28ELCATM-ATM2",
@@ -118,15 +127,6 @@
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXBUNDESLIGAGAME-26NOV28VFBSGE-VFB",
-      "yesNo": "Yes",
-      "side": "VfB Stuttgart to win",
-      "game": "VfB Stuttgart vs Eintracht Frankfurt",
-      "startTs": 1795887000,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -256,21 +256,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28LSUARK-LSU15",
-      "yesNo": "No",
-      "side": "Arkansas Razorbacks +14.5",
-      "game": "Arkansas Razorbacks vs LSU Tigers",
-      "startTs": 1795887900,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28LSUARK-50",
+      "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
       "yesNo": "Yes",
-      "side": "Over 49.5",
-      "game": "Arkansas Razorbacks vs LSU Tigers",
-      "startTs": 1795887900,
-      "bt": "total",
+      "side": "Louisville",
+      "game": "Kentucky Wildcats vs Louisville Cardinals",
+      "startTs": 1795885200,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -319,11 +310,38 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26NOV28LSUARK-LSU15",
+      "yesNo": "No",
+      "side": "Arkansas Razorbacks +14.5",
+      "game": "Arkansas Razorbacks vs LSU Tigers",
+      "startTs": 1795887900,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFGAME-26NOV28WASHORE-ORE",
       "yesNo": "Yes",
       "side": "Oregon",
       "game": "Oregon Ducks vs Washington Huskies",
       "startTs": 1795912200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXBUNDESLIGAGAME-26NOV28VFBSGE-VFB",
+      "yesNo": "Yes",
+      "side": "VfB Stuttgart to win",
+      "game": "VfB Stuttgart vs Eintracht Frankfurt",
+      "startTs": 1795887000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXBUNDESLIGAGAME-26NOV28VFBSGE-SGE",
+      "yesNo": "Yes",
+      "side": "Eintracht Frankfurt to win",
+      "game": "VfB Stuttgart vs Eintracht Frankfurt",
+      "startTs": 1795887000,
       "bt": "moneyline",
       "n": 1
     },
@@ -334,6 +352,15 @@
       "game": "Charlotte 49ers vs Navy Midshipmen",
       "startTs": 1795885200,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290100NEMI100T-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: 100 Thieves vs Nemiga",
+      "startTs": 1795932000,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -517,15 +544,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
-      "yesNo": "Yes",
-      "side": "Louisville",
-      "game": "Kentucky Wildcats vs Louisville Cardinals",
-      "startTs": 1795885200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXLIGAMXGAME-26NOV28AMEMON-AME",
       "yesNo": "Yes",
       "side": "CF Am\u00e9rica to win",
@@ -541,6 +559,15 @@
       "game": "Colgate Raiders vs Vermont Catamounts",
       "startTs": 1795888800,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28BCMIA-MIA25",
+      "yesNo": "No",
+      "side": "Miami Hurricanes +24.5",
+      "game": "Miami Hurricanes vs Boston College Eagles",
+      "startTs": 1795885200,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -580,6 +607,15 @@
       "n": 1
     },
     {
+      "ticker": "KXLALIGA2GAME-26NOV28EIBBUR-TIE",
+      "yesNo": "No",
+      "side": "NO DRAW",
+      "game": "Eibar vs Burgos",
+      "startTs": 1795887000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFTOTAL-26NOV28JVSTDEL-58",
       "yesNo": "Yes",
       "side": "Over 57.5",
@@ -603,15 +639,6 @@
       "side": "Knicks",
       "game": "New York Knicks vs Atlanta Hawks",
       "startTs": 1795993200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXBUNDESLIGAGAME-26NOV28VFBSGE-SGE",
-      "yesNo": "Yes",
-      "side": "Eintracht Frankfurt to win",
-      "game": "VfB Stuttgart vs Eintracht Frankfurt",
-      "startTs": 1795887000,
       "bt": "moneyline",
       "n": 1
     },
