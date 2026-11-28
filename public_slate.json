@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795895881,
-  "updatedAt": "Sat Nov 28 \u00b7 11:58 AM PT",
+  "ts": 1795896194,
+  "updatedAt": "Sat Nov 28 \u00b7 12:03 PM PT",
   "picks": [
     {
       "ticker": "KXLALIGAGAME-26NOV28RMAALA-RMA",
@@ -11,6 +11,15 @@
       "startTs": 1795896000,
       "bt": "moneyline",
       "n": 3
+    },
+    {
+      "ticker": "KXLALIGAGAME-26NOV28RMAALA-ALA",
+      "yesNo": "Yes",
+      "side": "Deportivo Alav\u00e9s not to win",
+      "game": "Real Madrid vs Alav\u00e9s",
+      "startTs": 1795896000,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXLALIGASPREAD-26NOV28RMAALA-RMA3",
@@ -54,6 +63,33 @@
       "side": "Over 6.5",
       "game": "Pittsburgh Penguins vs Toronto Maple Leafs",
       "startTs": 1795910400,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU8",
+      "yesNo": "No",
+      "side": "Stanford Cardinal +7.5",
+      "game": "Stanford Cardinal vs SMU Mustangs",
+      "startTs": 1795897800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28SMUSTAN-60",
+      "yesNo": "No",
+      "side": "Under 59.5",
+      "game": "Stanford Cardinal vs SMU Mustangs",
+      "startTs": 1795897800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28SMUSTAN-62",
+      "yesNo": "No",
+      "side": "Under 61.5",
+      "game": "Stanford Cardinal vs SMU Mustangs",
+      "startTs": 1795897800,
       "bt": "total",
       "n": 1
     },
@@ -121,33 +157,6 @@
       "n": 3
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28SMUSTAN-SMU8",
-      "yesNo": "No",
-      "side": "Stanford Cardinal +7.5",
-      "game": "Stanford Cardinal vs SMU Mustangs",
-      "startTs": 1795897800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28SMUSTAN-62",
-      "yesNo": "No",
-      "side": "Under 61.5",
-      "game": "Stanford Cardinal vs SMU Mustangs",
-      "startTs": 1795897800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28SMUSTAN-60",
-      "yesNo": "No",
-      "side": "Under 59.5",
-      "game": "Stanford Cardinal vs SMU Mustangs",
-      "startTs": 1795897800,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26NOV28SCARCLEM-SCAR",
       "yesNo": "Yes",
       "side": "South Carolina",
@@ -176,7 +185,7 @@
     },
     {
       "ticker": "KXSERIEAGAME-26NOV28INTGEN-INT",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "FC Internazionale Milano not to win",
       "game": "Internazionale vs Genoa",
       "startTs": 1795895100,
@@ -238,15 +247,6 @@
       "n": 2
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28LOUUK-LOU3",
-      "yesNo": "No",
-      "side": "Kentucky Wildcats +2.5",
-      "game": "Kentucky Wildcats vs Louisville Cardinals",
-      "startTs": 1795885200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26NOV28INDCHI-IND",
       "yesNo": "Yes",
       "side": "Pacers",
@@ -274,12 +274,21 @@
       "n": 2
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28ARMYRICE-RICE",
+      "ticker": "KXNCAAFGAME-26NOV28LOUUK-LOU",
       "yesNo": "Yes",
-      "side": "Rice",
-      "game": "Rice Owls vs Army Black Knights",
-      "startTs": 1795892400,
+      "side": "Louisville",
+      "game": "Kentucky Wildcats vs Louisville Cardinals",
+      "startTs": 1795885200,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28LOUUK-LOU3",
+      "yesNo": "No",
+      "side": "Kentucky Wildcats +2.5",
+      "game": "Kentucky Wildcats vs Louisville Cardinals",
+      "startTs": 1795885200,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -290,6 +299,33 @@
       "startTs": 1795885200,
       "bt": "spread",
       "n": 2
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28BCMIA-MIA25",
+      "yesNo": "No",
+      "side": "Miami Hurricanes +24.5",
+      "game": "Miami Hurricanes vs Boston College Eagles",
+      "startTs": 1795885200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28LSUARK-LSU15",
+      "yesNo": "No",
+      "side": "Arkansas Razorbacks +14.5",
+      "game": "Arkansas Razorbacks vs LSU Tigers",
+      "startTs": 1795887900,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28LSUARK-50",
+      "yesNo": "Yes",
+      "side": "Over 49.5",
+      "game": "Arkansas Razorbacks vs LSU Tigers",
+      "startTs": 1795887900,
+      "bt": "total",
+      "n": 1
     },
     {
       "ticker": "KXNFLGAME-26NOV29TENJAC-JAC",
@@ -343,6 +379,15 @@
       "game": "UNC Wilmington Seahawks vs Liberty Flames",
       "startTs": 1795896000,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26NOV28ARMYRICE-RICE",
+      "yesNo": "Yes",
+      "side": "Rice",
+      "game": "Rice Owls vs Army Black Knights",
+      "startTs": 1795892400,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -427,21 +472,21 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28LSUARK-50",
+      "ticker": "KXLIGUE1GAME-26NOV28NICEST-NIC",
       "yesNo": "Yes",
-      "side": "Over 49.5",
-      "game": "Arkansas Razorbacks vs LSU Tigers",
-      "startTs": 1795887900,
-      "bt": "total",
+      "side": "OGC Nice to win",
+      "game": "Nice vs Troyes",
+      "startTs": 1795895100,
+      "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28BCMIA-MIA25",
-      "yesNo": "No",
-      "side": "Miami Hurricanes +24.5",
-      "game": "Miami Hurricanes vs Boston College Eagles",
-      "startTs": 1795885200,
-      "bt": "spread",
+      "ticker": "KXLIGUE1GAME-26NOV28NICEST-EST",
+      "yesNo": "Yes",
+      "side": "ES Troyes AC to win",
+      "game": "Nice vs Troyes",
+      "startTs": 1795895100,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -616,15 +661,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28NAVYCHAR-52",
-      "yesNo": "Yes",
-      "side": "Over 51.5",
-      "game": "Charlotte 49ers vs Navy Midshipmen",
-      "startTs": 1795885200,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFTOTAL-26NOV28JVSTDEL-58",
       "yesNo": "Yes",
       "side": "Over 57.5",
@@ -666,15 +702,6 @@
       "side": "Timberwolves",
       "game": "Sacramento Kings vs Minnesota Timberwolves",
       "startTs": 1796004000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGUE1GAME-26NOV28NICEST-EST",
-      "yesNo": "Yes",
-      "side": "ES Troyes AC to win",
-      "game": "Le Havre AC vs Strasbourg",
-      "startTs": 1795895100,
       "bt": "moneyline",
       "n": 1
     },
