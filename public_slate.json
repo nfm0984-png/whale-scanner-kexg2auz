@@ -1,17 +1,8 @@
 {
   "source": "whale",
-  "ts": 1795887773,
-  "updatedAt": "Sat Nov 28 \u00b7 9:42 AM PT",
+  "ts": 1795888075,
+  "updatedAt": "Sat Nov 28 \u00b7 9:47 AM PT",
   "picks": [
-    {
-      "ticker": "KXLALIGAGAME-26NOV28RMAALA-ALA",
-      "yesNo": "Yes",
-      "side": "Deportivo Alav\u00e9s not to win",
-      "game": "Real Madrid vs Alav\u00e9s",
-      "startTs": 1795896000,
-      "bt": "moneyline",
-      "n": 1
-    },
     {
       "ticker": "KXLALIGAGAME-26NOV28RMAALA-RMA",
       "yesNo": "Yes",
@@ -29,6 +20,15 @@
       "startTs": 1795896000,
       "bt": "spread",
       "n": 2
+    },
+    {
+      "ticker": "KXLALIGASPREAD-26NOV28ELCATM-ATM2",
+      "yesNo": "Yes",
+      "side": "Club Atl\u00e9tico de Madrid - More Markets wins by over 1.5",
+      "game": "Elche CF vs Club Atl\u00e9tico de Madrid",
+      "startTs": 1795887000,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXNBAGAME-26NOV28ORLWAS-WAS",
@@ -130,15 +130,6 @@
       "n": 1
     },
     {
-      "ticker": "KXSERIEAGAME-26NOV28TORLAZ-LAZ",
-      "yesNo": "Yes",
-      "side": "SS Lazio to win",
-      "game": "Torino vs Lazio",
-      "startTs": 1795885200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNHLGAME-26NOV28SJCOL-COL",
       "yesNo": "Yes",
       "side": "Avalanche",
@@ -154,6 +145,24 @@
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEAGAME-26NOV28TORLAZ-LAZ",
+      "yesNo": "No",
+      "side": "SS Lazio not to win",
+      "game": "Torino vs Lazio",
+      "startTs": 1795885200,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXSERIEATOTAL-26NOV28TORLAZ-3",
+      "yesNo": "No",
+      "side": "Under 2.5",
+      "game": "Torino vs Lazio",
+      "startTs": 1795885200,
+      "bt": "total",
       "n": 1
     },
     {
@@ -337,6 +346,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26NOV28WASHORE-ORE",
+      "yesNo": "Yes",
+      "side": "Oregon",
+      "game": "Oregon Ducks vs Washington Huskies",
+      "startTs": 1795912200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFTOTAL-26NOV28NAVYCHAR-52",
       "yesNo": "Yes",
       "side": "Over 51.5",
@@ -441,15 +459,6 @@
       "side": "BV Borussia 09 Dortmund to win",
       "game": "Borussia Dortmund vs Bayer Leverkusen",
       "startTs": 1795977000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26NOV28MICHOSU-OSU",
-      "yesNo": "Yes",
-      "side": "Ohio State",
-      "game": "Ohio State Buckeyes vs Michigan Wolverines",
-      "startTs": 1795885200,
       "bt": "moneyline",
       "n": 1
     },
@@ -562,6 +571,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26NOV28ILLNW-NW5",
+      "yesNo": "Yes",
+      "side": "Northwestern wins by over 4.5 points",
+      "game": "Northwestern Wildcats vs Illinois Fighting Illini",
+      "startTs": 1795887000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAMBSPREAD-26NOV28DELSTON-DEL7",
       "yesNo": "Yes",
       "side": "Delaware wins by over 6.5 points",
@@ -640,15 +658,6 @@
       "game": "Como vs Juventus",
       "startTs": 1795981500,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGUE1TOTAL-26NOV28ANGRCL-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Angers vs Lens",
-      "startTs": 1795882500,
-      "bt": "total",
       "n": 1
     }
   ]
