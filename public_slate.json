@@ -1,13 +1,31 @@
 {
   "source": "whale",
-  "ts": 1795976063,
-  "updatedAt": "Sun Nov 29 \u00b7 10:14 AM PT",
+  "ts": 1795976177,
+  "updatedAt": "Sun Nov 29 \u00b7 10:16 AM PT",
   "picks": [
+    {
+      "ticker": "KXEPLGAME-26NOV29ARSMCI-MCI",
+      "yesNo": "Yes",
+      "side": "Manchester City FC not to win",
+      "game": "Arsenal FC vs Manchester City FC",
+      "startTs": 1795969800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29ARSMCI-MCI",
+      "yesNo": "Yes",
+      "side": "Manchester City FC to win",
+      "game": "Arsenal FC vs Manchester City FC",
+      "startTs": 1795969800,
+      "bt": "moneyline",
+      "n": 1
+    },
     {
       "ticker": "KXEPLGAME-26NOV29ARSMCI-ARS",
       "yesNo": "Yes",
       "side": "Arsenal FC to win",
-      "game": "Arsenal FC vs Manchester City FC - More Markets",
+      "game": "Arsenal FC vs Manchester City FC",
       "startTs": 1795969800,
       "bt": "moneyline",
       "n": 2
@@ -16,18 +34,27 @@
       "ticker": "KXEPLGAME-26NOV29ARSMCI-TIE",
       "yesNo": "No",
       "side": "NO DRAW",
-      "game": "Arsenal FC vs Manchester City FC - More Markets",
+      "game": "Arsenal FC vs Manchester City FC",
       "startTs": 1795969800,
       "bt": "moneyline",
       "n": 2
     },
     {
-      "ticker": "KXEPLTOTAL-26NOV29ARSMCI-4",
+      "ticker": "KXNBAGAME-26NOV29MIACLE-MIA",
       "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Arsenal FC vs Manchester City FC - More Markets",
-      "startTs": 1795969800,
-      "bt": "total",
+      "side": "Heat",
+      "game": "Cleveland Cavaliers vs Miami Heat",
+      "startTs": 1795984200,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV29MIACLE-CLE",
+      "yesNo": "Yes",
+      "side": "Cavaliers",
+      "game": "Cleveland Cavaliers vs Miami Heat",
+      "startTs": 1795984200,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -38,15 +65,6 @@
       "startTs": 1795975200,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29BALHOU-HOU",
-      "yesNo": "Yes",
-      "side": "Texans",
-      "game": "Houston Texans vs Baltimore Ravens",
-      "startTs": 1795975200,
-      "bt": "moneyline",
-      "n": 3
     },
     {
       "ticker": "KXNFLSPREAD-26NOV29BALHOU-HOU7",
@@ -89,78 +107,6 @@
       "yesNo": "Yes",
       "side": "Over 46.5",
       "game": "Houston Texans vs Baltimore Ravens",
-      "startTs": 1795975200,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV29MIACLE-MIA",
-      "yesNo": "Yes",
-      "side": "Heat",
-      "game": "Cleveland Cavaliers vs Miami Heat",
-      "startTs": 1795984200,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV29MIACLE-CLE",
-      "yesNo": "Yes",
-      "side": "Cavaliers",
-      "game": "Cleveland Cavaliers vs Miami Heat",
-      "startTs": 1795984200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29NYJMIA-NYJ",
-      "yesNo": "Yes",
-      "side": "Jets",
-      "game": "Miami Dolphins vs New York Jets",
-      "startTs": 1795975200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ7",
-      "yesNo": "No",
-      "side": "Dolphins +6.5",
-      "game": "Miami Dolphins vs New York Jets",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ7",
-      "yesNo": "Yes",
-      "side": "New York J wins by over 6.5 points",
-      "game": "Miami Dolphins vs New York Jets",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ6",
-      "yesNo": "Yes",
-      "side": "New York J wins by over 5.5 points",
-      "game": "Miami Dolphins vs New York Jets",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29NYJMIA-39",
-      "yesNo": "Yes",
-      "side": "Over 38.5",
-      "game": "Miami Dolphins vs New York Jets",
-      "startTs": 1795975200,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29NYJMIA-41",
-      "yesNo": "Yes",
-      "side": "Over 40.5",
-      "game": "Miami Dolphins vs New York Jets",
       "startTs": 1795975200,
       "bt": "total",
       "n": 1
@@ -296,6 +242,51 @@
       "yesNo": "Yes",
       "side": "Over 48.5",
       "game": "Cincinnati Bengals vs New Orleans Saints",
+      "startTs": 1795975200,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29NYJMIA-NYJ",
+      "yesNo": "Yes",
+      "side": "Jets",
+      "game": "Miami Dolphins vs New York Jets",
+      "startTs": 1795975200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ7",
+      "yesNo": "No",
+      "side": "Dolphins +6.5",
+      "game": "Miami Dolphins vs New York Jets",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ7",
+      "yesNo": "Yes",
+      "side": "New York J wins by over 6.5 points",
+      "game": "Miami Dolphins vs New York Jets",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29NYJMIA-39",
+      "yesNo": "Yes",
+      "side": "Over 38.5",
+      "game": "Miami Dolphins vs New York Jets",
+      "startTs": 1795975200,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29NYJMIA-41",
+      "yesNo": "Yes",
+      "side": "Over 40.5",
+      "game": "Miami Dolphins vs New York Jets",
       "startTs": 1795975200,
       "bt": "total",
       "n": 1
@@ -454,60 +445,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26NOV29TENJAC-JAC",
-      "yesNo": "Yes",
-      "side": "Jaguars",
-      "game": "Jacksonville Jaguars vs Tennessee Titans",
-      "startTs": 1795975200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29TENJAC-49",
-      "yesNo": "Yes",
-      "side": "Over 48.5",
-      "game": "Jacksonville Jaguars vs Tennessee Titans",
-      "startTs": 1795975200,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN7",
-      "yesNo": "No",
-      "side": "Falcons +6.5",
-      "game": "Minnesota Vikings vs Atlanta Falcons",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN6",
-      "yesNo": "No",
-      "side": "Falcons +5.5",
-      "game": "Minnesota Vikings vs Atlanta Falcons",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29ATLMIN-49",
-      "yesNo": "No",
-      "side": "Under 48.5",
-      "game": "Minnesota Vikings vs Atlanta Falcons",
-      "startTs": 1795975200,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29ATLMIN-45",
-      "yesNo": "No",
-      "side": "Under 44.5",
-      "game": "Minnesota Vikings vs Atlanta Falcons",
-      "startTs": 1795975200,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNBASPREAD-26NOV29DENTOR-DEN4",
       "yesNo": "No",
       "side": "Raptors +3.5",
@@ -544,48 +481,48 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLGAME-26NOV29NYGIND-NYG",
+      "yesNo": "Yes",
+      "side": "Giants",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NYGIND-NYG2",
+      "yesNo": "No",
+      "side": "Colts +1.5",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN7",
+      "yesNo": "No",
+      "side": "Falcons +6.5",
+      "game": "Minnesota Vikings vs Atlanta Falcons",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN6",
+      "yesNo": "No",
+      "side": "Falcons +5.5",
+      "game": "Minnesota Vikings vs Atlanta Falcons",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXEREDIVISIEGAME-26NOV29NIJTWE-TWE",
       "yesNo": "No",
       "side": "FC Twente not to win",
       "game": "NEC Nijmegen vs FC Twente",
       "startTs": 1795978800,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26NOV29ARSMCI-TIE",
-      "yesNo": "No",
-      "side": "NO DRAW",
-      "game": "Arsenal FC vs Manchester City FC - More Markets",
-      "startTs": 1795969800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26NOV29ARSMCI-TIE",
-      "yesNo": "Yes",
-      "side": "DRAW",
-      "game": "Arsenal FC vs Manchester City FC - More Markets",
-      "startTs": 1795969800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26NOV29ARSMCI-ARS",
-      "yesNo": "Yes",
-      "side": "Arsenal FC not to win",
-      "game": "Arsenal FC vs Manchester City FC - More Markets",
-      "startTs": 1795969800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26NOV29ARSMCI-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "Arsenal FC vs Manchester City FC - More Markets",
-      "startTs": 1795969800,
-      "bt": "total",
       "n": 1
     },
     {
@@ -607,28 +544,10 @@
       "n": 1
     },
     {
-      "ticker": "KXSERIEASPREAD-26NOV29ROMMON-ROM2",
-      "yesNo": "No",
-      "side": "Monza +1.5",
-      "game": "AS Roma vs Monza",
-      "startTs": 1795971600,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEATOTAL-26NOV29ROMMON-5",
+      "ticker": "KXNFLGAME-26NOV29TENJAC-JAC",
       "yesNo": "Yes",
-      "side": "Over 4.5",
-      "game": "AS Roma vs Monza",
-      "startTs": 1795971600,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29NYGIND-NYG",
-      "yesNo": "Yes",
-      "side": "Giants",
-      "game": "Indianapolis Colts vs New York Giants",
+      "side": "Jaguars",
+      "game": "Jacksonville Jaguars vs Tennessee Titans",
       "startTs": 1795975200,
       "bt": "moneyline",
       "n": 1
@@ -679,6 +598,33 @@
       "n": 1
     },
     {
+      "ticker": "KXEPLGAME-26NOV29ARSMCI-TIE",
+      "yesNo": "No",
+      "side": "NO DRAW",
+      "game": "Arsenal FC vs Manchester City FC - More Markets",
+      "startTs": 1795969800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29ARSMCI-TIE",
+      "yesNo": "Yes",
+      "side": "DRAW",
+      "game": "Arsenal FC vs Manchester City FC - More Markets",
+      "startTs": 1795969800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29ARSMCI-ARS",
+      "yesNo": "Yes",
+      "side": "Arsenal FC not to win",
+      "game": "Arsenal FC vs Manchester City FC - More Markets",
+      "startTs": 1795969800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXSERIEAGAME-26NOV29COMJUV-TIE",
       "yesNo": "No",
       "side": "NO DRAW",
@@ -712,6 +658,24 @@
       "game": "San Antonio Spurs vs Boston Celtics",
       "startTs": 1795986000,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEASPREAD-26NOV29ROMMON-ROM2",
+      "yesNo": "No",
+      "side": "Monza +1.5",
+      "game": "AS Roma vs Monza",
+      "startTs": 1795971600,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEATOTAL-26NOV29ROMMON-5",
+      "yesNo": "Yes",
+      "side": "Over 4.5",
+      "game": "AS Roma vs Monza",
+      "startTs": 1795971600,
+      "bt": "total",
       "n": 1
     },
     {
