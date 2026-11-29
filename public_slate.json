@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795912211,
-  "updatedAt": "Sat Nov 28 \u00b7 4:30 PM PT",
+  "ts": 1795912520,
+  "updatedAt": "Sat Nov 28 \u00b7 4:35 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26NOV28OKCMIL-OKC",
@@ -10,7 +10,7 @@
       "game": "Milwaukee Bucks vs Oklahoma City Thunder",
       "startTs": 1795914000,
       "bt": "moneyline",
-      "n": 3
+      "n": 2
     },
     {
       "ticker": "KXNBASPREAD-26NOV28OKCMIL-OKC13",
@@ -202,7 +202,7 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28ASUARIZ-ARIZ",
+      "ticker": "KXNCAAFGAME-26NOV28ASUARIZ-ASU",
       "yesNo": "Yes",
       "side": "Arizona",
       "game": "Arizona Wildcats vs Arizona State Sun Devils",
@@ -310,33 +310,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28SDSUWSU-SDSU",
-      "yesNo": "Yes",
-      "side": "San Diego State",
-      "game": "Rutgers Scarlet Knights vs Michigan State Spartans",
-      "startTs": 1795900500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26NOV28MSURUTG-RUTG",
-      "yesNo": "Yes",
-      "side": "Rutgers",
-      "game": "Rutgers Scarlet Knights vs Michigan State Spartans",
-      "startTs": 1795900500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28TXSTUSU-53",
-      "yesNo": "No",
-      "side": "Under 52.5",
-      "game": "Rutgers Scarlet Knights vs Michigan State Spartans",
-      "startTs": 1795900500,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXLIGAMXGAME-26NOV28ATLTOL-TOL",
       "yesNo": "No",
       "side": "Deportivo Toluca FC not to win",
@@ -382,33 +355,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28TENNVAN-TENN14",
-      "yesNo": "No",
-      "side": "Vanderbilt Commodores +13.5",
-      "game": "Vanderbilt Commodores vs Tennessee Volunteers",
-      "startTs": 1795910400,
-      "bt": "spread",
-      "n": 3
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28TENNVAN-TENN15",
-      "yesNo": "No",
-      "side": "Vanderbilt Commodores +14.5",
-      "game": "Vanderbilt Commodores vs Tennessee Volunteers",
-      "startTs": 1795910400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28TENNVAN-TENN12",
-      "yesNo": "No",
-      "side": "Vanderbilt Commodores +11.5",
-      "game": "Vanderbilt Commodores vs Tennessee Volunteers",
-      "startTs": 1795910400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNHLGAME-26NOV28WSHSTL-STL",
       "yesNo": "Yes",
       "side": "Blues",
@@ -425,24 +371,6 @@
       "startTs": 1795932000,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXNCAAFGAME-26NOV28KUOKST-OKST",
-      "yesNo": "Yes",
-      "side": "Oklahoma State",
-      "game": "Oklahoma State Cowboys vs Kansas Jayhawks",
-      "startTs": 1795907700,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28KUOKST-OKST6",
-      "yesNo": "Yes",
-      "side": "Oklahoma St. wins by over 5.5 points",
-      "game": "Oklahoma State Cowboys vs Kansas Jayhawks",
-      "startTs": 1795907700,
-      "bt": "spread",
-      "n": 1
     },
     {
       "ticker": "KXCS2MAP-26NOV290530PVIMP-1-PV",
@@ -571,6 +499,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26NOV28KUOKST-OKST",
+      "yesNo": "Yes",
+      "side": "Oklahoma State",
+      "game": "Oklahoma State Cowboys vs Kansas Jayhawks",
+      "startTs": 1795907700,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28KUOKST-OKST6",
+      "yesNo": "Yes",
+      "side": "Oklahoma St. wins by over 5.5 points",
+      "game": "Oklahoma State Cowboys vs Kansas Jayhawks",
+      "startTs": 1795907700,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26NOV290100MIBRNIP-MIBR",
       "yesNo": "Yes",
       "side": "MIBR",
@@ -652,6 +598,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26NOV28OKCMIL-OKC",
+      "yesNo": "Yes",
+      "side": "Thunder",
+      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
+      "startTs": 1795914000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXLIGAMXGAME-26NOV28AMEMON-AME",
       "yesNo": "Yes",
       "side": "CF Am\u00e9rica to win",
@@ -667,6 +622,15 @@
       "game": "Texas State vs Utah State",
       "startTs": 1795919400,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEAGAME-26NOV29SASNAP-NAP",
+      "yesNo": "Yes",
+      "side": "SSC Napoli to win",
+      "game": "Sassuolo vs Napoli",
+      "startTs": 1795960800,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -703,6 +667,15 @@
       "game": "Missouri Tigers vs Oklahoma Sooners",
       "startTs": 1795900500,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TENNVAN-TENN14",
+      "yesNo": "No",
+      "side": "Vanderbilt Commodores +13.5",
+      "game": "Vanderbilt Commodores vs Tennessee Volunteers",
+      "startTs": 1795910400,
+      "bt": "spread",
       "n": 1
     },
     {
