@@ -1,17 +1,8 @@
 {
   "source": "whale",
-  "ts": 1795928304,
-  "updatedAt": "Sat Nov 28 \u00b7 8:58 PM PT",
+  "ts": 1795928613,
+  "updatedAt": "Sat Nov 28 \u00b7 9:03 PM PT",
   "picks": [
-    {
-      "ticker": "KXCS2GAME-26NOV290100MIBRNIP-MIBR",
-      "yesNo": "Yes",
-      "side": "MIBR",
-      "game": "Counter-Strike: NIP vs MIBR",
-      "startTs": 1795932000,
-      "bt": "moneyline",
-      "n": 2
-    },
     {
       "ticker": "KXCS2GAME-26NOV290100MIBRNIP-NIP",
       "yesNo": "Yes",
@@ -22,11 +13,29 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26NOV29SEASF-SF",
+      "ticker": "KXCS2GAME-26NOV290100MIBRNIP-MIBR",
       "yesNo": "Yes",
-      "side": "49ers",
-      "game": "San Francisco 49ers vs Seattle Seahawks",
-      "startTs": 1795987500,
+      "side": "MIBR",
+      "game": "Counter-Strike: NIP vs MIBR",
+      "startTs": 1795932000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290100NEMI100T-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: 100 Thieves vs Nemiga",
+      "startTs": 1795932000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290100NEMI100T-100T",
+      "yesNo": "Yes",
+      "side": "100 Thieves",
+      "game": "Counter-Strike: 100 Thieves vs Nemiga",
+      "startTs": 1795932000,
       "bt": "moneyline",
       "n": 2
     },
@@ -49,6 +58,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
+      "yesNo": "Yes",
+      "side": "Cleveland wins by over 4.5 points",
+      "game": "Cleveland Browns vs Las Vegas Raiders",
+      "startTs": 1796001600,
+      "bt": "spread",
+      "n": 2
+    },
+    {
       "ticker": "KXNCAAFGAME-26NOV28BAYHOU-BAY",
       "yesNo": "Yes",
       "side": "Baylor",
@@ -64,15 +82,6 @@
       "game": "Houston Cougars vs Baylor Bears",
       "startTs": 1795919400,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-48",
-      "yesNo": "Yes",
-      "side": "Over 47.5",
-      "game": "Houston Cougars vs Baylor Bears",
-      "startTs": 1795919400,
-      "bt": "total",
       "n": 1
     },
     {
@@ -112,12 +121,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
+      "ticker": "KXNFLGAME-26NOV29SEASF-SF",
       "yesNo": "Yes",
-      "side": "Cleveland wins by over 4.5 points",
-      "game": "Cleveland Browns vs Las Vegas Raiders",
-      "startTs": 1796001600,
-      "bt": "spread",
+      "side": "49ers",
+      "game": "San Francisco 49ers vs Seattle Seahawks",
+      "startTs": 1795987500,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -130,20 +139,29 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26NOV290100NEMI100T-NEMI",
+      "ticker": "KXCS2GAME-26NOV290200TLNAVI-NAVI",
       "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: 100 Thieves vs Nemiga",
-      "startTs": 1795932000,
+      "side": "Natus Vincere",
+      "game": "Counter-Strike: Natus Vincere vs Liquid",
+      "startTs": 1795935600,
       "bt": "moneyline",
-      "n": 2
+      "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26NOV290100NEMI100T-100T",
+      "ticker": "KXCS2GAME-26NOV290200FLYMGLZ-MGLZ",
       "yesNo": "Yes",
-      "side": "100 Thieves",
-      "game": "Counter-Strike: 100 Thieves vs Nemiga",
-      "startTs": 1795932000,
+      "side": "TheMongolz",
+      "game": "Counter-Strike: TheMongolz vs FlyQuest",
+      "startTs": 1795935600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290200FLYMGLZ-FLY",
+      "yesNo": "Yes",
+      "side": "FlyQuest",
+      "game": "Counter-Strike: TheMongolz vs FlyQuest",
+      "startTs": 1795935600,
       "bt": "moneyline",
       "n": 1
     },
@@ -265,74 +283,11 @@
       "n": 1
     },
     {
-      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-AME",
-      "yesNo": "No",
-      "side": "CF Am\u00e9rica not to win",
-      "game": "Am\u00e9rica vs Monterrey",
-      "startTs": 1795921800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-AME",
-      "yesNo": "Yes",
-      "side": "CF Am\u00e9rica to win",
-      "game": "Am\u00e9rica vs Monterrey",
-      "startTs": 1795921800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLGAME-26NOV29TENJAC-JAC",
       "yesNo": "Yes",
       "side": "Jaguars",
       "game": "Jacksonville Jaguars vs Tennessee Titans",
       "startTs": 1795975200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-MON",
-      "yesNo": "No",
-      "side": "CF Monterrey not to win",
-      "game": "Am\u00e9rica vs Monterrey",
-      "startTs": 1795921800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGAMXSPREAD-26NOV28AMEMON-MON2",
-      "yesNo": "No",
-      "side": "Am\u00e9rica +1.5",
-      "game": "Am\u00e9rica vs Monterrey",
-      "startTs": 1795921800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290200TLNAVI-NAVI",
-      "yesNo": "Yes",
-      "side": "Natus Vincere",
-      "game": "Counter-Strike: Natus Vincere vs Liquid",
-      "startTs": 1795935600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290200FLYMGLZ-FLY",
-      "yesNo": "Yes",
-      "side": "FlyQuest",
-      "game": "Counter-Strike: TheMongolz vs FlyQuest",
-      "startTs": 1795935600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290200FLYMGLZ-MGLZ",
-      "yesNo": "Yes",
-      "side": "TheMongolz",
-      "game": "Counter-Strike: TheMongolz vs FlyQuest",
-      "startTs": 1795935600,
       "bt": "moneyline",
       "n": 1
     },
@@ -405,6 +360,15 @@
       "side": "Warriors",
       "game": "Golden State Warriors vs LA Clippers",
       "startTs": 1796002200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29SEASF-SF",
+      "yesNo": "Yes",
+      "side": "49ers",
+      "game": "San Francisco 49ers vs Seattle Seahawks",
+      "startTs": 1795987500,
       "bt": "moneyline",
       "n": 1
     },
@@ -544,12 +508,30 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28TXSTUSU-53",
-      "yesNo": "No",
-      "side": "Under 52.5",
+      "ticker": "KXNCAAFGAME-26NOV28TXSTUSU-USU",
+      "yesNo": "Yes",
+      "side": "Utah State",
       "game": "Arizona Wildcats vs Arizona State Sun Devils",
       "startTs": 1795917600,
-      "bt": "total",
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-USU3",
+      "yesNo": "Yes",
+      "side": "Utah St. wins by over 2.5 points",
+      "game": "Texas State vs Utah State",
+      "startTs": 1795919400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST2",
+      "yesNo": "No",
+      "side": "State +1.5",
+      "game": "Texas State vs Utah State",
+      "startTs": 1795919400,
+      "bt": "spread",
       "n": 1
     },
     {
