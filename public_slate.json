@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795965060,
-  "updatedAt": "Sun Nov 29 \u00b7 7:11 AM PT",
+  "ts": 1795965229,
+  "updatedAt": "Sun Nov 29 \u00b7 7:13 AM PT",
   "picks": [
     {
       "ticker": "KXEPLGAME-26NOV29SUNTOT-TOT",
@@ -94,13 +94,13 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26NOV29CRYHUL-CRY",
+      "ticker": "KXLALIGAGAME-26NOV29DEPBAR-BAR",
       "yesNo": "Yes",
-      "side": "Crystal Palace FC not to win",
-      "game": "Crystal Palace vs Hull City",
-      "startTs": 1795961100,
+      "side": "FC Barcelona to win",
+      "game": "Deportivo vs Barcelona",
+      "startTs": 1795965300,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXNBAGAME-26NOV29NOPPOR-POR",
@@ -166,6 +166,15 @@
       "n": 1
     },
     {
+      "ticker": "KXEPLTOTAL-26NOV29CRYHUL-3",
+      "yesNo": "No",
+      "side": "Under 2.5",
+      "game": "Crystal Palace vs Hull City",
+      "startTs": 1795961100,
+      "bt": "total",
+      "n": 2
+    },
+    {
       "ticker": "KXNBASPREAD-26NOV29DENTOR-DEN4",
       "yesNo": "No",
       "side": "Raptors +3.5",
@@ -181,15 +190,6 @@
       "game": "Toronto Raptors vs Denver Nuggets",
       "startTs": 1795993200,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGAGAME-26NOV29DEPBAR-BAR",
-      "yesNo": "Yes",
-      "side": "FC Barcelona to win",
-      "game": "Deportivo vs Barcelona",
-      "startTs": 1795965300,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -265,6 +265,15 @@
       "n": 1
     },
     {
+      "ticker": "KXSERIEAGAME-26NOV29SASNAP-NAP",
+      "yesNo": "Yes",
+      "side": "SSC Napoli to win",
+      "game": "Sassuolo vs Napoli",
+      "startTs": 1795960800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXSERIEAGAME-26NOV29ROMMON-ROM",
       "yesNo": "Yes",
       "side": "AS Roma to win",
@@ -337,29 +346,11 @@
       "n": 1
     },
     {
-      "ticker": "KXSERIEAGAME-26NOV29SASNAP-NAP",
-      "yesNo": "Yes",
-      "side": "SSC Napoli to win",
-      "game": "Sassuolo vs Napoli",
-      "startTs": 1795960800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXATPCHALLENGERMATCH-26NOV29VASCHE-VAS",
       "yesNo": "Yes",
       "side": "Iiro Vasa",
       "game": "Soma Bay 2: Iiro Vasa vs Anton Chekhov",
       "startTs": 1795957800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEREDIVISIEGAME-26NOV29FORHEE-FOR",
-      "yesNo": "Yes",
-      "side": "Fortuna Sittard to win",
-      "game": "Fortuna Sittard vs Heerenveen",
-      "startTs": 1795959000,
       "bt": "moneyline",
       "n": 1
     },
@@ -495,6 +486,15 @@
       "side": "Liquid",
       "game": "Counter-Strike: Liquid vs MIBR",
       "startTs": 1796018400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXBUNDESLIGAGAME-26NOV29SCFRBL-SCF",
+      "yesNo": "Yes",
+      "side": "SC Freiburg to win",
+      "game": "SC Freiburg vs RB Leipzig",
+      "startTs": 1795962600,
       "bt": "moneyline",
       "n": 1
     },
