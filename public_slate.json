@@ -1,21 +1,129 @@
 {
   "source": "whale",
-  "ts": 1795990571,
-  "updatedAt": "Sun Nov 29 \u00b7 2:16 PM PT",
+  "ts": 1795991331,
+  "updatedAt": "Sun Nov 29 \u00b7 2:28 PM PT",
   "picks": [
     {
-      "ticker": "KXNBAGAME-26NOV29BOSSAS-SAS",
+      "ticker": "KXNFLGAME-26NOV29SEASF-SF",
       "yesNo": "Yes",
-      "side": "Spurs",
+      "side": "49ers",
+      "game": "San Francisco 49ers vs Seattle Seahawks",
+      "startTs": 1795987500,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29SEASF-SEA",
+      "yesNo": "Yes",
+      "side": "Seahawks",
+      "game": "San Francisco 49ers vs Seattle Seahawks",
+      "startTs": 1795987500,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29SEASF-SEA3",
+      "yesNo": "Yes",
+      "side": "Seattle wins by over 2.5 points",
+      "game": "San Francisco 49ers vs Seattle Seahawks",
+      "startTs": 1795987500,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29SEASF-SEA7",
+      "yesNo": "Yes",
+      "side": "Seattle wins by over 6.5 points",
+      "game": "San Francisco 49ers vs Seattle Seahawks",
+      "startTs": 1795987500,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29SEASF-SF2",
+      "yesNo": "No",
+      "side": "Seahawks +1.5",
+      "game": "San Francisco 49ers vs Seattle Seahawks",
+      "startTs": 1795987500,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29SEASF-SEA4",
+      "yesNo": "Yes",
+      "side": "Seattle wins by over 3.5 points",
+      "game": "San Francisco 49ers vs Seattle Seahawks",
+      "startTs": 1795987500,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29SEASF-SEA6",
+      "yesNo": "Yes",
+      "side": "Seattle wins by over 5.5 points",
+      "game": "San Francisco 49ers vs Seattle Seahawks",
+      "startTs": 1795987500,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29SEASF-41",
+      "yesNo": "Yes",
+      "side": "Over 40.5",
+      "game": "San Francisco 49ers vs Seattle Seahawks",
+      "startTs": 1795987500,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV29MIACLE-CLE",
+      "yesNo": "Yes",
+      "side": "Cavaliers",
+      "game": "Cleveland Cavaliers vs Miami Heat",
+      "startTs": 1795984200,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV29MIACLE-MIA3",
+      "yesNo": "No",
+      "side": "Cavaliers +2.5",
+      "game": "Cleveland Cavaliers vs Miami Heat",
+      "startTs": 1795984200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV29MIACLE-MIA2",
+      "yesNo": "No",
+      "side": "Cavaliers +1.5",
+      "game": "Cleveland Cavaliers vs Miami Heat",
+      "startTs": 1795984200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV29MIACLE-241",
+      "yesNo": "Yes",
+      "side": "Over 240.5",
+      "game": "Cleveland Cavaliers vs Miami Heat",
+      "startTs": 1795984200,
+      "bt": "total",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV29BOSSAS-BOS",
+      "yesNo": "Yes",
+      "side": "Celtics",
       "game": "San Antonio Spurs vs Boston Celtics",
       "startTs": 1795986000,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV29BOSSAS-BOS",
+      "ticker": "KXNBAGAME-26NOV29BOSSAS-SAS",
       "yesNo": "Yes",
-      "side": "Celtics",
+      "side": "Spurs",
       "game": "San Antonio Spurs vs Boston Celtics",
       "startTs": 1795986000,
       "bt": "moneyline",
@@ -58,79 +166,43 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV29MIACLE-CLE",
+      "ticker": "KXNBAGAME-26NOV29ATLNYK-ATL",
       "yesNo": "Yes",
-      "side": "Cavaliers",
-      "game": "Cleveland Cavaliers vs Miami Heat",
-      "startTs": 1795984200,
+      "side": "Hawks",
+      "game": "New York Knicks vs Atlanta Hawks",
+      "startTs": 1795993200,
       "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV29MIACLE-MIA3",
-      "yesNo": "No",
-      "side": "Cavaliers +2.5",
-      "game": "Cleveland Cavaliers vs Miami Heat",
-      "startTs": 1795984200,
-      "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNBASPREAD-26NOV29MIACLE-MIA2",
-      "yesNo": "No",
-      "side": "Cavaliers +1.5",
-      "game": "Cleveland Cavaliers vs Miami Heat",
-      "startTs": 1795984200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBATOTAL-26NOV29MIACLE-241",
+      "ticker": "KXNBAGAME-26NOV29ATLNYK-NYK",
       "yesNo": "Yes",
-      "side": "Over 240.5",
-      "game": "Cleveland Cavaliers vs Miami Heat",
-      "startTs": 1795984200,
-      "bt": "total",
-      "n": 2
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29SEASF-SF",
-      "yesNo": "Yes",
-      "side": "49ers",
-      "game": "San Francisco 49ers vs Seattle Seahawks",
-      "startTs": 1795987500,
+      "side": "Knicks",
+      "game": "New York Knicks vs Atlanta Hawks",
+      "startTs": 1795993200,
       "bt": "moneyline",
-      "n": 3
+      "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV29SEASF-SEA7",
-      "yesNo": "Yes",
-      "side": "Seattle wins by over 6.5 points",
-      "game": "San Francisco 49ers vs Seattle Seahawks",
-      "startTs": 1795987500,
+      "ticker": "KXNBASPREAD-26NOV29ATLNYK-NYK7",
+      "yesNo": "No",
+      "side": "Hawks +6.5",
+      "game": "New York Knicks vs Atlanta Hawks",
+      "startTs": 1795993200,
       "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV29SEASF-SEA6",
+      "ticker": "KXNBASPREAD-26NOV29ATLNYK-NYK7",
       "yesNo": "Yes",
-      "side": "Seattle wins by over 5.5 points",
-      "game": "San Francisco 49ers vs Seattle Seahawks",
-      "startTs": 1795987500,
+      "side": "New York wins by over 6.5 points",
+      "game": "New York Knicks vs Atlanta Hawks",
+      "startTs": 1795993200,
       "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNFLTOTAL-26NOV29SEASF-41",
-      "yesNo": "Yes",
-      "side": "Over 40.5",
-      "game": "San Francisco 49ers vs Seattle Seahawks",
-      "startTs": 1795987500,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29WASARI-ARI",
+      "ticker": "KXNBAGAME-26NOV29NOPPOR-NOP",
       "yesNo": "Yes",
       "side": "Cardinals",
       "game": "Arizona Cardinals vs Washington Commanders",
@@ -235,12 +307,30 @@
       "game": "Los Angeles Chargers vs New England Patriots",
       "startTs": 1795986300,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV29NOPPOR-POR12",
+      "yesNo": "Yes",
+      "side": "Portland wins by over 11.5 points",
+      "game": "Portland Trail Blazers vs New Orleans Pelicans",
+      "startTs": 1795993200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29NELAC-LAC",
+      "yesNo": "Yes",
+      "side": "Chargers",
+      "game": "Los Angeles Chargers vs New England Patriots",
+      "startTs": 1795986300,
+      "bt": "moneyline",
       "n": 2
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV29NELAC-NE11",
+      "ticker": "KXNFLSPREAD-26NOV29NELAC-NE4",
       "yesNo": "No",
-      "side": "Chargers +10.5",
+      "side": "Chargers +3.5",
       "game": "Los Angeles Chargers vs New England Patriots",
       "startTs": 1795986300,
       "bt": "spread",
@@ -274,27 +364,9 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV29NELAC-LAC4",
-      "yesNo": "Yes",
-      "side": "Los Angeles C wins by over 3.5 points",
-      "game": "Los Angeles Chargers vs New England Patriots",
-      "startTs": 1795986300,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLTOTAL-26NOV29NELAC-49",
       "yesNo": "Yes",
       "side": "Over 48.5",
-      "game": "Los Angeles Chargers vs New England Patriots",
-      "startTs": 1795986300,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29NELAC-43",
-      "yesNo": "Yes",
-      "side": "Over 42.5",
       "game": "Los Angeles Chargers vs New England Patriots",
       "startTs": 1795986300,
       "bt": "total",
@@ -364,6 +436,42 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLGAME-26NOV29WASARI-ARI",
+      "yesNo": "Yes",
+      "side": "Cardinals",
+      "game": "Arizona Cardinals vs Washington Commanders",
+      "startTs": 1795987500,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29WASARI-WAS6",
+      "yesNo": "No",
+      "side": "Cardinals +5.5",
+      "game": "Arizona Cardinals vs Washington Commanders",
+      "startTs": 1795987500,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29WASARI-43",
+      "yesNo": "Yes",
+      "side": "Over 42.5",
+      "game": "Arizona Cardinals vs Washington Commanders",
+      "startTs": 1795987500,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29WASARI-41",
+      "yesNo": "No",
+      "side": "Under 40.5",
+      "game": "Arizona Cardinals vs Washington Commanders",
+      "startTs": 1795987500,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26NOV29LACGSW-GSW",
       "yesNo": "Yes",
       "side": "Warriors",
@@ -391,33 +499,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV29NOPPOR-NOP",
-      "yesNo": "Yes",
-      "side": "Pelicans",
-      "game": "Portland Trail Blazers vs New Orleans Pelicans",
-      "startTs": 1795993200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV29NOPPOR-POR",
-      "yesNo": "Yes",
-      "side": "Trail Blazers",
-      "game": "Portland Trail Blazers vs New Orleans Pelicans",
-      "startTs": 1795993200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV29NOPPOR-POR11",
-      "yesNo": "No",
-      "side": "Pelicans +10.5",
-      "game": "Portland Trail Blazers vs New Orleans Pelicans",
-      "startTs": 1795993200,
-      "bt": "spread",
-      "n": 2
-    },
-    {
       "ticker": "KXCS2GAME-26NOV300100MIBRTL-TL",
       "yesNo": "Yes",
       "side": "Liquid",
@@ -443,6 +524,24 @@
       "startTs": 1796018400,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV29ORLDET-ORL",
+      "yesNo": "Yes",
+      "side": "Magic",
+      "game": "Detroit Pistons vs Orlando Magic",
+      "startTs": 1795993200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV29ORLDET-DET",
+      "yesNo": "Yes",
+      "side": "Pistons",
+      "game": "Detroit Pistons vs Orlando Magic",
+      "startTs": 1795993200,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXNBASPREAD-26NOV29LALMEM-LAL6",
@@ -490,20 +589,56 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV29ORLDET-ORL",
+      "ticker": "KXLIGAPORTUGALTOTAL-26NOV29FCPSPO-3",
       "yesNo": "Yes",
-      "side": "Magic",
-      "game": "Detroit Pistons vs Orlando Magic",
-      "startTs": 1795993200,
+      "side": "Over 2.5",
+      "game": "FC Porto vs Sporting CP",
+      "startTs": 1795984200,
+      "bt": "total",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV29PHXUTA-PHX",
+      "yesNo": "Yes",
+      "side": "Suns",
+      "game": "Utah Jazz vs Phoenix Suns",
+      "startTs": 1795989600,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV29ORLDET-DET",
+      "ticker": "KXNBAGAME-26NOV29PHXUTA-UTA",
       "yesNo": "Yes",
-      "side": "Pistons",
-      "game": "Detroit Pistons vs Orlando Magic",
-      "startTs": 1795993200,
+      "side": "Jazz",
+      "game": "Utah Jazz vs Phoenix Suns",
+      "startTs": 1795989600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV29PHXUTA-PHX5",
+      "yesNo": "Yes",
+      "side": "Phoenix wins by over 4.5 points",
+      "game": "Utah Jazz vs Phoenix Suns",
+      "startTs": 1795989600,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV300330MGLZAST-MGLZ",
+      "yesNo": "Yes",
+      "side": "TheMongolz",
+      "game": "Counter-Strike: Astralis vs TheMongolz",
+      "startTs": 1796027400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV300330MGLZAST-AST",
+      "yesNo": "Yes",
+      "side": "Astralis",
+      "game": "Counter-Strike: Astralis vs TheMongolz",
+      "startTs": 1796027400,
       "bt": "moneyline",
       "n": 1
     },
@@ -640,33 +775,6 @@
       "game": "Manchester City FC vs Leeds United FC",
       "startTs": 1796239800,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV29MIACLE-MIA",
-      "yesNo": "Yes",
-      "side": "Heat",
-      "game": "Cleveland Cavaliers vs Miami Heat",
-      "startTs": 1795984200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29SEASF-45",
-      "yesNo": "Yes",
-      "side": "Over 44.5",
-      "game": "San Francisco 49ers vs Seattle Seahawks",
-      "startTs": 1795987500,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29SEASF-41",
-      "yesNo": "Yes",
-      "side": "Over 40.5",
-      "game": "San Francisco 49ers vs Seattle Seahawks",
-      "startTs": 1795987500,
-      "bt": "total",
       "n": 1
     },
     {
