@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795925557,
-  "updatedAt": "Sat Nov 28 \u00b7 8:12 PM PT",
+  "ts": 1795925828,
+  "updatedAt": "Sat Nov 28 \u00b7 8:17 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV29SEASF-SF",
@@ -11,15 +11,6 @@
       "startTs": 1795987500,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXNHLGAME-26NOV28EDMSEA-EDM",
-      "yesNo": "Yes",
-      "side": "Oilers",
-      "game": "Seattle Kraken vs Edmonton Oilers",
-      "startTs": 1795921200,
-      "bt": "moneyline",
-      "n": 1
     },
     {
       "ticker": "KXLIGAMXGAME-26NOV28AMEMON-MON",
@@ -82,6 +73,15 @@
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26NOV28EDMSEA-EDM",
+      "yesNo": "Yes",
+      "side": "Oilers",
+      "game": "Seattle Kraken vs Edmonton Oilers",
+      "startTs": 1795921200,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -310,6 +310,42 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26NOV28TXSTUSU-USU",
+      "yesNo": "Yes",
+      "side": "Utah State",
+      "game": "Texas State vs Utah State",
+      "startTs": 1795917600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST5",
+      "yesNo": "No",
+      "side": "State +4.5",
+      "game": "Texas State vs Utah State",
+      "startTs": 1795917600,
+      "bt": "spread",
+      "n": 2
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST6",
+      "yesNo": "No",
+      "side": "State +5.5",
+      "game": "Texas State vs Utah State",
+      "startTs": 1795917600,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST7",
+      "yesNo": "No",
+      "side": "State +6.5",
+      "game": "Texas State vs Utah State",
+      "startTs": 1795917600,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26NOV29ORLDET-DET",
       "yesNo": "Yes",
       "side": "Pistons",
@@ -343,24 +379,6 @@
       "game": "Brighton & Hove Albion FC vs Newcastle United FC",
       "startTs": 1795961100,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26NOV28ORSTFRES-ORST",
-      "yesNo": "Yes",
-      "side": "Oregon State",
-      "game": "Arizona Wildcats vs Arizona State Sun Devils",
-      "startTs": 1795917600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST5",
-      "yesNo": "No",
-      "side": "State +4.5",
-      "game": "Texas State vs Utah State",
-      "startTs": 1795919400,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -469,42 +487,6 @@
       "game": "Sacramento Kings vs Minnesota Timberwolves",
       "startTs": 1796004000,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28AUBALA-64",
-      "yesNo": "Yes",
-      "side": "Over 63.5",
-      "game": "Alabama Crimson Tide vs Auburn Tigers",
-      "startTs": 1795912200,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28AUBALA-70",
-      "yesNo": "Yes",
-      "side": "Over 69.5",
-      "game": "Alabama Crimson Tide vs Auburn Tigers",
-      "startTs": 1795912200,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28AUBALA-58",
-      "yesNo": "Yes",
-      "side": "Over 57.5",
-      "game": "Alabama Crimson Tide vs Auburn Tigers",
-      "startTs": 1795912200,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW14",
-      "yesNo": "No",
-      "side": "Sacramento State Hornets +13.5",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "spread",
       "n": 1
     },
     {
