@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795938937,
-  "updatedAt": "Sat Nov 28 \u00b7 11:55 PM PT",
+  "ts": 1795939226,
+  "updatedAt": "Sun Nov 29 \u00b7 12:00 AM PT",
   "picks": [
     {
       "ticker": "KXCS2GAME-26NOV290300LVGEF-EF",
@@ -10,7 +10,7 @@
       "game": "Counter-Strike: Eternal Fire vs Lynn Vision",
       "startTs": 1795939200,
       "bt": "moneyline",
-      "n": 2
+      "n": 3
     },
     {
       "ticker": "KXCS2GAME-26NOV290300LVGEF-LVG",
@@ -58,13 +58,22 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26NOV290200FLYMGLZ-MGLZ",
+      "ticker": "KXCS2GAME-26NOV290300ONEG2-G2",
       "yesNo": "Yes",
-      "side": "TheMongolz",
-      "game": "Counter-Strike: TheMongolz vs FlyQuest",
-      "startTs": 1795935600,
+      "side": "G2",
+      "game": "Counter-Strike: G2 vs THE ONE",
+      "startTs": 1795939200,
       "bt": "moneyline",
-      "n": 4
+      "n": 3
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290300ONEG2-ONE",
+      "yesNo": "Yes",
+      "side": "THE ONE",
+      "game": "Counter-Strike: G2 vs THE ONE",
+      "startTs": 1795939200,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
@@ -130,15 +139,6 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26NOV290300ONEG2-G2",
-      "yesNo": "Yes",
-      "side": "G2",
-      "game": "Counter-Strike: G2 vs THE ONE",
-      "startTs": 1795939200,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
       "ticker": "KXNFLGAME-26NOV29SEASF-SF",
       "yesNo": "Yes",
       "side": "49ers",
@@ -194,7 +194,7 @@
     },
     {
       "ticker": "KXEPLGAME-26NOV29FULBOU-FUL",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Fulham FC not to win",
       "game": "Fulham vs AFC Bournemouth",
       "startTs": 1795961100,
@@ -252,6 +252,15 @@
       "side": "Jaguars",
       "game": "Jacksonville Jaguars vs Tennessee Titans",
       "startTs": 1795975200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29CRYHUL-CRY",
+      "yesNo": "No",
+      "side": "Crystal Palace FC not to win",
+      "game": "Crystal Palace vs Hull City",
+      "startTs": 1795961100,
       "bt": "moneyline",
       "n": 1
     },
@@ -364,15 +373,6 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26NOV29CRYHUL-CRY",
-      "yesNo": "No",
-      "side": "Crystal Palace FC not to win",
-      "game": "Crystal Palace vs Hull City",
-      "startTs": 1795961100,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXLIGUE1TOTAL-26NOV29TFCREN-3",
       "yesNo": "Yes",
       "side": "Over 2.5",
@@ -388,15 +388,6 @@
       "game": "Olympique Lyonnais vs AS Monaco FC - More Markets",
       "startTs": 1795981500,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290200FLYMGLZ-FLY",
-      "yesNo": "Yes",
-      "side": "FlyQuest",
-      "game": "Counter-Strike: TheMongolz vs FlyQuest",
-      "startTs": 1795935600,
-      "bt": "moneyline",
       "n": 1
     },
     {
