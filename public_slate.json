@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795914608,
-  "updatedAt": "Sat Nov 28 \u00b7 5:10 PM PT",
+  "ts": 1795914798,
+  "updatedAt": "Sat Nov 28 \u00b7 5:13 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26NOV28OKCMIL-OKC",
@@ -11,24 +11,6 @@
       "startTs": 1795914000,
       "bt": "moneyline",
       "n": 3
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV28OKCMIL-OKC13",
-      "yesNo": "No",
-      "side": "Bucks +12.5",
-      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
-      "startTs": 1795914000,
-      "bt": "spread",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV28OKCMIL-OKC12",
-      "yesNo": "No",
-      "side": "Bucks +11.5",
-      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
-      "startTs": 1795914000,
-      "bt": "spread",
-      "n": 1
     },
     {
       "ticker": "KXNBASPREAD-26NOV28OKCMIL-OKC12",
@@ -58,6 +40,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNBATOTAL-26NOV28OKCMIL-225",
+      "yesNo": "No",
+      "side": "Under 224.5",
+      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
+      "startTs": 1795914000,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNBATOTAL-26NOV28OKCMIL-229",
       "yesNo": "Yes",
       "side": "Over 228.5",
@@ -76,22 +67,13 @@
       "n": 1
     },
     {
-      "ticker": "KXNBATOTAL-26NOV28OKCMIL-225",
-      "yesNo": "No",
-      "side": "Under 224.5",
-      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
-      "startTs": 1795914000,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26NOV28INDCHI-CHI",
       "yesNo": "Yes",
       "side": "Bulls",
       "game": "Chicago Bulls vs Indiana Pacers",
       "startTs": 1795914000,
       "bt": "moneyline",
-      "n": 3
+      "n": 4
     },
     {
       "ticker": "KXNBAGAME-26NOV28INDCHI-IND",
@@ -100,6 +82,15 @@
       "game": "Chicago Bulls vs Indiana Pacers",
       "startTs": 1795914000,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV28INDCHI-IND3",
+      "yesNo": "Yes",
+      "side": "Indiana wins by over 2.5 points",
+      "game": "Chicago Bulls vs Indiana Pacers",
+      "startTs": 1795914000,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -119,6 +110,15 @@
       "startTs": 1795915800,
       "bt": "moneyline",
       "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV28PHIHOU-222",
+      "yesNo": "No",
+      "side": "Under 221.5",
+      "game": "Houston Rockets vs Philadelphia 76ers",
+      "startTs": 1795915800,
+      "bt": "total",
+      "n": 2
     },
     {
       "ticker": "KXNFLGAME-26NOV29SEASF-SF",
@@ -157,51 +157,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV28BKNCHA-BKN",
-      "yesNo": "Yes",
-      "side": "Nets",
-      "game": "Charlotte Hornets vs Brooklyn Nets",
-      "startTs": 1795906800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV28BKNCHA-CHA",
-      "yesNo": "Yes",
-      "side": "Hornets",
-      "game": "Charlotte Hornets vs Brooklyn Nets",
-      "startTs": 1795906800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV28BKNCHA-CHA8",
-      "yesNo": "Yes",
-      "side": "Charlotte wins by over 7.5 points",
-      "game": "Charlotte Hornets vs Brooklyn Nets",
-      "startTs": 1795906800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLGAME-26NOV28WSHSTL-STL",
-      "yesNo": "Yes",
-      "side": "Blues",
-      "game": "St. Louis Blues vs Washington Capitals",
-      "startTs": 1795910400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLTOTAL-26NOV28WSHSTL-7",
-      "yesNo": "Yes",
-      "side": "Over 6.5",
-      "game": "St. Louis Blues vs Washington Capitals",
-      "startTs": 1795910400,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNHLGAME-26NOV28NSHDET-DET",
       "yesNo": "Yes",
       "side": "Red Wings",
@@ -229,7 +184,7 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28ASUARIZ-ASU",
+      "ticker": "KXNCAAFGAME-26NOV28ASUARIZ-ARIZ",
       "yesNo": "Yes",
       "side": "Arizona",
       "game": "Arizona Wildcats vs Arizona State Sun Devils",
@@ -373,6 +328,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFTOTAL-26NOV28AUBALA-54",
+      "yesNo": "No",
+      "side": "Under 53.5",
+      "game": "Alabama Crimson Tide vs Auburn Tigers",
+      "startTs": 1795912200,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28AUBALA-54",
+      "yesNo": "Yes",
+      "side": "Over 53.5",
+      "game": "Alabama Crimson Tide vs Auburn Tigers",
+      "startTs": 1795912200,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26NOV290530ASTFUT-AST",
       "yesNo": "Yes",
       "side": "Astralis",
@@ -508,6 +481,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNHLGAME-26NOV28WSHSTL-STL",
+      "yesNo": "Yes",
+      "side": "Blues",
+      "game": "St. Louis Blues vs Washington Capitals",
+      "startTs": 1795910400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26NOV29LALMEM-MEM",
       "yesNo": "Yes",
       "side": "Grizzlies",
@@ -554,7 +536,7 @@
     },
     {
       "ticker": "KXLIGAMXGAME-26NOV28ATLTOL-ATL",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Atlas FC not to win",
       "game": "Atlas FC vs Deportivo Toluca FC",
       "startTs": 1795914000,
@@ -598,6 +580,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNBASPREAD-26NOV28BKNCHA-CHA8",
+      "yesNo": "Yes",
+      "side": "Charlotte wins by over 7.5 points",
+      "game": "Charlotte Hornets vs Brooklyn Nets",
+      "startTs": 1795906800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV28BKNCHA-214",
+      "yesNo": "No",
+      "side": "Under 213.5",
+      "game": "Charlotte Hornets vs Brooklyn Nets",
+      "startTs": 1795906800,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26NOV290100MIBRNIP-MIBR",
       "yesNo": "Yes",
       "side": "MIBR",
@@ -614,24 +614,6 @@
       "startTs": 1795939200,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28AUBALA-ALA7",
-      "yesNo": "No",
-      "side": "Auburn Tigers +6.5",
-      "game": "Alabama Crimson Tide vs Auburn Tigers",
-      "startTs": 1795912200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28AUBALA-ALA6",
-      "yesNo": "No",
-      "side": "Auburn Tigers +5.5",
-      "game": "Alabama Crimson Tide vs Auburn Tigers",
-      "startTs": 1795912200,
-      "bt": "spread",
-      "n": 1
     },
     {
       "ticker": "KXNHLGAME-26NOV28UTADAL-DAL",
@@ -703,15 +685,6 @@
       "game": "Manchester City FC vs Leeds United FC",
       "startTs": 1796239800,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBATOTAL-26NOV28BKNCHA-214",
-      "yesNo": "No",
-      "side": "Under 213.5",
-      "game": "Charlotte Hornets vs Brooklyn Nets",
-      "startTs": 1795906800,
-      "bt": "total",
       "n": 1
     },
     {
