@@ -24,8 +24,12 @@ permissions:
   contents: write
   pages: write
   id-token: write
+# Manual and scheduled full scans use separate groups so a new hourly cron
+# cannot cancel a waiting workflow_dispatch (GitHub keeps only one pending
+# run per group). Follow-checks run in whale-follow so they cannot evict a
+# queued scan.
 concurrency:
-  group: scanner
+  group: whale-full-scan-${{ github.event_name == 'workflow_dispatch' && 'manual' || 'scheduled' }}
   cancel-in-progress: false
 jobs:
   run:

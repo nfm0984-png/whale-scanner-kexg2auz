@@ -15,8 +15,11 @@ on:
         default: false
         type: boolean
 
+# Own group: runs alongside the hourly full scan (whale-full-scan-*).
+# GitHub keeps only one pending run per group, so sharing `scanner` with the
+# full scan was cancelling queued hourly scans when a follow-check fired.
 concurrency:
-  group: scanner
+  group: whale-follow
   cancel-in-progress: false
 
 permissions:
