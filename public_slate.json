@@ -1,17 +1,8 @@
 {
   "source": "whale",
-  "ts": 1795935244,
-  "updatedAt": "Sat Nov 28 \u00b7 10:54 PM PT",
+  "ts": 1795935532,
+  "updatedAt": "Sat Nov 28 \u00b7 10:58 PM PT",
   "picks": [
-    {
-      "ticker": "KXCS2GAME-26NOV290100NEMI100T-100T",
-      "yesNo": "Yes",
-      "side": "100 Thieves",
-      "game": "Counter-Strike: 100 Thieves vs Nemiga",
-      "startTs": 1795932000,
-      "bt": "moneyline",
-      "n": 6
-    },
     {
       "ticker": "KXNCAAFGAME-26NOV28SACHAW-HAW",
       "yesNo": "Yes",
@@ -58,6 +49,42 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW2",
+      "yesNo": "No",
+      "side": "Sacramento State Hornets +1.5",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW6",
+      "yesNo": "No",
+      "side": "Sacramento State Hornets +5.5",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290200TLNAVI-NAVI",
+      "yesNo": "Yes",
+      "side": "Natus Vincere",
+      "game": "Counter-Strike: Natus Vincere vs Liquid",
+      "startTs": 1795935600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290200TLNAVI-TL",
+      "yesNo": "Yes",
+      "side": "Liquid",
+      "game": "Counter-Strike: Natus Vincere vs Liquid",
+      "startTs": 1795935600,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
       "ticker": "KXCS2GAME-26NOV290530ASTFUT-AST",
       "yesNo": "Yes",
       "side": "Astralis",
@@ -83,33 +110,6 @@
       "startTs": 1796001600,
       "bt": "spread",
       "n": 2
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290100MIBRNIP-MIBR",
-      "yesNo": "Yes",
-      "side": "MIBR",
-      "game": "Counter-Strike: NIP vs MIBR",
-      "startTs": 1795932000,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290200TLNAVI-NAVI",
-      "yesNo": "Yes",
-      "side": "Natus Vincere",
-      "game": "Counter-Strike: Natus Vincere vs Liquid",
-      "startTs": 1795935600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290200TLNAVI-TL",
-      "yesNo": "Yes",
-      "side": "Liquid",
-      "game": "Counter-Strike: Natus Vincere vs Liquid",
-      "startTs": 1795935600,
-      "bt": "moneyline",
-      "n": 1
     },
     {
       "ticker": "KXCS2GAME-26NOV290200FLYMGLZ-FLY",
@@ -292,6 +292,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLGAME-26NOV29NYGIND-NYG",
+      "yesNo": "Yes",
+      "side": "Giants",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29NYGIND-IND",
+      "yesNo": "Yes",
+      "side": "Colts",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26NOV290300LVGEF-LVG",
       "yesNo": "Yes",
       "side": "Lynn Vision",
@@ -391,15 +409,6 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26NOV290100MIBRNIP-MIBR",
-      "yesNo": "Yes",
-      "side": "MIBR",
-      "game": "Counter-Strike: NIP vs MIBR",
-      "startTs": 1795932000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXSERIEAGAME-26NOV29SASNAP-NAP",
       "yesNo": "Yes",
       "side": "SSC Napoli to win",
@@ -441,15 +450,6 @@
       "side": "Liverpool FC to win",
       "game": "Everton vs Liverpool",
       "startTs": 1795953600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29NYGIND-NYG",
-      "yesNo": "Yes",
-      "side": "Giants",
-      "game": "Indianapolis Colts vs New York Giants",
-      "startTs": 1795975200,
       "bt": "moneyline",
       "n": 1
     },
