@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795936311,
-  "updatedAt": "Sat Nov 28 \u00b7 11:11 PM PT",
+  "ts": 1795938331,
+  "updatedAt": "Sat Nov 28 \u00b7 11:45 PM PT",
   "picks": [
     {
       "ticker": "KXCS2GAME-26NOV290200FLYMGLZ-FLY",
@@ -17,24 +17,6 @@
       "yesNo": "Yes",
       "side": "TheMongolz",
       "game": "Counter-Strike: TheMongolz vs FlyQuest",
-      "startTs": 1795935600,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290200TLNAVI-NAVI",
-      "yesNo": "Yes",
-      "side": "Natus Vincere",
-      "game": "Counter-Strike: Natus Vincere vs Liquid",
-      "startTs": 1795935600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290200TLNAVI-TL",
-      "yesNo": "Yes",
-      "side": "Liquid",
-      "game": "Counter-Strike: Natus Vincere vs Liquid",
       "startTs": 1795935600,
       "bt": "moneyline",
       "n": 2
@@ -101,6 +83,33 @@
       "startTs": 1795939200,
       "bt": "moneyline",
       "n": 3
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290300LVGEF-LVG",
+      "yesNo": "Yes",
+      "side": "Lynn Vision",
+      "game": "Counter-Strike: Eternal Fire vs Lynn Vision",
+      "startTs": 1795939200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290300LVGEF-EF",
+      "yesNo": "Yes",
+      "side": "Eternal Fire",
+      "game": "Counter-Strike: Eternal Fire vs Lynn Vision",
+      "startTs": 1795939200,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXCS2MAP-26NOV290300LVGEF-1-LVG",
+      "yesNo": "Yes",
+      "side": "Lynn Vision",
+      "game": "Counter-Strike: Eternal Fire vs Lynn Vision",
+      "startTs": 1795939200,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXNFLGAME-26NOV29SEASF-SF",
@@ -184,21 +193,30 @@
       "n": 1
     },
     {
-      "ticker": "KXLALIGATOTAL-26NOV29DEPBAR-5",
-      "yesNo": "Yes",
-      "side": "Over 4.5",
-      "game": "Deportivo vs Barcelona",
-      "startTs": 1795965300,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXEPLGAME-26NOV29FULBOU-FUL",
       "yesNo": "No",
       "side": "Fulham FC not to win",
       "game": "Fulham vs AFC Bournemouth",
       "startTs": 1795961100,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29FULBOU-BOU",
+      "yesNo": "Yes",
+      "side": "AFC Bournemouth to win",
+      "game": "Fulham vs AFC Bournemouth",
+      "startTs": 1795961100,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGATOTAL-26NOV29DEPBAR-5",
+      "yesNo": "Yes",
+      "side": "Over 4.5",
+      "game": "Deportivo vs Barcelona",
+      "startTs": 1795965300,
+      "bt": "total",
       "n": 1
     },
     {
@@ -215,6 +233,15 @@
       "yesNo": "No",
       "side": "Saints +10.5",
       "game": "Cincinnati Bengals vs New Orleans Saints",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN7",
+      "yesNo": "No",
+      "side": "Falcons +6.5",
+      "game": "Minnesota Vikings vs Atlanta Falcons",
       "startTs": 1795975200,
       "bt": "spread",
       "n": 1
@@ -265,42 +292,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28SACHAW-SAC",
-      "yesNo": "Yes",
-      "side": "Sacramento State",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW8",
-      "yesNo": "Yes",
-      "side": "Hawai'i wins by over 7.5 points",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW3",
-      "yesNo": "No",
-      "side": "Sacramento State Hornets +2.5",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW2",
-      "yesNo": "No",
-      "side": "Sacramento State Hornets +1.5",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLGAME-26NOV29NYGIND-NYG",
       "yesNo": "Yes",
       "side": "Giants",
@@ -315,15 +306,6 @@
       "side": "Colts",
       "game": "Indianapolis Colts vs New York Giants",
       "startTs": 1795975200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290300LVGEF-LVG",
-      "yesNo": "Yes",
-      "side": "Lynn Vision",
-      "game": "Counter-Strike: Eternal Fire vs Lynn Vision",
-      "startTs": 1795939200,
       "bt": "moneyline",
       "n": 1
     },
@@ -382,8 +364,17 @@
       "n": 1
     },
     {
+      "ticker": "KXJLEAGUEGAME-26NOV29NGEAVI-NGE",
+      "yesNo": "No",
+      "side": "Nagoya Grampus not to win",
+      "game": "Nagoya Grampus vs Avispa Fukuoka",
+      "startTs": 1795932000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXEPLGAME-26NOV29CRYHUL-CRY",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Crystal Palace FC not to win",
       "game": "Crystal Palace vs Hull City",
       "startTs": 1795961100,
