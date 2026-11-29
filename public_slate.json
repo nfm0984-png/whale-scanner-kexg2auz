@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795925242,
-  "updatedAt": "Sat Nov 28 \u00b7 8:07 PM PT",
+  "ts": 1795925557,
+  "updatedAt": "Sat Nov 28 \u00b7 8:12 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV29SEASF-SF",
@@ -22,6 +22,42 @@
       "n": 1
     },
     {
+      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-MON",
+      "yesNo": "Yes",
+      "side": "CF Monterrey not to win",
+      "game": "Am\u00e9rica vs Monterrey",
+      "startTs": 1795921800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-AME",
+      "yesNo": "Yes",
+      "side": "CF Am\u00e9rica to win",
+      "game": "Am\u00e9rica vs Monterrey",
+      "startTs": 1795921800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290100MIBRNIP-MIBR",
+      "yesNo": "Yes",
+      "side": "MIBR",
+      "game": "Counter-Strike: NIP vs MIBR",
+      "startTs": 1795932000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290100MIBRNIP-NIP",
+      "yesNo": "Yes",
+      "side": "NIP",
+      "game": "Counter-Strike: NIP vs MIBR",
+      "startTs": 1795932000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26NOV290530ASTFUT-AST",
       "yesNo": "Yes",
       "side": "Astralis",
@@ -37,15 +73,6 @@
       "game": "Counter-Strike: FUT Esports vs Astralis",
       "startTs": 1795948200,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGATOTAL-26NOV29DEPBAR-5",
-      "yesNo": "Yes",
-      "side": "Over 4.5",
-      "game": "Deportivo vs Barcelona",
-      "startTs": 1795965300,
-      "bt": "total",
       "n": 1
     },
     {
@@ -72,24 +99,6 @@
       "side": "100 Thieves",
       "game": "Counter-Strike: 100 Thieves vs Nemiga",
       "startTs": 1795932000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-MON",
-      "yesNo": "Yes",
-      "side": "CF Monterrey not to win",
-      "game": "Am\u00e9rica vs Monterrey",
-      "startTs": 1795921800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-AME",
-      "yesNo": "Yes",
-      "side": "CF Am\u00e9rica to win",
-      "game": "Am\u00e9rica vs Monterrey",
-      "startTs": 1795921800,
       "bt": "moneyline",
       "n": 1
     },
@@ -171,6 +180,15 @@
       "side": "Over 71.5",
       "game": "Houston Cougars vs Baylor Bears",
       "startTs": 1795919400,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGATOTAL-26NOV29DEPBAR-5",
+      "yesNo": "Yes",
+      "side": "Over 4.5",
+      "game": "Deportivo vs Barcelona",
+      "startTs": 1795965300,
       "bt": "total",
       "n": 1
     },
@@ -292,15 +310,6 @@
       "n": 1
     },
     {
-      "ticker": "KXMLSGAME-26NOV28PORDAL-TIE",
-      "yesNo": "No",
-      "side": "NO DRAW",
-      "game": "Portland Timbers vs FC Dallas",
-      "startTs": 1795924800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26NOV29ORLDET-DET",
       "yesNo": "Yes",
       "side": "Pistons",
@@ -319,20 +328,11 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26NOV290100MIBRNIP-MIBR",
-      "yesNo": "Yes",
-      "side": "MIBR",
-      "game": "Counter-Strike: NIP vs MIBR",
-      "startTs": 1795932000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290100MIBRNIP-NIP",
-      "yesNo": "Yes",
-      "side": "NIP",
-      "game": "Counter-Strike: NIP vs MIBR",
-      "startTs": 1795932000,
+      "ticker": "KXMLSGAME-26NOV28PORDAL-TIE",
+      "yesNo": "No",
+      "side": "NO DRAW",
+      "game": "Portland Timbers vs FC Dallas",
+      "startTs": 1795924800,
       "bt": "moneyline",
       "n": 1
     },
@@ -400,6 +400,15 @@
       "n": 1
     },
     {
+      "ticker": "KXEPLGAME-26NOV29EVELFC-LFC",
+      "yesNo": "Yes",
+      "side": "Liverpool FC to win",
+      "game": "Everton vs Liverpool",
+      "startTs": 1795953600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLGAME-26NOV29NYJMIA-NYJ",
       "yesNo": "Yes",
       "side": "Jets",
@@ -436,15 +445,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNHLTOTAL-26NOV28ANALA-7",
-      "yesNo": "No",
-      "side": "Under 6.5",
-      "game": "Los Angeles Kings vs Anaheim Ducks",
-      "startTs": 1795917600,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26NOV29BOSSAS-SAS",
       "yesNo": "Yes",
       "side": "Spurs",
@@ -468,15 +468,6 @@
       "side": "Timberwolves",
       "game": "Sacramento Kings vs Minnesota Timberwolves",
       "startTs": 1796004000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26NOV28AUBALA-AUB",
-      "yesNo": "Yes",
-      "side": "Auburn",
-      "game": "Alabama Crimson Tide vs Auburn Tigers",
-      "startTs": 1795912200,
       "bt": "moneyline",
       "n": 1
     },
