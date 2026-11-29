@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795927339,
-  "updatedAt": "Sat Nov 28 \u00b7 8:42 PM PT",
+  "ts": 1795927714,
+  "updatedAt": "Sat Nov 28 \u00b7 8:48 PM PT",
   "picks": [
     {
       "ticker": "KXCS2GAME-26NOV290100MIBRNIP-MIBR",
@@ -103,15 +103,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28BAYHOU-HOU3",
-      "yesNo": "No",
-      "side": "Baylor Bears +2.5",
-      "game": "Houston Cougars vs Baylor Bears",
-      "startTs": 1795919400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-48",
       "yesNo": "No",
       "side": "Under 47.5",
@@ -130,18 +121,18 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-58",
+      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-60",
       "yesNo": "Yes",
-      "side": "Over 57.5",
+      "side": "Over 59.5",
       "game": "Houston Cougars vs Baylor Bears",
       "startTs": 1795919400,
       "bt": "total",
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-60",
+      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-58",
       "yesNo": "Yes",
-      "side": "Over 59.5",
+      "side": "Over 57.5",
       "game": "Houston Cougars vs Baylor Bears",
       "startTs": 1795919400,
       "bt": "total",
@@ -202,18 +193,18 @@
       "n": 1
     },
     {
-      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-MON",
-      "yesNo": "No",
-      "side": "CF Monterrey not to win",
+      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-AME",
+      "yesNo": "Yes",
+      "side": "CF Am\u00e9rica to win",
       "game": "Am\u00e9rica vs Monterrey",
       "startTs": 1795921800,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-AME",
-      "yesNo": "Yes",
-      "side": "CF Am\u00e9rica to win",
+      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-MON",
+      "yesNo": "No",
+      "side": "CF Monterrey not to win",
       "game": "Am\u00e9rica vs Monterrey",
       "startTs": 1795921800,
       "bt": "moneyline",
@@ -301,6 +292,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26NOV28SACHAW-HAW",
+      "yesNo": "Yes",
+      "side": "Hawai'i",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW10",
+      "yesNo": "No",
+      "side": "Sacramento State Hornets +9.5",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26NOV290200TLNAVI-NAVI",
       "yesNo": "Yes",
       "side": "Natus Vincere",
@@ -343,6 +352,33 @@
       "game": "Memphis Grizzlies vs Los Angeles Lakers",
       "startTs": 1795986000,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST5",
+      "yesNo": "No",
+      "side": "State +4.5",
+      "game": "Texas State vs Utah State",
+      "startTs": 1795919400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-USU3",
+      "yesNo": "Yes",
+      "side": "Utah St. wins by over 2.5 points",
+      "game": "Texas State vs Utah State",
+      "startTs": 1795919400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST2",
+      "yesNo": "No",
+      "side": "State +1.5",
+      "game": "Texas State vs Utah State",
+      "startTs": 1795919400,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -514,6 +550,15 @@
       "game": "Sacramento Kings vs Minnesota Timberwolves",
       "startTs": 1796004000,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28BAYHOU-HOU3",
+      "yesNo": "No",
+      "side": "Baylor Bears +2.5",
+      "game": "Houston Cougars vs Baylor Bears",
+      "startTs": 1795919400,
+      "bt": "spread",
       "n": 1
     },
     {
