@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795981949,
-  "updatedAt": "Sun Nov 29 \u00b7 11:52 AM PT",
+  "ts": 1795982239,
+  "updatedAt": "Sun Nov 29 \u00b7 11:57 AM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26NOV29MIACLE-CLE",
@@ -31,118 +31,37 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN6",
-      "yesNo": "No",
-      "side": "Falcons +5.5",
-      "game": "Minnesota Vikings vs Atlanta Falcons",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 2
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN7",
+      "ticker": "KXNFLGAME-26NOV29BALHOU-HOU",
       "yesNo": "Yes",
-      "side": "Minnesota wins by over 6.5 points",
-      "game": "Minnesota Vikings vs Atlanta Falcons",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 3
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29ATLMIN-43",
-      "yesNo": "No",
-      "side": "Under 42.5",
-      "game": "Minnesota Vikings vs Atlanta Falcons",
-      "startTs": 1795975200,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29ATLMIN-49",
-      "yesNo": "No",
-      "side": "Under 48.5",
-      "game": "Minnesota Vikings vs Atlanta Falcons",
-      "startTs": 1795975200,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29ATLMIN-45",
-      "yesNo": "No",
-      "side": "Under 44.5",
-      "game": "Minnesota Vikings vs Atlanta Falcons",
-      "startTs": 1795975200,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29NOCIN-CIN",
-      "yesNo": "Yes",
-      "side": "Bengals",
-      "game": "Cincinnati Bengals vs New Orleans Saints",
+      "side": "Texans",
+      "game": "Houston Texans vs Baltimore Ravens",
       "startTs": 1795975200,
       "bt": "moneyline",
       "n": 3
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV29NOCIN-CIN7",
-      "yesNo": "No",
-      "side": "Saints +6.5",
-      "game": "Cincinnati Bengals vs New Orleans Saints",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NOCIN-CIN7",
+      "ticker": "KXNFLSPREAD-26NOV29BALHOU-HOU7",
       "yesNo": "Yes",
-      "side": "Cincinnati wins by over 6.5 points",
-      "game": "Cincinnati Bengals vs New Orleans Saints",
+      "side": "Houston wins by over 6.5 points",
+      "game": "Houston Texans vs Baltimore Ravens",
       "startTs": 1795975200,
       "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV29NOCIN-CIN11",
-      "yesNo": "No",
-      "side": "Saints +10.5",
-      "game": "Cincinnati Bengals vs New Orleans Saints",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NOCIN-CIN8",
-      "yesNo": "Yes",
-      "side": "Cincinnati wins by over 7.5 points",
-      "game": "Cincinnati Bengals vs New Orleans Saints",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29NOCIN-49",
+      "ticker": "KXNFLTOTAL-26NOV29BALHOU-49",
       "yesNo": "Yes",
       "side": "Over 48.5",
-      "game": "Cincinnati Bengals vs New Orleans Saints",
-      "startTs": 1795975200,
-      "bt": "total",
-      "n": 2
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29NOCIN-51",
-      "yesNo": "Yes",
-      "side": "Over 50.5",
-      "game": "Cincinnati Bengals vs New Orleans Saints",
+      "game": "Houston Texans vs Baltimore Ravens",
       "startTs": 1795975200,
       "bt": "total",
       "n": 1
     },
     {
-      "ticker": "KXNFLTOTAL-26NOV29NOCIN-53",
+      "ticker": "KXNFLTOTAL-26NOV29BALHOU-47",
       "yesNo": "Yes",
-      "side": "Over 52.5",
-      "game": "Cincinnati Bengals vs New Orleans Saints",
+      "side": "Over 46.5",
+      "game": "Houston Texans vs Baltimore Ravens",
       "startTs": 1795975200,
       "bt": "total",
       "n": 1
@@ -190,6 +109,60 @@
       "game": "Portland Trail Blazers vs New Orleans Pelicans",
       "startTs": 1795993200,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29ATLMIN-MIN",
+      "yesNo": "Yes",
+      "side": "Vikings",
+      "game": "Minnesota Vikings vs Atlanta Falcons",
+      "startTs": 1795975200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN7",
+      "yesNo": "Yes",
+      "side": "Minnesota wins by over 6.5 points",
+      "game": "Minnesota Vikings vs Atlanta Falcons",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 3
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN6",
+      "yesNo": "No",
+      "side": "Falcons +5.5",
+      "game": "Minnesota Vikings vs Atlanta Falcons",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN2",
+      "yesNo": "No",
+      "side": "Falcons +1.5",
+      "game": "Minnesota Vikings vs Atlanta Falcons",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29ATLMIN-43",
+      "yesNo": "No",
+      "side": "Under 42.5",
+      "game": "Minnesota Vikings vs Atlanta Falcons",
+      "startTs": 1795975200,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29ATLMIN-45",
+      "yesNo": "No",
+      "side": "Under 44.5",
+      "game": "Minnesota Vikings vs Atlanta Falcons",
+      "startTs": 1795975200,
+      "bt": "total",
       "n": 1
     },
     {
@@ -247,87 +220,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26NOV29NYGIND-NYG",
-      "yesNo": "Yes",
-      "side": "Giants",
-      "game": "Indianapolis Colts vs New York Giants",
-      "startTs": 1795975200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NYGIND-NYG6",
-      "yesNo": "Yes",
-      "side": "New York G wins by over 5.5 points",
-      "game": "Indianapolis Colts vs New York Giants",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 2
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NYGIND-NYG5",
-      "yesNo": "Yes",
-      "side": "New York G wins by over 4.5 points",
-      "game": "Indianapolis Colts vs New York Giants",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NYGIND-NYG2",
-      "yesNo": "Yes",
-      "side": "New York G wins by over 1.5 points",
-      "game": "Indianapolis Colts vs New York Giants",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NYGIND-NYG7",
-      "yesNo": "Yes",
-      "side": "New York G wins by over 6.5 points",
-      "game": "Indianapolis Colts vs New York Giants",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NYGIND-NYG4",
-      "yesNo": "Yes",
-      "side": "New York G wins by over 3.5 points",
-      "game": "Indianapolis Colts vs New York Giants",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEAGAME-26NOV29COMJUV-COM",
-      "yesNo": "Yes",
-      "side": "Como 1907 to win",
-      "game": "Como vs Juventus",
-      "startTs": 1795981500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEAGAME-26NOV29COMJUV-COM",
-      "yesNo": "Yes",
-      "side": "Como 1907 not to win",
-      "game": "Como vs Juventus",
-      "startTs": 1795981500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEAGAME-26NOV29COMJUV-JUV",
-      "yesNo": "Yes",
-      "side": "Juventus FC not to win",
-      "game": "Como vs Juventus",
-      "startTs": 1795981500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
       "yesNo": "Yes",
       "side": "Browns",
@@ -373,21 +265,48 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26NOV29BALHOU-HOU",
-      "yesNo": "Yes",
-      "side": "Texans",
-      "game": "Houston Texans vs Baltimore Ravens",
-      "startTs": 1795975200,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29BALHOU-HOU7",
-      "yesNo": "Yes",
-      "side": "Houston wins by over 6.5 points",
-      "game": "Houston Texans vs Baltimore Ravens",
+      "ticker": "KXNFLSPREAD-26NOV29NOCIN-CIN11",
+      "yesNo": "No",
+      "side": "Saints +10.5",
+      "game": "Cincinnati Bengals vs New Orleans Saints",
       "startTs": 1795975200,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NOCIN-CIN7",
+      "yesNo": "No",
+      "side": "Saints +6.5",
+      "game": "Cincinnati Bengals vs New Orleans Saints",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29NOCIN-49",
+      "yesNo": "Yes",
+      "side": "Over 48.5",
+      "game": "Cincinnati Bengals vs New Orleans Saints",
+      "startTs": 1795975200,
+      "bt": "total",
+      "n": 2
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29NOCIN-51",
+      "yesNo": "Yes",
+      "side": "Over 50.5",
+      "game": "Cincinnati Bengals vs New Orleans Saints",
+      "startTs": 1795975200,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29NOCIN-53",
+      "yesNo": "Yes",
+      "side": "Over 52.5",
+      "game": "Cincinnati Bengals vs New Orleans Saints",
+      "startTs": 1795975200,
+      "bt": "total",
       "n": 1
     },
     {
@@ -553,6 +472,114 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLGAME-26NOV29NYGIND-NYG",
+      "yesNo": "Yes",
+      "side": "Giants",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29NYGIND-IND",
+      "yesNo": "Yes",
+      "side": "Colts",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NYGIND-NYG6",
+      "yesNo": "Yes",
+      "side": "New York G wins by over 5.5 points",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 2
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NYGIND-NYG5",
+      "yesNo": "Yes",
+      "side": "New York G wins by over 4.5 points",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NYGIND-IND3",
+      "yesNo": "Yes",
+      "side": "Indianapolis wins by over 2.5 points",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NYGIND-IND4",
+      "yesNo": "Yes",
+      "side": "Indianapolis wins by over 3.5 points",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NYGIND-NYG7",
+      "yesNo": "Yes",
+      "side": "New York G wins by over 6.5 points",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NYGIND-IND6",
+      "yesNo": "Yes",
+      "side": "Indianapolis wins by over 5.5 points",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NYGIND-IND5",
+      "yesNo": "Yes",
+      "side": "Indianapolis wins by over 4.5 points",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NYGIND-NYG4",
+      "yesNo": "Yes",
+      "side": "New York G wins by over 3.5 points",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NYGIND-IND7",
+      "yesNo": "Yes",
+      "side": "Indianapolis wins by over 6.5 points",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29NYGIND-61",
+      "yesNo": "Yes",
+      "side": "Over 60.5",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26NOV29LACGSW-GSW",
       "yesNo": "Yes",
       "side": "Warriors",
@@ -604,7 +631,7 @@
       "game": "Jacksonville Jaguars vs Tennessee Titans",
       "startTs": 1795975200,
       "bt": "spread",
-      "n": 2
+      "n": 1
     },
     {
       "ticker": "KXNFLSPREAD-26NOV29TENJAC-JAC18",
@@ -679,6 +706,15 @@
       "n": 1
     },
     {
+      "ticker": "KXSERIEAGAME-26NOV29COMJUV-COM",
+      "yesNo": "Yes",
+      "side": "Como 1907 not to win",
+      "game": "Como vs Juventus",
+      "startTs": 1795981500,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26NOV29BOSSAS-SAS",
       "yesNo": "Yes",
       "side": "Spurs",
@@ -694,15 +730,6 @@
       "game": "San Antonio Spurs vs Boston Celtics",
       "startTs": 1795986000,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXBUNDESLIGAGAME-26NOV29BVBLEV-BVB",
-      "yesNo": "Yes",
-      "side": "BV Borussia 09 Dortmund to win",
-      "game": "Borussia Dortmund vs Bayer Leverkusen",
-      "startTs": 1795977000,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -742,20 +769,11 @@
       "n": 2
     },
     {
-      "ticker": "KXSERIEAGAME-26NOV29COMJUV-COM",
+      "ticker": "KXBUNDESLIGAGAME-26NOV29BVBLEV-BVB",
       "yesNo": "Yes",
-      "side": "Como 1907 not to win",
-      "game": "Como vs Juventus",
-      "startTs": 1795981500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEAGAME-26NOV29COMJUV-TIE",
-      "yesNo": "No",
-      "side": "NO DRAW",
-      "game": "Como vs Juventus",
-      "startTs": 1795981500,
+      "side": "BV Borussia 09 Dortmund to win",
+      "game": "Borussia Dortmund vs Bayer Leverkusen",
+      "startTs": 1795977000,
       "bt": "moneyline",
       "n": 1
     },
@@ -850,6 +868,15 @@
       "n": 1
     },
     {
+      "ticker": "KXATPCHALLENGERMATCH-26NOV29LEGALVA-ALVA",
+      "yesNo": "Yes",
+      "side": "Luis Carlos Alvarez",
+      "game": "San Salvador: Timo Legout vs Luis Carlos Alvarez",
+      "startTs": 1795975200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXSERIEAGAME-26NOV30CAGACM-ACM",
       "yesNo": "Yes",
       "side": "AC Milan to win",
@@ -901,15 +928,6 @@
       "game": "Counter-Strike: megoshort vs Lunacy Team",
       "startTs": 1795975200,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29NYGIND-43",
-      "yesNo": "No",
-      "side": "Under 42.5",
-      "game": "Indianapolis Colts vs New York Giants",
-      "startTs": 1795975200,
-      "bt": "total",
       "n": 1
     },
     {
