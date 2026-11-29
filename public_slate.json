@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795929393,
-  "updatedAt": "Sat Nov 28 \u00b7 9:16 PM PT",
+  "ts": 1795930281,
+  "updatedAt": "Sat Nov 28 \u00b7 9:31 PM PT",
   "picks": [
     {
       "ticker": "KXCS2GAME-26NOV290100MIBRNIP-NIP",
@@ -17,6 +17,24 @@
       "yesNo": "Yes",
       "side": "MIBR",
       "game": "Counter-Strike: NIP vs MIBR",
+      "startTs": 1795932000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290100NEMI100T-100T",
+      "yesNo": "Yes",
+      "side": "100 Thieves",
+      "game": "Counter-Strike: 100 Thieves vs Nemiga",
+      "startTs": 1795932000,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290100NEMI100T-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: 100 Thieves vs Nemiga",
       "startTs": 1795932000,
       "bt": "moneyline",
       "n": 2
@@ -40,27 +58,18 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28BAYHOU-HOU4",
-      "yesNo": "No",
-      "side": "Baylor Bears +3.5",
-      "game": "Houston Cougars vs Baylor Bears",
-      "startTs": 1795919400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-48",
+      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-42",
       "yesNo": "Yes",
-      "side": "Over 47.5",
+      "side": "Over 41.5",
       "game": "Houston Cougars vs Baylor Bears",
       "startTs": 1795919400,
       "bt": "total",
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-58",
+      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-48",
       "yesNo": "Yes",
-      "side": "Over 57.5",
+      "side": "Over 47.5",
       "game": "Houston Cougars vs Baylor Bears",
       "startTs": 1795919400,
       "bt": "total",
@@ -76,6 +85,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-58",
+      "yesNo": "Yes",
+      "side": "Over 57.5",
+      "game": "Houston Cougars vs Baylor Bears",
+      "startTs": 1795919400,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-54",
       "yesNo": "Yes",
       "side": "Over 53.5",
@@ -83,24 +101,6 @@
       "startTs": 1795919400,
       "bt": "total",
       "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290100NEMI100T-100T",
-      "yesNo": "Yes",
-      "side": "100 Thieves",
-      "game": "Counter-Strike: 100 Thieves vs Nemiga",
-      "startTs": 1795932000,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290100NEMI100T-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: 100 Thieves vs Nemiga",
-      "startTs": 1795932000,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXCS2GAME-26NOV290530ASTFUT-AST",
@@ -130,20 +130,20 @@
       "n": 2
     },
     {
-      "ticker": "KXNFLGAME-26NOV29SEASF-SF",
-      "yesNo": "Yes",
-      "side": "49ers",
-      "game": "San Francisco 49ers vs Seattle Seahawks",
-      "startTs": 1795987500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNHLGAME-26NOV28EDMSEA-EDM",
       "yesNo": "Yes",
       "side": "Oilers",
       "game": "Seattle Kraken vs Edmonton Oilers",
       "startTs": 1795921200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29SEASF-SF",
+      "yesNo": "Yes",
+      "side": "49ers",
+      "game": "San Francisco 49ers vs Seattle Seahawks",
+      "startTs": 1795987500,
       "bt": "moneyline",
       "n": 1
     },
@@ -193,33 +193,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28SACHAW-HAW",
-      "yesNo": "Yes",
-      "side": "Hawai'i",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW8",
-      "yesNo": "Yes",
-      "side": "Hawai'i wins by over 7.5 points",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW6",
-      "yesNo": "No",
-      "side": "Sacramento State Hornets +5.5",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26NOV290530PVIMP-PV",
       "yesNo": "Yes",
       "side": "PVISION",
@@ -235,6 +208,60 @@
       "game": "Counter-Strike: Imperial vs PVISION",
       "startTs": 1795948200,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26NOV28SACHAW-HAW",
+      "yesNo": "Yes",
+      "side": "Hawai'i",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26NOV28SACHAW-SAC",
+      "yesNo": "Yes",
+      "side": "Sacramento State",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW8",
+      "yesNo": "Yes",
+      "side": "Hawai'i wins by over 7.5 points",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW3",
+      "yesNo": "No",
+      "side": "Sacramento State Hornets +2.5",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW6",
+      "yesNo": "No",
+      "side": "Sacramento State Hornets +5.5",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW4",
+      "yesNo": "No",
+      "side": "Sacramento State Hornets +3.5",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -319,39 +346,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST5",
-      "yesNo": "No",
-      "side": "State +4.5",
-      "game": "Texas State vs Utah State",
-      "startTs": 1795919400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-USU3",
+      "ticker": "KXCS2GAME-26NOV290300LVGEF-LVG",
       "yesNo": "Yes",
-      "side": "Utah St. wins by over 2.5 points",
-      "game": "Texas State vs Utah State",
-      "startTs": 1795919400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST3",
-      "yesNo": "No",
-      "side": "State +2.5",
-      "game": "Texas State vs Utah State",
-      "startTs": 1795919400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST2",
-      "yesNo": "No",
-      "side": "State +1.5",
-      "game": "Texas State vs Utah State",
-      "startTs": 1795919400,
-      "bt": "spread",
+      "side": "Lynn Vision",
+      "game": "Counter-Strike: Eternal Fire vs Lynn Vision",
+      "startTs": 1795939200,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -401,7 +401,7 @@
     },
     {
       "ticker": "KXJLEAGUEGAME-26NOV29NGEAVI-NGE",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Nagoya Grampus not to win",
       "game": "Nagoya Grampus vs Avispa Fukuoka",
       "startTs": 1795932000,
@@ -508,15 +508,6 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26NOV290300LVGEF-LVG",
-      "yesNo": "Yes",
-      "side": "Lynn Vision",
-      "game": "Counter-Strike: Eternal Fire vs Lynn Vision",
-      "startTs": 1795939200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26NOV29BOSSAS-SAS",
       "yesNo": "Yes",
       "side": "Spurs",
@@ -535,30 +526,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28TXSTUSU-USU",
-      "yesNo": "Yes",
-      "side": "Utah State",
-      "game": "Arizona Wildcats vs Arizona State Sun Devils",
-      "startTs": 1795917600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26NOV28BAYHOU-BAY",
       "yesNo": "Yes",
       "side": "Baylor",
       "game": "Houston Cougars vs Baylor Bears",
       "startTs": 1795919400,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28BAYHOU-HOU3",
-      "yesNo": "No",
-      "side": "Baylor Bears +2.5",
-      "game": "Houston Cougars vs Baylor Bears",
-      "startTs": 1795919400,
-      "bt": "spread",
       "n": 1
     },
     {
