@@ -1,25 +1,43 @@
 {
   "source": "whale",
-  "ts": 1795938633,
-  "updatedAt": "Sat Nov 28 \u00b7 11:50 PM PT",
+  "ts": 1795938937,
+  "updatedAt": "Sat Nov 28 \u00b7 11:55 PM PT",
   "picks": [
     {
-      "ticker": "KXCS2GAME-26NOV290200FLYMGLZ-FLY",
+      "ticker": "KXCS2GAME-26NOV290300LVGEF-EF",
       "yesNo": "Yes",
-      "side": "FlyQuest",
-      "game": "Counter-Strike: TheMongolz vs FlyQuest",
-      "startTs": 1795935600,
-      "bt": "moneyline",
-      "n": 5
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290200FLYMGLZ-MGLZ",
-      "yesNo": "Yes",
-      "side": "TheMongolz",
-      "game": "Counter-Strike: TheMongolz vs FlyQuest",
-      "startTs": 1795935600,
+      "side": "Eternal Fire",
+      "game": "Counter-Strike: Eternal Fire vs Lynn Vision",
+      "startTs": 1795939200,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290300LVGEF-LVG",
+      "yesNo": "Yes",
+      "side": "Lynn Vision",
+      "game": "Counter-Strike: Eternal Fire vs Lynn Vision",
+      "startTs": 1795939200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2MAP-26NOV290300LVGEF-1-LVG",
+      "yesNo": "Yes",
+      "side": "Lynn Vision",
+      "game": "Counter-Strike: Eternal Fire vs Lynn Vision",
+      "startTs": 1795939200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2MAP-26NOV290300LVGEF-2-EF",
+      "yesNo": "Yes",
+      "side": "Eternal Fire",
+      "game": "Counter-Strike: Eternal Fire vs Lynn Vision",
+      "startTs": 1795939200,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXCS2GAME-26NOV290530ASTFUT-AST",
@@ -40,6 +58,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26NOV290200FLYMGLZ-MGLZ",
+      "yesNo": "Yes",
+      "side": "TheMongolz",
+      "game": "Counter-Strike: TheMongolz vs FlyQuest",
+      "startTs": 1795935600,
+      "bt": "moneyline",
+      "n": 4
+    },
+    {
       "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
       "yesNo": "Yes",
       "side": "Cleveland wins by over 4.5 points",
@@ -47,6 +74,33 @@
       "startTs": 1796001600,
       "bt": "spread",
       "n": 2
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29NYJMIA-NYJ",
+      "yesNo": "Yes",
+      "side": "Jets",
+      "game": "Miami Dolphins vs New York Jets",
+      "startTs": 1795975200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ7",
+      "yesNo": "Yes",
+      "side": "New York J wins by over 6.5 points",
+      "game": "Miami Dolphins vs New York Jets",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 3
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ6",
+      "yesNo": "Yes",
+      "side": "New York J wins by over 5.5 points",
+      "game": "Miami Dolphins vs New York Jets",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXCS2GAME-26NOV290530PVIMP-PV",
@@ -83,33 +137,6 @@
       "startTs": 1795939200,
       "bt": "moneyline",
       "n": 3
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290300LVGEF-LVG",
-      "yesNo": "Yes",
-      "side": "Lynn Vision",
-      "game": "Counter-Strike: Eternal Fire vs Lynn Vision",
-      "startTs": 1795939200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290300LVGEF-EF",
-      "yesNo": "Yes",
-      "side": "Eternal Fire",
-      "game": "Counter-Strike: Eternal Fire vs Lynn Vision",
-      "startTs": 1795939200,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXCS2MAP-26NOV290300LVGEF-1-LVG",
-      "yesNo": "Yes",
-      "side": "Lynn Vision",
-      "game": "Counter-Strike: Eternal Fire vs Lynn Vision",
-      "startTs": 1795939200,
-      "bt": "moneyline",
-      "n": 1
     },
     {
       "ticker": "KXNFLGAME-26NOV29SEASF-SF",
@@ -166,35 +193,8 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26NOV29NYJMIA-NYJ",
-      "yesNo": "Yes",
-      "side": "Jets",
-      "game": "Miami Dolphins vs New York Jets",
-      "startTs": 1795975200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ7",
-      "yesNo": "Yes",
-      "side": "New York J wins by over 6.5 points",
-      "game": "Miami Dolphins vs New York Jets",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 2
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ6",
-      "yesNo": "Yes",
-      "side": "New York J wins by over 5.5 points",
-      "game": "Miami Dolphins vs New York Jets",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXEPLGAME-26NOV29FULBOU-FUL",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Fulham FC not to win",
       "game": "Fulham vs AFC Bournemouth",
       "startTs": 1795961100,
@@ -364,15 +364,6 @@
       "n": 1
     },
     {
-      "ticker": "KXJLEAGUEGAME-26NOV29NGEAVI-NGE",
-      "yesNo": "No",
-      "side": "Nagoya Grampus not to win",
-      "game": "Nagoya Grampus vs Avispa Fukuoka",
-      "startTs": 1795932000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXEPLGAME-26NOV29CRYHUL-CRY",
       "yesNo": "No",
       "side": "Crystal Palace FC not to win",
@@ -397,6 +388,15 @@
       "game": "Olympique Lyonnais vs AS Monaco FC - More Markets",
       "startTs": 1795981500,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290200FLYMGLZ-FLY",
+      "yesNo": "Yes",
+      "side": "FlyQuest",
+      "game": "Counter-Strike: TheMongolz vs FlyQuest",
+      "startTs": 1795935600,
+      "bt": "moneyline",
       "n": 1
     },
     {
