@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795927113,
-  "updatedAt": "Sat Nov 28 \u00b7 8:38 PM PT",
+  "ts": 1795927407,
+  "updatedAt": "Sat Nov 28 \u00b7 8:43 PM PT",
   "picks": [
     {
       "ticker": "KXCS2GAME-26NOV290100MIBRNIP-MIBR",
@@ -29,24 +29,6 @@
       "startTs": 1795987500,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-MON",
-      "yesNo": "Yes",
-      "side": "CF Monterrey not to win",
-      "game": "Am\u00e9rica vs Monterrey",
-      "startTs": 1795921800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-AME",
-      "yesNo": "Yes",
-      "side": "CF Am\u00e9rica to win",
-      "game": "Am\u00e9rica vs Monterrey",
-      "startTs": 1795921800,
-      "bt": "moneyline",
-      "n": 1
     },
     {
       "ticker": "KXCS2GAME-26NOV290530ASTFUT-AST",
@@ -184,6 +166,33 @@
       "n": 1
     },
     {
+      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-MON",
+      "yesNo": "No",
+      "side": "CF Monterrey not to win",
+      "game": "Am\u00e9rica vs Monterrey",
+      "startTs": 1795921800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-AME",
+      "yesNo": "Yes",
+      "side": "CF Am\u00e9rica to win",
+      "game": "Am\u00e9rica vs Monterrey",
+      "startTs": 1795921800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGAMXSPREAD-26NOV28AMEMON-MON2",
+      "yesNo": "No",
+      "side": "Am\u00e9rica +1.5",
+      "game": "Am\u00e9rica vs Monterrey",
+      "startTs": 1795921800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26NOV290530PVIMP-PV",
       "yesNo": "Yes",
       "side": "PVISION",
@@ -301,6 +310,33 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST5",
+      "yesNo": "No",
+      "side": "State +4.5",
+      "game": "Texas State vs Utah State",
+      "startTs": 1795919400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-USU3",
+      "yesNo": "Yes",
+      "side": "Utah St. wins by over 2.5 points",
+      "game": "Texas State vs Utah State",
+      "startTs": 1795919400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV29ATLNYK-NYK",
+      "yesNo": "Yes",
+      "side": "Knicks",
+      "game": "New York Knicks vs Atlanta Hawks",
+      "startTs": 1795993200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26NOV29ORLDET-DET",
       "yesNo": "Yes",
       "side": "Pistons",
@@ -315,15 +351,6 @@
       "side": "Warriors",
       "game": "Golden State Warriors vs LA Clippers",
       "startTs": 1796002200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26NOV28SACHAW-HAW",
-      "yesNo": "Yes",
-      "side": "Hawai'i",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
       "bt": "moneyline",
       "n": 1
     },
@@ -352,15 +379,6 @@
       "game": "Udinese vs Fiorentina",
       "startTs": 1795951800,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST5",
-      "yesNo": "No",
-      "side": "State +4.5",
-      "game": "Texas State vs Utah State",
-      "startTs": 1795919400,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -459,15 +477,6 @@
       "side": "Spurs",
       "game": "San Antonio Spurs vs Boston Celtics",
       "startTs": 1795986000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV29ATLNYK-NYK",
-      "yesNo": "Yes",
-      "side": "Knicks",
-      "game": "New York Knicks vs Atlanta Hawks",
-      "startTs": 1795993200,
       "bt": "moneyline",
       "n": 1
     },
