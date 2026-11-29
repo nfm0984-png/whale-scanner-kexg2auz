@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795994696,
-  "updatedAt": "Sun Nov 29 \u00b7 3:24 PM PT",
+  "ts": 1795994832,
+  "updatedAt": "Sun Nov 29 \u00b7 3:27 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV29SEASF-SF",
@@ -13,82 +13,10 @@
       "n": 3
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV29SEASF-SEA18",
-      "yesNo": "Yes",
-      "side": "Seattle wins by over 17.5 points",
-      "game": "San Francisco 49ers vs Seattle Seahawks",
-      "startTs": 1795987500,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLTOTAL-26NOV29SEASF-41",
       "yesNo": "Yes",
       "side": "Over 40.5",
       "game": "San Francisco 49ers vs Seattle Seahawks",
-      "startTs": 1795987500,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29WASARI-ARI",
-      "yesNo": "Yes",
-      "side": "Cardinals",
-      "game": "Arizona Cardinals vs Washington Commanders",
-      "startTs": 1795987500,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29WASARI-WAS",
-      "yesNo": "Yes",
-      "side": "Commanders",
-      "game": "Arizona Cardinals vs Washington Commanders",
-      "startTs": 1795987500,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29WASARI-WAS8",
-      "yesNo": "Yes",
-      "side": "Washington wins by over 7.5 points",
-      "game": "Arizona Cardinals vs Washington Commanders",
-      "startTs": 1795987500,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29WASARI-WAS5",
-      "yesNo": "Yes",
-      "side": "Washington wins by over 4.5 points",
-      "game": "Arizona Cardinals vs Washington Commanders",
-      "startTs": 1795987500,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29WASARI-WAS3",
-      "yesNo": "No",
-      "side": "Cardinals +2.5",
-      "game": "Arizona Cardinals vs Washington Commanders",
-      "startTs": 1795987500,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29WASARI-35",
-      "yesNo": "Yes",
-      "side": "Over 34.5",
-      "game": "Arizona Cardinals vs Washington Commanders",
-      "startTs": 1795987500,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29WASARI-43",
-      "yesNo": "Yes",
-      "side": "Over 42.5",
-      "game": "Arizona Cardinals vs Washington Commanders",
       "startTs": 1795987500,
       "bt": "total",
       "n": 1
@@ -175,6 +103,114 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26NOV29NOPPOR-NOP",
+      "yesNo": "Yes",
+      "side": "Pelicans",
+      "game": "Portland Trail Blazers vs New Orleans Pelicans",
+      "startTs": 1795993200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV29NOPPOR-POR",
+      "yesNo": "Yes",
+      "side": "Trail Blazers",
+      "game": "Portland Trail Blazers vs New Orleans Pelicans",
+      "startTs": 1795993200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV29NOPPOR-POR11",
+      "yesNo": "No",
+      "side": "Pelicans +10.5",
+      "game": "Portland Trail Blazers vs New Orleans Pelicans",
+      "startTs": 1795993200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV29NOPPOR-POR11",
+      "yesNo": "Yes",
+      "side": "Portland wins by over 10.5 points",
+      "game": "Portland Trail Blazers vs New Orleans Pelicans",
+      "startTs": 1795993200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV29NOPPOR-POR12",
+      "yesNo": "Yes",
+      "side": "Portland wins by over 11.5 points",
+      "game": "Portland Trail Blazers vs New Orleans Pelicans",
+      "startTs": 1795993200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29WASARI-ARI",
+      "yesNo": "Yes",
+      "side": "Cardinals",
+      "game": "Arizona Cardinals vs Washington Commanders",
+      "startTs": 1795987500,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29WASARI-WAS",
+      "yesNo": "Yes",
+      "side": "Commanders",
+      "game": "Arizona Cardinals vs Washington Commanders",
+      "startTs": 1795987500,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29WASARI-WAS8",
+      "yesNo": "Yes",
+      "side": "Washington wins by over 7.5 points",
+      "game": "Arizona Cardinals vs Washington Commanders",
+      "startTs": 1795987500,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29WASARI-WAS5",
+      "yesNo": "Yes",
+      "side": "Washington wins by over 4.5 points",
+      "game": "Arizona Cardinals vs Washington Commanders",
+      "startTs": 1795987500,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29WASARI-WAS3",
+      "yesNo": "No",
+      "side": "Cardinals +2.5",
+      "game": "Arizona Cardinals vs Washington Commanders",
+      "startTs": 1795987500,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29WASARI-35",
+      "yesNo": "Yes",
+      "side": "Over 34.5",
+      "game": "Arizona Cardinals vs Washington Commanders",
+      "startTs": 1795987500,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29WASARI-43",
+      "yesNo": "Yes",
+      "side": "Over 42.5",
+      "game": "Arizona Cardinals vs Washington Commanders",
+      "startTs": 1795987500,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26NOV29LACGSW-GSW",
       "yesNo": "Yes",
       "side": "Warriors",
@@ -226,15 +262,6 @@
       "game": "New York Knicks vs Atlanta Hawks",
       "startTs": 1795993200,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV29NOPPOR-NOP",
-      "yesNo": "Yes",
-      "side": "Pelicans",
-      "game": "Portland Trail Blazers vs New Orleans Pelicans",
-      "startTs": 1795993200,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -292,12 +319,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNBASPREAD-26NOV29PHXUTA-PHX5",
-      "yesNo": "No",
-      "side": "Jazz +4.5",
+      "ticker": "KXNBAGAME-26NOV29PHXUTA-UTA",
+      "yesNo": "Yes",
+      "side": "Jazz",
       "game": "Utah Jazz vs Phoenix Suns",
       "startTs": 1795989600,
-      "bt": "spread",
+      "bt": "moneyline",
       "n": 1
     },
     {
