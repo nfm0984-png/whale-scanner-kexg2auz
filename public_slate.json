@@ -1,17 +1,8 @@
 {
   "source": "whale",
-  "ts": 1795926518,
-  "updatedAt": "Sat Nov 28 \u00b7 8:28 PM PT",
+  "ts": 1795926807,
+  "updatedAt": "Sat Nov 28 \u00b7 8:33 PM PT",
   "picks": [
-    {
-      "ticker": "KXCS2GAME-26NOV290100MIBRNIP-NIP",
-      "yesNo": "Yes",
-      "side": "NIP",
-      "game": "Counter-Strike: NIP vs MIBR",
-      "startTs": 1795932000,
-      "bt": "moneyline",
-      "n": 1
-    },
     {
       "ticker": "KXCS2GAME-26NOV290100MIBRNIP-MIBR",
       "yesNo": "Yes",
@@ -20,6 +11,15 @@
       "startTs": 1795932000,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290100MIBRNIP-NIP",
+      "yesNo": "Yes",
+      "side": "NIP",
+      "game": "Counter-Strike: NIP vs MIBR",
+      "startTs": 1795932000,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXNFLGAME-26NOV29SEASF-SF",
@@ -121,24 +121,6 @@
       "n": 1
     },
     {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV28MATIMA-IMA",
-      "yesNo": "Yes",
-      "side": "Masamichi Imamura",
-      "game": "Yokohama: Hayato Matsuoka vs Masamichi Imamura",
-      "startTs": 1795920000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV28MATIMA-MAT",
-      "yesNo": "Yes",
-      "side": "Hayato Matsuoka",
-      "game": "Yokohama: Hayato Matsuoka vs Masamichi Imamura",
-      "startTs": 1795920000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26NOV28BAYHOU-BAY",
       "yesNo": "Yes",
       "side": "Baylor",
@@ -166,18 +148,18 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-60",
+      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-58",
       "yesNo": "Yes",
-      "side": "Over 59.5",
+      "side": "Over 57.5",
       "game": "Houston Cougars vs Baylor Bears",
       "startTs": 1795919400,
       "bt": "total",
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-58",
+      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-60",
       "yesNo": "Yes",
-      "side": "Over 57.5",
+      "side": "Over 59.5",
       "game": "Houston Cougars vs Baylor Bears",
       "startTs": 1795919400,
       "bt": "total",
@@ -310,15 +292,6 @@
       "n": 1
     },
     {
-      "ticker": "KXMLSGAME-26NOV28PORDAL-TIE",
-      "yesNo": "No",
-      "side": "NO DRAW",
-      "game": "Portland Timbers vs FC Dallas",
-      "startTs": 1795924800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26NOV28SACHAW-HAW",
       "yesNo": "Yes",
       "side": "Hawai'i",
@@ -333,6 +306,15 @@
       "side": "Brighton & Hove Albion FC to win",
       "game": "Brighton & Hove Albion FC vs Newcastle United FC",
       "startTs": 1795961100,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXJLEAGUEGAME-26NOV29NGEAVI-NGE",
+      "yesNo": "No",
+      "side": "Nagoya Grampus not to win",
+      "game": "Nagoya Grampus vs Avispa Fukuoka",
+      "startTs": 1795932000,
       "bt": "moneyline",
       "n": 1
     },
@@ -400,6 +382,15 @@
       "n": 1
     },
     {
+      "ticker": "KXMLSGAME-26NOV28PORDAL-TIE",
+      "yesNo": "No",
+      "side": "NO DRAW",
+      "game": "Portland Timbers vs FC Dallas",
+      "startTs": 1795924800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLGAME-26NOV29NYGIND-NYG",
       "yesNo": "Yes",
       "side": "Giants",
@@ -414,15 +405,6 @@
       "side": "Texans",
       "game": "Houston Texans vs Baltimore Ravens",
       "startTs": 1795975200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV28MATIMA-IMA",
-      "yesNo": "Yes",
-      "side": "Masamichi Imamura",
-      "game": "Yokohama: Hayato Matsuoka vs Masamichi Imamura",
-      "startTs": 1795920000,
       "bt": "moneyline",
       "n": 1
     },
@@ -469,15 +451,6 @@
       "game": "Sacramento Kings vs Minnesota Timberwolves",
       "startTs": 1796004000,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28AUBALA-70",
-      "yesNo": "Yes",
-      "side": "Over 69.5",
-      "game": "Alabama Crimson Tide vs Auburn Tigers",
-      "startTs": 1795912200,
-      "bt": "total",
       "n": 1
     },
     {
