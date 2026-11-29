@@ -1,8 +1,17 @@
 {
   "source": "whale",
-  "ts": 1795965229,
-  "updatedAt": "Sun Nov 29 \u00b7 7:13 AM PT",
+  "ts": 1795965485,
+  "updatedAt": "Sun Nov 29 \u00b7 7:18 AM PT",
   "picks": [
+    {
+      "ticker": "KXLALIGAGAME-26NOV29DEPBAR-BAR",
+      "yesNo": "Yes",
+      "side": "FC Barcelona to win",
+      "game": "Deportivo vs Barcelona",
+      "startTs": 1795965300,
+      "bt": "moneyline",
+      "n": 3
+    },
     {
       "ticker": "KXEPLGAME-26NOV29SUNTOT-TOT",
       "yesNo": "Yes",
@@ -11,24 +20,6 @@
       "startTs": 1795961100,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXEPLGAME-26NOV29ARSMCI-ARS",
-      "yesNo": "Yes",
-      "side": "Arsenal FC not to win",
-      "game": "Arsenal FC vs Manchester City FC",
-      "startTs": 1795969800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXEPLGAME-26NOV29ARSMCI-MCI",
-      "yesNo": "Yes",
-      "side": "Manchester City FC to win",
-      "game": "Arsenal FC vs Manchester City FC",
-      "startTs": 1795969800,
-      "bt": "moneyline",
-      "n": 1
     },
     {
       "ticker": "KXNFLGAME-26NOV29BALHOU-HOU",
@@ -49,12 +40,39 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLSPREAD-26NOV29BALHOU-HOU7",
+      "yesNo": "Yes",
+      "side": "Houston wins by over 6.5 points",
+      "game": "Houston Texans vs Baltimore Ravens",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLTOTAL-26NOV29BALHOU-49",
       "yesNo": "Yes",
       "side": "Over 48.5",
       "game": "Houston Texans vs Baltimore Ravens",
       "startTs": 1795975200,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29ARSMCI-ARS",
+      "yesNo": "Yes",
+      "side": "Arsenal FC not to win",
+      "game": "Arsenal FC vs Manchester City FC",
+      "startTs": 1795969800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29ARSMCI-MCI",
+      "yesNo": "Yes",
+      "side": "Manchester City FC to win",
+      "game": "Arsenal FC vs Manchester City FC",
+      "startTs": 1795969800,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -94,15 +112,6 @@
       "n": 1
     },
     {
-      "ticker": "KXLALIGAGAME-26NOV29DEPBAR-BAR",
-      "yesNo": "Yes",
-      "side": "FC Barcelona to win",
-      "game": "Deportivo vs Barcelona",
-      "startTs": 1795965300,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXNBAGAME-26NOV29NOPPOR-POR",
       "yesNo": "Yes",
       "side": "Trail Blazers",
@@ -117,6 +126,33 @@
       "side": "Portland wins by over 10.5 points",
       "game": "Portland Trail Blazers vs New Orleans Pelicans",
       "startTs": 1795993200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29NELAC-LAC",
+      "yesNo": "Yes",
+      "side": "Chargers",
+      "game": "Los Angeles Chargers vs New England Patriots",
+      "startTs": 1795986300,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NELAC-NE4",
+      "yesNo": "Yes",
+      "side": "New England wins by over 3.5 points",
+      "game": "Los Angeles Chargers vs New England Patriots",
+      "startTs": 1795986300,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NELAC-NE3",
+      "yesNo": "Yes",
+      "side": "New England wins by over 2.5 points",
+      "game": "Los Angeles Chargers vs New England Patriots",
+      "startTs": 1795986300,
       "bt": "spread",
       "n": 1
     },
@@ -164,15 +200,6 @@
       "startTs": 1795975200,
       "bt": "total",
       "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26NOV29CRYHUL-3",
-      "yesNo": "No",
-      "side": "Under 2.5",
-      "game": "Crystal Palace vs Hull City",
-      "startTs": 1795961100,
-      "bt": "total",
-      "n": 2
     },
     {
       "ticker": "KXNBASPREAD-26NOV29DENTOR-DEN4",
@@ -238,40 +265,13 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26NOV29NELAC-LAC",
-      "yesNo": "Yes",
-      "side": "Chargers",
-      "game": "Los Angeles Chargers vs New England Patriots",
-      "startTs": 1795986300,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NELAC-NE4",
-      "yesNo": "Yes",
-      "side": "New England wins by over 3.5 points",
-      "game": "Los Angeles Chargers vs New England Patriots",
-      "startTs": 1795986300,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NELAC-NE3",
-      "yesNo": "Yes",
-      "side": "New England wins by over 2.5 points",
-      "game": "Los Angeles Chargers vs New England Patriots",
-      "startTs": 1795986300,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEAGAME-26NOV29SASNAP-NAP",
-      "yesNo": "Yes",
-      "side": "SSC Napoli to win",
-      "game": "Sassuolo vs Napoli",
-      "startTs": 1795960800,
-      "bt": "moneyline",
-      "n": 1
+      "ticker": "KXEPLTOTAL-26NOV29CRYHUL-3",
+      "yesNo": "No",
+      "side": "Under 2.5",
+      "game": "Crystal Palace vs Hull City",
+      "startTs": 1795961100,
+      "bt": "total",
+      "n": 2
     },
     {
       "ticker": "KXSERIEAGAME-26NOV29ROMMON-ROM",
@@ -346,11 +346,29 @@
       "n": 1
     },
     {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV29VASCHE-VAS",
+      "ticker": "KXDOTA2GAME-26NOV291030TYLIQUID-LIQUID",
       "yesNo": "Yes",
-      "side": "Iiro Vasa",
-      "game": "Soma Bay 2: Iiro Vasa vs Anton Chekhov",
-      "startTs": 1795957800,
+      "side": "Team Liquid",
+      "game": "Team Liquid vs Team Yandex",
+      "startTs": 1795966200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2GAME-26NOV291030TYLIQUID-TY",
+      "yesNo": "Yes",
+      "side": "Team Yandex",
+      "game": "Team Liquid vs Team Yandex",
+      "startTs": 1795966200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEAGAME-26NOV29SASNAP-NAP",
+      "yesNo": "Yes",
+      "side": "SSC Napoli to win",
+      "game": "Sassuolo vs Napoli",
+      "startTs": 1795960800,
       "bt": "moneyline",
       "n": 1
     },
@@ -418,6 +436,15 @@
       "n": 1
     },
     {
+      "ticker": "KXATPCHALLENGERMATCH-26NOV29VASCHE-VAS",
+      "yesNo": "Yes",
+      "side": "Iiro Vasa",
+      "game": "Soma Bay 2: Iiro Vasa vs Anton Chekhov",
+      "startTs": 1795957800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
       "yesNo": "No",
       "side": "Buffalo Bulls +7.5",
@@ -481,10 +508,28 @@
       "n": 1
     },
     {
+      "ticker": "KXALLSVENSKANTOTAL-26NOV29VASHIF-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "V\u00e4ster\u00e5s SK vs Hammarby IF",
+      "startTs": 1795960800,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26NOV300100MIBRTL-TL",
       "yesNo": "Yes",
       "side": "Liquid",
       "game": "Counter-Strike: Liquid vs MIBR",
+      "startTs": 1796018400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV300100NEMIONE-ONE",
+      "yesNo": "Yes",
+      "side": "THE ONE",
+      "game": "Counter-Strike: THE ONE vs Nemiga",
       "startTs": 1796018400,
       "bt": "moneyline",
       "n": 1
