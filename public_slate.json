@@ -1,53 +1,8 @@
 {
   "source": "whale",
-  "ts": 1795923733,
-  "updatedAt": "Sat Nov 28 \u00b7 7:42 PM PT",
+  "ts": 1795924044,
+  "updatedAt": "Sat Nov 28 \u00b7 7:47 PM PT",
   "picks": [
-    {
-      "ticker": "KXNBASPREAD-26NOV28PHIHOU-HOU16",
-      "yesNo": "No",
-      "side": "76ers +15.5",
-      "game": "Houston Rockets vs Philadelphia 76ers",
-      "startTs": 1795915800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV28PHIHOU-HOU14",
-      "yesNo": "No",
-      "side": "76ers +13.5",
-      "game": "Houston Rockets vs Philadelphia 76ers",
-      "startTs": 1795915800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBATOTAL-26NOV28PHIHOU-222",
-      "yesNo": "No",
-      "side": "Under 221.5",
-      "game": "Houston Rockets vs Philadelphia 76ers",
-      "startTs": 1795915800,
-      "bt": "total",
-      "n": 3
-    },
-    {
-      "ticker": "KXNBATOTAL-26NOV28PHIHOU-220",
-      "yesNo": "No",
-      "side": "Under 219.5",
-      "game": "Houston Rockets vs Philadelphia 76ers",
-      "startTs": 1795915800,
-      "bt": "total",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBATOTAL-26NOV28PHIHOU-224",
-      "yesNo": "No",
-      "side": "Under 223.5",
-      "game": "Houston Rockets vs Philadelphia 76ers",
-      "startTs": 1795915800,
-      "bt": "total",
-      "n": 1
-    },
     {
       "ticker": "KXNFLGAME-26NOV29SEASF-SF",
       "yesNo": "Yes",
@@ -139,6 +94,15 @@
       "n": 1
     },
     {
+      "ticker": "KXATPCHALLENGERMATCH-26NOV28MATIMA-IMA",
+      "yesNo": "Yes",
+      "side": "Masamichi Imamura",
+      "game": "Yokohama: Hayato Matsuoka vs Masamichi Imamura",
+      "startTs": 1795920000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
       "ticker": "KXNCAAFGAME-26NOV28BAYHOU-BAY",
       "yesNo": "Yes",
       "side": "Baylor",
@@ -169,6 +133,15 @@
       "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-60",
       "yesNo": "Yes",
       "side": "Over 59.5",
+      "game": "Houston Cougars vs Baylor Bears",
+      "startTs": 1795919400,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-58",
+      "yesNo": "Yes",
+      "side": "Over 57.5",
       "game": "Houston Cougars vs Baylor Bears",
       "startTs": 1795919400,
       "bt": "total",
@@ -379,6 +352,15 @@
       "game": "Golden State Warriors vs LA Clippers",
       "startTs": 1796002200,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLTOTAL-26NOV28UTADAL-10",
+      "yesNo": "Yes",
+      "side": "Over 9.5",
+      "game": "Dallas Stars vs Utah Mammoth",
+      "startTs": 1795914000,
+      "bt": "total",
       "n": 1
     },
     {
