@@ -1,8 +1,62 @@
 {
   "source": "whale",
-  "ts": 1795917797,
-  "updatedAt": "Sat Nov 28 \u00b7 6:03 PM PT",
+  "ts": 1795918109,
+  "updatedAt": "Sat Nov 28 \u00b7 6:08 PM PT",
   "picks": [
+    {
+      "ticker": "KXNBAGAME-26NOV28OKCMIL-OKC",
+      "yesNo": "Yes",
+      "side": "Thunder",
+      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
+      "startTs": 1795914000,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV28OKCMIL-OKC12",
+      "yesNo": "No",
+      "side": "Bucks +11.5",
+      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
+      "startTs": 1795914000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV28OKCMIL-OKC12",
+      "yesNo": "Yes",
+      "side": "Oklahoma City wins by over 11.5 points",
+      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
+      "startTs": 1795914000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV28OKCMIL-223",
+      "yesNo": "No",
+      "side": "Under 222.5",
+      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
+      "startTs": 1795914000,
+      "bt": "total",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV28OKCMIL-231",
+      "yesNo": "No",
+      "side": "Under 230.5",
+      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
+      "startTs": 1795914000,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV28OKCMIL-225",
+      "yesNo": "No",
+      "side": "Under 224.5",
+      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
+      "startTs": 1795914000,
+      "bt": "total",
+      "n": 1
+    },
     {
       "ticker": "KXNBAGAME-26NOV28PHIHOU-PHI",
       "yesNo": "Yes",
@@ -11,15 +65,6 @@
       "startTs": 1795915800,
       "bt": "moneyline",
       "n": 3
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV28PHIHOU-HOU",
-      "yesNo": "Yes",
-      "side": "Rockets",
-      "game": "Houston Rockets vs Philadelphia 76ers",
-      "startTs": 1795915800,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXNBASPREAD-26NOV28PHIHOU-HOU14",
@@ -67,51 +112,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV28OKCMIL-OKC",
-      "yesNo": "Yes",
-      "side": "Thunder",
-      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
-      "startTs": 1795914000,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV28OKCMIL-OKC12",
-      "yesNo": "No",
-      "side": "Bucks +11.5",
-      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
-      "startTs": 1795914000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV28OKCMIL-OKC12",
-      "yesNo": "Yes",
-      "side": "Oklahoma City wins by over 11.5 points",
-      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
-      "startTs": 1795914000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBATOTAL-26NOV28OKCMIL-223",
-      "yesNo": "No",
-      "side": "Under 222.5",
-      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
-      "startTs": 1795914000,
-      "bt": "total",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBATOTAL-26NOV28OKCMIL-225",
-      "yesNo": "No",
-      "side": "Under 224.5",
-      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
-      "startTs": 1795914000,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26NOV28INDCHI-CHI",
       "yesNo": "Yes",
       "side": "Bulls",
@@ -139,30 +139,21 @@
       "n": 1
     },
     {
-      "ticker": "KXNHLGAME-26NOV28TORPIT-PIT",
+      "ticker": "KXNHLGAME-26NOV28CGYNYR-NYR",
       "yesNo": "Yes",
-      "side": "Penguins",
-      "game": "Pittsburgh Penguins vs Toronto Maple Leafs",
+      "side": "Rangers",
+      "game": "New York Rangers vs Calgary Flames",
       "startTs": 1795910400,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXNHLGAME-26NOV28TORPIT-TOR",
+      "ticker": "KXNHLGAME-26NOV28CGYNYR-CGY",
       "yesNo": "Yes",
-      "side": "Maple Leafs",
-      "game": "Pittsburgh Penguins vs Toronto Maple Leafs",
+      "side": "Flames",
+      "game": "New York Rangers vs Calgary Flames",
       "startTs": 1795910400,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLTOTAL-26NOV28TORPIT-7",
-      "yesNo": "Yes",
-      "side": "Over 6.5",
-      "game": "Pittsburgh Penguins vs Toronto Maple Leafs",
-      "startTs": 1795910400,
-      "bt": "total",
       "n": 1
     },
     {
@@ -184,6 +175,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFTOTAL-26NOV28WASHORE-50",
+      "yesNo": "No",
+      "side": "Under 49.5",
+      "game": "Oregon Ducks vs Washington Huskies",
+      "startTs": 1795912200,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28WASHORE-48",
+      "yesNo": "No",
+      "side": "Under 47.5",
+      "game": "Oregon Ducks vs Washington Huskies",
+      "startTs": 1795912200,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFTOTAL-26NOV28WASHORE-42",
       "yesNo": "No",
       "side": "Under 41.5",
@@ -193,19 +202,37 @@
       "n": 1
     },
     {
-      "ticker": "KXNHLGAME-26NOV28NSHDET-DET",
+      "ticker": "KXNCAAFSPREAD-26NOV28AUBALA-ALA2",
+      "yesNo": "No",
+      "side": "Auburn Tigers +1.5",
+      "game": "Alabama Crimson Tide vs Auburn Tigers",
+      "startTs": 1795912200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28AUBALA-54",
+      "yesNo": "No",
+      "side": "Under 53.5",
+      "game": "Alabama Crimson Tide vs Auburn Tigers",
+      "startTs": 1795912200,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26NOV28TORPIT-PIT",
       "yesNo": "Yes",
-      "side": "Red Wings",
-      "game": "Detroit Red Wings vs Nashville Predators",
+      "side": "Penguins",
+      "game": "Pittsburgh Penguins vs Toronto Maple Leafs",
       "startTs": 1795910400,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXNHLTOTAL-26NOV28NSHDET-6",
-      "yesNo": "No",
-      "side": "Under 5.5",
-      "game": "Detroit Red Wings vs Nashville Predators",
+      "ticker": "KXNHLTOTAL-26NOV28TORPIT-7",
+      "yesNo": "Yes",
+      "side": "Over 6.5",
+      "game": "Pittsburgh Penguins vs Toronto Maple Leafs",
       "startTs": 1795910400,
       "bt": "total",
       "n": 1
@@ -247,38 +274,11 @@
       "n": 2
     },
     {
-      "ticker": "KXNHLGAME-26NOV28CGYNYR-NYR",
-      "yesNo": "Yes",
-      "side": "Rangers",
-      "game": "New York Rangers vs Calgary Flames",
-      "startTs": 1795910400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXLALIGATOTAL-26NOV29DEPBAR-5",
       "yesNo": "Yes",
       "side": "Over 4.5",
       "game": "Deportivo vs Barcelona",
       "startTs": 1795965300,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28AUBALA-ALA2",
-      "yesNo": "No",
-      "side": "Auburn Tigers +1.5",
-      "game": "Alabama Crimson Tide vs Auburn Tigers",
-      "startTs": 1795912200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28AUBALA-54",
-      "yesNo": "No",
-      "side": "Under 53.5",
-      "game": "Alabama Crimson Tide vs Auburn Tigers",
-      "startTs": 1795912200,
       "bt": "total",
       "n": 1
     },
@@ -322,7 +322,16 @@
       "ticker": "KXNCAAFGAME-26NOV28KUOKST-KU",
       "yesNo": "Yes",
       "side": "Kansas",
-      "game": "Kansas vs Oklahoma State",
+      "game": "Oklahoma State Cowboys vs Kansas Jayhawks",
+      "startTs": 1795907700,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26NOV28KUOKST-OKST",
+      "yesNo": "Yes",
+      "side": "Oklahoma State",
+      "game": "Oklahoma State Cowboys vs Kansas Jayhawks",
       "startTs": 1795907700,
       "bt": "moneyline",
       "n": 1
@@ -331,7 +340,7 @@
       "ticker": "KXNCAAFSPREAD-26NOV28KUOKST-OKST6",
       "yesNo": "Yes",
       "side": "Oklahoma St. wins by over 5.5 points",
-      "game": "Kansas vs Oklahoma State",
+      "game": "Oklahoma State Cowboys vs Kansas Jayhawks",
       "startTs": 1795907700,
       "bt": "spread",
       "n": 1
@@ -373,15 +382,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28PURIND-38",
-      "yesNo": "Yes",
-      "side": "Over 37.5",
-      "game": "Indiana Hoosiers vs Purdue Boilermakers",
-      "startTs": 1795910400,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFTOTAL-26NOV28PURIND-44",
       "yesNo": "Yes",
       "side": "Over 43.5",
@@ -398,6 +398,15 @@
       "startTs": 1795932000,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXNHLGAME-26NOV28NSHDET-DET",
+      "yesNo": "Yes",
+      "side": "Red Wings",
+      "game": "Detroit Red Wings vs Nashville Predators",
+      "startTs": 1795910400,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXCS2MAP-26NOV290530PVIMP-1-PV",
@@ -598,6 +607,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNHLTOTAL-26NOV28WSHSTL-7",
+      "yesNo": "Yes",
+      "side": "Over 6.5",
+      "game": "St. Louis Blues vs Washington Capitals",
+      "startTs": 1795910400,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26NOV290100MIBRNIP-MIBR",
       "yesNo": "Yes",
       "side": "MIBR",
@@ -614,6 +632,15 @@
       "startTs": 1795939200,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXNHLTOTAL-26NOV28ANALA-7",
+      "yesNo": "No",
+      "side": "Under 6.5",
+      "game": "Los Angeles Kings vs Anaheim Ducks",
+      "startTs": 1795917600,
+      "bt": "total",
+      "n": 1
     },
     {
       "ticker": "KXNHLGAME-26NOV28UTADAL-DAL",
