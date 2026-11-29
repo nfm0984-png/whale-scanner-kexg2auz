@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795964753,
-  "updatedAt": "Sun Nov 29 \u00b7 7:05 AM PT",
+  "ts": 1795965060,
+  "updatedAt": "Sun Nov 29 \u00b7 7:11 AM PT",
   "picks": [
     {
       "ticker": "KXEPLGAME-26NOV29SUNTOT-TOT",
@@ -265,6 +265,15 @@
       "n": 1
     },
     {
+      "ticker": "KXSERIEAGAME-26NOV29ROMMON-ROM",
+      "yesNo": "Yes",
+      "side": "AS Roma to win",
+      "game": "AS Roma vs Monza",
+      "startTs": 1795971600,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
       "ticker": "KXNFLGAME-26NOV29TENJAC-JAC",
       "yesNo": "Yes",
       "side": "Jaguars",
@@ -319,15 +328,6 @@
       "n": 1
     },
     {
-      "ticker": "KXSERIEAGAME-26NOV29ROMMON-ROM",
-      "yesNo": "Yes",
-      "side": "AS Roma to win",
-      "game": "AS Roma vs Monza",
-      "startTs": 1795971600,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXNFLGAME-26NOV29WASARI-WAS",
       "yesNo": "Yes",
       "side": "Commanders",
@@ -342,6 +342,15 @@
       "side": "SSC Napoli to win",
       "game": "Sassuolo vs Napoli",
       "startTs": 1795960800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26NOV29VASCHE-VAS",
+      "yesNo": "Yes",
+      "side": "Iiro Vasa",
+      "game": "Soma Bay 2: Iiro Vasa vs Anton Chekhov",
+      "startTs": 1795957800,
       "bt": "moneyline",
       "n": 1
     },
@@ -428,7 +437,7 @@
     },
     {
       "ticker": "KXLALIGA2GAME-26NOV29MALCAS-MAL",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "RCD Mallorca not to win",
       "game": "Mallorca vs Castell\u00f3n",
       "startTs": 1795965300,
@@ -481,29 +490,11 @@
       "n": 1
     },
     {
-      "ticker": "KXBUNDESLIGAGAME-26NOV29SCFRBL-TIE",
-      "yesNo": "No",
-      "side": "NO DRAW",
-      "game": "SC Freiburg vs RB Leipzig",
-      "startTs": 1795962600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26NOV300100MIBRTL-TL",
       "yesNo": "Yes",
       "side": "Liquid",
       "game": "Counter-Strike: Liquid vs MIBR",
       "startTs": 1796018400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV29VASCHE-CHE",
-      "yesNo": "Yes",
-      "side": "Anton Chekhov",
-      "game": "Soma Bay 2: Iiro Vasa vs Anton Chekhov",
-      "startTs": 1795957800,
       "bt": "moneyline",
       "n": 1
     },
