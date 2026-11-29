@@ -1,22 +1,6 @@
 {
  "scans": [
   {
-   "ts": 1795576957,
-   "signals": 18,
-   "fun": 79,
-   "poly": 45,
-   "glue": 3,
-   "props": 4,
-   "longshots": 1,
-   "biggest": 189,
-   "upcoming": 96,
-   "calls": 491,
-   "cappers": 317,
-   "bets": 292,
-   "buys": 48,
-   "wallets": 317
-  },
-  {
    "ts": 1795584626,
    "signals": 13,
    "fun": 58,
@@ -799,6 +783,22 @@
    "bets": 681,
    "buys": 67,
    "wallets": 322
+  },
+  {
+   "ts": 1795910106,
+   "signals": 20,
+   "fun": 174,
+   "poly": 50,
+   "glue": 5,
+   "props": 1,
+   "longshots": 4,
+   "biggest": 329,
+   "upcoming": 188,
+   "calls": 503,
+   "cappers": 316,
+   "bets": 485,
+   "buys": 54,
+   "wallets": 316
   }
  ],
  "picks": {
@@ -102531,21 +102531,21 @@
    "active": false
   },
   "0xa508aea7855c3de75775eefd05f7460950f81d14e2d617d199a00642e1f0fb0e:yes": {
-   "tier": "fun",
+   "tier": "glue",
    "q": "Spread: North Texas (-3.5)",
    "label": "North Texas -3.5",
    "slug": "cfb-uab-ntx-2026-11-28-spread-home-3pt5",
    "market_id": "7050817",
    "side": "yes",
-   "score": 11,
-   "whales": 1,
-   "invested": 1217,
+   "score": 20,
+   "whales": 2,
+   "invested": 7418,
    "start": "Sat Nov 28 \u00b7 1:00 PM PT",
-   "kalshi": "BUY YES North Texas wins by over 3.5 points @ 42\u00a2",
-   "kprice": 0.42,
-   "last_seen": 1795856393,
+   "kalshi": "BUY YES North Texas wins by over 3.5 points @ 100\u00a2",
+   "kprice": 1.0,
+   "last_seen": 1795910106,
    "first_seen": 1795721255,
-   "scans": 19,
+   "scans": 20,
    "first_score": 21,
    "result": null
   },
@@ -102732,7 +102732,8 @@
    "first_seen": 1795721255,
    "scans": 27,
    "first_score": 20,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x79307257781d25cce2f06bc9255497b0977c0b4b172ca15c305ebe32e0b9786d:no": {
    "tier": "poly",
@@ -104752,7 +104753,8 @@
    "first_seen": 1795731640,
    "scans": 14,
    "first_score": 22,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0xfcdc64434221f72ec57c179a98ba12213fbd5825c419789c9d0d16cb50a9f19f:yes": {
    "tier": "poly",
@@ -104819,15 +104821,15 @@
    "slug": "cfb-boise-colst-2026-11-28-spread-away-23pt5",
    "market_id": "7270966",
    "side": "no",
-   "score": 28,
-   "whales": 2,
-   "invested": 2254,
-   "start": "Sat Nov 28 \u00b7 9:00 AM PT",
+   "score": 21,
+   "whales": 1,
+   "invested": 1254,
+   "start": "Sat Nov 28 \u00b7 1:15 PM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1795856393,
+   "last_seen": 1795910106,
    "first_seen": 1795731640,
-   "scans": 18,
+   "scans": 19,
    "first_score": 20,
    "result": null
   },
@@ -106532,7 +106534,8 @@
    "first_seen": 1795756835,
    "scans": 15,
    "first_score": 23,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x34112d52ff6f51dc14c5d786924b46f98dc005708065aa841e779f16663bd3c3:no": {
    "tier": "poly",
@@ -106800,7 +106803,8 @@
    "first_seen": 1795765689,
    "scans": 18,
    "first_score": 25,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x05733bd966eed074f1a94db025c05c5e288fd835aed489083d1cbeae1d122c67:yes": {
    "tier": "poly",
@@ -106879,7 +106883,8 @@
    "first_seen": 1795765689,
    "scans": 6,
    "first_score": 22,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x4f0e547f71609ae1f67da34f65bc3b13f87ab7991d2b4dd0ca9a650d7b18ee99:no": {
    "tier": "poly",
@@ -106898,10 +106903,11 @@
    "first_seen": 1795765689,
    "scans": 6,
    "first_score": 21,
-   "result": null,
+   "result": "L",
    "ended": 1795904543,
    "finalScore": "MOST 29 \u2013 LIB 52",
-   "active": false
+   "active": false,
+   "graded": 1795910106
   },
   "0x657f7be16a9e5be9ac276f09b7f6ebb4cd100a790bf7071da056e85e826b8a65:no": {
    "tier": "poly",
@@ -107260,7 +107266,8 @@
    "first_seen": 1795769896,
    "scans": 17,
    "first_score": 35,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xd0f368a2a4fcdce7e8e18e90ee6aef9c9f1a079de0762a6b8fe1a0bc2f251b16:no": {
    "tier": "glue",
@@ -107322,7 +107329,8 @@
    "first_seen": 1795769896,
    "scans": 1,
    "first_score": 22,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0xe5c7522b2b3276c581932298e8e81e3b81aee4013ec8a2f127dbb909dac224ff:no": {
    "tier": "biggest",
@@ -109199,7 +109207,8 @@
    "first_seen": 1795807470,
    "scans": 5,
    "first_score": 29,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x941c880bbb833b5ddb7b787e82ada77a47c828d57f2270da32e44718bd412f1e:yes": {
    "tier": "fun",
@@ -109237,7 +109246,8 @@
    "first_seen": 1795807470,
    "scans": 5,
    "first_score": 28,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x63d9bf27068ba69b9889cd8654f517de7cf855afd70a76c8581ba52740eb43c9:no": {
    "tier": "fun",
@@ -109256,7 +109266,8 @@
    "first_seen": 1795807470,
    "scans": 4,
    "first_score": 28,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x6f76fbd3e91aca0d80982cc4e6d26b48fb7467f48d90badeec939b1fc77d07e3:no": {
    "tier": "glue",
@@ -109460,15 +109471,15 @@
    "slug": "cfb-tenn-vand-2026-11-28-total-41pt5",
    "market_id": "7052471",
    "side": "yes",
-   "score": 30,
-   "whales": 2,
-   "invested": 5192,
+   "score": 25,
+   "whales": 1,
+   "invested": 4192,
    "start": "Sat Nov 28 \u00b7 4:00 PM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1795882256,
+   "last_seen": 1795910106,
    "first_seen": 1795807470,
-   "scans": 9,
+   "scans": 10,
    "first_score": 27,
    "result": null
   },
@@ -110895,7 +110906,8 @@
    "first_seen": 1795818020,
    "scans": 3,
    "first_score": 28,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xe61ae7334fd18d6146892f051b95eb7d1b167d170d3daee92b57ecb9d4614d73:no": {
    "tier": "fun",
@@ -111248,9 +111260,9 @@
    "start": "Sun Nov 29 \u00b7 5:00 AM PT",
    "kalshi": "BUY NO Tie @ 71\u00a2",
    "kprice": 0.71,
-   "last_seen": 1795900188,
+   "last_seen": 1795910106,
    "first_seen": 1795830256,
-   "scans": 11,
+   "scans": 12,
    "first_score": 32,
    "result": null
   },
@@ -112223,11 +112235,11 @@
    "whales": 3,
    "invested": 8284,
    "start": "Sun Nov 29 \u00b7 6:05 AM PT",
-   "kalshi": "BUY NO Bournemouth @ 62\u00a2",
-   "kprice": 0.62,
-   "last_seen": 1795897255,
+   "kalshi": "BUY NO Bournemouth @ 61\u00a2",
+   "kprice": 0.61,
+   "last_seen": 1795910106,
    "first_seen": 1795831846,
-   "scans": 9,
+   "scans": 10,
    "first_score": 30,
    "result": null
   },
@@ -112855,7 +112867,8 @@
    "first_seen": 1795835834,
    "scans": 3,
    "first_score": 16,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0xeffbb29aa61f98e344c1a0ddb009a7667dc8439fe95ccb25de398c8796ca23e5:no": {
    "tier": "fun",
@@ -113503,7 +113516,8 @@
    "first_seen": 1795843202,
    "scans": 7,
    "first_score": 33,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x6ad089959efc43ac2065aa707b441f31d90271a4554061ad18126855f9fedf00:no": {
    "tier": "fun",
@@ -113588,21 +113602,21 @@
    "result": null
   },
   "0x3ec30e9312a40a1b26ba4abf040682b334fdb574928c7a5e6643ace23a26d0fe:no": {
-   "tier": "top",
+   "tier": "longshots",
    "q": "Oklahoma vs. Missouri",
    "label": "Missouri",
    "slug": "cfb-okl-missr-2026-11-28",
    "market_id": "7050538",
    "side": "no",
-   "score": 18,
-   "whales": 1,
-   "invested": 3000,
+   "score": 32,
+   "whales": 2,
+   "invested": 17290,
    "start": "Sat Nov 28 \u00b7 1:15 PM PT",
-   "kalshi": "BUY YES Missouri @ 51\u00a2",
-   "kprice": 0.51,
-   "last_seen": 1795900188,
+   "kalshi": "BUY YES Missouri @ 16\u00a2",
+   "kprice": 0.16,
+   "last_seen": 1795910106,
    "first_seen": 1795843202,
-   "scans": 4,
+   "scans": 5,
    "first_score": 33,
    "result": null
   },
@@ -113623,7 +113637,8 @@
    "first_seen": 1795843202,
    "scans": 5,
    "first_score": 25,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x0e1bbc0333d102bd7f4343de4a39dfa9d4507f2f299999de2c6f5f6920968d8e:no": {
    "tier": "fun",
@@ -113675,15 +113690,15 @@
    "slug": "cfb-tenn-vand-2026-11-28-spread-away-13pt5",
    "market_id": "7052442",
    "side": "no",
-   "score": 35,
-   "whales": 2,
-   "invested": 18791,
+   "score": 52,
+   "whales": 6,
+   "invested": 60863,
    "start": "Sat Nov 28 \u00b7 4:00 PM PT",
-   "kalshi": "BUY NO Tennessee Tech wins by over 13.5 points @ 46\u00a2",
+   "kalshi": "BUY NO Tennessee wins by over 13.5 points @ 46\u00a2",
    "kprice": 0.46,
-   "last_seen": 1795893719,
+   "last_seen": 1795910106,
    "first_seen": 1795843202,
-   "scans": 4,
+   "scans": 5,
    "first_score": 33,
    "result": null
   },
@@ -113783,7 +113798,8 @@
    "first_seen": 1795843202,
    "scans": 3,
    "first_score": 51,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xb9419d5586bd00f185b3540dc218d958fe23db7abf6e8c4e2fa07baa52e43315:yes": {
    "tier": "poly",
@@ -113802,7 +113818,8 @@
    "first_seen": 1795843202,
    "scans": 4,
    "first_score": 34,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x2a64b9f3af4c5619ceb04fed3373d392d44309a37f713ddebb35b98b540243bc:yes": {
    "tier": "poly",
@@ -113821,13 +113838,14 @@
    "first_seen": 1795843202,
    "scans": 4,
    "first_score": 24,
-   "result": null,
+   "result": "W",
    "ended": 1795905144,
    "finalScore": "COLO 47 \u2013 UCF 28",
-   "active": false
+   "active": false,
+   "graded": 1795910106
   },
   "0xe54d70ac827be18541c1314dace543d78773235eff0ac5662210dfcff1ea3076:no": {
-   "tier": "poly",
+   "tier": "biggest",
    "q": "Boise State vs. Colorado State: O/U 76.5",
    "label": "UNDER",
    "slug": "cfb-boise-colst-2026-11-28-total-76pt5",
@@ -113836,12 +113854,12 @@
    "score": 25,
    "whales": 1,
    "invested": 24497,
-   "start": "Sat Nov 28 \u00b7 10:00 AM PT",
-   "kalshi": "Polymarket only",
+   "start": "Sat Nov 28 \u00b7 1:15 PM PT",
+   "kalshi": "No Kalshi match",
    "kprice": null,
-   "last_seen": 1795900188,
+   "last_seen": 1795910106,
    "first_seen": 1795843202,
-   "scans": 6,
+   "scans": 7,
    "first_score": 23,
    "result": null,
    "ended": 1795902578,
@@ -113885,7 +113903,8 @@
    "first_seen": 1795843202,
    "scans": 3,
    "first_score": 22,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xc3fff8f3d1448074d1b6290d73420fa6793e25a808471347f42f1827f3282985:yes": {
    "tier": "poly",
@@ -113904,7 +113923,8 @@
    "first_seen": 1795843202,
    "scans": 1,
    "first_score": 22,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x0e1bbc0333d102bd7f4343de4a39dfa9d4507f2f299999de2c6f5f6920968d8e:yes": {
    "tier": "top",
@@ -114029,7 +114049,7 @@
    "graded": 1795856393
   },
   "0x5154504cb3506a282663e4b3380fa2968014bde6a00d532945964037478234f2:yes": {
-   "tier": "poly",
+   "tier": "longshots",
    "q": "Spread: Arizona (-7.5)",
    "label": "Arizona -7.5",
    "slug": "cfb-arzst-arz-2026-11-28-spread-home-7pt5",
@@ -114039,11 +114059,11 @@
    "whales": 2,
    "invested": 7520,
    "start": "Sat Nov 28 \u00b7 6:00 PM PT",
-   "kalshi": "Polymarket only",
-   "kprice": null,
-   "last_seen": 1795900188,
+   "kalshi": "BUY YES Arizona St. wins by over 7.5 points @ 12\u00a2",
+   "kprice": 0.12,
+   "last_seen": 1795910106,
    "first_seen": 1795843202,
-   "scans": 3,
+   "scans": 4,
    "first_score": 31,
    "result": null
   },
@@ -114054,15 +114074,15 @@
    "slug": "nba-phi-hou-2026-11-28",
    "market_id": "7031361",
    "side": "no",
-   "score": 55,
-   "whales": 6,
-   "invested": 35136,
+   "score": 59,
+   "whales": 9,
+   "invested": 47920,
    "start": "Sat Nov 28 \u00b7 5:30 PM PT",
    "kalshi": "BUY YES Houston @ 83\u00a2",
    "kprice": 0.83,
-   "last_seen": 1795900188,
+   "last_seen": 1795910106,
    "first_seen": 1795843202,
-   "scans": 8,
+   "scans": 9,
    "first_score": 31,
    "result": null
   },
@@ -114083,7 +114103,8 @@
    "first_seen": 1795843202,
    "scans": 3,
    "first_score": 21,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x9db026932774c348d5274e14d7b6cfde4f7ce276bf9af43baa09a5a6472dbf78:yes": {
    "tier": "fun",
@@ -114244,28 +114265,28 @@
    "start": "Sun Nov 29 \u00b7 10:00 AM PT",
    "kalshi": "BUY NO Over 46.5 points @ 47\u00a2",
    "kprice": 0.47,
-   "last_seen": 1795897255,
+   "last_seen": 1795910106,
    "first_seen": 1795846902,
-   "scans": 6,
+   "scans": 7,
    "first_score": 35,
    "result": null
   },
   "0x44af95c871127be21c2a6879c7887001f43b8d6789a6a884ab91f0b4c172493a:yes": {
-   "tier": "fun",
+   "tier": "top",
    "q": "Giants vs. Colts",
    "label": "Giants",
    "slug": "nfl-nyg-ind-2026-11-29",
    "market_id": "6902913",
    "side": "yes",
-   "score": 51,
-   "whales": 1,
-   "invested": 22160,
+   "score": 37,
+   "whales": 2,
+   "invested": 73632,
    "start": "Sun Nov 29 \u00b7 10:00 AM PT",
    "kalshi": "BUY YES New York G @ 71\u00a2",
    "kprice": 0.71,
-   "last_seen": 1795900188,
+   "last_seen": 1795910106,
    "first_seen": 1795846902,
-   "scans": 7,
+   "scans": 8,
    "first_score": 54,
    "result": null
   },
@@ -114282,9 +114303,9 @@
    "start": "Sun Nov 29 \u00b7 10:00 AM PT",
    "kalshi": "BUY YES Cincinnati @ 84\u00a2",
    "kprice": 0.84,
-   "last_seen": 1795893719,
+   "last_seen": 1795910106,
    "first_seen": 1795846902,
-   "scans": 5,
+   "scans": 6,
    "first_score": 53,
    "result": null
   },
@@ -114434,7 +114455,8 @@
    "first_seen": 1795846902,
    "scans": 4,
    "first_score": 28,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x44af95c871127be21c2a6879c7887001f43b8d6789a6a884ab91f0b4c172493a:no": {
    "tier": "biggest",
@@ -114601,7 +114623,8 @@
    "first_seen": 1795856393,
    "scans": 3,
    "first_score": 37,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x4f6ce160cd3f55859efe7d528a00fec621b9882fb02cf4284bf247bb99121a00:yes": {
    "tier": "fun",
@@ -114960,7 +114983,8 @@
    "first_seen": 1795856393,
    "scans": 2,
    "first_score": 24,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x333f526fa297b546ead9fd5604e56e6f43639cfd5336025cfc3434c7daf140af:no": {
    "tier": "top",
@@ -115025,7 +115049,8 @@
    "first_seen": 1795856393,
    "scans": 5,
    "first_score": 40,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0xb3b3eb0bca23c7aa53e8e092b5e36457244c848b6313fa3a023efcf4c13d9e67:no": {
    "tier": "fun",
@@ -115087,7 +115112,8 @@
    "first_seen": 1795856393,
    "scans": 3,
    "first_score": 22,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x5f533fc83de162f38e4a229166a377737f58845f6d39189b465736f076df935e:no": {
    "tier": "top",
@@ -115430,7 +115456,8 @@
    "first_seen": 1795879433,
    "scans": 1,
    "first_score": 32,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x7a09381814317c0f938ca0516a8058e79ab6c29a95f0054f52fbd1386b275d1d:yes": {
    "tier": "fun",
@@ -115449,7 +115476,8 @@
    "first_seen": 1795879433,
    "scans": 5,
    "first_score": 24,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x4cdf115dc40021ce95bf7f05391a0cb5f7c75e519b06275e6c14c948759d76a8:no": {
    "tier": "fun",
@@ -115508,7 +115536,8 @@
    "first_seen": 1795879433,
    "scans": 3,
    "first_score": 38,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x3b0878ea2eae95be1b2aa46505e44de1a3e29a2c53170e4f2b9f87e51a4fccaa:no": {
    "tier": "glue",
@@ -115620,11 +115649,11 @@
    "whales": 1,
    "invested": 1324,
    "start": "Sun Nov 29 \u00b7 3:00 PM PT",
-   "kalshi": "BUY YES New York @ 67\u00a2",
-   "kprice": 0.67,
-   "last_seen": 1795897255,
+   "kalshi": "BUY YES New York @ 68\u00a2",
+   "kprice": 0.68,
+   "last_seen": 1795910106,
    "first_seen": 1795879433,
-   "scans": 4,
+   "scans": 5,
    "first_score": 21,
    "result": null
   },
@@ -115645,7 +115674,8 @@
    "first_seen": 1795879433,
    "scans": 4,
    "first_score": 64,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x5bc82c75f3e126102c8e7cfa879989eec9535cd1d246937481e77fe0e3cccc6f:no": {
    "tier": "fun",
@@ -115671,21 +115701,21 @@
    "active": false
   },
   "0xfd93dd05902a341963744198d33107bd3cec428b80f81bdf754070bb4f210fc3:no": {
-   "tier": "fun",
+   "tier": "top",
    "q": "Spread: Red Wings (-1.5)",
    "label": "Red Wings +1.5 or better for the other side",
    "slug": "nhl-nsh-det-2026-11-28-spread-home-1pt5",
    "market_id": "7395805",
    "side": "no",
-   "score": 28,
-   "whales": 1,
-   "invested": 11209,
+   "score": 33,
+   "whales": 2,
+   "invested": 12289,
    "start": "Sat Nov 28 \u00b7 4:00 PM PT",
-   "kalshi": "BUY NO Detroit wins by over 1.5 goals @ 70\u00a2",
-   "kprice": 0.7,
-   "last_seen": 1795882256,
+   "kalshi": "BUY NO Detroit wins by over 1.5 goals @ 72\u00a2",
+   "kprice": 0.72,
+   "last_seen": 1795910106,
    "first_seen": 1795879433,
-   "scans": 2,
+   "scans": 3,
    "first_score": 28,
    "result": null
   },
@@ -115805,7 +115835,8 @@
    "first_seen": 1795879433,
    "scans": 1,
    "first_score": 65,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x5aee95b609763a01ed74c65c0ca6d33cdeab308f1eac8296fee59768b7eb4513:yes": {
    "tier": "fun",
@@ -115824,7 +115855,8 @@
    "first_seen": 1795879433,
    "scans": 1,
    "first_score": 65,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x67cf4c87e72efd3aa19d5132214bc1602f8ecde9ca7e1a5e93e70fe3860e0a68:no": {
    "tier": "poly",
@@ -115859,9 +115891,9 @@
    "start": "2026-11-28",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1795900188,
+   "last_seen": 1795910106,
    "first_seen": 1795879433,
-   "scans": 3,
+   "scans": 4,
    "first_score": 33,
    "result": null
   },
@@ -115902,7 +115934,8 @@
    "first_seen": 1795879433,
    "scans": 5,
    "first_score": 56,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x87ea7e574ec4ef921370805a6c4610727b69924d89251b44509afe802d0129c5:yes": {
    "tier": "poly",
@@ -115921,7 +115954,8 @@
    "first_seen": 1795879433,
    "scans": 5,
    "first_score": 56,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xdc769d20f8bb121bb5848ee993259fb51d6ae2d2d420d0ceb218927b4088083c:yes": {
    "tier": "poly",
@@ -115940,7 +115974,8 @@
    "first_seen": 1795879433,
    "scans": 5,
    "first_score": 52,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x97b1672a1481cd43ca0ce4f8ea58071e0726775fdf1460a2a0b9499c7d8ecde5:no": {
    "tier": "poly",
@@ -115982,7 +116017,8 @@
    "first_seen": 1795879433,
    "scans": 3,
    "first_score": 23,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x0ea43bcab36e595e9a9a0599461ea8d4f9c32ef452e437ae1ca166f31a61eb0b:yes": {
    "tier": "poly",
@@ -116044,7 +116080,8 @@
    "first_seen": 1795879433,
    "scans": 2,
    "first_score": 15,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xa38478573ade1ef00d9b278ab0e8851c70b6d1c53ce9df01f0a63a04bb70382d:yes": {
    "tier": "poly",
@@ -116059,9 +116096,9 @@
    "start": "Sun Nov 29 \u00b7 1:25 PM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1795900188,
+   "last_seen": 1795910106,
    "first_seen": 1795879433,
-   "scans": 3,
+   "scans": 4,
    "first_score": 25,
    "result": null
   },
@@ -116178,9 +116215,9 @@
    "start": "Sat Nov 28 \u00b7 4:00 PM PT",
    "kalshi": "BUY YES Over 43.5 points @ 48\u00a2",
    "kprice": 0.48,
-   "last_seen": 1795900188,
+   "last_seen": 1795910106,
    "first_seen": 1795879433,
-   "scans": 5,
+   "scans": 6,
    "first_score": 18,
    "result": null
   },
@@ -116197,9 +116234,9 @@
    "start": "2026-11-28",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1795900188,
+   "last_seen": 1795910106,
    "first_seen": 1795879433,
-   "scans": 5,
+   "scans": 6,
    "first_score": 53,
    "result": null
   },
@@ -116426,7 +116463,8 @@
    "first_seen": 1795879433,
    "scans": 2,
    "first_score": 14,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0xf3e312baa9a29ed43f91b63c9849921642600dc00b4ffccaab257a1ae90292a2:no": {
    "tier": "fun",
@@ -116465,7 +116503,8 @@
    "first_seen": 1795879433,
    "scans": 1,
    "first_score": 24,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x04e9cfae501dad998b0764468fe03754bd90ed495b1102db41f474c5aadbe5e2:no": {
    "tier": "top",
@@ -116547,11 +116586,11 @@
    "whales": 3,
    "invested": 25721,
    "start": "Sat Nov 28 \u00b7 4:00 PM PT",
-   "kalshi": "BUY YES Pittsburgh @ 56\u00a2",
-   "kprice": 0.56,
-   "last_seen": 1795900188,
+   "kalshi": "BUY YES Pittsburgh @ 55\u00a2",
+   "kprice": 0.55,
+   "last_seen": 1795910106,
    "first_seen": 1795882256,
-   "scans": 4,
+   "scans": 5,
    "first_score": 38,
    "result": null
   },
@@ -116614,7 +116653,8 @@
    "first_seen": 1795882256,
    "scans": 1,
    "first_score": 32,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0xbfb31c39f482507f83568848499cd989bf60f8c8f606b6d5eef3f51f7585ee6a:yes": {
    "tier": "top",
@@ -116914,7 +116954,8 @@
    "first_seen": 1795882256,
    "scans": 2,
    "first_score": 16,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x972604410f9996953245ca1e127b5f939a710bdcf33bf9267f05a2578d1208d2:yes": {
    "tier": "poly",
@@ -116926,12 +116967,12 @@
    "score": 25,
    "whales": 1,
    "invested": 4571,
-   "start": "Sat Nov 28 \u00b7 10:00 AM PT",
+   "start": "Sat Nov 28 \u00b7 1:15 PM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1795900188,
+   "last_seen": 1795910106,
    "first_seen": 1795882256,
-   "scans": 2,
+   "scans": 3,
    "first_score": 25,
    "result": null,
    "ended": 1795902578,
@@ -116955,7 +116996,8 @@
    "first_seen": 1795882256,
    "scans": 4,
    "first_score": 31,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x82dcb374c71b96fbc57e4ccc668e384921e58306ea60545ed79e0681bde44a53:no": {
    "tier": "fun",
@@ -116994,24 +117036,25 @@
    "first_seen": 1795882256,
    "scans": 2,
    "first_score": 20,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xe54d70ac827be18541c1314dace543d78773235eff0ac5662210dfcff1ea3076:yes": {
-   "tier": "top",
+   "tier": "poly",
    "q": "Boise State vs. Colorado State: O/U 76.5",
    "label": "OVER",
    "slug": "cfb-boise-colst-2026-11-28-total-76pt5",
    "market_id": "7270993",
    "side": "yes",
-   "score": 13,
+   "score": 12,
    "whales": 1,
-   "invested": 5204,
-   "start": "Sat Nov 28 \u00b7 9:00 AM PT",
-   "kalshi": "No Kalshi match",
+   "invested": 6872,
+   "start": "Sat Nov 28 \u00b7 1:15 PM PT",
+   "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1795882256,
+   "last_seen": 1795910106,
    "first_seen": 1795882256,
-   "scans": 1,
+   "scans": 2,
    "first_score": 13,
    "result": null
   },
@@ -117075,7 +117118,8 @@
    "first_seen": 1795893719,
    "scans": 2,
    "first_score": 40,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0xf4f5fa80986a4d35a86074afde691fca53e19780b7625b460e9f154e492c0cbd:no": {
    "tier": "top",
@@ -117084,15 +117128,15 @@
    "slug": "cfb-wash-ore-2026-11-28",
    "market_id": "7050908",
    "side": "no",
-   "score": 37,
-   "whales": 3,
-   "invested": 23471,
+   "score": 53,
+   "whales": 5,
+   "invested": 52413,
    "start": "Sat Nov 28 \u00b7 4:30 PM PT",
    "kalshi": "BUY YES Oregon @ 83\u00a2",
    "kprice": 0.83,
-   "last_seen": 1795900188,
+   "last_seen": 1795910106,
    "first_seen": 1795893719,
-   "scans": 3,
+   "scans": 4,
    "first_score": 37,
    "result": null
   },
@@ -117103,15 +117147,15 @@
    "slug": "nhl-sj-col-2026-11-28",
    "market_id": "6535897",
    "side": "no",
-   "score": 49,
+   "score": 50,
    "whales": 6,
-   "invested": 16947,
+   "invested": 25083,
    "start": "Sat Nov 28 \u00b7 6:00 PM PT",
-   "kalshi": "BUY YES Colorado @ 68\u00a2",
-   "kprice": 0.68,
-   "last_seen": 1795900188,
+   "kalshi": "BUY YES Colorado @ 67\u00a2",
+   "kprice": 0.67,
+   "last_seen": 1795910106,
    "first_seen": 1795893719,
-   "scans": 3,
+   "scans": 4,
    "first_score": 49,
    "result": null
   },
@@ -117145,15 +117189,15 @@
    "slug": "nfl-lv-cle-2026-11-29",
    "market_id": "6902904",
    "side": "no",
-   "score": 36,
-   "whales": 2,
-   "invested": 27999,
+   "score": 49,
+   "whales": 4,
+   "invested": 66684,
    "start": "Sun Nov 29 \u00b7 5:20 PM PT",
-   "kalshi": "BUY YES Cleveland @ 68\u00a2",
-   "kprice": 0.68,
-   "last_seen": 1795900188,
+   "kalshi": "BUY YES Cleveland @ 70\u00a2",
+   "kprice": 0.7,
+   "last_seen": 1795910106,
    "first_seen": 1795893719,
-   "scans": 3,
+   "scans": 4,
    "first_score": 36,
    "result": null
   },
@@ -117204,7 +117248,7 @@
    "active": false
   },
   "0xf9da2ee773e29b074ab8e3bcd54e1fb670013725ed0c001fdd4314675e11c0a8:yes": {
-   "tier": "fun",
+   "tier": "top",
    "q": "Spread: Rockets (-12.5)",
    "label": "Rockets -12.5",
    "slug": "nba-phi-hou-2026-11-28-spread-home-12pt5",
@@ -117214,11 +117258,11 @@
    "whales": 2,
    "invested": 8869,
    "start": "Sat Nov 28 \u00b7 5:30 PM PT",
-   "kalshi": "BUY YES Houston wins by over 12.5 points @ 55\u00a2",
-   "kprice": 0.55,
-   "last_seen": 1795900188,
+   "kalshi": "BUY YES Houston wins by over 12.5 points @ 54\u00a2",
+   "kprice": 0.54,
+   "last_seen": 1795910106,
    "first_seen": 1795893719,
-   "scans": 3,
+   "scans": 4,
    "first_score": 32,
    "result": null
   },
@@ -117229,15 +117273,15 @@
    "slug": "cs2-mglz-fly-2026-11-29",
    "market_id": "7422628",
    "side": "yes",
-   "score": 30,
+   "score": 31,
    "whales": 2,
-   "invested": 59985,
+   "invested": 70472,
    "start": "Sat Nov 28 \u00b7 11:00 PM PT",
    "kalshi": "BUY YES TheMongolz @ 67\u00a2",
    "kprice": 0.67,
-   "last_seen": 1795900188,
+   "last_seen": 1795910106,
    "first_seen": 1795893719,
-   "scans": 3,
+   "scans": 4,
    "first_score": 28,
    "result": null
   },
@@ -117281,7 +117325,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 26,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x7a7f7d7dcf69d3da887bf3732e7b4b2e8027ddad31395723d59ff759fe9bde56:no": {
    "tier": "fun",
@@ -117303,21 +117348,21 @@
    "result": null
   },
   "0x86dc08d80986d0f07d050902e00dcab337e7f56ec1e363bdf56963451eec8620:yes": {
-   "tier": "fun",
+   "tier": "top",
    "q": "Spread: Browns (-3.5)",
    "label": "Browns -3.5",
    "slug": "nfl-lv-cle-2026-11-29-spread-home-3pt5",
    "market_id": "6938834",
    "side": "yes",
-   "score": 32,
-   "whales": 2,
-   "invested": 8173,
+   "score": 55,
+   "whales": 5,
+   "invested": 75668,
    "start": "Sun Nov 29 \u00b7 5:20 PM PT",
-   "kalshi": "BUY YES Cleveland wins by over 3.5 points @ 55\u00a2",
-   "kprice": 0.55,
-   "last_seen": 1795900188,
+   "kalshi": "BUY YES Cleveland wins by over 3.5 points @ 58\u00a2",
+   "kprice": 0.58,
+   "last_seen": 1795910106,
    "first_seen": 1795893719,
-   "scans": 3,
+   "scans": 4,
    "first_score": 32,
    "result": null
   },
@@ -117361,7 +117406,8 @@
    "first_seen": 1795893719,
    "scans": 2,
    "first_score": 36,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x3e661ccec91b9808df529f8f9750c62b710013950536a77fc4a033e25266880a:yes": {
    "tier": "fun",
@@ -117416,15 +117462,15 @@
    "slug": "nba-min-sac-2026-11-29",
    "market_id": "7058840",
    "side": "yes",
-   "score": 21,
+   "score": 10,
    "whales": 1,
    "invested": 1185,
    "start": "Sun Nov 29 \u00b7 6:00 PM PT",
    "kalshi": "BUY YES Minnesota @ 81\u00a2",
    "kprice": 0.81,
-   "last_seen": 1795897255,
+   "last_seen": 1795910106,
    "first_seen": 1795893719,
-   "scans": 2,
+   "scans": 3,
    "first_score": 21,
    "result": null
   },
@@ -117445,7 +117491,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 33,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x6eec4a6849976a56c6e2e327fe5558cb025802387d1f95ce71331b848bc3ca09:yes": {
    "tier": "fun",
@@ -117464,7 +117511,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 32,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x2ae58a1c36eeb32a91edfaa87539249509a68cbe189a003d2e1b8c9792ff1e0c:yes": {
    "tier": "poly",
@@ -117483,7 +117531,8 @@
    "first_seen": 1795893719,
    "scans": 2,
    "first_score": 30,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xfadfd289ddcd7c50118772edbbe8e125f0165fc2fc18a9d9e206465515852656:yes": {
    "tier": "poly",
@@ -117521,7 +117570,8 @@
    "first_seen": 1795893719,
    "scans": 2,
    "first_score": 28,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x84c42d814f0b01697e9320ba658cd573ab7a74564fab6bf13439978e9f54d6b4:no": {
    "tier": "poly",
@@ -117560,7 +117610,8 @@
    "first_seen": 1795893719,
    "scans": 2,
    "first_score": 22,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x3f70a27bc52f990509b3938dacf789aeefeab78563582951236abc05abe17214:yes": {
    "tier": "poly",
@@ -117579,7 +117630,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 30,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0xeb95e6779fbb0decb4c77194b96152da733083da5ad45c874ef691b85d19b1d2:yes": {
    "tier": "poly",
@@ -117598,7 +117650,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 20,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x3d12e6c004b64f45abbc9d078870fa7660f9eb7d8b218b98c06b4699cff939f3:no": {
    "tier": "poly",
@@ -117617,7 +117670,8 @@
    "first_seen": 1795893719,
    "scans": 2,
    "first_score": 25,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x03f3cb180b2d01a4cd2bcab24b489fff6cd8c03525ce1e5babdc2d9bc8e7d0f4:yes": {
    "tier": "poly",
@@ -117636,10 +117690,11 @@
    "first_seen": 1795893719,
    "scans": 3,
    "first_score": 29,
-   "result": null,
+   "result": "W",
    "ended": 1795904543,
    "finalScore": "MOST 29 \u2013 LIB 52",
-   "active": false
+   "active": false,
+   "graded": 1795910106
   },
   "0xf12d62fc8eee55a496828be6350040ee48fcf0591034652b894626b70ab2cd73:yes": {
    "tier": "poly",
@@ -117658,7 +117713,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 20,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0xa3ded076388f7863154dbee86eeae071420976c84fb7f5a223ac50cbb8d76385:yes": {
    "tier": "longshots",
@@ -117677,7 +117733,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 33,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x8a4bb481eda0b228b10a77a03a7448ad065a311e96b386c7dc00670c9e6c7433:no": {
    "tier": "biggest",
@@ -117709,15 +117766,15 @@
    "slug": "nba-okc-mil-2026-11-28",
    "market_id": "7031354",
    "side": "yes",
-   "score": 36,
-   "whales": 2,
-   "invested": 69638,
+   "score": 44,
+   "whales": 4,
+   "invested": 16079,
    "start": "Sat Nov 28 \u00b7 5:00 PM PT",
-   "kalshi": "BUY YES Oklahoma City @ 86\u00a2",
-   "kprice": 0.86,
-   "last_seen": 1795900188,
+   "kalshi": "BUY YES Oklahoma City @ 85\u00a2",
+   "kprice": 0.85,
+   "last_seen": 1795910106,
    "first_seen": 1795893719,
-   "scans": 3,
+   "scans": 4,
    "first_score": 43,
    "result": null
   },
@@ -117738,7 +117795,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 30,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xda1b5bafb9b34748fde975fe14a3dbe265953d2834cbfa3916cef597fde0a461:no": {
    "tier": "biggest",
@@ -117818,7 +117876,8 @@
    "first_seen": 1795893719,
    "scans": 2,
    "first_score": 26,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x49cffa0600f801467de0d356d9e72886ce521a9e87100103f7029ae1cfdf1020:yes": {
    "tier": "fun",
@@ -117831,11 +117890,11 @@
    "whales": 1,
    "invested": 24833,
    "start": "Sun Nov 29 \u00b7 5:20 PM PT",
-   "kalshi": "BUY YES Cleveland wins by over 4.5 points @ 51\u00a2",
-   "kprice": 0.51,
-   "last_seen": 1795900188,
+   "kalshi": "BUY YES Cleveland wins by over 4.5 points @ 55\u00a2",
+   "kprice": 0.55,
+   "last_seen": 1795910106,
    "first_seen": 1795893719,
-   "scans": 3,
+   "scans": 4,
    "first_score": 30,
    "result": null
   },
@@ -117898,7 +117957,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 32,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0xda1b5bafb9b34748fde975fe14a3dbe265953d2834cbfa3916cef597fde0a461:yes": {
    "tier": "fun",
@@ -117963,7 +118023,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 36,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xc7e01b30dcc12778f8fe856fa660050fb6fc18d1c183a003a09fd1712a4ad35b:no": {
    "tier": "fun",
@@ -117982,7 +118043,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 22,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0xa1a6876ff018772f486da979211bb3908ea2e74628938f9997d3429b1c8e9ade:no": {
    "tier": "fun",
@@ -118001,7 +118063,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 21,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x48450cd2edd6afcef0412bd9e6c13c6eaac5097ed0b5adaa6f5ee6f112e4848f:no": {
    "tier": "poly",
@@ -118020,7 +118083,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 44,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0xe7002002d64bbcebf4d8a124b7b0fee080bfc11e614e5f3e8060dda3591dad23:yes": {
    "tier": "glue",
@@ -118085,7 +118149,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 25,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x96abae010ad744690f1da6eb9c1e6e186d2ac9a279513bff3df674ac782e9a79:no": {
    "tier": "fun",
@@ -118104,7 +118169,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 24,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xf8f6d5766e6f9dfd76586cf7001088c70d7480317de75a04c175b20426b1c346:no": {
    "tier": "top",
@@ -118123,7 +118189,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 21,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0xa3ed9b3baf51bf08f46ae01341c97be8ff2d91c237baf4b8c2150c07a3211e0f:no": {
    "tier": "fun",
@@ -118142,7 +118209,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 22,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x26f7a8f4e158d958be1c0487f7c76b86bc843f6ab6f06e94142604ec285a1462:no": {
    "tier": "fun",
@@ -118161,7 +118229,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 24,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x70e683e8ad6f0f0bd2746e2781e9849f5809a42e80ef5f198792cc47fbe5761d:no": {
    "tier": "top",
@@ -118180,7 +118249,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 17,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0xaf9186fcd0dd4a205035bc4a5ef78a6e7e484f81aacdb505666dc682422f1fda:yes": {
    "tier": "fun",
@@ -118199,7 +118269,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 23,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x07baea6b54297fe55f3201abea5414967d3406f01eba4afba191990baab8fd7e:no": {
    "tier": "fun",
@@ -118218,7 +118289,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 23,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x44f0072837b85e4e527cf799e4a7a99a370aecf4114c0cbbefa00b4145e946ba:no": {
    "tier": "poly",
@@ -118237,7 +118309,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 22,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xfcc2dff6ffd5e7ffcd9e7aa6f9d591c8bffe92fe6084843b1fa51faeafdf7a6c:no": {
    "tier": "fun",
@@ -118256,7 +118329,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 22,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x86cb3d3de6e37b95d1903de841e589012fbeed9be28268735dcf4446ade172aa:yes": {
    "tier": "top",
@@ -118275,7 +118349,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 7,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x8b09443c22fea54cbc894f1511e2bf4c8da729a344ede54333dbb18db08aab0c:no": {
    "tier": "fun",
@@ -118294,7 +118369,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 22,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xf3c9cad5cf3e45d3c99f15e542d49f9808245a5880627197a38329c93101dd4c:no": {
    "tier": "fun",
@@ -118313,7 +118389,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 21,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xa3ed9b3baf51bf08f46ae01341c97be8ff2d91c237baf4b8c2150c07a3211e0f:yes": {
    "tier": "top",
@@ -118332,7 +118409,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 6,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x6118ed13e6a473a2319b912e25a321fecd20c654e2c66166af0df4f35bf06ea1:no": {
    "tier": "poly",
@@ -118351,7 +118429,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 21,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xcfd267163b7d6253deba4fd336b916e5ddba9d5a83f99a0e67933fbaa0b8b6f5:no": {
    "tier": "poly",
@@ -118370,7 +118449,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 20,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x70e683e8ad6f0f0bd2746e2781e9849f5809a42e80ef5f198792cc47fbe5761d:yes": {
    "tier": "fun",
@@ -118389,7 +118469,8 @@
    "first_seen": 1795893719,
    "scans": 1,
    "first_score": 43,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xfbb7e7d9e2357797636cb6e5441397c1ac8b459014790e680504039bac4ddb15:yes": {
    "tier": "fun",
@@ -118450,7 +118531,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 31,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x79864e1bf16e24dd76061cfbb93d9163f91956f9295126f71e2d5f82e9b933a2:yes": {
    "tier": "top",
@@ -118469,7 +118551,8 @@
    "first_seen": 1795897255,
    "scans": 2,
    "first_score": 37,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x0cec0fd870ef32504f92ec960b7629e4765a833eb6ac15ba9e4c666565c98e59:no": {
    "tier": "top",
@@ -118488,7 +118571,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 30,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0xa51a2356b81fda7cbb0b153ef185516aa9744853b605b7a5e1b5d60ef135c307:no": {
    "tier": "top",
@@ -118507,7 +118591,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 21,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x5cf64245cba3998b6042eac6c24f3b07757ebe4656f2fd268e375dbfa0b8e7fb:no": {
    "tier": "top",
@@ -118526,7 +118611,8 @@
    "first_seen": 1795897255,
    "scans": 2,
    "first_score": 31,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x1551957584cddc93bc5b3857f833ac3c011eaaf7da45a1717709d5fdfddab89d:no": {
    "tier": "fun",
@@ -118558,11 +118644,11 @@
    "whales": 2,
    "invested": 4604,
    "start": "Sat Nov 28 \u00b7 5:00 PM PT",
-   "kalshi": "BUY NO Over 228.5 points @ 64\u00a2",
-   "kprice": 0.64,
-   "last_seen": 1795900188,
+   "kalshi": "BUY NO Over 228.5 points @ 63\u00a2",
+   "kprice": 0.63,
+   "last_seen": 1795910106,
    "first_seen": 1795897255,
-   "scans": 2,
+   "scans": 3,
    "first_score": 20,
    "result": null
   },
@@ -118592,34 +118678,34 @@
    "slug": "cs2-nip-mibr-2026-11-29",
    "market_id": "7422622",
    "side": "yes",
-   "score": 34,
+   "score": 24,
    "whales": 2,
-   "invested": 17881,
+   "invested": 24179,
    "start": "Sat Nov 28 \u00b7 10:00 PM PT",
    "kalshi": "BUY YES NIP @ 55\u00a2",
    "kprice": 0.55,
-   "last_seen": 1795897255,
+   "last_seen": 1795910106,
    "first_seen": 1795897255,
-   "scans": 1,
+   "scans": 2,
    "first_score": 34,
    "result": null
   },
   "0x030fefd88a0b04243f19a05dab9e27d292e472a4b0a1f8376e558b6a0d5397e7:no": {
-   "tier": "fun",
+   "tier": "glue",
    "q": "UAB vs. North Texas",
    "label": "North Texas",
    "slug": "cfb-uab-ntx-2026-11-28",
    "market_id": "7050798",
    "side": "no",
-   "score": 27,
+   "score": 65,
    "whales": 2,
-   "invested": 7933,
+   "invested": 10557,
    "start": "Sat Nov 28 \u00b7 1:00 PM PT",
-   "kalshi": "BUY YES North Texas @ 56\u00a2",
-   "kprice": 0.56,
-   "last_seen": 1795897255,
+   "kalshi": "BUY YES North Texas @ 100\u00a2",
+   "kprice": 1.0,
+   "last_seen": 1795910106,
    "first_seen": 1795897255,
-   "scans": 1,
+   "scans": 2,
    "first_score": 27,
    "result": null
   },
@@ -118640,7 +118726,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 25,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x0ca0915b4695e143a648e2923e10ed529a599fc0bd3f16914dbb63c39b600fe9:yes": {
    "tier": "fun",
@@ -118659,7 +118746,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 23,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x0611b30f666d4451ff1489d3eba649731aaa5098b398d28cead77b9af261e29d:no": {
    "tier": "poly",
@@ -118678,7 +118766,8 @@
    "first_seen": 1795897255,
    "scans": 2,
    "first_score": 32,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x52c21ecfa65926c5b693edc10e9ec1a0676619921fe47a7c8178e89b3f4f3265:no": {
    "tier": "poly",
@@ -118697,7 +118786,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 17,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x810f59e39cdf6f1188625bd11df36ab938ba67268dd1dcd8e40d4f80694a5cd0:yes": {
    "tier": "poly",
@@ -118731,9 +118821,9 @@
    "start": "Sat Nov 28 \u00b7 5:00 PM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1795900188,
+   "last_seen": 1795910106,
    "first_seen": 1795897255,
-   "scans": 2,
+   "scans": 3,
    "first_score": 22,
    "result": null
   },
@@ -118754,7 +118844,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 35,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x0611b30f666d4451ff1489d3eba649731aaa5098b398d28cead77b9af261e29d:yes": {
    "tier": "biggest",
@@ -118773,7 +118864,8 @@
    "first_seen": 1795897255,
    "scans": 2,
    "first_score": 19,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x7a7e978b5f6dba45084b179e0028c1df9ccf40c13c19d7cc02e7b60e24a26085:yes": {
    "tier": "fun",
@@ -118815,7 +118907,8 @@
    "first_seen": 1795897255,
    "scans": 2,
    "first_score": 19,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x17f536c3651eef3e9210076446c45bd8b42cad4a70b595a7f4e7bce4aa88b22f:no": {
    "tier": "fun",
@@ -118834,7 +118927,8 @@
    "first_seen": 1795897255,
    "scans": 2,
    "first_score": 37,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x090b892ec5e343f39ab3d044669e959118a723a6b8a1f8dc9129e9c99602b031:no": {
    "tier": "fun",
@@ -118849,9 +118943,9 @@
    "start": "Sat Nov 28 \u00b7 4:00 PM PT",
    "kalshi": "BUY NO Pittsburgh wins by over 1.5 goals @ 67\u00a2",
    "kprice": 0.67,
-   "last_seen": 1795897255,
+   "last_seen": 1795910106,
    "first_seen": 1795897255,
-   "scans": 1,
+   "scans": 2,
    "first_score": 29,
    "result": null
   },
@@ -118868,9 +118962,9 @@
    "start": "Sun Nov 29 \u00b7 8:30 AM PT",
    "kalshi": "BUY YES Over 2.5 goals scored @ 58\u00a2",
    "kprice": 0.58,
-   "last_seen": 1795897255,
+   "last_seen": 1795910106,
    "first_seen": 1795897255,
-   "scans": 1,
+   "scans": 2,
    "first_score": 21,
    "result": null
   },
@@ -118891,7 +118985,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 34,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x5fecc33180d5e0d4d5bcbf5a6d58e1650effda304c483425c69d4511e89ebcb7:no": {
    "tier": "top",
@@ -118910,7 +119005,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 19,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x1750b0e40d79878025c1109fb08e095d9caef3206fda3b7ca1ca8bf5a052693c:yes": {
    "tier": "top",
@@ -118929,7 +119025,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 17,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x8324f704ec034db1529164b55fd5849b6e9d1573a371e4d60be6d4006d945c44:no": {
    "tier": "fun",
@@ -118986,7 +119083,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 19,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xa51a2356b81fda7cbb0b153ef185516aa9744853b605b7a5e1b5d60ef135c307:yes": {
    "tier": "top",
@@ -119005,7 +119103,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 26,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xc7d68bab8b841c2d8237afe986dfc424a89eee830701e845a9b7ad1e0a8acaff:no": {
    "tier": "top",
@@ -119062,7 +119161,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 30,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xfbb7e7d9e2357797636cb6e5441397c1ac8b459014790e680504039bac4ddb15:no": {
    "tier": "top",
@@ -119100,7 +119200,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 30,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x322f1cf9c620d671ecc5dc8fdc09423448c576020858e8a379816c79c6b0e6ac:no": {
    "tier": "top",
@@ -119119,7 +119220,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 13,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0xc7d68bab8b841c2d8237afe986dfc424a89eee830701e845a9b7ad1e0a8acaff:yes": {
    "tier": "poly",
@@ -119157,7 +119259,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 31,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x3ca8d30046f846bfa42b012b34ea1e0d78c102f8f59ca057b5141dfe99d2f248:no": {
    "tier": "fun",
@@ -119176,7 +119279,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 35,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x322f1cf9c620d671ecc5dc8fdc09423448c576020858e8a379816c79c6b0e6ac:yes": {
    "tier": "poly",
@@ -119195,7 +119299,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 21,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x937fb6c15ad830085ee94b71eac70f1cd91c348da2fa1521f4a6e78b50df1cf7:no": {
    "tier": "top",
@@ -119214,7 +119319,8 @@
    "first_seen": 1795897255,
    "scans": 1,
    "first_score": 47,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x8c043a8c80e0125c6ada287af165d5a854d47fbc604e91d9a066c6410869c4b2:no": {
    "tier": "top",
@@ -119256,7 +119362,8 @@
    "first_seen": 1795900188,
    "scans": 1,
    "first_score": 61,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x49c9e16d43291060eafe23a43a1fa583da6c2728d945b85400ff6fced8cc80ba:no": {
    "tier": "top",
@@ -119275,7 +119382,8 @@
    "first_seen": 1795900188,
    "scans": 1,
    "first_score": 32,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xdc94cdc3e4c08fd61a28ee2bb9e1ec8b4febfb79a1e39c54999a878084f466b8:yes": {
    "tier": "top",
@@ -119362,26 +119470,26 @@
    "result": null
   },
   "0xec6c71ce4962016f75c7c6fd05b087ec61305623a4f359336fb9e8d43134f29a:yes": {
-   "tier": "fun",
+   "tier": "top",
    "q": "Seahawks vs. 49ers",
    "label": "Seahawks",
    "slug": "nfl-sea-sf-2026-11-29",
    "market_id": "6902950",
    "side": "yes",
-   "score": 50,
+   "score": 48,
    "whales": 4,
    "invested": 18969,
    "start": "Sun Nov 29 \u00b7 1:25 PM PT",
    "kalshi": "BUY YES Seattle @ 53\u00a2",
    "kprice": 0.53,
-   "last_seen": 1795900188,
+   "last_seen": 1795910106,
    "first_seen": 1795900188,
-   "scans": 1,
+   "scans": 2,
    "first_score": 50,
    "result": null
   },
   "0xbac102c16aa09bc618bb946a8f34b9248241749126abf35a1145884449b87c00:yes": {
-   "tier": "fun",
+   "tier": "glue",
    "q": "Spread: North Texas (-2.5)",
    "label": "North Texas -2.5",
    "slug": "cfb-uab-ntx-2026-11-28-spread-home-2pt5",
@@ -119391,11 +119499,11 @@
    "whales": 2,
    "invested": 16245,
    "start": "Sat Nov 28 \u00b7 1:00 PM PT",
-   "kalshi": "BUY YES North Texas wins by over 2.5 points @ 51\u00a2",
-   "kprice": 0.51,
-   "last_seen": 1795900188,
+   "kalshi": "BUY YES North Texas wins by over 2.5 points @ 100\u00a2",
+   "kprice": 1.0,
+   "last_seen": 1795910106,
    "first_seen": 1795900188,
-   "scans": 1,
+   "scans": 2,
    "first_score": 34,
    "result": null
   },
@@ -119477,9 +119585,9 @@
    "start": "Sun Nov 29 \u00b7 5:15 AM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1795900188,
+   "last_seen": 1795910106,
    "first_seen": 1795900188,
-   "scans": 1,
+   "scans": 2,
    "first_score": 14,
    "result": null
   },
@@ -119519,7 +119627,8 @@
    "first_seen": 1795900188,
    "scans": 1,
    "first_score": 42,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x706be008c17240fcea4a2aed41021d0aa955a1b344eaf989774c57e19a96afb1:yes": {
    "tier": "poly",
@@ -119538,7 +119647,8 @@
    "first_seen": 1795900188,
    "scans": 1,
    "first_score": 53,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0x50b0df5805e57e51ce5543b7e8e6e4ba0f0c26b423b390ecfa6197c58716979c:yes": {
    "tier": "longshots",
@@ -119557,7 +119667,8 @@
    "first_seen": 1795900188,
    "scans": 1,
    "first_score": 36,
-   "result": null
+   "result": "L",
+   "graded": 1795910106
   },
   "0x12d1bad0ebcf5b1f82d63e3e6dc553a493eccb7d7018a9dffe4472ee968c741d:yes": {
    "tier": "biggest",
@@ -119664,7 +119775,8 @@
    "first_seen": 1795900188,
    "scans": 1,
    "first_score": 26,
-   "result": null
+   "result": "W",
+   "graded": 1795910106
   },
   "0xbfb31c39f482507f83568848499cd989bf60f8c8f606b6d5eef3f51f7585ee6a:no": {
    "tier": "top",
@@ -119863,15 +119975,15 @@
    "slug": "nba-bkn-cha-2026-11-28-total-213pt5",
    "market_id": "7403666",
    "side": "no",
-   "score": 15,
+   "score": 25,
    "whales": 1,
-   "invested": 4854,
+   "invested": 20799,
    "start": "Sat Nov 28 \u00b7 3:00 PM PT",
-   "kalshi": "BUY NO Over 213.5 points @ 54\u00a2",
-   "kprice": 0.54,
-   "last_seen": 1795900188,
+   "kalshi": "BUY NO Over 213.5 points @ 16\u00a2",
+   "kprice": 0.16,
+   "last_seen": 1795910106,
    "first_seen": 1795900188,
-   "scans": 1,
+   "scans": 2,
    "first_score": 15,
    "result": null
   },
@@ -120015,15 +120127,15 @@
    "slug": "nba-bkn-cha-2026-11-28-total-212pt5",
    "market_id": "7401944",
    "side": "yes",
-   "score": 21,
+   "score": 18,
    "whales": 1,
-   "invested": 1381,
+   "invested": 30333,
    "start": "Sat Nov 28 \u00b7 3:00 PM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1795900188,
+   "last_seen": 1795910106,
    "first_seen": 1795900188,
-   "scans": 1,
+   "scans": 2,
    "first_score": 21,
    "result": null
   },
@@ -120061,6 +120173,1165 @@
    "kprice": null,
    "last_seen": 1795900188,
    "first_seen": 1795900188,
+   "scans": 1,
+   "first_score": 22,
+   "result": null
+  },
+  "0x9bc68460de46d0464dffb6c8ab0542b14ecfc5996f99bffd9402c4cc9677058d:no": {
+   "tier": "top",
+   "q": "Will Nashville SC win on 2026-11-28?",
+   "label": "Nashville SC NOT TO WIN",
+   "slug": "mls-fcc-nas-2026-11-28-nas",
+   "market_id": "7330486",
+   "side": "no",
+   "score": 53,
+   "whales": 5,
+   "invested": 30636,
+   "start": "Sat Nov 28 \u00b7 3:30 PM PT",
+   "kalshi": "BUY NO Nashville @ 54\u00a2",
+   "kprice": 0.54,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 53,
+   "result": null
+  },
+  "0xf76bd3fbfe05227ad5b05fee355355cd7094d575a8ea2143e4f6ae58b4aa8fe7:no": {
+   "tier": "top",
+   "q": "Spread: Pittsburgh (-9.5)",
+   "label": "Pittsburgh +9.5 or better for the other side",
+   "slug": "cfb-pitt-cah-2026-11-28-spread-away-9pt5",
+   "market_id": "7271474",
+   "side": "no",
+   "score": 47,
+   "whales": 4,
+   "invested": 16981,
+   "start": "Sat Nov 28 \u00b7 4:30 PM PT",
+   "kalshi": "BUY NO Pittsburgh wins by over 9.5 points @ 49\u00a2",
+   "kprice": 0.49,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 47,
+   "result": null
+  },
+  "0xd826095a2d96855e9d0c637b17620f755c95fbe445a809e66601b60a7bbaef97:no": {
+   "tier": "top",
+   "q": "Spread: Indiana (-23.5)",
+   "label": "Indiana +23.5 or better for the other side",
+   "slug": "cfb-pur-ind-2026-11-28-spread-home-23pt5",
+   "market_id": "7271483",
+   "side": "no",
+   "score": 38,
+   "whales": 4,
+   "invested": 6235,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY NO Indiana wins by over 23.5 points @ 48\u00a2",
+   "kprice": 0.48,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 38,
+   "result": null
+  },
+  "0x902b2547fc227f33ea8d346f643ef6a08518724676e293cc8cae7e2b292742f3:no": {
+   "tier": "top",
+   "q": "Purdue vs. Indiana: O/U 53.5",
+   "label": "UNDER",
+   "slug": "cfb-pur-ind-2026-11-28-total-53pt5",
+   "market_id": "7052105",
+   "side": "no",
+   "score": 38,
+   "whales": 2,
+   "invested": 3900,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY NO Over 53.5 points @ 50\u00a2",
+   "kprice": 0.5,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 38,
+   "result": null
+  },
+  "0xb56b3ec1c61c8917de428b237c750467966be8a96dda80f4723f62f8859d7dbd:no": {
+   "tier": "top",
+   "q": "Spread: Texas State (-7.5)",
+   "label": "Texas State +7.5 or better for the other side",
+   "slug": "cfb-txst-utahst-2026-11-28-spread-away-7pt5",
+   "market_id": "7271072",
+   "side": "no",
+   "score": 44,
+   "whales": 2,
+   "invested": 23259,
+   "start": "Sat Nov 28 \u00b7 1:15 PM PT",
+   "kalshi": "BUY NO Texas St. wins by over 7.5 points @ 54\u00a2",
+   "kprice": 0.54,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 44,
+   "result": null
+  },
+  "0x8e1f98e83a6a4c1cadbb86dc44baf156ad8e9325b8dd5d769d8870a0d46b2a37:yes": {
+   "tier": "top",
+   "q": "Kansas vs. Oklahoma State",
+   "label": "Kansas",
+   "slug": "cfb-kan-okst-2026-11-28",
+   "market_id": "7051066",
+   "side": "yes",
+   "score": 48,
+   "whales": 3,
+   "invested": 174802,
+   "start": "Sat Nov 28 \u00b7 3:15 PM PT",
+   "kalshi": "BUY YES Kansas @ 48\u00a2",
+   "kprice": 0.48,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 48,
+   "result": null
+  },
+  "0x8efa957dcc7b10915049440efc6f6e29adc339fe8fa3026832be9cbea8fcb388:no": {
+   "tier": "glue",
+   "q": "Purdue vs. Indiana",
+   "label": "Indiana",
+   "slug": "cfb-pur-ind-2026-11-28",
+   "market_id": "7052065",
+   "side": "no",
+   "score": 40,
+   "whales": 2,
+   "invested": 23208,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY YES Indiana @ 95\u00a2",
+   "kprice": 0.95,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 40,
+   "result": null
+  },
+  "0xcc4eb7a78563f473edbf05c4d7d2b7fc4c6c4202462c8a4fbbe15ef5251d4ecd:no": {
+   "tier": "glue",
+   "q": "Spread: Hornets (-6.5)",
+   "label": "Hornets +6.5 or better for the other side",
+   "slug": "nba-bkn-cha-2026-11-28-spread-home-6pt5",
+   "market_id": "7401940",
+   "side": "no",
+   "score": 40,
+   "whales": 2,
+   "invested": 5441,
+   "start": "Sat Nov 28 \u00b7 3:00 PM PT",
+   "kalshi": "BUY NO Charlotte wins by over 6.5 points @ 98\u00a2",
+   "kprice": 0.98,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 40,
+   "result": null
+  },
+  "0x6447ac3c8dde2440e7859f7774e302a3f1ab6f5381fc2ac4dc0653170a8e9d4d:yes": {
+   "tier": "fun",
+   "q": "Spread: Oregon (-13.5)",
+   "label": "Oregon -13.5",
+   "slug": "cfb-wash-ore-2026-11-28-spread-home-13pt5",
+   "market_id": "7050934",
+   "side": "yes",
+   "score": 30,
+   "whales": 2,
+   "invested": 19873,
+   "start": "Sat Nov 28 \u00b7 4:30 PM PT",
+   "kalshi": "BUY YES Oregon wins by over 13.5 points @ 51\u00a2",
+   "kprice": 0.51,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 30,
+   "result": null
+  },
+  "0x422fbfd3b39d8667401e56c15dd18f13fe928a4cd231254312a3f5ad32992f17:no": {
+   "tier": "fun",
+   "q": "Auburn vs. Alabama: O/U 51.5",
+   "label": "UNDER",
+   "slug": "cfb-aubrn-ala-2026-11-28-total-51pt5",
+   "market_id": "7051215",
+   "side": "no",
+   "score": 39,
+   "whales": 3,
+   "invested": 17314,
+   "start": "Sat Nov 28 \u00b7 4:30 PM PT",
+   "kalshi": "BUY NO Over 51.5 points @ 46\u00a2",
+   "kprice": 0.46,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 39,
+   "result": null
+  },
+  "0x4db8b454f722ad83d7f40a82f84b3076745bd4c4075e88416346168d332e1b82:no": {
+   "tier": "fun",
+   "q": "Auburn vs. Alabama: O/U 53.5",
+   "label": "UNDER",
+   "slug": "cfb-aubrn-ala-2026-11-28-total-53pt5",
+   "market_id": "7051216",
+   "side": "no",
+   "score": 39,
+   "whales": 3,
+   "invested": 12750,
+   "start": "Sat Nov 28 \u00b7 4:30 PM PT",
+   "kalshi": "BUY NO Over 53.5 points @ 51\u00a2",
+   "kprice": 0.51,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 39,
+   "result": null
+  },
+  "0x26ec557cda821fb9adaeb553f83a271a5b5d0af8aa756063ed2c2d1c3b906078:no": {
+   "tier": "fun",
+   "q": "Commanders vs. Cardinals: O/U 42.5",
+   "label": "UNDER",
+   "slug": "nfl-was-ari-2026-11-29-total-42pt5",
+   "market_id": "6940135",
+   "side": "no",
+   "score": 32,
+   "whales": 2,
+   "invested": 8077,
+   "start": "Sun Nov 29 \u00b7 1:25 PM PT",
+   "kalshi": "BUY NO Over 42.5 points @ 54\u00a2",
+   "kprice": 0.54,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 32,
+   "result": null
+  },
+  "0x3ae8f96806ecaf70143266702c86cf1e7d4285a82c51ee545c3f7b77b684c3a2:no": {
+   "tier": "fun",
+   "q": "Will Liverpool FC win on 2026-11-29?",
+   "label": "Liverpool FC NOT TO WIN",
+   "slug": "epl-eve-liv-2026-11-29-liv",
+   "market_id": "7223165",
+   "side": "no",
+   "score": 33,
+   "whales": 2,
+   "invested": 10536,
+   "start": "Sun Nov 29 \u00b7 4:00 AM PT",
+   "kalshi": "BUY NO Liverpool @ 45\u00a2",
+   "kprice": 0.45,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 33,
+   "result": null
+  },
+  "0x25c6ac0abd7a47146cacd0441f1ff7d58f297af20f19cec7008473f9e3628758:yes": {
+   "tier": "fun",
+   "q": "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Stage 2",
+   "label": "G2",
+   "slug": "cs2-g2-one6-2026-11-29",
+   "market_id": "7422633",
+   "side": "yes",
+   "score": 25,
+   "whales": 2,
+   "invested": 13920,
+   "start": "Sun Nov 29 \u00b7 12:00 AM PT",
+   "kalshi": "BUY YES G2 @ 61\u00a2",
+   "kprice": 0.61,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 25,
+   "result": null
+  },
+  "0x2817e12f47a63e30c92c9df9189bf2cf92a75d52191d838aa14e8196e7d692a3:no": {
+   "tier": "fun",
+   "q": "Oklahoma vs. Missouri: O/U 61.5",
+   "label": "UNDER",
+   "slug": "cfb-okl-missr-2026-11-28-total-61pt5",
+   "market_id": "7050582",
+   "side": "no",
+   "score": 22,
+   "whales": 1,
+   "invested": 10129,
+   "start": "Sat Nov 28 \u00b7 1:15 PM PT",
+   "kalshi": "BUY NO Over 61.5 points @ 65\u00a2",
+   "kprice": 0.65,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 22,
+   "result": null
+  },
+  "0xcf8c6651f18bc11702ad4cc3b58f1fc860c6dbeee896d856ebe0489242fa3140:no": {
+   "tier": "fun",
+   "q": "Lightning vs. Panthers: O/U 6.5",
+   "label": "UNDER",
+   "slug": "nhl-tb-fla-2026-11-28-total-6pt5",
+   "market_id": "6535855",
+   "side": "no",
+   "score": 20,
+   "whales": 1,
+   "invested": 3000,
+   "start": "Sat Nov 28 \u00b7 3:00 PM PT",
+   "kalshi": "BUY NO Over 6.5 goals scored @ 74\u00a2",
+   "kprice": 0.74,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 20,
+   "result": null
+  },
+  "0x482f147fba11776cb628289464cd328a4bbb97bd04c833e52bc7a07be0b2021c:no": {
+   "tier": "fun",
+   "q": "Thunder vs. Bucks: O/U 230.5",
+   "label": "UNDER",
+   "slug": "nba-okc-mil-2026-11-28-total-230pt5",
+   "market_id": "7401988",
+   "side": "no",
+   "score": 18,
+   "whales": 1,
+   "invested": 4056,
+   "start": "Sat Nov 28 \u00b7 5:00 PM PT",
+   "kalshi": "BUY NO Over 230.5 points @ 66\u00a2",
+   "kprice": 0.66,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 18,
+   "result": null
+  },
+  "0xe98ca60a2d3bfa48ff84422c798e0cf66f8f551443060c10660f8598700a75ed:no": {
+   "tier": "fun",
+   "q": "Predators vs. Red Wings: O/U 5.5",
+   "label": "UNDER",
+   "slug": "nhl-nsh-det-2026-11-28-total-5pt5",
+   "market_id": "6535884",
+   "side": "no",
+   "score": 28,
+   "whales": 1,
+   "invested": 5290,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY NO Over 5.5 goals scored @ 45\u00a2",
+   "kprice": 0.45,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 28,
+   "result": null
+  },
+  "0xcb982bba77001c9670fa4b3b256aef8567df5fcebaac8ec53b6983612f2284dd:no": {
+   "tier": "fun",
+   "q": "Clippers vs. Warriors",
+   "label": "Warriors",
+   "slug": "nba-lac-gsw-2026-11-29",
+   "market_id": "7058837",
+   "side": "no",
+   "score": 21,
+   "whales": 1,
+   "invested": 1007,
+   "start": "Sun Nov 29 \u00b7 5:30 PM PT",
+   "kalshi": "BUY YES Golden State @ 60\u00a2",
+   "kprice": 0.6,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 21,
+   "result": null
+  },
+  "0x98a0850413d59f2555a533f9929715bf4b842ef72816a299ac71cd9fbbd8b504:no": {
+   "tier": "fun",
+   "q": "Celtics vs. Spurs",
+   "label": "Spurs",
+   "slug": "nba-bos-sas-2026-11-29",
+   "market_id": "7058806",
+   "side": "no",
+   "score": 15,
+   "whales": 1,
+   "invested": 1926,
+   "start": "Sun Nov 29 \u00b7 1:00 PM PT",
+   "kalshi": "BUY YES San Antonio @ 64\u00a2",
+   "kprice": 0.64,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 15,
+   "result": null
+  },
+  "0x7a58bf7255ef1eab1b450b3dbc90d6549f0142be338d11625715133325a4eef3:yes": {
+   "tier": "fun",
+   "q": "Lakers vs. Grizzlies",
+   "label": "Lakers",
+   "slug": "nba-lal-mem-2026-11-29",
+   "market_id": "7058801",
+   "side": "yes",
+   "score": 8,
+   "whales": 1,
+   "invested": 1104,
+   "start": "Sun Nov 29 \u00b7 1:00 PM PT",
+   "kalshi": "BUY YES Los Angeles L @ 61\u00a2",
+   "kprice": 0.61,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 8,
+   "result": null
+  },
+  "0x236b5c9759fa8f812290e74db33f92e83dcc236986209408f5f7396fa0302a7e:yes": {
+   "tier": "poly",
+   "q": "Boise State vs. Colorado State: O/U 84.5",
+   "label": "OVER",
+   "slug": "cfb-boise-colst-2026-11-28-total-84pt5",
+   "market_id": "7270997",
+   "side": "yes",
+   "score": 17,
+   "whales": 1,
+   "invested": 6770,
+   "start": "Sat Nov 28 \u00b7 1:15 PM PT",
+   "kalshi": "Polymarket only",
+   "kprice": null,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 17,
+   "result": null
+  },
+  "0x5512cebdc853e7766b994406cdfc789655432ed0efade2ce40c5e4022c53bb1e:no": {
+   "tier": "poly",
+   "q": "Map Handicap: EF (-1.5) vs Lynn Vision (+1.5)",
+   "label": "Lynn Vision (+1.5)",
+   "slug": "cs2-ef1-lvg-2026-11-29-map-handicap-away-1pt5",
+   "market_id": "7422651",
+   "side": "no",
+   "score": 32,
+   "whales": 2,
+   "invested": 7633,
+   "start": "2026-11-29",
+   "kalshi": "Polymarket only",
+   "kprice": null,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 32,
+   "result": null
+  },
+  "0x70f7a77a626c84b317629997e7d0681438704e114b15749b2df9dfe5fa7b446e:yes": {
+   "tier": "poly",
+   "q": "California Golden Bears vs. Minnesota Golden Gophers: O/U 143.5",
+   "label": "OVER",
+   "slug": "cbb-cah-minnst-2026-11-28-total-143pt5",
+   "market_id": "7408549",
+   "side": "yes",
+   "score": 25,
+   "whales": 1,
+   "invested": 4868,
+   "start": "Sat Nov 28 \u00b7 5:00 PM PT",
+   "kalshi": "Polymarket only",
+   "kprice": null,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 25,
+   "result": null
+  },
+  "0xc43ff409378d09d186257048a6e2debaa8a73897dfcc93b42b94538d5ef63958:yes": {
+   "tier": "poly",
+   "q": "Boise State vs. Colorado State: O/U 90.5",
+   "label": "OVER",
+   "slug": "cfb-boise-colst-2026-11-28-total-90pt5",
+   "market_id": "7271000",
+   "side": "yes",
+   "score": 16,
+   "whales": 1,
+   "invested": 6345,
+   "start": "Sat Nov 28 \u00b7 1:15 PM PT",
+   "kalshi": "Polymarket only",
+   "kprice": null,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 16,
+   "result": null
+  },
+  "0x6302eb376d4d9047448cf2a90a91ca6be55f593c5a8a97fd7d2550b3ec7318cd:yes": {
+   "tier": "poly",
+   "q": "Magic vs. Wizards: O/U 216.5",
+   "label": "OVER",
+   "slug": "nba-orl-was-2026-11-28-total-216pt5",
+   "market_id": "7433030",
+   "side": "yes",
+   "score": 17,
+   "whales": 1,
+   "invested": 7904,
+   "start": "Sat Nov 28 \u00b7 2:00 PM PT",
+   "kalshi": "Polymarket only",
+   "kprice": null,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 17,
+   "result": null
+  },
+  "0x9ae187cc613ea0eccb9d913cb78d71a3ddf0599f50e699bce2d8aed38a0cd046:no": {
+   "tier": "poly",
+   "q": "Harrogate Town AFC leading at halftime?",
+   "label": "No",
+   "slug": "enl-ht-yeo-2026-11-28-halftime-result-home",
+   "market_id": "7230982",
+   "side": "no",
+   "score": 23,
+   "whales": 1,
+   "invested": 2445,
+   "start": "2026-11-28",
+   "kalshi": "Polymarket only",
+   "kprice": null,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 23,
+   "result": null
+  },
+  "0x6a5b5f730b3b7416511862a9d8955d99f52bdb7717f91d71681dd7ae91512304:no": {
+   "tier": "poly",
+   "q": "Will CA Independiente win on 2026-11-28?",
+   "label": "CA Independiente NOT TO WIN",
+   "slug": "arg-vel-ind-2026-11-28-ind",
+   "market_id": "7371889",
+   "side": "no",
+   "score": 22,
+   "whales": 1,
+   "invested": 1942,
+   "start": "Sat Nov 28 \u00b7 3:00 PM PT",
+   "kalshi": "Polymarket only",
+   "kprice": null,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 22,
+   "result": null
+  },
+  "0x302e43a09091949238057b0cd4ab0b071f633b1298c18d6df2c467589111ca72:no": {
+   "tier": "poly",
+   "q": "Will CSD Colo-Colo win on 2026-11-28?",
+   "label": "CSD Colo-Colo NOT TO WIN",
+   "slug": "chi1-csc-cls-2026-11-28-csc",
+   "market_id": "7330745",
+   "side": "no",
+   "score": 22,
+   "whales": 1,
+   "invested": 2109,
+   "start": "2026-11-28",
+   "kalshi": "Polymarket only",
+   "kprice": null,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 22,
+   "result": null
+  },
+  "0xbe7ab7f76a8324e09fa84d720f749ea41984dd9495c4efdd6fdc28a749f15442:no": {
+   "tier": "poly",
+   "q": "Exact Score: FK Zemun 0 - 0 FK Radnicki 1923 Kragujevac?",
+   "label": "No",
+   "slug": "srb-zem-rkg-2026-11-28-exact-score-0-0",
+   "market_id": "7354150",
+   "side": "no",
+   "score": 22,
+   "whales": 1,
+   "invested": 1664,
+   "start": "2026-11-28",
+   "kalshi": "Polymarket only",
+   "kprice": null,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 22,
+   "result": null
+  },
+  "0xede49e484e62e84b41badb3a38a51d258bc3c54a48dc7c27d1698e7471a70bbd:no": {
+   "tier": "poly",
+   "q": "76ers vs. Rockets: 1H Moneyline",
+   "label": "Rockets",
+   "slug": "nba-phi-hou-2026-11-28-1h-moneyline",
+   "market_id": "7417757",
+   "side": "no",
+   "score": 21,
+   "whales": 1,
+   "invested": 1218,
+   "start": "Sat Nov 28 \u00b7 5:30 PM PT",
+   "kalshi": "Polymarket only",
+   "kprice": null,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 21,
+   "result": null
+  },
+  "0x5ae32be3559d52dbd98fd03c2d3254a2fb4487a6c0716b15f445eeed3efd07a6:no": {
+   "tier": "props",
+   "q": "Kyshawn George: Points O/U 19.5",
+   "label": "Kyshawn George under 19.5 points",
+   "slug": "nba-orl-was-2026-11-28-points-kyshawn-george-19pt5",
+   "market_id": "7406163",
+   "side": "no",
+   "score": 21,
+   "whales": 1,
+   "invested": 1274,
+   "start": "Sat Nov 28 \u00b7 2:00 PM PT",
+   "kalshi": "BUY NO Kyshawn George: 20+ points @ 96\u00a2",
+   "kprice": 0.96,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 21,
+   "result": null
+  },
+  "0x915a8b79a8cbf6022990fed615742cde6cb220af6cbecfd90385531e57b495f6:no": {
+   "tier": "longshots",
+   "q": "Tennessee vs. Vanderbilt",
+   "label": "Vanderbilt",
+   "slug": "cfb-tenn-vand-2026-11-28",
+   "market_id": "7052437",
+   "side": "no",
+   "score": 34,
+   "whales": 3,
+   "invested": 9476,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY YES Vanderbilt @ 16\u00a2",
+   "kprice": 0.16,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 34,
+   "result": null
+  },
+  "0x43975f6d3164790e33acf9461a2568922b7ba2bff836be87a44602e812ac6360:yes": {
+   "tier": "longshots",
+   "q": "Auburn vs. Alabama",
+   "label": "Auburn",
+   "slug": "cfb-aubrn-ala-2026-11-28",
+   "market_id": "7051176",
+   "side": "yes",
+   "score": 31,
+   "whales": 3,
+   "invested": 6775,
+   "start": "Sat Nov 28 \u00b7 4:30 PM PT",
+   "kalshi": "BUY YES Auburn @ 19\u00a2",
+   "kprice": 0.19,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 31,
+   "result": null
+  },
+  "0x7e826ea409f035e02a936e80c3870a760f9118c533d649bbc86eea67f7eaccee:no": {
+   "tier": "top",
+   "q": "Falcons vs. Vikings",
+   "label": "Vikings",
+   "slug": "nfl-atl-min-2026-11-29",
+   "market_id": "6902917",
+   "side": "no",
+   "score": 30,
+   "whales": 1,
+   "invested": 52500,
+   "start": "Sun Nov 29 \u00b7 10:00 AM PT",
+   "kalshi": "BUY YES Minnesota @ 74\u00a2",
+   "kprice": 0.74,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 30,
+   "result": null
+  },
+  "0x7a7f7d7dcf69d3da887bf3732e7b4b2e8027ddad31395723d59ff759fe9bde56:yes": {
+   "tier": "top",
+   "q": "Pacers vs. Bulls",
+   "label": "Pacers",
+   "slug": "nba-ind-chi-2026-11-28",
+   "market_id": "7031353",
+   "side": "yes",
+   "score": 25,
+   "whales": 1,
+   "invested": 42704,
+   "start": "Sat Nov 28 \u00b7 5:00 PM PT",
+   "kalshi": "BUY YES Indiana @ 57\u00a2",
+   "kprice": 0.57,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 25,
+   "result": null
+  },
+  "0xc430f3be778db0798170170661669f1bb9635fe8628a4c618da2dfe6fe672423:no": {
+   "tier": "fun",
+   "q": "Spread: Oklahoma State (-5.5)",
+   "label": "Oklahoma State +5.5 or better for the other side",
+   "slug": "cfb-kan-okst-2026-11-28-spread-home-5pt5",
+   "market_id": "7051109",
+   "side": "no",
+   "score": 20,
+   "whales": 1,
+   "invested": 36234,
+   "start": "Sat Nov 28 \u00b7 3:15 PM PT",
+   "kalshi": "BUY NO Oklahoma St. wins by over 5.5 points @ 64\u00a2",
+   "kprice": 0.64,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 20,
+   "result": null
+  },
+  "0x32b0b46f525a294924a3fe75ac0eae4bd0169fe1d162a30e6f76467c2ea2935d:yes": {
+   "tier": "top",
+   "q": "Pittsburgh vs. California: O/U 47.5",
+   "label": "OVER",
+   "slug": "cfb-pitt-cah-2026-11-28-total-47pt5",
+   "market_id": "7051488",
+   "side": "yes",
+   "score": 19,
+   "whales": 1,
+   "invested": 24499,
+   "start": "Sat Nov 28 \u00b7 4:30 PM PT",
+   "kalshi": "BUY YES Over 47.5 points @ 49\u00a2",
+   "kprice": 0.49,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 19,
+   "result": null
+  },
+  "0xc430f3be778db0798170170661669f1bb9635fe8628a4c618da2dfe6fe672423:yes": {
+   "tier": "biggest",
+   "q": "Spread: Oklahoma State (-5.5)",
+   "label": "Oklahoma State -5.5",
+   "slug": "cfb-kan-okst-2026-11-28-spread-home-5pt5",
+   "market_id": "7051109",
+   "side": "yes",
+   "score": 36,
+   "whales": 4,
+   "invested": 31603,
+   "start": "Sat Nov 28 \u00b7 3:15 PM PT",
+   "kalshi": "BUY YES Oklahoma St. wins by over 5.5 points @ 37\u00a2",
+   "kprice": 0.37,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 36,
+   "result": null
+  },
+  "0x299ca6b4de69d1d046e0fb21626706b53c137816977189d3eb3396c13fc9a41d:no": {
+   "tier": "biggest",
+   "q": "Nets vs. Hornets: O/U 212.5",
+   "label": "UNDER",
+   "slug": "nba-bkn-cha-2026-11-28-total-212pt5",
+   "market_id": "7401944",
+   "side": "no",
+   "score": 32,
+   "whales": 3,
+   "invested": 36840,
+   "start": "Sat Nov 28 \u00b7 3:00 PM PT",
+   "kalshi": "No Kalshi match",
+   "kprice": null,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 32,
+   "result": null
+  },
+  "0x3080e0b048def690e1c875d2c8f492998ef7f80fffe82bd4523965da28f91b32:no": {
+   "tier": "fun",
+   "q": "Spread: Alabama (-13.5)",
+   "label": "Alabama +13.5 or better for the other side",
+   "slug": "cfb-aubrn-ala-2026-11-28-spread-home-13pt5",
+   "market_id": "7051202",
+   "side": "no",
+   "score": 26,
+   "whales": 1,
+   "invested": 17557,
+   "start": "Sat Nov 28 \u00b7 4:30 PM PT",
+   "kalshi": "BUY NO Alabama wins by over 13.5 points @ 52\u00a2",
+   "kprice": 0.52,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 26,
+   "result": null
+  },
+  "0x0c05aef971e46fab50664b3772bed1e69c9bcc63017574d76bda58420370a79c:no": {
+   "tier": "top",
+   "q": "Counter-Strike: TheMongolz vs FlyQuest (BO1) - PGL Major Singapore Stage 2",
+   "label": "FlyQuest",
+   "slug": "cs2-mglz-fly-2026-11-29",
+   "market_id": "7422628",
+   "side": "no",
+   "score": 20,
+   "whales": 2,
+   "invested": 19983,
+   "start": "Sat Nov 28 \u00b7 11:00 PM PT",
+   "kalshi": "BUY YES FlyQuest @ 34\u00a2",
+   "kprice": 0.34,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 20,
+   "result": null
+  },
+  "0x4216ae055f6cc4b8299c7b57159b36404f3820959ed4855874b119af5abad8ba:no": {
+   "tier": "top",
+   "q": "Capitals vs. Blues",
+   "label": "Blues",
+   "slug": "nhl-wsh-stl-2026-11-28",
+   "market_id": "6535857",
+   "side": "no",
+   "score": 39,
+   "whales": 4,
+   "invested": 22858,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY YES St. Louis @ 43\u00a2",
+   "kprice": 0.43,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 39,
+   "result": null
+  },
+  "0x128c247cf2d0d04a8d4ffbbce7748fc40be6dd975dd013ebe3034a8a7d5bbefb:no": {
+   "tier": "fun",
+   "q": "Tennessee vs. Vanderbilt: O/U 43.5",
+   "label": "UNDER",
+   "slug": "cfb-tenn-vand-2026-11-28-total-43pt5",
+   "market_id": "7052472",
+   "side": "no",
+   "score": 30,
+   "whales": 3,
+   "invested": 21727,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY NO Over 43.5 points @ 54\u00a2",
+   "kprice": 0.54,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 30,
+   "result": null
+  },
+  "0x4216ae055f6cc4b8299c7b57159b36404f3820959ed4855874b119af5abad8ba:yes": {
+   "tier": "fun",
+   "q": "Capitals vs. Blues",
+   "label": "Capitals",
+   "slug": "nhl-wsh-stl-2026-11-28",
+   "market_id": "6535857",
+   "side": "yes",
+   "score": 20,
+   "whales": 2,
+   "invested": 14295,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY YES Washington @ 59\u00a2",
+   "kprice": 0.59,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 20,
+   "result": null
+  },
+  "0xc21838ea949bba94068162f736c84c0ce6d75df742a61d10709f65634c5c5702:yes": {
+   "tier": "fun",
+   "q": "Spread: Hurricanes (-1.5)",
+   "label": "Hurricanes -1.5",
+   "slug": "nhl-ott-car-2026-11-28-spread-home-1pt5",
+   "market_id": "7395815",
+   "side": "yes",
+   "score": 28,
+   "whales": 1,
+   "invested": 12834,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY YES Carolina wins by over 1.5 goals @ 48\u00a2",
+   "kprice": 0.48,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 28,
+   "result": null
+  },
+  "0x75494f6c88df9bb1ee07e1e2e839bbdd4ec75d361346a9aa32bda6d5436c8c11:yes": {
+   "tier": "fun",
+   "q": "Spread: Devils (-1.5)",
+   "label": "Devils -1.5",
+   "slug": "nhl-wpg-nj-2026-11-28-spread-home-1pt5",
+   "market_id": "7395825",
+   "side": "yes",
+   "score": 28,
+   "whales": 1,
+   "invested": 12254,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY YES New Jersey wins by over 1.5 goals @ 42\u00a2",
+   "kprice": 0.42,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 28,
+   "result": null
+  },
+  "0x6219d6a86549d8b4aadf98683e17900c3896e82080838356eb4a59d94f451ca9:no": {
+   "tier": "fun",
+   "q": "Spread: Tennessee (-14.5)",
+   "label": "Tennessee +14.5 or better for the other side",
+   "slug": "cfb-tenn-vand-2026-11-28-spread-away-14pt5",
+   "market_id": "7052441",
+   "side": "no",
+   "score": 52,
+   "whales": 4,
+   "invested": 10326,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY NO Tennessee wins by over 14.5 points @ 53\u00a2",
+   "kprice": 0.53,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 52,
+   "result": null
+  },
+  "0x3675f8e91c99420bb4e27b540e2273c591d36084204dd2d775920e74247aaa43:yes": {
+   "tier": "fun",
+   "q": "Senators vs. Hurricanes",
+   "label": "Senators",
+   "slug": "nhl-ott-car-2026-11-28",
+   "market_id": "6535877",
+   "side": "yes",
+   "score": 39,
+   "whales": 3,
+   "invested": 9937,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY YES Ottawa @ 31\u00a2",
+   "kprice": 0.31,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 39,
+   "result": null
+  },
+  "0x1165a10e7f4e8badd613e02dbed1ad0873118e5aaa63103346b7934105bdbbfa:no": {
+   "tier": "fun",
+   "q": "Spread: Flames (-1.5)",
+   "label": "Flames +1.5 or better for the other side",
+   "slug": "nhl-cal-nyr-2026-11-28-spread-away-1pt5",
+   "market_id": "7395844",
+   "side": "no",
+   "score": 34,
+   "whales": 2,
+   "invested": 6351,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY NO Calgary wins by over 1.5 goals @ 78\u00a2",
+   "kprice": 0.78,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 34,
+   "result": null
+  },
+  "0xc3ba18447a9dc43a7fa5a600de18e0fb4d8327f920698fdf3428edfd2b5c9453:no": {
+   "tier": "fun",
+   "q": "Spread: Indiana (-21.5)",
+   "label": "Indiana +21.5 or better for the other side",
+   "slug": "cfb-pur-ind-2026-11-28-spread-home-21pt5",
+   "market_id": "7271477",
+   "side": "no",
+   "score": 30,
+   "whales": 2,
+   "invested": 5459,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY NO Indiana wins by over 21.5 points @ 45\u00a2",
+   "kprice": 0.45,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 30,
+   "result": null
+  },
+  "0xebf021078e8668c8e3a746d71465203c7e66c0c843ac6008c8938b66c2a6b1dd:no": {
+   "tier": "fun",
+   "q": "Senators vs. Hurricanes: O/U 6.5",
+   "label": "UNDER",
+   "slug": "nhl-ott-car-2026-11-28-total-6pt5",
+   "market_id": "6535880",
+   "side": "no",
+   "score": 30,
+   "whales": 2,
+   "invested": 5104,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY NO Over 6.5 goals scored @ 55\u00a2",
+   "kprice": 0.55,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 30,
+   "result": null
+  },
+  "0x915a8b79a8cbf6022990fed615742cde6cb220af6cbecfd90385531e57b495f6:yes": {
+   "tier": "fun",
+   "q": "Tennessee vs. Vanderbilt",
+   "label": "Tennessee",
+   "slug": "cfb-tenn-vand-2026-11-28",
+   "market_id": "7052437",
+   "side": "yes",
+   "score": 10,
+   "whales": 1,
+   "invested": 4875,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY YES Tennessee @ 86\u00a2",
+   "kprice": 0.86,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 10,
+   "result": null
+  },
+  "0x12cab4c288450328820ba8f2845e68ec8755d078067dc53bb12973f8d0d47b82:yes": {
+   "tier": "top",
+   "q": "Maple Leafs vs. Penguins",
+   "label": "Maple Leafs",
+   "slug": "nhl-tor-pit-2026-11-28",
+   "market_id": "6535862",
+   "side": "yes",
+   "score": 15,
+   "whales": 2,
+   "invested": 4183,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY YES Toronto @ 47\u00a2",
+   "kprice": 0.47,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 15,
+   "result": null
+  },
+  "0x0271c82921163b6e68b71abdcb6eec11ee1e2a43aeac263172abfded27c14a3c:no": {
+   "tier": "fun",
+   "q": "Jets vs. Devils",
+   "label": "Devils",
+   "slug": "nhl-wpg-nj-2026-11-28",
+   "market_id": "6535872",
+   "side": "no",
+   "score": 29,
+   "whales": 2,
+   "invested": 3650,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY YES New Jersey @ 63\u00a2",
+   "kprice": 0.63,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 29,
+   "result": null
+  },
+  "0x2c8967d77c0c1a2866d88d441a41d215ea4fe8895e9c070d590b4e944f6ab052:yes": {
+   "tier": "fun",
+   "q": "Flames vs. Rangers",
+   "label": "Flames",
+   "slug": "nhl-cal-nyr-2026-11-28",
+   "market_id": "6535867",
+   "side": "yes",
+   "score": 33,
+   "whales": 1,
+   "invested": 3000,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY YES Calgary @ 41\u00a2",
+   "kprice": 0.41,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 33,
+   "result": null
+  },
+  "0x86cacec7c10bd1336415bd7f52f91fa589530202d345b30e50625bdbb9193371:yes": {
+   "tier": "fun",
+   "q": "Predators vs. Red Wings",
+   "label": "Predators",
+   "slug": "nhl-nsh-det-2026-11-28",
+   "market_id": "6535882",
+   "side": "yes",
+   "score": 24,
+   "whales": 1,
+   "invested": 2785,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY YES Nashville @ 54\u00a2",
+   "kprice": 0.54,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 24,
+   "result": null
+  },
+  "0xe98ca60a2d3bfa48ff84422c798e0cf66f8f551443060c10660f8598700a75ed:yes": {
+   "tier": "top",
+   "q": "Predators vs. Red Wings: O/U 5.5",
+   "label": "OVER",
+   "slug": "nhl-nsh-det-2026-11-28-total-5pt5",
+   "market_id": "6535884",
+   "side": "yes",
+   "score": 11,
+   "whales": 1,
+   "invested": 2750,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY YES Over 5.5 goals scored @ 56\u00a2",
+   "kprice": 0.56,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 11,
+   "result": null
+  },
+  "0x910dc30e48e8cddcd574d687b311f742cb6a6ac9d12d386d49e89106858e0eba:no": {
+   "tier": "fun",
+   "q": "Spread: Capitals (-1.5)",
+   "label": "Capitals +1.5 or better for the other side",
+   "slug": "nhl-wsh-stl-2026-11-28-spread-away-1pt5",
+   "market_id": "7400375",
+   "side": "no",
+   "score": 33,
+   "whales": 1,
+   "invested": 2560,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY NO Washington wins by over 1.5 goals @ 66\u00a2",
+   "kprice": 0.66,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 33,
+   "result": null
+  },
+  "0x6219d6a86549d8b4aadf98683e17900c3896e82080838356eb4a59d94f451ca9:yes": {
+   "tier": "top",
+   "q": "Spread: Tennessee (-14.5)",
+   "label": "Tennessee -14.5",
+   "slug": "cfb-tenn-vand-2026-11-28-spread-away-14pt5",
+   "market_id": "7052441",
+   "side": "yes",
+   "score": 13,
+   "whales": 2,
+   "invested": 2509,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY YES Tennessee wins by over 14.5 points @ 48\u00a2",
+   "kprice": 0.48,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
+   "scans": 1,
+   "first_score": 13,
+   "result": null
+  },
+  "0xfda20cf7d113cce484319fedcc26aa350ff00fbd7bd91e3f72ee0d682777193e:yes": {
+   "tier": "fun",
+   "q": "Jets vs. Devils: O/U 6.5",
+   "label": "OVER",
+   "slug": "nhl-wpg-nj-2026-11-28-total-6pt5",
+   "market_id": "6535875",
+   "side": "yes",
+   "score": 22,
+   "whales": 1,
+   "invested": 1757,
+   "start": "Sat Nov 28 \u00b7 4:00 PM PT",
+   "kalshi": "BUY YES Over 6.5 goals scored @ 48\u00a2",
+   "kprice": 0.48,
+   "last_seen": 1795910106,
+   "first_seen": 1795910106,
    "scans": 1,
    "first_score": 22,
    "result": null
