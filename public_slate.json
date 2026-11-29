@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795935832,
-  "updatedAt": "Sat Nov 28 \u00b7 11:03 PM PT",
+  "ts": 1795936117,
+  "updatedAt": "Sat Nov 28 \u00b7 11:08 PM PT",
   "picks": [
     {
       "ticker": "KXCS2GAME-26NOV290200FLYMGLZ-FLY",
@@ -19,69 +19,6 @@
       "game": "Counter-Strike: TheMongolz vs FlyQuest",
       "startTs": 1795935600,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26NOV28SACHAW-HAW",
-      "yesNo": "Yes",
-      "side": "Hawai'i",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26NOV28SACHAW-SAC",
-      "yesNo": "Yes",
-      "side": "Sacramento State",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW14",
-      "yesNo": "Yes",
-      "side": "Hawai'i wins by over 13.5 points",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "spread",
-      "n": 2
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW8",
-      "yesNo": "Yes",
-      "side": "Hawai'i wins by over 7.5 points",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW3",
-      "yesNo": "No",
-      "side": "Sacramento State Hornets +2.5",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW2",
-      "yesNo": "No",
-      "side": "Sacramento State Hornets +1.5",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW6",
-      "yesNo": "No",
-      "side": "Sacramento State Hornets +5.5",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -175,6 +112,33 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLGAME-26NOV29BALHOU-HOU",
+      "yesNo": "Yes",
+      "side": "Texans",
+      "game": "Houston Texans vs Baltimore Ravens",
+      "startTs": 1795975200,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29BALHOU-BAL",
+      "yesNo": "Yes",
+      "side": "Ravens",
+      "game": "Houston Texans vs Baltimore Ravens",
+      "startTs": 1795975200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29BALHOU-49",
+      "yesNo": "Yes",
+      "side": "Over 48.5",
+      "game": "Houston Texans vs Baltimore Ravens",
+      "startTs": 1795975200,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLGAME-26NOV29NELAC-LAC",
       "yesNo": "Yes",
       "side": "Chargers",
@@ -193,6 +157,33 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLGAME-26NOV29NYJMIA-NYJ",
+      "yesNo": "Yes",
+      "side": "Jets",
+      "game": "Miami Dolphins vs New York Jets",
+      "startTs": 1795975200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ7",
+      "yesNo": "Yes",
+      "side": "New York J wins by over 6.5 points",
+      "game": "Miami Dolphins vs New York Jets",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 2
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ6",
+      "yesNo": "Yes",
+      "side": "New York J wins by over 5.5 points",
+      "game": "Miami Dolphins vs New York Jets",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXLALIGATOTAL-26NOV29DEPBAR-5",
       "yesNo": "Yes",
       "side": "Over 4.5",
@@ -203,7 +194,7 @@
     },
     {
       "ticker": "KXEPLGAME-26NOV29FULBOU-FUL",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Fulham FC not to win",
       "game": "Fulham vs AFC Bournemouth",
       "startTs": 1795961100,
@@ -274,29 +265,38 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26NOV29NYJMIA-NYJ",
+      "ticker": "KXNCAAFGAME-26NOV28SACHAW-SAC",
       "yesNo": "Yes",
-      "side": "Jets",
-      "game": "Miami Dolphins vs New York Jets",
-      "startTs": 1795975200,
+      "side": "Sacramento State",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ7",
+      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW8",
       "yesNo": "Yes",
-      "side": "New York J wins by over 6.5 points",
-      "game": "Miami Dolphins vs New York Jets",
-      "startTs": 1795975200,
+      "side": "Hawai'i wins by over 7.5 points",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
       "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ6",
-      "yesNo": "Yes",
-      "side": "New York J wins by over 5.5 points",
-      "game": "Miami Dolphins vs New York Jets",
-      "startTs": 1795975200,
+      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW3",
+      "yesNo": "No",
+      "side": "Sacramento State Hornets +2.5",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW2",
+      "yesNo": "No",
+      "side": "Sacramento State Hornets +1.5",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
       "bt": "spread",
       "n": 1
     },
@@ -316,24 +316,6 @@
       "game": "Indianapolis Colts vs New York Giants",
       "startTs": 1795975200,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29BALHOU-HOU",
-      "yesNo": "Yes",
-      "side": "Texans",
-      "game": "Houston Texans vs Baltimore Ravens",
-      "startTs": 1795975200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29BALHOU-49",
-      "yesNo": "Yes",
-      "side": "Over 48.5",
-      "game": "Houston Texans vs Baltimore Ravens",
-      "startTs": 1795975200,
-      "bt": "total",
       "n": 1
     },
     {
@@ -396,15 +378,6 @@
       "side": "Brighton & Hove Albion FC to win",
       "game": "Brighton & Hove Albion FC vs Newcastle United FC",
       "startTs": 1795961100,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXJLEAGUEGAME-26NOV29MACVER-MAC",
-      "yesNo": "Yes",
-      "side": "FC Machida Zelvia to win",
-      "game": "Machida Zelvia vs Tokyo Verdy 1969",
-      "startTs": 1795935600,
       "bt": "moneyline",
       "n": 1
     },
