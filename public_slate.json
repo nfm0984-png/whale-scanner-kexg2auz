@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795933144,
-  "updatedAt": "Sat Nov 28 \u00b7 10:19 PM PT",
+  "ts": 1795933431,
+  "updatedAt": "Sat Nov 28 \u00b7 10:23 PM PT",
   "picks": [
     {
       "ticker": "KXCS2GAME-26NOV290100MIBRNIP-NIP",
@@ -11,6 +11,24 @@
       "startTs": 1795932000,
       "bt": "moneyline",
       "n": 3
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290100NEMI100T-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: 100 Thieves vs Nemiga",
+      "startTs": 1795932000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290100NEMI100T-100T",
+      "yesNo": "Yes",
+      "side": "100 Thieves",
+      "game": "Counter-Strike: 100 Thieves vs Nemiga",
+      "startTs": 1795932000,
+      "bt": "moneyline",
+      "n": 2
     },
     {
       "ticker": "KXCS2GAME-26NOV290530ASTFUT-AST",
@@ -85,15 +103,6 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26NOV290100NEMI100T-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: 100 Thieves vs Nemiga",
-      "startTs": 1795932000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXNFLGAME-26NOV29SEASF-SF",
       "yesNo": "Yes",
       "side": "49ers",
@@ -137,6 +146,51 @@
       "startTs": 1795939200,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXNCAAFGAME-26NOV28SACHAW-HAW",
+      "yesNo": "Yes",
+      "side": "Hawai'i",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26NOV28SACHAW-SAC",
+      "yesNo": "Yes",
+      "side": "Sacramento State",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW8",
+      "yesNo": "Yes",
+      "side": "Hawai'i wins by over 7.5 points",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW3",
+      "yesNo": "No",
+      "side": "Sacramento State Hornets +2.5",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW2",
+      "yesNo": "No",
+      "side": "Sacramento State Hornets +1.5",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXLALIGATOTAL-26NOV29DEPBAR-5",
@@ -208,24 +262,6 @@
       "game": "Memphis Grizzlies vs Los Angeles Lakers",
       "startTs": 1795986000,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26NOV28SACHAW-HAW",
-      "yesNo": "Yes",
-      "side": "Hawai'i",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW8",
-      "yesNo": "Yes",
-      "side": "Hawai'i wins by over 7.5 points",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -319,8 +355,17 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26NOV29CRYHUL-CRY",
+      "ticker": "KXJLEAGUEGAME-26NOV29NGEAVI-NGE",
       "yesNo": "Yes",
+      "side": "Nagoya Grampus not to win",
+      "game": "Nagoya Grampus vs Avispa Fukuoka",
+      "startTs": 1795932000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29CRYHUL-CRY",
+      "yesNo": "No",
       "side": "Crystal Palace FC not to win",
       "game": "Crystal Palace vs Hull City",
       "startTs": 1795961100,
