@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795964463,
-  "updatedAt": "Sun Nov 29 \u00b7 7:01 AM PT",
+  "ts": 1795964753,
+  "updatedAt": "Sun Nov 29 \u00b7 7:05 AM PT",
   "picks": [
     {
       "ticker": "KXEPLGAME-26NOV29SUNTOT-TOT",
@@ -10,7 +10,7 @@
       "game": "Sunderland vs Tottenham Hotspur",
       "startTs": 1795961100,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXEPLGAME-26NOV29ARSMCI-ARS",
@@ -221,7 +221,7 @@
     },
     {
       "ticker": "KXEPLGAME-26NOV29BRINEW-NEW",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Newcastle United FC not to win",
       "game": "Brighton & Hove Albion FC vs Newcastle United FC",
       "startTs": 1795961100,
@@ -262,24 +262,6 @@
       "game": "Los Angeles Chargers vs New England Patriots",
       "startTs": 1795986300,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEAGAME-26NOV29SASNAP-NAP",
-      "yesNo": "Yes",
-      "side": "SSC Napoli to win",
-      "game": "Sassuolo vs Napoli",
-      "startTs": 1795960800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEATOTAL-26NOV29SASNAP-2",
-      "yesNo": "No",
-      "side": "Under 1.5",
-      "game": "Sassuolo vs Napoli",
-      "startTs": 1795960800,
-      "bt": "total",
       "n": 1
     },
     {
@@ -351,6 +333,24 @@
       "side": "Commanders",
       "game": "Arizona Cardinals vs Washington Commanders",
       "startTs": 1795987500,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEAGAME-26NOV29SASNAP-NAP",
+      "yesNo": "Yes",
+      "side": "SSC Napoli to win",
+      "game": "Sassuolo vs Napoli",
+      "startTs": 1795960800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEREDIVISIEGAME-26NOV29FORHEE-FOR",
+      "yesNo": "Yes",
+      "side": "Fortuna Sittard to win",
+      "game": "Fortuna Sittard vs Heerenveen",
+      "startTs": 1795959000,
       "bt": "moneyline",
       "n": 1
     },
@@ -428,7 +428,7 @@
     },
     {
       "ticker": "KXLALIGA2GAME-26NOV29MALCAS-MAL",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "RCD Mallorca not to win",
       "game": "Mallorca vs Castell\u00f3n",
       "startTs": 1795965300,
@@ -490,11 +490,11 @@
       "n": 1
     },
     {
-      "ticker": "KXITFWMATCH-26NOV29STRROU-ROU",
+      "ticker": "KXCS2GAME-26NOV300100MIBRTL-TL",
       "yesNo": "Yes",
-      "side": "Ruth Roura Llaverias",
-      "game": "W75 Florian\u00f3polis: Valeriya Strakhova vs Ruth Roura Llaverias",
-      "startTs": 1795961338,
+      "side": "Liquid",
+      "game": "Counter-Strike: Liquid vs MIBR",
+      "startTs": 1796018400,
       "bt": "moneyline",
       "n": 1
     },
@@ -504,6 +504,15 @@
       "side": "Anton Chekhov",
       "game": "Soma Bay 2: Iiro Vasa vs Anton Chekhov",
       "startTs": 1795957800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26NOV29TRUHOL-TRU",
+      "yesNo": "Yes",
+      "side": "Juan Esteban Trujillo Hernandez",
+      "game": "Bogota (Los Lagartos): Juan Esteban Trujillo Hernandez vs Nicolas Hollender",
+      "startTs": 1795964400,
       "bt": "moneyline",
       "n": 1
     },
