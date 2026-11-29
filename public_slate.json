@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795914324,
-  "updatedAt": "Sat Nov 28 \u00b7 5:05 PM PT",
+  "ts": 1795914608,
+  "updatedAt": "Sat Nov 28 \u00b7 5:10 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26NOV28OKCMIL-OKC",
@@ -58,15 +58,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBATOTAL-26NOV28OKCMIL-225",
-      "yesNo": "No",
-      "side": "Under 224.5",
-      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
-      "startTs": 1795914000,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNBATOTAL-26NOV28OKCMIL-229",
       "yesNo": "Yes",
       "side": "Over 228.5",
@@ -82,6 +73,33 @@
       "game": "Milwaukee Bucks vs Oklahoma City Thunder",
       "startTs": 1795914000,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV28OKCMIL-225",
+      "yesNo": "No",
+      "side": "Under 224.5",
+      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
+      "startTs": 1795914000,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV28INDCHI-CHI",
+      "yesNo": "Yes",
+      "side": "Bulls",
+      "game": "Chicago Bulls vs Indiana Pacers",
+      "startTs": 1795914000,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV28INDCHI-IND",
+      "yesNo": "Yes",
+      "side": "Pacers",
+      "game": "Chicago Bulls vs Indiana Pacers",
+      "startTs": 1795914000,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -103,13 +121,40 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV28INDCHI-CHI",
+      "ticker": "KXNFLGAME-26NOV29SEASF-SF",
       "yesNo": "Yes",
-      "side": "Bulls",
-      "game": "Chicago Bulls vs Indiana Pacers",
-      "startTs": 1795914000,
+      "side": "49ers",
+      "game": "San Francisco 49ers vs Seattle Seahawks",
+      "startTs": 1795987500,
       "bt": "moneyline",
-      "n": 3
+      "n": 2
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29SEASF-SEA",
+      "yesNo": "Yes",
+      "side": "Seahawks",
+      "game": "San Francisco 49ers vs Seattle Seahawks",
+      "startTs": 1795987500,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26NOV28CGYNYR-NYR",
+      "yesNo": "Yes",
+      "side": "Rangers",
+      "game": "New York Rangers vs Calgary Flames",
+      "startTs": 1795910400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26NOV28CGYNYR-CGY",
+      "yesNo": "Yes",
+      "side": "Flames",
+      "game": "New York Rangers vs Calgary Flames",
+      "startTs": 1795910400,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXNBAGAME-26NOV28BKNCHA-BKN",
@@ -139,33 +184,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26NOV29SEASF-SF",
-      "yesNo": "Yes",
-      "side": "49ers",
-      "game": "San Francisco 49ers vs Seattle Seahawks",
-      "startTs": 1795987500,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29SEASF-SEA",
-      "yesNo": "Yes",
-      "side": "Seahawks",
-      "game": "San Francisco 49ers vs Seattle Seahawks",
-      "startTs": 1795987500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLGAME-26NOV28WSHSTL-WSH",
-      "yesNo": "Yes",
-      "side": "Capitals",
-      "game": "St. Louis Blues vs Washington Capitals",
-      "startTs": 1795910400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNHLGAME-26NOV28WSHSTL-STL",
       "yesNo": "Yes",
       "side": "Blues",
@@ -175,21 +193,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNHLGAME-26NOV28CGYNYR-NYR",
+      "ticker": "KXNHLTOTAL-26NOV28WSHSTL-7",
       "yesNo": "Yes",
-      "side": "Rangers",
-      "game": "New York Rangers vs Calgary Flames",
+      "side": "Over 6.5",
+      "game": "St. Louis Blues vs Washington Capitals",
       "startTs": 1795910400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLGAME-26NOV28CGYNYR-CGY",
-      "yesNo": "Yes",
-      "side": "Flames",
-      "game": "New York Rangers vs Calgary Flames",
-      "startTs": 1795910400,
-      "bt": "moneyline",
+      "bt": "total",
       "n": 1
     },
     {
@@ -220,7 +229,7 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28ASUARIZ-ARIZ",
+      "ticker": "KXNCAAFGAME-26NOV28ASUARIZ-ASU",
       "yesNo": "Yes",
       "side": "Arizona",
       "game": "Arizona Wildcats vs Arizona State Sun Devils",
@@ -316,51 +325,6 @@
       "game": "Florida Panthers vs Tampa Bay Lightning",
       "startTs": 1795906800,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGAMXGAME-26NOV28ATLTOL-TOL",
-      "yesNo": "No",
-      "side": "Deportivo Toluca FC not to win",
-      "game": "Atlas FC vs Deportivo Toluca FC",
-      "startTs": 1795914000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGAMXGAME-26NOV28ATLTOL-ATL",
-      "yesNo": "No",
-      "side": "Atlas FC not to win",
-      "game": "Atlas FC vs Deportivo Toluca FC",
-      "startTs": 1795914000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28TENNVAN-TENN14",
-      "yesNo": "No",
-      "side": "Vanderbilt Commodores +13.5",
-      "game": "Vanderbilt Commodores vs Tennessee Volunteers",
-      "startTs": 1795910400,
-      "bt": "spread",
-      "n": 3
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28TENNVAN-TENN15",
-      "yesNo": "No",
-      "side": "Vanderbilt Commodores +14.5",
-      "game": "Vanderbilt Commodores vs Tennessee Volunteers",
-      "startTs": 1795910400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28TENNVAN-TENN12",
-      "yesNo": "No",
-      "side": "Vanderbilt Commodores +11.5",
-      "game": "Vanderbilt Commodores vs Tennessee Volunteers",
-      "startTs": 1795910400,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -499,6 +463,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26NOV28TENNVAN-TENN14",
+      "yesNo": "No",
+      "side": "Vanderbilt Commodores +13.5",
+      "game": "Vanderbilt Commodores vs Tennessee Volunteers",
+      "startTs": 1795910400,
+      "bt": "spread",
+      "n": 2
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TENNVAN-TENN15",
+      "yesNo": "No",
+      "side": "Vanderbilt Commodores +14.5",
+      "game": "Vanderbilt Commodores vs Tennessee Volunteers",
+      "startTs": 1795910400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26NOV290200TLNAVI-NAVI",
       "yesNo": "Yes",
       "side": "Natus Vincere",
@@ -558,6 +540,24 @@
       "side": "Timberwolves",
       "game": "Sacramento Kings vs Minnesota Timberwolves",
       "startTs": 1796004000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGAMXGAME-26NOV28ATLTOL-TOL",
+      "yesNo": "No",
+      "side": "Deportivo Toluca FC not to win",
+      "game": "Atlas FC vs Deportivo Toluca FC",
+      "startTs": 1795914000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGAMXGAME-26NOV28ATLTOL-ATL",
+      "yesNo": "No",
+      "side": "Atlas FC not to win",
+      "game": "Atlas FC vs Deportivo Toluca FC",
+      "startTs": 1795914000,
       "bt": "moneyline",
       "n": 1
     },
@@ -631,15 +631,6 @@
       "game": "Alabama Crimson Tide vs Auburn Tigers",
       "startTs": 1795912200,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28AUBALA-54",
-      "yesNo": "Yes",
-      "side": "Over 53.5",
-      "game": "Alabama Crimson Tide vs Auburn Tigers",
-      "startTs": 1795912200,
-      "bt": "total",
       "n": 1
     },
     {
@@ -823,6 +814,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26NOV28PURIND-IND24",
+      "yesNo": "No",
+      "side": "Purdue Boilermakers +23.5",
+      "game": "Indiana Hoosiers vs Purdue Boilermakers",
+      "startTs": 1795910400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFSPREAD-26NOV28PURIND-IND14",
       "yesNo": "No",
       "side": "Purdue Boilermakers +13.5",
@@ -841,12 +841,21 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28PURIND-44",
-      "yesNo": "Yes",
-      "side": "Over 43.5",
-      "game": "Indiana Hoosiers vs Purdue Boilermakers",
+      "ticker": "KXNCAAFSPREAD-26NOV28TENNVAN-TENN14",
+      "yesNo": "No",
+      "side": "Vanderbilt Commodores +13.5",
+      "game": "Vanderbilt Commodores vs Tennessee Volunteers",
       "startTs": 1795910400,
-      "bt": "total",
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TENNVAN-TENN12",
+      "yesNo": "No",
+      "side": "Vanderbilt Commodores +11.5",
+      "game": "Vanderbilt Commodores vs Tennessee Volunteers",
+      "startTs": 1795910400,
+      "bt": "spread",
       "n": 1
     },
     {
