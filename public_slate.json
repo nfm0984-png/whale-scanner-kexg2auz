@@ -1,16 +1,25 @@
 {
   "source": "whale",
-  "ts": 1795965485,
-  "updatedAt": "Sun Nov 29 \u00b7 7:18 AM PT",
+  "ts": 1795965731,
+  "updatedAt": "Sun Nov 29 \u00b7 7:22 AM PT",
   "picks": [
     {
-      "ticker": "KXLALIGAGAME-26NOV29DEPBAR-BAR",
-      "yesNo": "Yes",
-      "side": "FC Barcelona to win",
-      "game": "Deportivo vs Barcelona",
-      "startTs": 1795965300,
+      "ticker": "KXEPLGAME-26NOV29ARSMCI-ARS",
+      "yesNo": "No",
+      "side": "Arsenal FC not to win",
+      "game": "Arsenal FC vs Manchester City FC",
+      "startTs": 1795969800,
       "bt": "moneyline",
-      "n": 3
+      "n": 2
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29ARSMCI-TIE",
+      "yesNo": "No",
+      "side": "NO DRAW",
+      "game": "Arsenal FC vs Manchester City FC",
+      "startTs": 1795969800,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXEPLGAME-26NOV29SUNTOT-TOT",
@@ -49,39 +58,30 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLTOTAL-26NOV29BALHOU-49",
+      "ticker": "KXNFLSPREAD-26NOV29BALHOU-HOU5",
+      "yesNo": "No",
+      "side": "Ravens +4.5",
+      "game": "Houston Texans vs Baltimore Ravens",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29BALHOU-47",
       "yesNo": "Yes",
-      "side": "Over 48.5",
+      "side": "Over 46.5",
       "game": "Houston Texans vs Baltimore Ravens",
       "startTs": 1795975200,
       "bt": "total",
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26NOV29ARSMCI-ARS",
+      "ticker": "KXNFLTOTAL-26NOV29BALHOU-49",
       "yesNo": "Yes",
-      "side": "Arsenal FC not to win",
-      "game": "Arsenal FC vs Manchester City FC",
-      "startTs": 1795969800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXEPLGAME-26NOV29ARSMCI-MCI",
-      "yesNo": "Yes",
-      "side": "Manchester City FC to win",
-      "game": "Arsenal FC vs Manchester City FC",
-      "startTs": 1795969800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26NOV29FULBOU-BOU",
-      "yesNo": "Yes",
-      "side": "AFC Bournemouth to win",
-      "game": "Fulham vs AFC Bournemouth",
-      "startTs": 1795961100,
-      "bt": "moneyline",
+      "side": "Over 48.5",
+      "game": "Houston Texans vs Baltimore Ravens",
+      "startTs": 1795975200,
+      "bt": "total",
       "n": 1
     },
     {
@@ -202,6 +202,51 @@
       "n": 1
     },
     {
+      "ticker": "KXEPLGAME-26NOV29FULBOU-BOU",
+      "yesNo": "Yes",
+      "side": "AFC Bournemouth to win",
+      "game": "Fulham vs AFC Bournemouth",
+      "startTs": 1795961100,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29BRINEW-BRI",
+      "yesNo": "Yes",
+      "side": "Brighton & Hove Albion FC to win",
+      "game": "Brighton & Hove Albion FC vs Newcastle United FC",
+      "startTs": 1795961100,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29BRINEW-TIE",
+      "yesNo": "Yes",
+      "side": "DRAW",
+      "game": "Brighton & Hove Albion FC vs Newcastle United FC",
+      "startTs": 1795961100,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29BRINEW-NEW",
+      "yesNo": "No",
+      "side": "Newcastle United FC not to win",
+      "game": "Brighton & Hove Albion FC vs Newcastle United FC",
+      "startTs": 1795961100,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLSPREAD-26NOV29BRINEW-BRI2",
+      "yesNo": "Yes",
+      "side": "Brighton & Hove Albion FC wins by over 1.5",
+      "game": "Brighton & Hove Albion FC vs Newcastle United FC",
+      "startTs": 1795961100,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNBASPREAD-26NOV29DENTOR-DEN4",
       "yesNo": "No",
       "side": "Raptors +3.5",
@@ -238,42 +283,6 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26NOV29BRINEW-BRI",
-      "yesNo": "Yes",
-      "side": "Brighton & Hove Albion FC to win",
-      "game": "Brighton & Hove Albion FC vs Newcastle United FC",
-      "startTs": 1795961100,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXEPLGAME-26NOV29BRINEW-NEW",
-      "yesNo": "Yes",
-      "side": "Newcastle United FC not to win",
-      "game": "Brighton & Hove Albion FC vs Newcastle United FC",
-      "startTs": 1795961100,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLSPREAD-26NOV29BRINEW-BRI2",
-      "yesNo": "Yes",
-      "side": "Brighton & Hove Albion FC wins by over 1.5",
-      "game": "Brighton & Hove Albion FC vs Newcastle United FC",
-      "startTs": 1795961100,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26NOV29CRYHUL-3",
-      "yesNo": "No",
-      "side": "Under 2.5",
-      "game": "Crystal Palace vs Hull City",
-      "startTs": 1795961100,
-      "bt": "total",
-      "n": 2
-    },
-    {
       "ticker": "KXSERIEAGAME-26NOV29ROMMON-ROM",
       "yesNo": "Yes",
       "side": "AS Roma to win",
@@ -288,6 +297,15 @@
       "side": "Jaguars",
       "game": "Jacksonville Jaguars vs Tennessee Titans",
       "startTs": 1795975200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEAGAME-26NOV29SASNAP-NAP",
+      "yesNo": "Yes",
+      "side": "SSC Napoli to win",
+      "game": "Sassuolo vs Napoli",
+      "startTs": 1795960800,
       "bt": "moneyline",
       "n": 1
     },
@@ -346,29 +364,11 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2GAME-26NOV291030TYLIQUID-LIQUID",
-      "yesNo": "Yes",
-      "side": "Team Liquid",
-      "game": "Team Liquid vs Team Yandex",
-      "startTs": 1795966200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXDOTA2GAME-26NOV291030TYLIQUID-TY",
       "yesNo": "Yes",
       "side": "Team Yandex",
       "game": "Team Liquid vs Team Yandex",
       "startTs": 1795966200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEAGAME-26NOV29SASNAP-NAP",
-      "yesNo": "Yes",
-      "side": "SSC Napoli to win",
-      "game": "Sassuolo vs Napoli",
-      "startTs": 1795960800,
       "bt": "moneyline",
       "n": 1
     },
@@ -436,24 +436,6 @@
       "n": 1
     },
     {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV29VASCHE-VAS",
-      "yesNo": "Yes",
-      "side": "Iiro Vasa",
-      "game": "Soma Bay 2: Iiro Vasa vs Anton Chekhov",
-      "startTs": 1795957800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
-      "yesNo": "No",
-      "side": "Buffalo Bulls +7.5",
-      "game": "Buffalo Bulls vs Toledo Rockets",
-      "startTs": 1796490000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXLALIGA2GAME-26NOV29MALCAS-MAL",
       "yesNo": "Yes",
       "side": "RCD Mallorca not to win",
@@ -478,6 +460,15 @@
       "game": "Olympique Lyonnais vs AS Monaco FC - More Markets",
       "startTs": 1795981500,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
+      "yesNo": "No",
+      "side": "Buffalo Bulls +7.5",
+      "game": "Buffalo Bulls vs Toledo Rockets",
+      "startTs": 1796490000,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -535,39 +526,12 @@
       "n": 1
     },
     {
-      "ticker": "KXBUNDESLIGAGAME-26NOV29SCFRBL-SCF",
+      "ticker": "KXATPCHALLENGERMATCH-26NOV29VASCHE-VAS",
       "yesNo": "Yes",
-      "side": "SC Freiburg to win",
-      "game": "SC Freiburg vs RB Leipzig",
-      "startTs": 1795962600,
+      "side": "Iiro Vasa",
+      "game": "Soma Bay 2: Iiro Vasa vs Anton Chekhov",
+      "startTs": 1795957800,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV29TRUHOL-TRU",
-      "yesNo": "Yes",
-      "side": "Juan Esteban Trujillo Hernandez",
-      "game": "Bogota (Los Lagartos): Juan Esteban Trujillo Hernandez vs Nicolas Hollender",
-      "startTs": 1795964400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29BALHOU-47",
-      "yesNo": "No",
-      "side": "Under 46.5",
-      "game": "Houston Texans vs Baltimore Ravens",
-      "startTs": 1795975200,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29LVCLE-41",
-      "yesNo": "Yes",
-      "side": "Over 40.5",
-      "game": "Cleveland Browns vs Las Vegas Raiders",
-      "startTs": 1796001600,
-      "bt": "total",
       "n": 1
     }
   ]
