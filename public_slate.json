@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795928915,
-  "updatedAt": "Sat Nov 28 \u00b7 9:08 PM PT",
+  "ts": 1795929203,
+  "updatedAt": "Sat Nov 28 \u00b7 9:13 PM PT",
   "picks": [
     {
       "ticker": "KXCS2GAME-26NOV290100MIBRNIP-NIP",
@@ -22,48 +22,12 @@
       "n": 2
     },
     {
-      "ticker": "KXCS2GAME-26NOV290100NEMI100T-NEMI",
+      "ticker": "KXNCAAFGAME-26NOV28BAYHOU-HOU",
       "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: 100 Thieves vs Nemiga",
-      "startTs": 1795932000,
+      "side": "Houston",
+      "game": "Houston Cougars vs Baylor Bears",
+      "startTs": 1795919400,
       "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290100NEMI100T-100T",
-      "yesNo": "Yes",
-      "side": "100 Thieves",
-      "game": "Counter-Strike: 100 Thieves vs Nemiga",
-      "startTs": 1795932000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290530ASTFUT-AST",
-      "yesNo": "Yes",
-      "side": "Astralis",
-      "game": "Counter-Strike: FUT Esports vs Astralis",
-      "startTs": 1795948200,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV290530ASTFUT-FUT",
-      "yesNo": "Yes",
-      "side": "FUT Esports",
-      "game": "Counter-Strike: FUT Esports vs Astralis",
-      "startTs": 1795948200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
-      "yesNo": "Yes",
-      "side": "Cleveland wins by over 4.5 points",
-      "game": "Cleveland Browns vs Las Vegas Raiders",
-      "startTs": 1796001600,
-      "bt": "spread",
       "n": 2
     },
     {
@@ -103,6 +67,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-54",
+      "yesNo": "Yes",
+      "side": "Over 53.5",
+      "game": "Houston Cougars vs Baylor Bears",
+      "startTs": 1795919400,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-60",
       "yesNo": "Yes",
       "side": "Over 59.5",
@@ -112,13 +85,49 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-54",
+      "ticker": "KXCS2GAME-26NOV290100NEMI100T-100T",
       "yesNo": "Yes",
-      "side": "Over 53.5",
-      "game": "Houston Cougars vs Baylor Bears",
-      "startTs": 1795919400,
-      "bt": "total",
+      "side": "100 Thieves",
+      "game": "Counter-Strike: 100 Thieves vs Nemiga",
+      "startTs": 1795932000,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290100NEMI100T-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: 100 Thieves vs Nemiga",
+      "startTs": 1795932000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290530ASTFUT-AST",
+      "yesNo": "Yes",
+      "side": "Astralis",
+      "game": "Counter-Strike: FUT Esports vs Astralis",
+      "startTs": 1795948200,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV290530ASTFUT-FUT",
+      "yesNo": "Yes",
+      "side": "FUT Esports",
+      "game": "Counter-Strike: FUT Esports vs Astralis",
+      "startTs": 1795948200,
+      "bt": "moneyline",
       "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
+      "yesNo": "Yes",
+      "side": "Cleveland wins by over 4.5 points",
+      "game": "Cleveland Browns vs Las Vegas Raiders",
+      "startTs": 1796001600,
+      "bt": "spread",
+      "n": 2
     },
     {
       "ticker": "KXNFLGAME-26NOV29SEASF-SF",
@@ -496,15 +505,6 @@
       "game": "Counter-Strike: Eternal Fire vs Lynn Vision",
       "startTs": 1795939200,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGAMXSPREAD-26NOV28AMEMON-MON2",
-      "yesNo": "No",
-      "side": "Am\u00e9rica +1.5",
-      "game": "Am\u00e9rica vs Monterrey",
-      "startTs": 1795921800,
-      "bt": "spread",
       "n": 1
     },
     {
