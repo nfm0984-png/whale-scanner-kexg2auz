@@ -1,26 +1,8 @@
 {
   "source": "whale",
-  "ts": 1795963557,
-  "updatedAt": "Sun Nov 29 \u00b7 6:45 AM PT",
+  "ts": 1795963861,
+  "updatedAt": "Sun Nov 29 \u00b7 6:51 AM PT",
   "picks": [
-    {
-      "ticker": "KXEPLGAME-26NOV29CRYHUL-CRY",
-      "yesNo": "No",
-      "side": "Crystal Palace FC not to win",
-      "game": "Crystal Palace vs Hull City",
-      "startTs": 1795961100,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26NOV29CRYHUL-3",
-      "yesNo": "No",
-      "side": "Under 2.5",
-      "game": "Crystal Palace vs Hull City",
-      "startTs": 1795961100,
-      "bt": "total",
-      "n": 2
-    },
     {
       "ticker": "KXNFLGAME-26NOV29BALHOU-HOU",
       "yesNo": "Yes",
@@ -76,6 +58,15 @@
       "n": 1
     },
     {
+      "ticker": "KXEPLGAME-26NOV29CRYHUL-CRY",
+      "yesNo": "No",
+      "side": "Crystal Palace FC not to win",
+      "game": "Crystal Palace vs Hull City",
+      "startTs": 1795961100,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXEPLGAME-26NOV29SUNTOT-TOT",
       "yesNo": "Yes",
       "side": "Tottenham Hotspur FC to win",
@@ -86,7 +77,7 @@
     },
     {
       "ticker": "KXEPLGAME-26NOV29ARSMCI-ARS",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Arsenal FC not to win",
       "game": "Arsenal FC vs Manchester City FC",
       "startTs": 1795969800,
@@ -148,33 +139,6 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26NOV29BRINEW-BRI",
-      "yesNo": "Yes",
-      "side": "Brighton & Hove Albion FC to win",
-      "game": "Brighton & Hove Albion FC vs Newcastle United FC",
-      "startTs": 1795961100,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXEPLGAME-26NOV29BRINEW-NEW",
-      "yesNo": "No",
-      "side": "Newcastle United FC not to win",
-      "game": "Brighton & Hove Albion FC vs Newcastle United FC",
-      "startTs": 1795961100,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLSPREAD-26NOV29BRINEW-BRI2",
-      "yesNo": "Yes",
-      "side": "Brighton & Hove Albion FC wins by over 1.5",
-      "game": "Brighton & Hove Albion FC vs Newcastle United FC",
-      "startTs": 1795961100,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNBASPREAD-26NOV29DENTOR-DEN4",
       "yesNo": "No",
       "side": "Raptors +3.5",
@@ -190,6 +154,15 @@
       "game": "Toronto Raptors vs Denver Nuggets",
       "startTs": 1795993200,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26NOV29VCFOSA-TIE",
+      "yesNo": "Yes",
+      "side": "DRAW",
+      "game": "Valencia vs Osasuna",
+      "startTs": 1795957200,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -234,6 +207,33 @@
       "side": "Los Angeles L wins by over 3.5 points",
       "game": "Memphis Grizzlies vs Los Angeles Lakers",
       "startTs": 1795986000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29BRINEW-BRI",
+      "yesNo": "Yes",
+      "side": "Brighton & Hove Albion FC to win",
+      "game": "Brighton & Hove Albion FC vs Newcastle United FC",
+      "startTs": 1795961100,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29BRINEW-NEW",
+      "yesNo": "Yes",
+      "side": "Newcastle United FC not to win",
+      "game": "Brighton & Hove Albion FC vs Newcastle United FC",
+      "startTs": 1795961100,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLSPREAD-26NOV29BRINEW-BRI2",
+      "yesNo": "Yes",
+      "side": "Brighton & Hove Albion FC wins by over 1.5",
+      "game": "Brighton & Hove Albion FC vs Newcastle United FC",
+      "startTs": 1795961100,
       "bt": "spread",
       "n": 1
     },
@@ -364,15 +364,6 @@
       "n": 1
     },
     {
-      "ticker": "KXLALIGAGAME-26NOV29VCFOSA-TIE",
-      "yesNo": "Yes",
-      "side": "DRAW",
-      "game": "Valencia vs Osasuna",
-      "startTs": 1795957200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXSERIEAGAME-26NOV29COMJUV-TIE",
       "yesNo": "No",
       "side": "NO DRAW",
@@ -437,7 +428,7 @@
     },
     {
       "ticker": "KXLALIGA2GAME-26NOV29MALCAS-MAL",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "RCD Mallorca not to win",
       "game": "Mallorca vs Castell\u00f3n",
       "startTs": 1795965300,
@@ -495,24 +486,6 @@
       "side": "NO DRAW",
       "game": "SC Freiburg vs RB Leipzig",
       "startTs": 1795962600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGAGAME-26NOV29VCFOSA-OSA",
-      "yesNo": "Yes",
-      "side": "CA Osasuna to win",
-      "game": "Valencia vs Osasuna",
-      "startTs": 1795957200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXITFWMATCH-26NOV29STRROU-ROU",
-      "yesNo": "Yes",
-      "side": "Ruth Roura Llaverias",
-      "game": "W75 Florian\u00f3polis: Valeriya Strakhova vs Ruth Roura Llaverias",
-      "startTs": 1795961338,
       "bt": "moneyline",
       "n": 1
     },
