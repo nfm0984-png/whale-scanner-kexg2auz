@@ -1,17 +1,8 @@
 {
   "source": "whale",
-  "ts": 1795962987,
-  "updatedAt": "Sun Nov 29 \u00b7 6:36 AM PT",
+  "ts": 1795963251,
+  "updatedAt": "Sun Nov 29 \u00b7 6:40 AM PT",
   "picks": [
-    {
-      "ticker": "KXEPLGAME-26NOV29CRYHUL-CRY",
-      "yesNo": "Yes",
-      "side": "Crystal Palace FC not to win",
-      "game": "Crystal Palace vs Hull City",
-      "startTs": 1795961100,
-      "bt": "moneyline",
-      "n": 1
-    },
     {
       "ticker": "KXNFLGAME-26NOV29BALHOU-HOU",
       "yesNo": "Yes",
@@ -64,6 +55,15 @@
       "game": "Miami Dolphins vs New York Jets",
       "startTs": 1795975200,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29CRYHUL-CRY",
+      "yesNo": "Yes",
+      "side": "Crystal Palace FC not to win",
+      "game": "Crystal Palace vs Hull City",
+      "startTs": 1795961100,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -148,6 +148,24 @@
       "n": 1
     },
     {
+      "ticker": "KXEPLGAME-26NOV29FULBOU-FUL",
+      "yesNo": "No",
+      "side": "Fulham FC not to win",
+      "game": "Fulham vs AFC Bournemouth",
+      "startTs": 1795961100,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29FULBOU-BOU",
+      "yesNo": "Yes",
+      "side": "AFC Bournemouth to win",
+      "game": "Fulham vs AFC Bournemouth",
+      "startTs": 1795961100,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXEPLGAME-26NOV29ARSMCI-ARS",
       "yesNo": "Yes",
       "side": "Arsenal FC not to win",
@@ -162,15 +180,6 @@
       "side": "Manchester City FC to win",
       "game": "Arsenal FC vs Manchester City FC",
       "startTs": 1795969800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26NOV29FULBOU-BOU",
-      "yesNo": "Yes",
-      "side": "AFC Bournemouth to win",
-      "game": "Fulham vs AFC Bournemouth",
-      "startTs": 1795961100,
       "bt": "moneyline",
       "n": 1
     },
@@ -256,24 +265,6 @@
       "n": 1
     },
     {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV29VASCHE-VAS",
-      "yesNo": "Yes",
-      "side": "Iiro Vasa",
-      "game": "Soma Bay 2: Iiro Vasa vs Anton Chekhov",
-      "startTs": 1795957800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV29VASCHE-CHE",
-      "yesNo": "Yes",
-      "side": "Anton Chekhov",
-      "game": "Soma Bay 2: Iiro Vasa vs Anton Chekhov",
-      "startTs": 1795957800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLGAME-26NOV29TENJAC-JAC",
       "yesNo": "Yes",
       "side": "Jaguars",
@@ -288,6 +279,15 @@
       "side": "FC Barcelona to win",
       "game": "Deportivo vs Barcelona",
       "startTs": 1795965300,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26NOV29VCFOSA-OSA",
+      "yesNo": "Yes",
+      "side": "CA Osasuna to win",
+      "game": "Valencia vs Osasuna",
+      "startTs": 1795957200,
       "bt": "moneyline",
       "n": 1
     },
@@ -346,6 +346,15 @@
       "n": 2
     },
     {
+      "ticker": "KXNFLGAME-26NOV29WASARI-WAS",
+      "yesNo": "Yes",
+      "side": "Commanders",
+      "game": "Arizona Cardinals vs Washington Commanders",
+      "startTs": 1795987500,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXSERIEAGAME-26NOV29SASNAP-NAP",
       "yesNo": "Yes",
       "side": "SSC Napoli to win",
@@ -379,15 +388,6 @@
       "game": "San Antonio Spurs vs Boston Celtics",
       "startTs": 1795986000,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGAGAME-26NOV29VCFOSA-OSA",
-      "yesNo": "Yes",
-      "side": "CA Osasuna to win",
-      "game": "Valencia vs Osasuna",
-      "startTs": 1795957200,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -427,26 +427,8 @@
       "n": 1
     },
     {
-      "ticker": "KXALLSVENSKANGAME-26NOV29DEGORG-DEG",
-      "yesNo": "Yes",
-      "side": "Degerfors IF not to win",
-      "game": "Degerfors IF vs Orgryte IS",
-      "startTs": 1795960800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXELITESERIENGAME-26NOV29FFKAFK-FFK",
-      "yesNo": "Yes",
-      "side": "Fredrikstad FK not to win",
-      "game": "Fredrikstad FK vs Aalesunds FK",
-      "startTs": 1795959000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXLALIGA2GAME-26NOV29MALCAS-MAL",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "RCD Mallorca not to win",
       "game": "Mallorca vs Castell\u00f3n",
       "startTs": 1795965300,
@@ -504,6 +486,24 @@
       "side": "NO DRAW",
       "game": "SC Freiburg vs RB Leipzig",
       "startTs": 1795962600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGA2GAME-26NOV29GCFCEU-GCF",
+      "yesNo": "Yes",
+      "side": "Granada CF to win",
+      "game": "Granada vs Ceuta",
+      "startTs": 1795957200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26NOV29VASCHE-CHE",
+      "yesNo": "Yes",
+      "side": "Anton Chekhov",
+      "game": "Soma Bay 2: Iiro Vasa vs Anton Chekhov",
+      "startTs": 1795957800,
       "bt": "moneyline",
       "n": 1
     },
