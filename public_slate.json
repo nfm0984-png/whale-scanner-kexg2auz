@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795927407,
-  "updatedAt": "Sat Nov 28 \u00b7 8:43 PM PT",
+  "ts": 1795927339,
+  "updatedAt": "Sat Nov 28 \u00b7 8:42 PM PT",
   "picks": [
     {
       "ticker": "KXCS2GAME-26NOV290100MIBRNIP-MIBR",
@@ -19,6 +19,42 @@
       "game": "Counter-Strike: NIP vs MIBR",
       "startTs": 1795932000,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29SEASF-SF",
+      "yesNo": "Yes",
+      "side": "49ers",
+      "game": "San Francisco 49ers vs Seattle Seahawks",
+      "startTs": 1795987500,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-MON",
+      "yesNo": "Yes",
+      "side": "CF Monterrey not to win",
+      "game": "Am\u00e9rica vs Monterrey",
+      "startTs": 1795921800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-AME",
+      "yesNo": "Yes",
+      "side": "CF Am\u00e9rica to win",
+      "game": "Am\u00e9rica vs Monterrey",
+      "startTs": 1795921800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGAMXSPREAD-26NOV28AMEMON-MON2",
+      "yesNo": "No",
+      "side": "Am\u00e9rica +1.5",
+      "game": "Am\u00e9rica vs Monterrey",
+      "startTs": 1795921800,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -310,24 +346,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST5",
-      "yesNo": "No",
-      "side": "State +4.5",
-      "game": "Texas State vs Utah State",
-      "startTs": 1795919400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-USU3",
-      "yesNo": "Yes",
-      "side": "Utah St. wins by over 2.5 points",
-      "game": "Texas State vs Utah State",
-      "startTs": 1795919400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26NOV29ATLNYK-NYK",
       "yesNo": "Yes",
       "side": "Knicks",
@@ -365,7 +383,7 @@
     },
     {
       "ticker": "KXJLEAGUEGAME-26NOV29NGEAVI-NGE",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Nagoya Grampus not to win",
       "game": "Nagoya Grampus vs Avispa Fukuoka",
       "startTs": 1795932000,
@@ -415,6 +433,15 @@
       "game": "Manchester City FC vs Leeds United FC",
       "startTs": 1796239800,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST5",
+      "yesNo": "No",
+      "side": "State +4.5",
+      "game": "Texas State vs Utah State",
+      "startTs": 1795919400,
+      "bt": "spread",
       "n": 1
     },
     {
