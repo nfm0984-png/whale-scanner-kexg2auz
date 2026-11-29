@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795929203,
-  "updatedAt": "Sat Nov 28 \u00b7 9:13 PM PT",
+  "ts": 1795929393,
+  "updatedAt": "Sat Nov 28 \u00b7 9:16 PM PT",
   "picks": [
     {
       "ticker": "KXCS2GAME-26NOV290100MIBRNIP-NIP",
@@ -67,18 +67,18 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-54",
+      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-60",
       "yesNo": "Yes",
-      "side": "Over 53.5",
+      "side": "Over 59.5",
       "game": "Houston Cougars vs Baylor Bears",
       "startTs": 1795919400,
       "bt": "total",
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-60",
+      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-54",
       "yesNo": "Yes",
-      "side": "Over 59.5",
+      "side": "Over 53.5",
       "game": "Houston Cougars vs Baylor Bears",
       "startTs": 1795919400,
       "bt": "total",
@@ -148,6 +148,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLGAME-26NOV29NELAC-LAC",
+      "yesNo": "Yes",
+      "side": "Chargers",
+      "game": "Los Angeles Chargers vs New England Patriots",
+      "startTs": 1795986300,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NELAC-NE4",
+      "yesNo": "Yes",
+      "side": "New England wins by over 3.5 points",
+      "game": "Los Angeles Chargers vs New England Patriots",
+      "startTs": 1795986300,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26NOV290200TLNAVI-NAVI",
       "yesNo": "Yes",
       "side": "Natus Vincere",
@@ -175,36 +193,9 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26NOV290530PVIMP-PV",
-      "yesNo": "Yes",
-      "side": "PVISION",
-      "game": "Counter-Strike: Imperial vs PVISION",
-      "startTs": 1795948200,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXCS2MAP-26NOV290530PVIMP-1-PV",
-      "yesNo": "Yes",
-      "side": "PVISION",
-      "game": "Counter-Strike: Imperial vs PVISION",
-      "startTs": 1795948200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26NOV28SACHAW-HAW",
       "yesNo": "Yes",
       "side": "Hawai'i",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26NOV28SACHAW-SAC",
-      "yesNo": "Yes",
-      "side": "Sacramento State",
       "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
       "startTs": 1795924800,
       "bt": "moneyline",
@@ -220,15 +211,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW3",
-      "yesNo": "No",
-      "side": "Sacramento State Hornets +2.5",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW6",
       "yesNo": "No",
       "side": "Sacramento State Hornets +5.5",
@@ -238,12 +220,21 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26NOV28SACHAW-HAW4",
-      "yesNo": "No",
-      "side": "Sacramento State Hornets +3.5",
-      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
-      "startTs": 1795924800,
-      "bt": "spread",
+      "ticker": "KXCS2GAME-26NOV290530PVIMP-PV",
+      "yesNo": "Yes",
+      "side": "PVISION",
+      "game": "Counter-Strike: Imperial vs PVISION",
+      "startTs": 1795948200,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXCS2MAP-26NOV290530PVIMP-1-PV",
+      "yesNo": "Yes",
+      "side": "PVISION",
+      "game": "Counter-Strike: Imperial vs PVISION",
+      "startTs": 1795948200,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -270,24 +261,6 @@
       "side": "Saints +10.5",
       "game": "Cincinnati Bengals vs New Orleans Saints",
       "startTs": 1795975200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29NELAC-LAC",
-      "yesNo": "Yes",
-      "side": "Chargers",
-      "game": "Los Angeles Chargers vs New England Patriots",
-      "startTs": 1795986300,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NELAC-NE4",
-      "yesNo": "Yes",
-      "side": "New England wins by over 3.5 points",
-      "game": "Los Angeles Chargers vs New England Patriots",
-      "startTs": 1795986300,
       "bt": "spread",
       "n": 1
     },
@@ -342,6 +315,42 @@
       "side": "New York J wins by over 5.5 points",
       "game": "Miami Dolphins vs New York Jets",
       "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST5",
+      "yesNo": "No",
+      "side": "State +4.5",
+      "game": "Texas State vs Utah State",
+      "startTs": 1795919400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-USU3",
+      "yesNo": "Yes",
+      "side": "Utah St. wins by over 2.5 points",
+      "game": "Texas State vs Utah State",
+      "startTs": 1795919400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST3",
+      "yesNo": "No",
+      "side": "State +2.5",
+      "game": "Texas State vs Utah State",
+      "startTs": 1795919400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST2",
+      "yesNo": "No",
+      "side": "State +1.5",
+      "game": "Texas State vs Utah State",
+      "startTs": 1795919400,
       "bt": "spread",
       "n": 1
     },
@@ -532,24 +541,6 @@
       "game": "Arizona Wildcats vs Arizona State Sun Devils",
       "startTs": 1795917600,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-USU3",
-      "yesNo": "Yes",
-      "side": "Utah St. wins by over 2.5 points",
-      "game": "Texas State vs Utah State",
-      "startTs": 1795919400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST2",
-      "yesNo": "No",
-      "side": "State +1.5",
-      "game": "Texas State vs Utah State",
-      "startTs": 1795919400,
-      "bt": "spread",
       "n": 1
     },
     {
