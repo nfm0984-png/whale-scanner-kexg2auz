@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795969134,
-  "updatedAt": "Sun Nov 29 \u00b7 8:18 AM PT",
+  "ts": 1795969580,
+  "updatedAt": "Sun Nov 29 \u00b7 8:26 AM PT",
   "picks": [
     {
       "ticker": "KXEPLGAME-26NOV29ARSMCI-ARS",
@@ -10,7 +10,16 @@
       "game": "Arsenal FC vs Manchester City FC",
       "startTs": 1795969800,
       "bt": "moneyline",
-      "n": 5
+      "n": 6
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29ARSMCI-MCI",
+      "yesNo": "Yes",
+      "side": "Manchester City FC not to win",
+      "game": "Arsenal FC vs Manchester City FC",
+      "startTs": 1795969800,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXEPLGAME-26NOV29ARSMCI-TIE",
@@ -20,24 +29,6 @@
       "startTs": 1795969800,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXLALIGAGAME-26NOV29DEPBAR-BAR",
-      "yesNo": "Yes",
-      "side": "FC Barcelona not to win",
-      "game": "Deportivo vs Barcelona",
-      "startTs": 1795965300,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGAGAME-26NOV29DEPBAR-BAR",
-      "yesNo": "Yes",
-      "side": "FC Barcelona to win",
-      "game": "Deportivo vs Barcelona",
-      "startTs": 1795965300,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXDOTA2MAP-26NOV291030TYLIQUID-1-TY",
@@ -65,6 +56,24 @@
       "startTs": 1795966200,
       "bt": "moneyline",
       "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26NOV29DEPBAR-BAR",
+      "yesNo": "Yes",
+      "side": "FC Barcelona not to win",
+      "game": "Deportivo vs Barcelona",
+      "startTs": 1795965300,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26NOV29DEPBAR-BAR",
+      "yesNo": "Yes",
+      "side": "FC Barcelona to win",
+      "game": "Deportivo vs Barcelona",
+      "startTs": 1795965300,
+      "bt": "moneyline",
+      "n": 2
     },
     {
       "ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
@@ -229,6 +238,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLGAME-26NOV29NYGIND-IND",
+      "yesNo": "Yes",
+      "side": "Colts",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29NYGIND-NYG",
+      "yesNo": "Yes",
+      "side": "Giants",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLGAME-26NOV29NYJMIA-NYJ",
       "yesNo": "Yes",
       "side": "Jets",
@@ -325,16 +352,7 @@
       "game": "Bogota (Los Lagartos): Cristian Rodriguez vs Patricio Alvarado",
       "startTs": 1795964400,
       "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV29ROCALV-ALV",
-      "yesNo": "Yes",
-      "side": "Patricio Alvarado",
-      "game": "Bogota (Los Lagartos): Cristian Rodriguez vs Patricio Alvarado",
-      "startTs": 1795964400,
-      "bt": "moneyline",
-      "n": 2
+      "n": 4
     },
     {
       "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN7",
@@ -418,24 +436,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26NOV29NYGIND-IND",
-      "yesNo": "Yes",
-      "side": "Colts",
-      "game": "Indianapolis Colts vs New York Giants",
-      "startTs": 1795975200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29NYGIND-NYG",
-      "yesNo": "Yes",
-      "side": "Giants",
-      "game": "Indianapolis Colts vs New York Giants",
-      "startTs": 1795975200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXSERIEAGAME-26NOV29ROMMON-ROM",
       "yesNo": "Yes",
       "side": "AS Roma to win",
@@ -450,15 +450,6 @@
       "side": "Jaguars",
       "game": "Jacksonville Jaguars vs Tennessee Titans",
       "startTs": 1795975200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV29TRUHOL-HOL",
-      "yesNo": "Yes",
-      "side": "Nicolas Hollender",
-      "game": "Bogota (Los Lagartos): Juan Esteban Trujillo Hernandez vs Nicolas Hollender",
-      "startTs": 1795964400,
       "bt": "moneyline",
       "n": 1
     },
@@ -497,15 +488,6 @@
       "startTs": 1795968900,
       "bt": "total",
       "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV300330EFFLY-FLY",
-      "yesNo": "Yes",
-      "side": "FlyQuest",
-      "game": "Counter-Strike: FlyQuest vs Eternal Fire",
-      "startTs": 1796027400,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXSERIEAGAME-26NOV29COMJUV-TIE",
@@ -616,6 +598,15 @@
       "n": 1
     },
     {
+      "ticker": "KXLALIGATOTAL-26NOV29RCCVIL-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Celta Vigo vs Villarreal",
+      "startTs": 1795973400,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXBUNDESLIGAGAME-26NOV29BVBLEV-BVB",
       "yesNo": "Yes",
       "side": "BV Borussia 09 Dortmund to win",
@@ -643,29 +634,11 @@
       "n": 1
     },
     {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV29ROCALV-ALV",
+      "ticker": "KXCS2GAME-26NOV300330EFFLY-FLY",
       "yesNo": "Yes",
-      "side": "Patricio Alvarado",
-      "game": "Bogota (Los Lagartos): Cristian Rodriguez vs Patricio Alvarado",
-      "startTs": 1795964400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV300330MGLZAST-MGLZ",
-      "yesNo": "Yes",
-      "side": "TheMongolz",
-      "game": "Counter-Strike: Astralis vs TheMongolz",
+      "side": "FlyQuest",
+      "game": "Counter-Strike: FlyQuest vs Eternal Fire",
       "startTs": 1796027400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV300600PV100T-100T",
-      "yesNo": "Yes",
-      "side": "100 Thieves",
-      "game": "Counter-Strike: 100 Thieves vs PVISION",
-      "startTs": 1796036400,
       "bt": "moneyline",
       "n": 1
     },
@@ -679,56 +652,11 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26NOV291030TYLIQUID-1-TY",
+      "ticker": "KXCS2GAME-26NOV300100MIBRTL-TL",
       "yesNo": "Yes",
-      "side": "Team Yandex",
-      "game": "Team Liquid vs Team Yandex",
-      "startTs": 1795966200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29BALHOU-47",
-      "yesNo": "No",
-      "side": "Under 46.5",
-      "game": "Houston Texans vs Baltimore Ravens",
-      "startTs": 1795975200,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29NYGIND-43",
-      "yesNo": "No",
-      "side": "Under 42.5",
-      "game": "Indianapolis Colts vs New York Giants",
-      "startTs": 1795975200,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NELAC-NE4",
-      "yesNo": "No",
-      "side": "Chargers +3.5",
-      "game": "Los Angeles Chargers vs New England Patriots",
-      "startTs": 1795986300,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29NELAC-37",
-      "yesNo": "No",
-      "side": "Under 36.5",
-      "game": "Los Angeles Chargers vs New England Patriots",
-      "startTs": 1795986300,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV29LALMEM-MEM",
-      "yesNo": "Yes",
-      "side": "Grizzlies",
-      "game": "Memphis Grizzlies vs Los Angeles Lakers",
-      "startTs": 1795986000,
+      "side": "Liquid",
+      "game": "Counter-Strike: Liquid vs MIBR",
+      "startTs": 1796018400,
       "bt": "moneyline",
       "n": 1
     }
