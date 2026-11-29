@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795928613,
-  "updatedAt": "Sat Nov 28 \u00b7 9:03 PM PT",
+  "ts": 1795928915,
+  "updatedAt": "Sat Nov 28 \u00b7 9:08 PM PT",
   "picks": [
     {
       "ticker": "KXCS2GAME-26NOV290100MIBRNIP-NIP",
@@ -73,7 +73,7 @@
       "game": "Houston Cougars vs Baylor Bears",
       "startTs": 1795919400,
       "bt": "moneyline",
-      "n": 2
+      "n": 1
     },
     {
       "ticker": "KXNCAAFSPREAD-26NOV28BAYHOU-HOU4",
@@ -82,6 +82,15 @@
       "game": "Houston Cougars vs Baylor Bears",
       "startTs": 1795919400,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-48",
+      "yesNo": "Yes",
+      "side": "Over 47.5",
+      "game": "Houston Cougars vs Baylor Bears",
+      "startTs": 1795919400,
+      "bt": "total",
       "n": 1
     },
     {
@@ -106,15 +115,6 @@
       "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-54",
       "yesNo": "Yes",
       "side": "Over 53.5",
-      "game": "Houston Cougars vs Baylor Bears",
-      "startTs": 1795919400,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28BAYHOU-72",
-      "yesNo": "Yes",
-      "side": "Over 71.5",
       "game": "Houston Cougars vs Baylor Bears",
       "startTs": 1795919400,
       "bt": "total",
@@ -490,6 +490,24 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26NOV290300LVGEF-LVG",
+      "yesNo": "Yes",
+      "side": "Lynn Vision",
+      "game": "Counter-Strike: Eternal Fire vs Lynn Vision",
+      "startTs": 1795939200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGAMXSPREAD-26NOV28AMEMON-MON2",
+      "yesNo": "No",
+      "side": "Am\u00e9rica +1.5",
+      "game": "Am\u00e9rica vs Monterrey",
+      "startTs": 1795921800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26NOV29BOSSAS-SAS",
       "yesNo": "Yes",
       "side": "Spurs",
@@ -532,6 +550,15 @@
       "game": "Texas State vs Utah State",
       "startTs": 1795919400,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26NOV28BAYHOU-BAY",
+      "yesNo": "Yes",
+      "side": "Baylor",
+      "game": "Houston Cougars vs Baylor Bears",
+      "startTs": 1795919400,
+      "bt": "moneyline",
       "n": 1
     },
     {
