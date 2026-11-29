@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1795963861,
-  "updatedAt": "Sun Nov 29 \u00b7 6:51 AM PT",
+  "ts": 1795964152,
+  "updatedAt": "Sun Nov 29 \u00b7 6:55 AM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV29BALHOU-HOU",
@@ -28,6 +28,15 @@
       "game": "Houston Texans vs Baltimore Ravens",
       "startTs": 1795975200,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29FULBOU-BOU",
+      "yesNo": "Yes",
+      "side": "AFC Bournemouth to win",
+      "game": "Fulham vs AFC Bournemouth",
+      "startTs": 1795961100,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -59,11 +68,29 @@
     },
     {
       "ticker": "KXEPLGAME-26NOV29CRYHUL-CRY",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Crystal Palace FC not to win",
       "game": "Crystal Palace vs Hull City",
       "startTs": 1795961100,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV29NOPPOR-POR",
+      "yesNo": "Yes",
+      "side": "Trail Blazers",
+      "game": "Portland Trail Blazers vs New Orleans Pelicans",
+      "startTs": 1795993200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV29NOPPOR-POR11",
+      "yesNo": "Yes",
+      "side": "Portland wins by over 10.5 points",
+      "game": "Portland Trail Blazers vs New Orleans Pelicans",
+      "startTs": 1795993200,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -157,38 +184,11 @@
       "n": 1
     },
     {
-      "ticker": "KXLALIGAGAME-26NOV29VCFOSA-TIE",
+      "ticker": "KXLALIGAGAME-26NOV29DEPBAR-BAR",
       "yesNo": "Yes",
-      "side": "DRAW",
-      "game": "Valencia vs Osasuna",
-      "startTs": 1795957200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV29NOPPOR-POR",
-      "yesNo": "Yes",
-      "side": "Trail Blazers",
-      "game": "Portland Trail Blazers vs New Orleans Pelicans",
-      "startTs": 1795993200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV29NOPPOR-POR11",
-      "yesNo": "Yes",
-      "side": "Portland wins by over 10.5 points",
-      "game": "Portland Trail Blazers vs New Orleans Pelicans",
-      "startTs": 1795993200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26NOV29FULBOU-BOU",
-      "yesNo": "Yes",
-      "side": "AFC Bournemouth to win",
-      "game": "Fulham vs AFC Bournemouth",
-      "startTs": 1795961100,
+      "side": "FC Barcelona to win",
+      "game": "Deportivo vs Barcelona",
+      "startTs": 1795965300,
       "bt": "moneyline",
       "n": 1
     },
@@ -265,11 +265,20 @@
       "n": 1
     },
     {
-      "ticker": "KXEREDIVISIETOTAL-26NOV29FEYAJA-4",
+      "ticker": "KXSERIEAGAME-26NOV29SASNAP-NAP",
+      "yesNo": "Yes",
+      "side": "SSC Napoli to win",
+      "game": "Sassuolo vs Napoli",
+      "startTs": 1795960800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEATOTAL-26NOV29SASNAP-2",
       "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Feyenoord Rotterdam vs Ajax Amsterdam",
-      "startTs": 1795959000,
+      "side": "Under 1.5",
+      "game": "Sassuolo vs Napoli",
+      "startTs": 1795960800,
       "bt": "total",
       "n": 1
     },
@@ -279,15 +288,6 @@
       "side": "Jaguars",
       "game": "Jacksonville Jaguars vs Tennessee Titans",
       "startTs": 1795975200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGAGAME-26NOV29DEPBAR-BAR",
-      "yesNo": "Yes",
-      "side": "FC Barcelona to win",
-      "game": "Deportivo vs Barcelona",
-      "startTs": 1795965300,
       "bt": "moneyline",
       "n": 1
     },
@@ -355,12 +355,12 @@
       "n": 1
     },
     {
-      "ticker": "KXSERIEAGAME-26NOV29SASNAP-NAP",
-      "yesNo": "Yes",
-      "side": "SSC Napoli to win",
-      "game": "Sassuolo vs Napoli",
-      "startTs": 1795960800,
-      "bt": "moneyline",
+      "ticker": "KXEREDIVISIETOTAL-26NOV29FEYAJA-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Feyenoord Rotterdam vs Ajax Amsterdam",
+      "startTs": 1795959000,
+      "bt": "total",
       "n": 1
     },
     {
