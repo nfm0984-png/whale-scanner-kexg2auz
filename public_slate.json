@@ -1,22 +1,31 @@
 {
   "source": "whale",
-  "ts": 1795969580,
-  "updatedAt": "Sun Nov 29 \u00b7 8:26 AM PT",
+  "ts": 1795972623,
+  "updatedAt": "Sun Nov 29 \u00b7 9:17 AM PT",
   "picks": [
     {
       "ticker": "KXEPLGAME-26NOV29ARSMCI-ARS",
       "yesNo": "Yes",
-      "side": "Arsenal FC not to win",
-      "game": "Arsenal FC vs Manchester City FC",
+      "side": "Arsenal FC to win",
+      "game": "Arsenal FC vs Manchester City FC - More Markets",
       "startTs": 1795969800,
       "bt": "moneyline",
-      "n": 6
+      "n": 2
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29ARSMCI-ARS",
+      "yesNo": "Yes",
+      "side": "Arsenal FC not to win",
+      "game": "Arsenal FC vs Manchester City FC - More Markets",
+      "startTs": 1795969800,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXEPLGAME-26NOV29ARSMCI-MCI",
       "yesNo": "Yes",
       "side": "Manchester City FC not to win",
-      "game": "Arsenal FC vs Manchester City FC",
+      "game": "Arsenal FC vs Manchester City FC - More Markets",
       "startTs": 1795969800,
       "bt": "moneyline",
       "n": 1
@@ -25,55 +34,100 @@
       "ticker": "KXEPLGAME-26NOV29ARSMCI-TIE",
       "yesNo": "No",
       "side": "NO DRAW",
-      "game": "Arsenal FC vs Manchester City FC",
+      "game": "Arsenal FC vs Manchester City FC - More Markets",
+      "startTs": 1795969800,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29ARSMCI-TIE",
+      "yesNo": "Yes",
+      "side": "DRAW",
+      "game": "Arsenal FC vs Manchester City FC - More Markets",
       "startTs": 1795969800,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26NOV291030TYLIQUID-1-TY",
+      "ticker": "KXEPLSPREAD-26NOV29ARSMCI-ARS2",
       "yesNo": "Yes",
-      "side": "Team Yandex",
-      "game": "Team Liquid vs Team Yandex",
-      "startTs": 1795966200,
-      "bt": "moneyline",
-      "n": 4
+      "side": "Arsenal FC wins by over 1.5",
+      "game": "Arsenal FC vs Manchester City FC - More Markets",
+      "startTs": 1795969800,
+      "bt": "spread",
+      "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26NOV291030TYLIQUID-1-LIQUID",
+      "ticker": "KXNFLGAME-26NOV29NYGIND-IND",
       "yesNo": "Yes",
-      "side": "Team Liquid",
-      "game": "Team Liquid vs Team Yandex",
-      "startTs": 1795966200,
+      "side": "Colts",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXDOTA2GAME-26NOV291030TYLIQUID-TY",
+      "ticker": "KXNFLGAME-26NOV29NYGIND-NYG",
       "yesNo": "Yes",
-      "side": "Team Yandex",
-      "game": "Team Liquid vs Team Yandex",
-      "startTs": 1795966200,
+      "side": "Giants",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXLALIGAGAME-26NOV29DEPBAR-BAR",
+      "ticker": "KXNFLSPREAD-26NOV29NYGIND-NYG5",
+      "yesNo": "No",
+      "side": "Colts +4.5",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29NYJMIA-NYJ",
       "yesNo": "Yes",
-      "side": "FC Barcelona not to win",
-      "game": "Deportivo vs Barcelona",
-      "startTs": 1795965300,
+      "side": "Jets",
+      "game": "Miami Dolphins vs New York Jets",
+      "startTs": 1795975200,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXLALIGAGAME-26NOV29DEPBAR-BAR",
+      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ7",
       "yesNo": "Yes",
-      "side": "FC Barcelona to win",
-      "game": "Deportivo vs Barcelona",
-      "startTs": 1795965300,
-      "bt": "moneyline",
-      "n": 2
+      "side": "New York J wins by over 6.5 points",
+      "game": "Miami Dolphins vs New York Jets",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 3
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ7",
+      "yesNo": "No",
+      "side": "Dolphins +6.5",
+      "game": "Miami Dolphins vs New York Jets",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ6",
+      "yesNo": "Yes",
+      "side": "New York J wins by over 5.5 points",
+      "game": "Miami Dolphins vs New York Jets",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29NYJMIA-41",
+      "yesNo": "Yes",
+      "side": "Over 40.5",
+      "game": "Miami Dolphins vs New York Jets",
+      "startTs": 1795975200,
+      "bt": "total",
+      "n": 1
     },
     {
       "ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
@@ -121,6 +175,33 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN7",
+      "yesNo": "Yes",
+      "side": "Minnesota wins by over 6.5 points",
+      "game": "Minnesota Vikings vs Atlanta Falcons",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 3
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN7",
+      "yesNo": "No",
+      "side": "Falcons +6.5",
+      "game": "Minnesota Vikings vs Atlanta Falcons",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN6",
+      "yesNo": "No",
+      "side": "Falcons +5.5",
+      "game": "Minnesota Vikings vs Atlanta Falcons",
+      "startTs": 1795975200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLGAME-26NOV29BALHOU-HOU",
       "yesNo": "Yes",
       "side": "Texans",
@@ -136,6 +217,15 @@
       "game": "Houston Texans vs Baltimore Ravens",
       "startTs": 1795975200,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29BALHOU-HOU7",
+      "yesNo": "No",
+      "side": "Ravens +6.5",
+      "game": "Houston Texans vs Baltimore Ravens",
+      "startTs": 1795975200,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -175,6 +265,24 @@
       "n": 1
     },
     {
+      "ticker": "KXDOTA2MAP-26NOV291030TYLIQUID-2-LIQUID",
+      "yesNo": "Yes",
+      "side": "Team Liquid",
+      "game": "Team Liquid vs Team Yandex",
+      "startTs": 1795966200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2GAME-26NOV291030TYLIQUID-TY",
+      "yesNo": "Yes",
+      "side": "Team Yandex",
+      "game": "Team Liquid vs Team Yandex",
+      "startTs": 1795966200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLGAME-26NOV29SEASF-SF",
       "yesNo": "Yes",
       "side": "49ers",
@@ -211,6 +319,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLTOTAL-26NOV29SEASF-41",
+      "yesNo": "Yes",
+      "side": "Over 40.5",
+      "game": "San Francisco 49ers vs Seattle Seahawks",
+      "startTs": 1795987500,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLGAME-26NOV29NOCIN-CIN",
       "yesNo": "Yes",
       "side": "Bengals",
@@ -238,58 +355,13 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26NOV29NYGIND-IND",
+      "ticker": "KXNBAGAME-26NOV29MIACLE-MIA",
       "yesNo": "Yes",
-      "side": "Colts",
-      "game": "Indianapolis Colts vs New York Giants",
-      "startTs": 1795975200,
+      "side": "Heat",
+      "game": "Cleveland Cavaliers vs Miami Heat",
+      "startTs": 1795984200,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29NYGIND-NYG",
-      "yesNo": "Yes",
-      "side": "Giants",
-      "game": "Indianapolis Colts vs New York Giants",
-      "startTs": 1795975200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29NYJMIA-NYJ",
-      "yesNo": "Yes",
-      "side": "Jets",
-      "game": "Miami Dolphins vs New York Jets",
-      "startTs": 1795975200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ7",
-      "yesNo": "Yes",
-      "side": "New York J wins by over 6.5 points",
-      "game": "Miami Dolphins vs New York Jets",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 3
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ6",
-      "yesNo": "Yes",
-      "side": "New York J wins by over 5.5 points",
-      "game": "Miami Dolphins vs New York Jets",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29NYJMIA-41",
-      "yesNo": "Yes",
-      "side": "Over 40.5",
-      "game": "Miami Dolphins vs New York Jets",
-      "startTs": 1795975200,
-      "bt": "total",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXNFLGAME-26NOV29NELAC-LAC",
@@ -342,33 +414,6 @@
       "side": "Portland wins by over 10.5 points",
       "game": "Portland Trail Blazers vs New Orleans Pelicans",
       "startTs": 1795993200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV29ROCALV-ROC",
-      "yesNo": "Yes",
-      "side": "Cristian Rodriguez",
-      "game": "Bogota (Los Lagartos): Cristian Rodriguez vs Patricio Alvarado",
-      "startTs": 1795964400,
-      "bt": "moneyline",
-      "n": 4
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN7",
-      "yesNo": "Yes",
-      "side": "Minnesota wins by over 6.5 points",
-      "game": "Minnesota Vikings vs Atlanta Falcons",
-      "startTs": 1795975200,
-      "bt": "spread",
-      "n": 2
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN7",
-      "yesNo": "No",
-      "side": "Falcons +6.5",
-      "game": "Minnesota Vikings vs Atlanta Falcons",
-      "startTs": 1795975200,
       "bt": "spread",
       "n": 1
     },
@@ -428,21 +473,21 @@
     },
     {
       "ticker": "KXNFLTOTAL-26NOV29WASARI-43",
-      "yesNo": "Yes",
-      "side": "Over 42.5",
+      "yesNo": "No",
+      "side": "Under 42.5",
       "game": "Arizona Cardinals vs Washington Commanders",
       "startTs": 1795987500,
       "bt": "total",
       "n": 1
     },
     {
-      "ticker": "KXSERIEAGAME-26NOV29ROMMON-ROM",
+      "ticker": "KXNFLTOTAL-26NOV29WASARI-43",
       "yesNo": "Yes",
-      "side": "AS Roma to win",
-      "game": "AS Roma vs Monza",
-      "startTs": 1795971600,
-      "bt": "moneyline",
-      "n": 2
+      "side": "Over 42.5",
+      "game": "Arizona Cardinals vs Washington Commanders",
+      "startTs": 1795987500,
+      "bt": "total",
+      "n": 1
     },
     {
       "ticker": "KXNFLGAME-26NOV29TENJAC-JAC",
@@ -472,20 +517,20 @@
       "n": 1
     },
     {
-      "ticker": "KXLIGUE1GAME-26NOV29TFCREN-REN",
+      "ticker": "KXNBAGAME-26NOV29ORLDET-DET",
       "yesNo": "Yes",
-      "side": "Stade Rennais FC 1901 to win",
-      "game": "Toulouse vs Stade Rennais",
-      "startTs": 1795968900,
+      "side": "Pistons",
+      "game": "Detroit Pistons vs Orlando Magic",
+      "startTs": 1795993200,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXLIGUE1TOTAL-26NOV29TFCREN-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Toulouse vs Stade Rennais",
-      "startTs": 1795968900,
+      "ticker": "KXLALIGATOTAL-26NOV29RCCVIL-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Celta Vigo vs Villarreal",
+      "startTs": 1795973400,
       "bt": "total",
       "n": 1
     },
@@ -497,6 +542,15 @@
       "startTs": 1795981500,
       "bt": "moneyline",
       "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV300100MIBRTL-TL",
+      "yesNo": "Yes",
+      "side": "Liquid",
+      "game": "Counter-Strike: Liquid vs MIBR",
+      "startTs": 1796018400,
+      "bt": "moneyline",
+      "n": 2
     },
     {
       "ticker": "KXNBAGAME-26NOV29BOSSAS-SAS",
@@ -517,28 +571,10 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26NOV300100MIBRTL-TL",
-      "yesNo": "Yes",
-      "side": "Liquid",
-      "game": "Counter-Strike: Liquid vs MIBR",
-      "startTs": 1796018400,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXNBAGAME-26NOV29ATLNYK-NYK",
       "yesNo": "Yes",
       "side": "Knicks",
       "game": "New York Knicks vs Atlanta Hawks",
-      "startTs": 1795993200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV29ORLDET-DET",
-      "yesNo": "Yes",
-      "side": "Pistons",
-      "game": "Detroit Pistons vs Orlando Magic",
       "startTs": 1795993200,
       "bt": "moneyline",
       "n": 1
@@ -562,11 +598,29 @@
       "n": 1
     },
     {
+      "ticker": "KXWTACHALLENGERMATCH-26NOV29ERJMAR-ERJ",
+      "yesNo": "Yes",
+      "side": "Veronika Erjavec",
+      "game": "Guiomar Maristany Zuleta De Reales vs Veronika Erjavec",
+      "startTs": 1795968600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXLALIGA2GAME-26NOV29ALMGIJ-ALM",
       "yesNo": "Yes",
       "side": "UD Almer\u00eda to win",
       "game": "Almer\u00eda vs Sporting Gij\u00f3n",
       "startTs": 1795982400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGA2GAME-26NOV29CADCOR-COR",
+      "yesNo": "Yes",
+      "side": "C\u00f3rdoba CF to win",
+      "game": "C\u00e1diz vs C\u00f3rdoba",
+      "startTs": 1795973400,
       "bt": "moneyline",
       "n": 1
     },
@@ -586,24 +640,6 @@
       "game": "Buffalo Bulls vs Toledo Rockets",
       "startTs": 1796490000,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGAGAME-26NOV30ESPGET-ESP",
-      "yesNo": "Yes",
-      "side": "RCD Espanyol de Barcelona to win",
-      "game": "Deportivo vs Barcelona",
-      "startTs": 1795965300,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGATOTAL-26NOV29RCCVIL-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "Celta Vigo vs Villarreal",
-      "startTs": 1795973400,
-      "bt": "total",
       "n": 1
     },
     {
@@ -652,11 +688,65 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26NOV300100MIBRTL-TL",
+      "ticker": "KXNFLTOTAL-26NOV29BALHOU-47",
+      "yesNo": "No",
+      "side": "Under 46.5",
+      "game": "Houston Texans vs Baltimore Ravens",
+      "startTs": 1795975200,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29NYGIND-43",
+      "yesNo": "No",
+      "side": "Under 42.5",
+      "game": "Indianapolis Colts vs New York Giants",
+      "startTs": 1795975200,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29NELAC-NE4",
+      "yesNo": "No",
+      "side": "Chargers +3.5",
+      "game": "Los Angeles Chargers vs New England Patriots",
+      "startTs": 1795986300,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29NELAC-37",
+      "yesNo": "No",
+      "side": "Under 36.5",
+      "game": "Los Angeles Chargers vs New England Patriots",
+      "startTs": 1795986300,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29WASARI-43",
+      "yesNo": "No",
+      "side": "Under 42.5",
+      "game": "Arizona Cardinals vs Washington Commanders",
+      "startTs": 1795987500,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV29LALMEM-MEM",
       "yesNo": "Yes",
-      "side": "Liquid",
-      "game": "Counter-Strike: Liquid vs MIBR",
-      "startTs": 1796018400,
+      "side": "Grizzlies",
+      "game": "Memphis Grizzlies vs Los Angeles Lakers",
+      "startTs": 1795986000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26NOV29ARSMCI-MCI",
+      "yesNo": "Yes",
+      "side": "Manchester City FC not to win",
+      "game": "Arsenal FC vs Manchester City FC",
+      "startTs": 1795969800,
       "bt": "moneyline",
       "n": 1
     }
