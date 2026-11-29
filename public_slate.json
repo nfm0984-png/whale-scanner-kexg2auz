@@ -1,32 +1,14 @@
 {
   "source": "whale",
-  "ts": 1795925828,
-  "updatedAt": "Sat Nov 28 \u00b7 8:17 PM PT",
+  "ts": 1795926518,
+  "updatedAt": "Sat Nov 28 \u00b7 8:28 PM PT",
   "picks": [
     {
-      "ticker": "KXNFLGAME-26NOV29SEASF-SF",
+      "ticker": "KXCS2GAME-26NOV290100MIBRNIP-NIP",
       "yesNo": "Yes",
-      "side": "49ers",
-      "game": "San Francisco 49ers vs Seattle Seahawks",
-      "startTs": 1795987500,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-MON",
-      "yesNo": "Yes",
-      "side": "CF Monterrey not to win",
-      "game": "Am\u00e9rica vs Monterrey",
-      "startTs": 1795921800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-AME",
-      "yesNo": "Yes",
-      "side": "CF Am\u00e9rica to win",
-      "game": "Am\u00e9rica vs Monterrey",
-      "startTs": 1795921800,
+      "side": "NIP",
+      "game": "Counter-Strike: NIP vs MIBR",
+      "startTs": 1795932000,
       "bt": "moneyline",
       "n": 1
     },
@@ -40,11 +22,29 @@
       "n": 2
     },
     {
-      "ticker": "KXCS2GAME-26NOV290100MIBRNIP-NIP",
+      "ticker": "KXNFLGAME-26NOV29SEASF-SF",
       "yesNo": "Yes",
-      "side": "NIP",
-      "game": "Counter-Strike: NIP vs MIBR",
-      "startTs": 1795932000,
+      "side": "49ers",
+      "game": "San Francisco 49ers vs Seattle Seahawks",
+      "startTs": 1795987500,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-MON",
+      "yesNo": "No",
+      "side": "CF Monterrey not to win",
+      "game": "Am\u00e9rica vs Monterrey",
+      "startTs": 1795921800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGAMXGAME-26NOV28AMEMON-AME",
+      "yesNo": "Yes",
+      "side": "CF Am\u00e9rica to win",
+      "game": "Am\u00e9rica vs Monterrey",
+      "startTs": 1795921800,
       "bt": "moneyline",
       "n": 1
     },
@@ -127,7 +127,16 @@
       "game": "Yokohama: Hayato Matsuoka vs Masamichi Imamura",
       "startTs": 1795920000,
       "bt": "moneyline",
-      "n": 2
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26NOV28MATIMA-MAT",
+      "yesNo": "Yes",
+      "side": "Hayato Matsuoka",
+      "game": "Yokohama: Hayato Matsuoka vs Masamichi Imamura",
+      "startTs": 1795920000,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXNCAAFGAME-26NOV28BAYHOU-BAY",
@@ -238,33 +247,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28WASHORE-ORE",
-      "yesNo": "Yes",
-      "side": "Oregon",
-      "game": "Oregon Ducks vs Washington Huskies",
-      "startTs": 1795912200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28WASHORE-48",
-      "yesNo": "No",
-      "side": "Under 47.5",
-      "game": "Oregon Ducks vs Washington Huskies",
-      "startTs": 1795912200,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26NOV28WASHORE-42",
-      "yesNo": "No",
-      "side": "Under 41.5",
-      "game": "Oregon Ducks vs Washington Huskies",
-      "startTs": 1795912200,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26NOV290200TLNAVI-NAVI",
       "yesNo": "Yes",
       "side": "Natus Vincere",
@@ -310,42 +292,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26NOV28TXSTUSU-USU",
-      "yesNo": "Yes",
-      "side": "Utah State",
-      "game": "Texas State vs Utah State",
-      "startTs": 1795917600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST5",
-      "yesNo": "No",
-      "side": "State +4.5",
-      "game": "Texas State vs Utah State",
-      "startTs": 1795917600,
-      "bt": "spread",
-      "n": 2
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST6",
-      "yesNo": "No",
-      "side": "State +5.5",
-      "game": "Texas State vs Utah State",
-      "startTs": 1795917600,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST7",
-      "yesNo": "No",
-      "side": "State +6.5",
-      "game": "Texas State vs Utah State",
-      "startTs": 1795917600,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26NOV29ORLDET-DET",
       "yesNo": "Yes",
       "side": "Pistons",
@@ -373,12 +319,30 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26NOV28SACHAW-HAW",
+      "yesNo": "Yes",
+      "side": "Hawai'i",
+      "game": "Hawai'i Rainbow Warriors vs Sacramento State Hornets",
+      "startTs": 1795924800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXEPLGAME-26NOV29BRINEW-BRI",
       "yesNo": "Yes",
       "side": "Brighton & Hove Albion FC to win",
       "game": "Brighton & Hove Albion FC vs Newcastle United FC",
       "startTs": 1795961100,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26NOV28TXSTUSU-TXST5",
+      "yesNo": "No",
+      "side": "State +4.5",
+      "game": "Texas State vs Utah State",
+      "startTs": 1795919400,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -454,12 +418,30 @@
       "n": 1
     },
     {
+      "ticker": "KXATPCHALLENGERMATCH-26NOV28MATIMA-IMA",
+      "yesNo": "Yes",
+      "side": "Masamichi Imamura",
+      "game": "Yokohama: Hayato Matsuoka vs Masamichi Imamura",
+      "startTs": 1795920000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26NOV290300ONEG2-G2",
       "yesNo": "Yes",
       "side": "G2",
       "game": "Counter-Strike: G2 vs THE ONE",
       "startTs": 1795939200,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLTOTAL-26NOV28ANALA-7",
+      "yesNo": "No",
+      "side": "Under 6.5",
+      "game": "Los Angeles Kings vs Anaheim Ducks",
+      "startTs": 1795917600,
+      "bt": "total",
       "n": 1
     },
     {
@@ -487,6 +469,15 @@
       "game": "Sacramento Kings vs Minnesota Timberwolves",
       "startTs": 1796004000,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26NOV28AUBALA-70",
+      "yesNo": "Yes",
+      "side": "Over 69.5",
+      "game": "Alabama Crimson Tide vs Auburn Tigers",
+      "startTs": 1795912200,
+      "bt": "total",
       "n": 1
     },
     {
