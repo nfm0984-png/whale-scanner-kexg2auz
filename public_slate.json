@@ -1,8 +1,17 @@
 {
   "source": "whale",
-  "ts": 1796062643,
-  "updatedAt": "Mon Nov 30 \u00b7 10:17 AM PT",
+  "ts": 1796063201,
+  "updatedAt": "Mon Nov 30 \u00b7 10:26 AM PT",
   "picks": [
+    {
+      "ticker": "KXNBASPREAD-26NOV30DENDET-DET2",
+      "yesNo": "No",
+      "side": "Nuggets +1.5",
+      "game": "Detroit Pistons vs Denver Nuggets",
+      "startTs": 1796083200,
+      "bt": "spread",
+      "n": 1
+    },
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-CAR",
       "yesNo": "Yes",
@@ -67,24 +76,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNHLGAME-26NOV30OTTNSH-NSH",
-      "yesNo": "Yes",
-      "side": "Predators",
-      "game": "Nashville Predators vs Ottawa Senators",
-      "startTs": 1796061600,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNHLGAME-26NOV30OTTNSH-OTT",
-      "yesNo": "Yes",
-      "side": "Senators",
-      "game": "Nashville Predators vs Ottawa Senators",
-      "startTs": 1796061600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
       "yesNo": "Yes",
       "side": "Mavericks",
@@ -110,15 +101,6 @@
       "startTs": 1796067900,
       "bt": "total",
       "n": 1
-    },
-    {
-      "ticker": "KXSUPERLIGGAME-26NOV30BESGAL-BES",
-      "yesNo": "Yes",
-      "side": "Be\u015fikta\u015f JK not to win",
-      "game": "Besiktas vs Galatasaray",
-      "startTs": 1796061600,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXNBAGAME-26NOV30WASCHA-WAS",
@@ -171,6 +153,15 @@
       "side": "Getafe CF not to win",
       "game": "Espanyol vs Getafe",
       "startTs": 1796068800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26NOV30OTTNSH-OTT",
+      "yesNo": "Yes",
+      "side": "Senators",
+      "game": "Nashville Predators vs Ottawa Senators",
+      "startTs": 1796061600,
       "bt": "moneyline",
       "n": 1
     },
@@ -256,6 +247,15 @@
       "n": 1
     },
     {
+      "ticker": "KXATPCHALLENGERMATCH-26NOV30LEIFER-FER",
+      "yesNo": "Yes",
+      "side": "Diego Fernandez Flores",
+      "game": "Temuco: Wilson Leite vs Diego Fernandez Flores",
+      "startTs": 1796055300,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXATPCHALLENGERMATCH-26NOV30TENHER-HER",
       "yesNo": "Yes",
       "side": "Sergio Luis Hernandez Ramirez",
@@ -307,15 +307,6 @@
       "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
       "startTs": 1796490000,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEATOTAL-26NOV30LECATA-5",
-      "yesNo": "No",
-      "side": "Under 4.5",
-      "game": "Lecce vs Atalanta",
-      "startTs": 1796059800,
-      "bt": "total",
       "n": 1
     },
     {
