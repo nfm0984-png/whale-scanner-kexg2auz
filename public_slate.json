@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796010765,
-  "updatedAt": "Sun Nov 29 \u00b7 7:52 PM PT",
+  "ts": 1796011049,
+  "updatedAt": "Sun Nov 29 \u00b7 7:57 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
@@ -10,7 +10,7 @@
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
       "bt": "moneyline",
-      "n": 2
+      "n": 3
     },
     {
       "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
@@ -22,18 +22,18 @@
       "n": 2
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE4",
-      "yesNo": "Yes",
-      "side": "Cleveland wins by over 3.5 points",
+      "ticker": "KXNFLSPREAD-26NOV29LVCLE-LV3",
+      "yesNo": "No",
+      "side": "Browns +2.5",
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
       "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV29LVCLE-LV3",
+      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE3",
       "yesNo": "No",
-      "side": "Browns +2.5",
+      "side": "Raiders +2.5",
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
       "bt": "spread",
@@ -182,6 +182,15 @@
       "startTs": 1796027400,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE4",
+      "yesNo": "Yes",
+      "side": "Cleveland wins by over 3.5 points",
+      "game": "Cleveland Browns vs Las Vegas Raiders",
+      "startTs": 1796001600,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
