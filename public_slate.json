@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796067984,
-  "updatedAt": "Mon Nov 30 \u00b7 11:46 AM PT",
+  "ts": 1796068215,
+  "updatedAt": "Mon Nov 30 \u00b7 11:50 AM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
@@ -76,33 +76,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNHLGAME-26NOV30OTTNSH-NSH",
-      "yesNo": "Yes",
-      "side": "Predators",
-      "game": "Nashville Predators vs Ottawa Senators",
-      "startTs": 1796061600,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNHLGAME-26NOV30OTTNSH-OTT",
-      "yesNo": "Yes",
-      "side": "Senators",
-      "game": "Nashville Predators vs Ottawa Senators",
-      "startTs": 1796061600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLTOTAL-26NOV30OTTNSH-7",
-      "yesNo": "No",
-      "side": "Under 6.5",
-      "game": "Nashville Predators vs Ottawa Senators",
-      "startTs": 1796061600,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXSERIEAGAME-26NOV30CAGACM-ACM",
       "yesNo": "Yes",
       "side": "AC Milan not to win",
@@ -172,6 +145,33 @@
       "game": "Tampa Bay Buccaneers vs Carolina Panthers",
       "startTs": 1796087700,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26NOV30OTTNSH-NSH",
+      "yesNo": "Yes",
+      "side": "Predators",
+      "game": "Nashville Predators vs Ottawa Senators",
+      "startTs": 1796061600,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNHLGAME-26NOV30OTTNSH-OTT",
+      "yesNo": "Yes",
+      "side": "Senators",
+      "game": "Nashville Predators vs Ottawa Senators",
+      "startTs": 1796061600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLTOTAL-26NOV30OTTNSH-7",
+      "yesNo": "No",
+      "side": "Under 6.5",
+      "game": "Nashville Predators vs Ottawa Senators",
+      "startTs": 1796061600,
+      "bt": "total",
       "n": 1
     },
     {
@@ -382,7 +382,16 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV30OKCBKN-OKC",
+      "ticker": "KXCS2MAP-26NOV301400BANFIRE-2-FIRE",
+      "yesNo": "Yes",
+      "side": "Fire Flux Esports",
+      "game": "Counter-Strike: Fire Flux Esports vs BANGARANGA",
+      "startTs": 1796065200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30LALHOU-LAL",
       "yesNo": "Yes",
       "side": "Thunder",
       "game": "Brooklyn Nets vs Oklahoma City Thunder",
