@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796060629,
-  "updatedAt": "Mon Nov 30 \u00b7 9:43 AM PT",
+  "ts": 1796061139,
+  "updatedAt": "Mon Nov 30 \u00b7 9:52 AM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-CAR",
@@ -76,15 +76,6 @@
       "n": 1
     },
     {
-      "ticker": "KXSERIEATOTAL-26NOV30LECATA-6",
-      "yesNo": "No",
-      "side": "Under 5.5",
-      "game": "Lecce vs Atalanta",
-      "startTs": 1796059800,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXSERIEATOTAL-26NOV30LECATA-5",
       "yesNo": "No",
       "side": "Under 4.5",
@@ -109,6 +100,24 @@
       "game": "Dallas Mavericks vs Boston Celtics",
       "startTs": 1796086800,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26NOV30OTTNSH-NSH",
+      "yesNo": "Yes",
+      "side": "Predators",
+      "game": "Nashville Predators vs Ottawa Senators",
+      "startTs": 1796061600,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNHLGAME-26NOV30OTTNSH-OTT",
+      "yesNo": "Yes",
+      "side": "Senators",
+      "game": "Nashville Predators vs Ottawa Senators",
+      "startTs": 1796061600,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -164,15 +173,6 @@
       "startTs": 1796083200,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXNHLGAME-26NOV30OTTNSH-NSH",
-      "yesNo": "Yes",
-      "side": "Predators",
-      "game": "Nashville Predators vs Ottawa Senators",
-      "startTs": 1796061600,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXLALIGAGAME-26NOV30ESPGET-TIE",
@@ -280,6 +280,15 @@
       "game": "Casa Pia AC vs SC Braga - More Markets",
       "startTs": 1796069700,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB3",
+      "yesNo": "No",
+      "side": "Panthers +2.5",
+      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "startTs": 1796087700,
+      "bt": "spread",
       "n": 1
     },
     {
