@@ -1,22 +1,6 @@
 {
  "scans": [
   {
-   "ts": 1795685474,
-   "signals": 3,
-   "fun": 38,
-   "poly": 10,
-   "glue": 0,
-   "props": 0,
-   "longshots": 0,
-   "biggest": 63,
-   "upcoming": 33,
-   "calls": 446,
-   "cappers": 310,
-   "bets": 83,
-   "buys": 7,
-   "wallets": 310
-  },
-  {
    "ts": 1795703670,
    "signals": 6,
    "fun": 51,
@@ -799,6 +783,22 @@
    "bets": 204,
    "buys": 38,
    "wallets": 315
+  },
+  {
+   "ts": 1796013874,
+   "signals": 1,
+   "fun": 18,
+   "poly": 13,
+   "glue": 0,
+   "props": 0,
+   "longshots": 0,
+   "biggest": 42,
+   "upcoming": 35,
+   "calls": 409,
+   "cappers": 304,
+   "bets": 77,
+   "buys": 5,
+   "wallets": 304
   }
  ],
  "picks": {
@@ -115944,9 +115944,9 @@
    "start": "Mon Nov 30 \u00b7 5:00 AM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1795879433,
-   "scans": 21,
+   "scans": 22,
    "first_score": 33,
    "result": null
   },
@@ -117279,10 +117279,7 @@
    "scans": 21,
    "first_score": 36,
    "result": "L",
-   "graded": 1796014001,
-   "ended": 1796014001,
-   "finalScore": "CLE 13 \u2013 LV 16",
-   "active": false
+   "graded": 1796013874
   },
   "0xc16a8411377f3c09d4a3948a10ca9612c941f4f2f12823a1a0a5d01e1ece551f:no": {
    "tier": "top",
@@ -117454,10 +117451,7 @@
    "scans": 21,
    "first_score": 32,
    "result": "L",
-   "graded": 1796014001,
-   "ended": 1796014001,
-   "finalScore": "CLE 13 \u2013 LV 16",
-   "active": false
+   "graded": 1796013874
   },
   "0xcc351fdab39c1693b63e23cc200f0dc5129ba6dd6df02d088ab58b617502dcec:yes": {
    "tier": "fun",
@@ -117566,10 +117560,7 @@
    "scans": 20,
    "first_score": 21,
    "result": "W",
-   "graded": 1796014001,
-   "ended": 1796014001,
-   "finalScore": "SAC 98 \u2013 MIN 116",
-   "active": false
+   "graded": 1796013874
   },
   "0xdb54795668e3f546ec894d4a9fac2338ff729a08568bc818d9e8a74fe19f6a10:yes": {
    "tier": "fun",
@@ -117998,10 +117989,7 @@
    "scans": 21,
    "first_score": 30,
    "result": "L",
-   "graded": 1796014001,
-   "ended": 1796014001,
-   "finalScore": "CLE 13 \u2013 LV 16",
-   "active": false
+   "graded": 1796013874
   },
   "0xd99f8881829ed38bab4ddc62bbd845dba1e40d60d1fa37da6ba456a334eca2f7:yes": {
    "tier": "fun",
@@ -120958,9 +120946,9 @@
    "start": "Mon Nov 30 \u00b7 5:00 AM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1795910106,
-   "scans": 17,
+   "scans": 18,
    "first_score": 22,
    "result": null
   },
@@ -122017,10 +122005,8 @@
    "first_seen": 1795916432,
    "scans": 12,
    "first_score": 43,
-   "result": null,
-   "ended": 1796014001,
-   "finalScore": "CLE 13 \u2013 LV 16",
-   "active": false
+   "result": "W",
+   "graded": 1796013874
   },
   "0x86cacec7c10bd1336415bd7f52f91fa589530202d345b30e50625bdbb9193371:no": {
    "tier": "longshots",
@@ -122952,9 +122938,9 @@
    "start": "Mon Nov 30 \u00b7 5:00 AM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1795922022,
-   "scans": 9,
+   "scans": 10,
    "first_score": 21,
    "result": null
   },
@@ -126277,15 +126263,15 @@
    "slug": "cs2-ast10-mglz-2026-11-30",
    "market_id": "7451202",
    "side": "no",
-   "score": 38,
-   "whales": 5,
-   "invested": 28933,
+   "score": 39,
+   "whales": 6,
+   "invested": 36080,
    "start": "Mon Nov 30 \u00b7 12:30 AM PT",
    "kalshi": "BUY YES TheMongolz @ 59\u00a2",
    "kprice": 0.59,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1795968616,
-   "scans": 7,
+   "scans": 8,
    "first_score": 24,
    "result": null
   },
@@ -126327,10 +126313,7 @@
    "scans": 11,
    "first_score": 38,
    "result": "W",
-   "graded": 1796014001,
-   "ended": 1796014001,
-   "finalScore": "CLE 13 \u2013 LV 16",
-   "active": false
+   "graded": 1796013874
   },
   "0x3167d6f2d58044e0d43967b189d1bb21d5cec946097ca03d14f364a2a736b1de:no": {
    "tier": "glue",
@@ -127633,14 +127616,14 @@
    "market_id": "7451186",
    "side": "no",
    "score": 48,
-   "whales": 8,
-   "invested": 161700,
+   "whales": 10,
+   "invested": 207834,
    "start": "Sun Nov 29 \u00b7 10:00 PM PT",
-   "kalshi": "BUY YES MIBR @ 54\u00a2",
-   "kprice": 0.54,
-   "last_seen": 1796009332,
+   "kalshi": "BUY YES MIBR @ 52\u00a2",
+   "kprice": 0.52,
+   "last_seen": 1796013874,
    "first_seen": 1795972356,
-   "scans": 10,
+   "scans": 11,
    "first_score": 26,
    "result": null
   },
@@ -127655,11 +127638,11 @@
    "whales": 2,
    "invested": 31732,
    "start": "Sun Nov 29 \u00b7 10:00 PM PT",
-   "kalshi": "BUY YES Liquid @ 47\u00a2",
-   "kprice": 0.47,
-   "last_seen": 1796009332,
+   "kalshi": "BUY YES Liquid @ 48\u00a2",
+   "kprice": 0.48,
+   "last_seen": 1796013874,
    "first_seen": 1795972356,
-   "scans": 10,
+   "scans": 11,
    "first_score": 15,
    "result": null
   },
@@ -129024,13 +129007,13 @@
    "side": "no",
    "score": 30,
    "whales": 1,
-   "invested": 22479,
+   "invested": 22755,
    "start": "Sun Nov 29 \u00b7 10:00 PM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1795980174,
-   "scans": 8,
+   "scans": 9,
    "first_score": 30,
    "result": null
   },
@@ -129686,10 +129669,11 @@
    "first_seen": 1795986819,
    "scans": 7,
    "first_score": 57,
-   "result": null,
+   "result": "L",
    "ended": 1796010377,
    "finalScore": "GS 105 \u2013 LAC 103",
-   "active": false
+   "active": false,
+   "graded": 1796013874
   },
   "0x06b5cc2594b61a2cb8676bd9e3acc1c8ac5f13d55d986d725d7a19ddc8d079a7:yes": {
    "tier": "fun",
@@ -129887,9 +129871,9 @@
    "start": "Mon Nov 30 \u00b7 12:30 AM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1795986819,
-   "scans": 7,
+   "scans": 8,
    "first_score": 11,
    "result": null
   },
@@ -130009,9 +129993,9 @@
    "start": "2026-12-01",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1795986819,
-   "scans": 7,
+   "scans": 8,
    "first_score": 22,
    "result": null
   },
@@ -130067,9 +130051,9 @@
    "start": "Mon Nov 30 \u00b7 12:30 AM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1795986819,
-   "scans": 7,
+   "scans": 8,
    "first_score": 25,
    "result": null
   },
@@ -130106,9 +130090,9 @@
    "start": "Mon Nov 30 \u00b7 12:30 AM PT",
    "kalshi": "BUY YES Eternal Fire @ 64\u00a2",
    "kprice": 0.64,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1795986819,
-   "scans": 7,
+   "scans": 8,
    "first_score": 26,
    "result": null
   },
@@ -130159,15 +130143,15 @@
    "slug": "cs2-ast10-mglz-2026-11-30",
    "market_id": "7451202",
    "side": "yes",
-   "score": 30,
-   "whales": 3,
-   "invested": 34884,
+   "score": 25,
+   "whales": 2,
+   "invested": 41813,
    "start": "Mon Nov 30 \u00b7 12:30 AM PT",
    "kalshi": "BUY YES Astralis @ 42\u00a2",
    "kprice": 0.42,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1795986819,
-   "scans": 7,
+   "scans": 8,
    "first_score": 23,
    "result": null
   },
@@ -130756,9 +130740,9 @@
    "start": "2026-12-01",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1795990344,
-   "scans": 5,
+   "scans": 6,
    "first_score": 26,
    "result": null
   },
@@ -130858,9 +130842,9 @@
    "start": "Mon Nov 30 \u00b7 12:30 AM PT",
    "kalshi": "BUY YES FlyQuest @ 36\u00a2",
    "kprice": 0.36,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1795990344,
-   "scans": 6,
+   "scans": 7,
    "first_score": 32,
    "result": null
   },
@@ -130873,13 +130857,13 @@
    "side": "yes",
    "score": 26,
    "whales": 1,
-   "invested": 24435,
+   "invested": 24440,
    "start": "Mon Nov 30 \u00b7 12:30 AM PT",
    "kalshi": "No Kalshi match",
    "kprice": null,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1795990344,
-   "scans": 6,
+   "scans": 7,
    "first_score": 23,
    "result": null
   },
@@ -131719,7 +131703,8 @@
    "first_seen": 1795993770,
    "scans": 1,
    "first_score": 31,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0x20ee5dffd958521cf4a5b59e27241ffbb94f57d6842869529234b162c7ee282e:yes": {
    "tier": "fun",
@@ -131738,7 +131723,8 @@
    "first_seen": 1795993770,
    "scans": 3,
    "first_score": 22,
-   "result": null
+   "result": "L",
+   "graded": 1796013874
   },
   "0x9d12088bd8e186fc84694b68728a0e171a0a16ea5c88c563d57334de2ba62b97:no": {
    "tier": "fun",
@@ -131757,7 +131743,8 @@
    "first_seen": 1795993770,
    "scans": 4,
    "first_score": 24,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0xbc4270b82f08d737878c8998ee2abcf7ce2ba9ee2fc310092625c4465a8ab6c7:yes": {
    "tier": "fun",
@@ -131776,7 +131763,8 @@
    "first_seen": 1795993770,
    "scans": 1,
    "first_score": 22,
-   "result": null
+   "result": "L",
+   "graded": 1796013874
   },
   "0x89dd015696b850c78ab1fcab2ff2a5ef9cafcf4326236033398e20edff5f07cf:yes": {
    "tier": "fun",
@@ -131795,7 +131783,8 @@
    "first_seen": 1795993770,
    "scans": 3,
    "first_score": 22,
-   "result": null
+   "result": "L",
+   "graded": 1796013874
   },
   "0x488dd4a884ea272d5b0c3114bc851d7a302ff147ca5655c7e821024b231f88f9:no": {
    "tier": "top",
@@ -131814,7 +131803,8 @@
    "first_seen": 1795993770,
    "scans": 3,
    "first_score": 23,
-   "result": null
+   "result": "L",
+   "graded": 1796013874
   },
   "0xfcce3b5a460dedb026261fc20757886dd5f9d8e8d2446e27077f631ec3c0ae42:yes": {
    "tier": "fun",
@@ -131833,7 +131823,8 @@
    "first_seen": 1795993770,
    "scans": 4,
    "first_score": 21,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0x7b5a595285c7419d65dec16ffef3bbf49eead0546dfb66e1ac1d253eabf4e01e:no": {
    "tier": "top",
@@ -131846,11 +131837,11 @@
    "whales": 3,
    "invested": 50293,
    "start": "Sun Nov 29 \u00b7 10:00 PM PT",
-   "kalshi": "BUY YES Nemiga @ 62\u00a2",
-   "kprice": 0.62,
-   "last_seen": 1796009332,
+   "kalshi": "BUY YES Nemiga @ 63\u00a2",
+   "kprice": 0.63,
+   "last_seen": 1796013874,
    "first_seen": 1795993770,
-   "scans": 5,
+   "scans": 6,
    "first_score": 26,
    "result": null
   },
@@ -131863,13 +131854,13 @@
    "side": "no",
    "score": 26,
    "whales": 1,
-   "invested": 5693,
+   "invested": 5771,
    "start": "Sun Nov 29 \u00b7 10:00 PM PT",
    "kalshi": "BUY YES MIBR @ 50\u00a2",
    "kprice": 0.5,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1795993770,
-   "scans": 4,
+   "scans": 5,
    "first_score": 25,
    "result": null
   },
@@ -131884,11 +131875,11 @@
    "whales": 6,
    "invested": 29414,
    "start": "Sun Nov 29 \u00b7 10:00 PM PT",
-   "kalshi": "BUY YES THE ONE @ 39\u00a2",
-   "kprice": 0.39,
-   "last_seen": 1796009332,
+   "kalshi": "BUY YES THE ONE @ 38\u00a2",
+   "kprice": 0.38,
+   "last_seen": 1796013874,
    "first_seen": 1795993770,
-   "scans": 5,
+   "scans": 6,
    "first_score": 15,
    "result": null
   },
@@ -132030,13 +132021,13 @@
    "side": "yes",
    "score": 24,
    "whales": 1,
-   "invested": 2892,
+   "invested": 3037,
    "start": "2026-11-29",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1795997340,
-   "scans": 4,
+   "scans": 5,
    "first_score": 24,
    "result": null
   },
@@ -132073,9 +132064,9 @@
    "start": "2026-12-01",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1795997340,
-   "scans": 4,
+   "scans": 5,
    "first_score": 24,
    "result": null
   },
@@ -132136,7 +132127,8 @@
    "first_seen": 1795997340,
    "scans": 2,
    "first_score": 15,
-   "result": null
+   "result": "L",
+   "graded": 1796013874
   },
   "0x86dc08d80986d0f07d050902e00dcab337e7f56ec1e363bdf56963451eec8620:no": {
    "tier": "fun",
@@ -132155,7 +132147,8 @@
    "first_seen": 1795997340,
    "scans": 4,
    "first_score": 36,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0xe14f528e156aaba5662f4657285238206ea73b7641c24968dd77cb36090b9f27:no": {
    "tier": "top",
@@ -132174,7 +132167,8 @@
    "first_seen": 1795997340,
    "scans": 2,
    "first_score": 18,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0x488dd4a884ea272d5b0c3114bc851d7a302ff147ca5655c7e821024b231f88f9:yes": {
    "tier": "top",
@@ -132194,10 +132188,7 @@
    "scans": 4,
    "first_score": 8,
    "result": "W",
-   "graded": 1796014001,
-   "ended": 1796014001,
-   "finalScore": "SAC 98 \u2013 MIN 116",
-   "active": false
+   "graded": 1796013874
   },
   "0x7078363a77e7d495ff658e62e51df4018c335e48aa5c8510aa8f40897255ce77:no": {
    "tier": "glue",
@@ -132260,10 +132251,7 @@
    "scans": 3,
    "first_score": 36,
    "result": "W",
-   "graded": 1796014001,
-   "ended": 1796014001,
-   "finalScore": "SAC 98 \u2013 MIN 116",
-   "active": false
+   "graded": 1796013874
   },
   "0x0e690be0d4802122c3368beff82fcd1d24a8b308da6c9e047ee7e0f4eb445f2b:yes": {
    "tier": "fun",
@@ -132283,10 +132271,7 @@
    "scans": 3,
    "first_score": 35,
    "result": "W",
-   "graded": 1796014001,
-   "ended": 1796014001,
-   "finalScore": "SAC 98 \u2013 MIN 116",
-   "active": false
+   "graded": 1796013874
   },
   "0x9738b1d13fef87e4d43b11caf7db767929dc0b29a056520327ceb0dac06e5cc7:yes": {
    "tier": "fun",
@@ -132306,10 +132291,7 @@
    "scans": 3,
    "first_score": 34,
    "result": "W",
-   "graded": 1796014001,
-   "ended": 1796014001,
-   "finalScore": "SAC 98 \u2013 MIN 116",
-   "active": false
+   "graded": 1796013874
   },
   "0x28e2e56473ed53f5c4f5f6cd9ff3e65f82472d74704f4f4485c672371c72c348:yes": {
    "tier": "fun",
@@ -132329,10 +132311,7 @@
    "scans": 3,
    "first_score": 25,
    "result": "W",
-   "graded": 1796014001,
-   "ended": 1796014001,
-   "finalScore": "SAC 98 \u2013 MIN 116",
-   "active": false
+   "graded": 1796013874
   },
   "0x9238ac673bf6dd5d9cd22cfc1134a546170741686231613fb475feca17253fba:no": {
    "tier": "fun",
@@ -132367,9 +132346,9 @@
    "start": "2026-12-01",
    "kalshi": "BUY NO Coventry wins by more than 1.5 goals @ 80\u00a2",
    "kprice": 0.8,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1796000293,
-   "scans": 3,
+   "scans": 4,
    "first_score": 28,
    "result": null
   },
@@ -132456,10 +132435,8 @@
    "first_seen": 1796000293,
    "scans": 3,
    "first_score": 27,
-   "result": null,
-   "ended": 1796014001,
-   "finalScore": "SAC 98 \u2013 MIN 116",
-   "active": false
+   "result": "W",
+   "graded": 1796013874
   },
   "0x8424727e076b6398d395e3ecb8383d8f58d07a707259d44dd0dc08db172ef32d:yes": {
    "tier": "poly",
@@ -132498,11 +132475,8 @@
    "first_seen": 1796000293,
    "scans": 2,
    "first_score": 21,
-   "result": "W",
-   "graded": 1796014001,
-   "ended": 1796014001,
-   "finalScore": "CLE 13 \u2013 LV 16",
-   "active": false
+   "result": "L",
+   "graded": 1796013874
   },
   "0x08f8025d6641227b48c2539d28bd942f54ee4de89f4ff42f02c66d42a3d0ea36:no": {
    "tier": "poly",
@@ -132517,9 +132491,9 @@
    "start": "Mon Nov 30 \u00b7 12:30 AM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1796000293,
-   "scans": 3,
+   "scans": 4,
    "first_score": 21,
    "result": null
   },
@@ -132561,10 +132535,7 @@
    "scans": 3,
    "first_score": 19,
    "result": "L",
-   "graded": 1796014001,
-   "ended": 1796014001,
-   "finalScore": "CLE 13 \u2013 LV 16",
-   "active": false
+   "graded": 1796013874
   },
   "0xa772bcd82ab957dea390a3b1cfa441f2375bd4fac4012e2c7ac2e06dcb2ee8fc:no": {
    "tier": "fun",
@@ -132579,9 +132550,9 @@
    "start": "Mon Nov 30 \u00b7 12:30 AM PT",
    "kalshi": "BUY YES Eternal Fire @ 61\u00a2",
    "kprice": 0.61,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1796000293,
-   "scans": 3,
+   "scans": 4,
    "first_score": 23,
    "result": null
   },
@@ -132598,9 +132569,9 @@
    "start": "Mon Nov 30 \u00b7 12:30 AM PT",
    "kalshi": "BUY YES Eternal Fire @ 56\u00a2",
    "kprice": 0.56,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1796000293,
-   "scans": 3,
+   "scans": 4,
    "first_score": 22,
    "result": null
   },
@@ -132622,10 +132593,7 @@
    "scans": 3,
    "first_score": 39,
    "result": "L",
-   "graded": 1796014001,
-   "ended": 1796014001,
-   "finalScore": "CLE 13 \u2013 LV 16",
-   "active": false
+   "graded": 1796013874
   },
   "0x18dcf08d9a209e12733e05283b2af8964ed84179ebd350946d044c61da2103a7:no": {
    "tier": "biggest",
@@ -132683,7 +132651,8 @@
    "first_seen": 1796000293,
    "scans": 3,
    "first_score": 23,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0xbd2c1a4dcd0f99537e1191e4e70c6e6ee799270486f1f0ca9c5df594420fd9cc:yes": {
    "tier": "biggest",
@@ -132702,7 +132671,8 @@
    "first_seen": 1796000293,
    "scans": 3,
    "first_score": 10,
-   "result": null
+   "result": "L",
+   "graded": 1796013874
   },
   "0xcb982bba77001c9670fa4b3b256aef8567df5fcebaac8ec53b6983612f2284dd:yes": {
    "tier": "biggest",
@@ -132721,7 +132691,8 @@
    "first_seen": 1796000293,
    "scans": 3,
    "first_score": 15,
-   "result": null
+   "result": "L",
+   "graded": 1796013874
   },
   "0x49cffa0600f801467de0d356d9e72886ce521a9e87100103f7029ae1cfdf1020:no": {
    "tier": "top",
@@ -132740,7 +132711,8 @@
    "first_seen": 1796003337,
    "scans": 2,
    "first_score": 37,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0x23e22317655cd601567703356d7a9afc74725f30eec103b74dcea8cbed292bf1:no": {
    "tier": "fun",
@@ -132759,7 +132731,8 @@
    "first_seen": 1796003337,
    "scans": 2,
    "first_score": 29,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0xbc4270b82f08d737878c8998ee2abcf7ce2ba9ee2fc310092625c4465a8ab6c7:no": {
    "tier": "top",
@@ -132778,7 +132751,8 @@
    "first_seen": 1796003337,
    "scans": 2,
    "first_score": 32,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0x5d5454c53785dc9b0d11e3fcef5ecc7840dd7df111fe7902b48c65655ead02b5:no": {
    "tier": "fun",
@@ -132797,7 +132771,8 @@
    "first_seen": 1796003337,
    "scans": 1,
    "first_score": 22,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0x1473724b83362544b8af003e998bed7ef7b44da625de22c7993ae9e202b572ce:no": {
    "tier": "fun",
@@ -132835,7 +132810,8 @@
    "first_seen": 1796003337,
    "scans": 2,
    "first_score": 22,
-   "result": null
+   "result": "L",
+   "graded": 1796013874
   },
   "0xa58f95d3bab0c627cbe865faf5987535ad6d1a24929309db782a5b0948a8e3c4:no": {
    "tier": "glue",
@@ -132863,15 +132839,15 @@
    "slug": "nba-lal-hou-2026-11-30",
    "market_id": "7086128",
    "side": "no",
-   "score": 26,
+   "score": 25,
    "whales": 1,
-   "invested": 4284,
+   "invested": 4620,
    "start": "Mon Nov 30 \u00b7 4:30 PM PT",
-   "kalshi": "BUY YES Houston @ 67\u00a2",
-   "kprice": 0.67,
-   "last_seen": 1796003337,
+   "kalshi": "BUY YES Houston @ 68\u00a2",
+   "kprice": 0.68,
+   "last_seen": 1796013874,
    "first_seen": 1796003337,
-   "scans": 1,
+   "scans": 2,
    "first_score": 26,
    "result": null
   },
@@ -132892,7 +132868,8 @@
    "first_seen": 1796003337,
    "scans": 1,
    "first_score": 15,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0x019e9523cca668cbea9a223bcd9e66fd97ab385191f0ec6dc173ebe44e348fe2:no": {
    "tier": "fun",
@@ -132911,7 +132888,8 @@
    "first_seen": 1796003337,
    "scans": 1,
    "first_score": 9,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0xaf406b155bbf895e3462dfd74ae0b384f94af223a564330f3ef3ba8368186807:no": {
    "tier": "poly",
@@ -132950,7 +132928,8 @@
    "first_seen": 1796003337,
    "scans": 1,
    "first_score": 23,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0x3be5b78ad4fe01c945f9e4e8e102773e8eacd3274e369e5a3e9006f1708ebf93:yes": {
    "tier": "poly",
@@ -132969,7 +132948,8 @@
    "first_seen": 1796003337,
    "scans": 2,
    "first_score": 33,
-   "result": null
+   "result": "L",
+   "graded": 1796013874
   },
   "0x054299d5d66a57ff699153c83f9484a5faa65237236a289dc223bcfcab0cd34f:no": {
    "tier": "poly",
@@ -133007,7 +132987,8 @@
    "first_seen": 1796003337,
    "scans": 2,
    "first_score": 30,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0xe0f12f51bd8b75845bcbd5ca1aa68937864b2c050193e3c8f94c88859360061c:no": {
    "tier": "props",
@@ -133045,7 +133026,8 @@
    "first_seen": 1796003337,
    "scans": 2,
    "first_score": 27,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0x28e2e56473ed53f5c4f5f6cd9ff3e65f82472d74704f4f4485c672371c72c348:no": {
    "tier": "top",
@@ -133064,7 +133046,8 @@
    "first_seen": 1796003337,
    "scans": 1,
    "first_score": 13,
-   "result": null
+   "result": "L",
+   "graded": 1796013874
   },
   "0x9673c5ecd4fec2f1712ebfe0b61ba6bfdd62e2e0050616b91a216dc7937223fb:yes": {
    "tier": "fun",
@@ -133083,7 +133066,8 @@
    "first_seen": 1796003337,
    "scans": 1,
    "first_score": 20,
-   "result": null
+   "result": "L",
+   "graded": 1796013874
   },
   "0x502b1011f79cecb40941dceb059b1c6f6db73e601d63e8ac3cd6f4b767d04af1:yes": {
    "tier": "top",
@@ -133098,9 +133082,9 @@
    "start": "Mon Nov 30 \u00b7 12:30 AM PT",
    "kalshi": "BUY YES FlyQuest @ 45\u00a2",
    "kprice": 0.45,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1796003337,
-   "scans": 2,
+   "scans": 3,
    "first_score": 7,
    "result": null
   },
@@ -133117,9 +133101,9 @@
    "start": "Mon Nov 30 \u00b7 12:30 AM PT",
    "kalshi": "BUY YES FlyQuest @ 40\u00a2",
    "kprice": 0.4,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1796003337,
-   "scans": 2,
+   "scans": 3,
    "first_score": 6,
    "result": null
   },
@@ -133130,15 +133114,15 @@
    "slug": "cs2-100t-pv-2026-11-30",
    "market_id": "7451224",
    "side": "no",
-   "score": 34,
+   "score": 33,
    "whales": 4,
-   "invested": 13585,
+   "invested": 17846,
    "start": "Mon Nov 30 \u00b7 3:00 AM PT",
    "kalshi": "BUY YES PVISION @ 53\u00a2",
    "kprice": 0.53,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1796003337,
-   "scans": 2,
+   "scans": 3,
    "first_score": 43,
    "result": null
   },
@@ -133159,7 +133143,8 @@
    "first_seen": 1796009332,
    "scans": 1,
    "first_score": 34,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0x6669e3c00c03cc4fe4b43d1eb5efb42a5277b68eeac2aa9237795c31ff6a5e62:no": {
    "tier": "fun",
@@ -133178,7 +133163,8 @@
    "first_seen": 1796009332,
    "scans": 1,
    "first_score": 31,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0xacab5237cf3f999b564f821f727f3b7ded720cefdb7506882cce151fa5a50826:no": {
    "tier": "fun",
@@ -133197,7 +133183,8 @@
    "first_seen": 1796009332,
    "scans": 1,
    "first_score": 21,
-   "result": null
+   "result": "L",
+   "graded": 1796013874
   },
   "0x00add585f851bb1758d0b8dc73e1e5cd34255af90e1574852468c9d7d46b1a59:yes": {
    "tier": "fun",
@@ -133206,15 +133193,15 @@
    "slug": "cs2-100t-pv-2026-11-30",
    "market_id": "7451224",
    "side": "yes",
-   "score": 22,
+   "score": 25,
    "whales": 2,
-   "invested": 5820,
+   "invested": 12425,
    "start": "Mon Nov 30 \u00b7 3:00 AM PT",
    "kalshi": "BUY YES 100 Thieves @ 48\u00a2",
    "kprice": 0.48,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1796009332,
-   "scans": 1,
+   "scans": 2,
    "first_score": 22,
    "result": null
   },
@@ -133235,7 +133222,8 @@
    "first_seen": 1796009332,
    "scans": 1,
    "first_score": 15,
-   "result": null
+   "result": "L",
+   "graded": 1796013874
   },
   "0x924e87b1e6e835b274f2346098999db23f9c1f0ae3dfcb7444be77518588b753:no": {
    "tier": "fun",
@@ -133254,7 +133242,8 @@
    "first_seen": 1796009332,
    "scans": 1,
    "first_score": 21,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0xd485d2a86aaa3e4fe079db3c7292a3432e2cc93d13fdb76b9102169c9d33b470:no": {
    "tier": "fun",
@@ -133273,7 +133262,8 @@
    "first_seen": 1796009332,
    "scans": 1,
    "first_score": 22,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0x843d101cb04527a4dc27dd80fb08099e5939cb2d75d5e55be1fd0f75e5b32128:no": {
    "tier": "fun",
@@ -133292,7 +133282,8 @@
    "first_seen": 1796009332,
    "scans": 1,
    "first_score": 22,
-   "result": null
+   "result": "L",
+   "graded": 1796013874
   },
   "0x95e5cf24412fc49690becbe0ab52d0b460a3801db365c815861f410e50b21723:yes": {
    "tier": "poly",
@@ -133311,7 +133302,8 @@
    "first_seen": 1796009332,
    "scans": 1,
    "first_score": 31,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0x20e84a919a235b00160199764393f055038c1e83e2f65c873ecbba8c6c578cc2:yes": {
    "tier": "poly",
@@ -133330,7 +133322,8 @@
    "first_seen": 1796009332,
    "scans": 1,
    "first_score": 20,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0xaa32c787f92696c68089e44807a01d90bfa1333d7d99b8e77f7871056dcb2f33:yes": {
    "tier": "poly",
@@ -133341,13 +133334,13 @@
    "side": "yes",
    "score": 20,
    "whales": 1,
-   "invested": 1152,
+   "invested": 1156,
    "start": "2026-12-01",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1796009332,
-   "scans": 1,
+   "scans": 2,
    "first_score": 20,
    "result": null
   },
@@ -133368,7 +133361,8 @@
    "first_seen": 1796009332,
    "scans": 1,
    "first_score": 17,
-   "result": null
+   "result": "W",
+   "graded": 1796013874
   },
   "0xd586cbeecc925659345e9a6641655320f99b84fa6760fb89f784b20e0686588e:no": {
    "tier": "fun",
@@ -133381,11 +133375,11 @@
    "whales": 1,
    "invested": 1020,
    "start": "Mon Nov 30 \u00b7 6:30 AM PT",
-   "kalshi": "BUY YES Fire Flux Esports @ 64\u00a2",
-   "kprice": 0.64,
-   "last_seen": 1796009332,
+   "kalshi": "BUY YES Fire Flux Esports @ 62\u00a2",
+   "kprice": 0.62,
+   "last_seen": 1796013874,
    "first_seen": 1796009332,
-   "scans": 1,
+   "scans": 2,
    "first_score": 20,
    "result": null
   },
@@ -133396,15 +133390,15 @@
    "slug": "sea-lec-ata-2026-11-30-ata",
    "market_id": "7261158",
    "side": "no",
-   "score": 36,
+   "score": 34,
    "whales": 1,
-   "invested": 7200,
+   "invested": 15840,
    "start": "Mon Nov 30 \u00b7 9:30 AM PT",
-   "kalshi": "BUY NO Atalanta @ 48\u00a2",
-   "kprice": 0.48,
-   "last_seen": 1796009332,
+   "kalshi": "BUY NO Atalanta @ 49\u00a2",
+   "kprice": 0.49,
+   "last_seen": 1796013874,
    "first_seen": 1796009332,
-   "scans": 1,
+   "scans": 2,
    "first_score": 36,
    "result": null
   },
@@ -133421,9 +133415,9 @@
    "start": "Mon Nov 30 \u00b7 11:45 AM PT",
    "kalshi": "BUY YES Milan @ 57\u00a2",
    "kprice": 0.57,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1796009332,
-   "scans": 1,
+   "scans": 2,
    "first_score": 43,
    "result": null
   },
@@ -133440,9 +133434,9 @@
    "start": "Mon Nov 30 \u00b7 11:45 AM PT",
    "kalshi": "BUY NO Milan @ 44\u00a2",
    "kprice": 0.44,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1796009332,
-   "scans": 1,
+   "scans": 2,
    "first_score": 13,
    "result": null
   },
@@ -133457,11 +133451,11 @@
    "whales": 1,
    "invested": 1998,
    "start": "Mon Nov 30 \u00b7 4:00 PM PT",
-   "kalshi": "BUY YES FDU @ 58\u00a2",
-   "kprice": 0.58,
-   "last_seen": 1796009332,
+   "kalshi": "BUY YES FDU @ 57\u00a2",
+   "kprice": 0.57,
+   "last_seen": 1796013874,
    "first_seen": 1796009332,
-   "scans": 1,
+   "scans": 2,
    "first_score": 22,
    "result": null
   },
@@ -133472,15 +133466,15 @@
    "slug": "nba-den-det-2026-11-30",
    "market_id": "7086123",
    "side": "yes",
-   "score": 21,
-   "whales": 1,
-   "invested": 1521,
+   "score": 36,
+   "whales": 3,
+   "invested": 3661,
    "start": "Mon Nov 30 \u00b7 4:00 PM PT",
-   "kalshi": "BUY YES Denver @ 51\u00a2",
-   "kprice": 0.51,
-   "last_seen": 1796009332,
+   "kalshi": "BUY YES Denver @ 50\u00a2",
+   "kprice": 0.5,
+   "last_seen": 1796013874,
    "first_seen": 1796009332,
-   "scans": 1,
+   "scans": 2,
    "first_score": 21,
    "result": null
   },
@@ -133497,10 +133491,105 @@
    "start": "Mon Nov 30 \u00b7 4:00 PM PT",
    "kalshi": "BUY YES Pittsburgh @ 54\u00a2",
    "kprice": 0.54,
-   "last_seen": 1796009332,
+   "last_seen": 1796013874,
    "first_seen": 1796009332,
-   "scans": 1,
+   "scans": 2,
    "first_score": 21,
+   "result": null
+  },
+  "0xc2983ec8f572b6e4bea3336ca78926dc8e57b29afa0f208c34da00569d26bab7:no": {
+   "tier": "fun",
+   "q": "Counter-Strike: NIP vs Natus Vincere (BO3) - PGL Major Singapore Stage 2",
+   "label": "Natus Vincere",
+   "slug": "cs2-nip-navi-2026-11-30",
+   "market_id": "7451235",
+   "side": "no",
+   "score": 17,
+   "whales": 1,
+   "invested": 6000,
+   "start": "Mon Nov 30 \u00b7 3:00 AM PT",
+   "kalshi": "BUY YES Natus Vincere @ 72\u00a2",
+   "kprice": 0.72,
+   "last_seen": 1796013874,
+   "first_seen": 1796013874,
+   "scans": 1,
+   "first_score": 17,
+   "result": null
+  },
+  "0x35f14720e382df5ec8dddda113ba188d17fdf183108909a334c576babeefd55f:yes": {
+   "tier": "fun",
+   "q": "Spread: Buccaneers (-2.5)",
+   "label": "Buccaneers -2.5",
+   "slug": "nfl-car-tb-2026-12-01-spread-home-2pt5",
+   "market_id": "6940541",
+   "side": "yes",
+   "score": 24,
+   "whales": 1,
+   "invested": 3820,
+   "start": "Mon Nov 30 \u00b7 5:15 PM PT",
+   "kalshi": "BUY YES Tampa Bay wins by over 2.5 points @ 59\u00a2",
+   "kprice": 0.59,
+   "last_seen": 1796013874,
+   "first_seen": 1796013874,
+   "scans": 1,
+   "first_score": 24,
+   "result": null
+  },
+  "0x5a3d1b46248750c6fc9254c825f1b253d3922435ab1ae689364cef28db52dd05:no": {
+   "tier": "fun",
+   "q": "Spread: Panthers (-3.5)",
+   "label": "Panthers +3.5 or better for the other side",
+   "slug": "nfl-car-tb-2026-12-01-spread-away-3pt5",
+   "market_id": "6940525",
+   "side": "no",
+   "score": 26,
+   "whales": 1,
+   "invested": 5403,
+   "start": "Mon Nov 30 \u00b7 5:15 PM PT",
+   "kalshi": "BUY NO Tampa Bay wins by over 3.5 points @ 51\u00a2",
+   "kprice": 0.51,
+   "last_seen": 1796013874,
+   "first_seen": 1796013874,
+   "scans": 1,
+   "first_score": 26,
+   "result": null
+  },
+  "0x3f8054255eedc9c4a30cda608f52b02a9c42eea124397d204383892d3986c6a5:no": {
+   "tier": "poly",
+   "q": "Will PFC Levski Sofia win on 2026-11-29?",
+   "label": "PFC Levski Sofia NOT TO WIN",
+   "slug": "bul-ses-lev-2026-11-29-lev",
+   "market_id": "7266276",
+   "side": "no",
+   "score": 20,
+   "whales": 1,
+   "invested": 1053,
+   "start": "2026-11-29",
+   "kalshi": "Polymarket only",
+   "kprice": null,
+   "last_seen": 1796013874,
+   "first_seen": 1796013874,
+   "scans": 1,
+   "first_score": 20,
+   "result": null
+  },
+  "0xc2983ec8f572b6e4bea3336ca78926dc8e57b29afa0f208c34da00569d26bab7:yes": {
+   "tier": "top",
+   "q": "Counter-Strike: NIP vs Natus Vincere (BO3) - PGL Major Singapore Stage 2",
+   "label": "NIP",
+   "slug": "cs2-nip-navi-2026-11-30",
+   "market_id": "7451235",
+   "side": "yes",
+   "score": 14,
+   "whales": 1,
+   "invested": 4393,
+   "start": "Mon Nov 30 \u00b7 3:00 AM PT",
+   "kalshi": "BUY YES NIP @ 29\u00a2",
+   "kprice": 0.29,
+   "last_seen": 1796013874,
+   "first_seen": 1796013874,
+   "scans": 1,
+   "first_score": 14,
    "result": null
   }
  }
