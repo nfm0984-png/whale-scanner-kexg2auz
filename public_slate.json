@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796061139,
-  "updatedAt": "Mon Nov 30 \u00b7 9:52 AM PT",
+  "ts": 1796061439,
+  "updatedAt": "Mon Nov 30 \u00b7 9:57 AM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-CAR",
@@ -40,15 +40,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB3",
-      "yesNo": "No",
-      "side": "Panthers +2.5",
-      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "startTs": 1796087700,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLSPREAD-26NOV30CARTB-TB5",
       "yesNo": "Yes",
       "side": "Tampa Bay wins by over 4.5 points",
@@ -59,7 +50,7 @@
     },
     {
       "ticker": "KXSERIEAGAME-26NOV30LECATA-ATA",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Atalanta BC not to win",
       "game": "Lecce vs Atalanta",
       "startTs": 1796059800,
@@ -185,7 +176,7 @@
     },
     {
       "ticker": "KXLALIGAGAME-26NOV30ESPGET-GET",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Getafe CF not to win",
       "game": "Espanyol vs Getafe",
       "startTs": 1796068800,
@@ -256,15 +247,6 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC010100MIBRNEMI-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: Nemiga vs MIBR",
-      "startTs": 1796104800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXLIGAPORTUGALTOTAL-26NOV30CASBRA-2",
       "yesNo": "Yes",
       "side": "Over 1.5",
@@ -280,6 +262,15 @@
       "game": "Casa Pia AC vs SC Braga - More Markets",
       "startTs": 1796069700,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC01MEMPHI-PHI",
+      "yesNo": "Yes",
+      "side": "76ers",
+      "game": "Philadelphia 76ers vs Memphis Grizzlies",
+      "startTs": 1796169600,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -346,20 +337,20 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2MAP-26NOV301000TSALEO-2-TSA",
+      "ticker": "KXCS2GAME-26DEC010100MIBRNEMI-NEMI",
       "yesNo": "Yes",
-      "side": "Spirit Academy",
-      "game": "Counter-Strike: Leo Team vs Spirit Academy",
-      "startTs": 1796050800,
+      "side": "Nemiga",
+      "game": "Counter-Strike: Nemiga vs MIBR",
+      "startTs": 1796104800,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC01MEMPHI-PHI",
+      "ticker": "KXCS2GAME-26DEC010100MIBRNEMI-NEMI",
       "yesNo": "Yes",
-      "side": "76ers",
-      "game": "Philadelphia 76ers vs Memphis Grizzlies",
-      "startTs": 1796169600,
+      "side": "Nemiga",
+      "game": "Counter-Strike: Nemiga vs MIBR",
+      "startTs": 1796104800,
       "bt": "moneyline",
       "n": 1
     },
