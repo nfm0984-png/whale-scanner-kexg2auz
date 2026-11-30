@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796067913,
-  "updatedAt": "Mon Nov 30 \u00b7 11:45 AM PT",
+  "ts": 1796067984,
+  "updatedAt": "Mon Nov 30 \u00b7 11:46 AM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
@@ -157,6 +157,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB3",
+      "yesNo": "No",
+      "side": "Panthers +2.5",
+      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "startTs": 1796087700,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLSPREAD-26NOV30CARTB-TB5",
       "yesNo": "Yes",
       "side": "Tampa Bay wins by over 4.5 points",
@@ -301,12 +310,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB3",
-      "yesNo": "No",
-      "side": "Panthers +2.5",
-      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "startTs": 1796087700,
-      "bt": "spread",
+      "ticker": "KXSUPERLIGGAME-26NOV30BESGAL-GAL",
+      "yesNo": "Yes",
+      "side": "Galatasaray SK not to win",
+      "game": "Besiktas vs Galatasaray",
+      "startTs": 1796061600,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -364,15 +373,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV30OKCBKN-OKC",
-      "yesNo": "Yes",
-      "side": "Thunder",
-      "game": "Brooklyn Nets vs Oklahoma City Thunder",
-      "startTs": 1796085000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26NOV301400BANFIRE-FIRE",
       "yesNo": "Yes",
       "side": "Fire Flux Esports",
@@ -382,20 +382,11 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV30LALHOU-LAL",
+      "ticker": "KXNBAGAME-26NOV30OKCBKN-OKC",
       "yesNo": "Yes",
-      "side": "Lakers",
-      "game": "Houston Rockets vs Los Angeles Lakers",
+      "side": "Thunder",
+      "game": "Brooklyn Nets vs Oklahoma City Thunder",
       "startTs": 1796085000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC010100MIBRNEMI-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: Nemiga vs MIBR",
-      "startTs": 1796104800,
       "bt": "moneyline",
       "n": 1
     },
