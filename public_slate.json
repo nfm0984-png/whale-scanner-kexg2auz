@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796067316,
-  "updatedAt": "Mon Nov 30 \u00b7 11:35 AM PT",
+  "ts": 1796067608,
+  "updatedAt": "Mon Nov 30 \u00b7 11:40 AM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
@@ -38,6 +38,15 @@
       "startTs": 1796086800,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV30SASMIL-SAS13",
+      "yesNo": "Yes",
+      "side": "San Antonio wins by over 12.5 points",
+      "game": "Milwaukee Bucks vs San Antonio Spurs",
+      "startTs": 1796086800,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXNBASPREAD-26NOV30SASMIL-SAS14",
@@ -112,6 +121,33 @@
       "n": 1
     },
     {
+      "ticker": "KXNHLGAME-26NOV30OTTNSH-NSH",
+      "yesNo": "Yes",
+      "side": "Predators",
+      "game": "Nashville Predators vs Ottawa Senators",
+      "startTs": 1796061600,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNHLGAME-26NOV30OTTNSH-OTT",
+      "yesNo": "Yes",
+      "side": "Senators",
+      "game": "Nashville Predators vs Ottawa Senators",
+      "startTs": 1796061600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLTOTAL-26NOV30OTTNSH-7",
+      "yesNo": "No",
+      "side": "Under 6.5",
+      "game": "Nashville Predators vs Ottawa Senators",
+      "startTs": 1796061600,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXSERIEAGAME-26NOV30CAGACM-ACM",
       "yesNo": "Yes",
       "side": "AC Milan not to win",
@@ -127,7 +163,7 @@
       "game": "Cagliari vs AC Milan",
       "startTs": 1796067900,
       "bt": "total",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXNBAGAME-26NOV30WASCHA-WAS",
@@ -153,24 +189,6 @@
       "side": "Over 216.5",
       "game": "Charlotte Hornets vs Washington Wizards",
       "startTs": 1796083200,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLGAME-26NOV30OTTNSH-OTT",
-      "yesNo": "Yes",
-      "side": "Senators",
-      "game": "Nashville Predators vs Ottawa Senators",
-      "startTs": 1796061600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLTOTAL-26NOV30OTTNSH-7",
-      "yesNo": "No",
-      "side": "Under 6.5",
-      "game": "Nashville Predators vs Ottawa Senators",
-      "startTs": 1796061600,
       "bt": "total",
       "n": 1
     },
@@ -315,15 +333,6 @@
       "side": "Wake Forest",
       "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
       "startTs": 1796490000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV30FLOALV-ALV",
-      "yesNo": "Yes",
-      "side": "Patricio Alvarado",
-      "game": "Bogota (Los Lagartos): Jesse Flores vs Patricio Alvarado",
-      "startTs": 1796060400,
       "bt": "moneyline",
       "n": 1
     },
