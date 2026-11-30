@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796074000,
-  "updatedAt": "Mon Nov 30 \u00b7 1:26 PM PT",
+  "ts": 1796078134,
+  "updatedAt": "Mon Nov 30 \u00b7 2:35 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
@@ -31,15 +31,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV30SASMIL-MIL",
-      "yesNo": "Yes",
-      "side": "Bucks",
-      "game": "Milwaukee Bucks vs San Antonio Spurs",
-      "startTs": 1796086800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26NOV30SASMIL-SAS",
       "yesNo": "Yes",
       "side": "Spurs",
@@ -47,6 +38,15 @@
       "startTs": 1796086800,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30SASMIL-MIL",
+      "yesNo": "Yes",
+      "side": "Bucks",
+      "game": "Milwaukee Bucks vs San Antonio Spurs",
+      "startTs": 1796086800,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXNBASPREAD-26NOV30SASMIL-SAS13",
@@ -130,15 +130,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBASPREAD-26NOV30DENDET-DET2",
-      "yesNo": "No",
-      "side": "Nuggets +1.5",
-      "game": "Detroit Pistons vs Denver Nuggets",
-      "startTs": 1796083200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNBASPREAD-26NOV30LALHOU-HOU8",
       "yesNo": "Yes",
       "side": "Houston wins by over 7.5 points",
@@ -184,15 +175,6 @@
       "n": 1
     },
     {
-      "ticker": "KXSERIEAGAME-26NOV30CAGACM-ACM",
-      "yesNo": "Yes",
-      "side": "AC Milan not to win",
-      "game": "Cagliari vs AC Milan",
-      "startTs": 1796067900,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26DEC010330FLY100T-FLY",
       "yesNo": "Yes",
       "side": "FlyQuest",
@@ -200,15 +182,6 @@
       "startTs": 1796113800,
       "bt": "moneyline",
       "n": 3
-    },
-    {
-      "ticker": "KXLALIGAGAME-26NOV30ESPGET-TIE",
-      "yesNo": "No",
-      "side": "NO DRAW",
-      "game": "Espanyol vs Getafe",
-      "startTs": 1796068800,
-      "bt": "moneyline",
-      "n": 1
     },
     {
       "ticker": "KXCS2GAME-26DEC010600NAVIMGLZ-MGLZ",
@@ -229,29 +202,20 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26DEC01MEMPHI-PHI",
+      "yesNo": "Yes",
+      "side": "76ers",
+      "game": "Philadelphia 76ers vs Memphis Grizzlies",
+      "startTs": 1796169600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNHLGAME-26NOV30PHITOR-TOR",
       "yesNo": "Yes",
       "side": "Maple Leafs",
       "game": "Toronto Maple Leafs vs Philadelphia Flyers",
       "startTs": 1796085000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXWTACHALLENGERMATCH-26NOV30LEOKOS-LEO",
-      "yesNo": "Yes",
-      "side": "Manon Leonard",
-      "game": "Teodora Kostovic vs Manon Leonard",
-      "startTs": 1796066700,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXWTACHALLENGERMATCH-26NOV30LEOKOS-KOS",
-      "yesNo": "Yes",
-      "side": "Teodora Kostovic",
-      "game": "Teodora Kostovic vs Manon Leonard",
-      "startTs": 1796066700,
       "bt": "moneyline",
       "n": 1
     },
@@ -274,12 +238,21 @@
       "n": 1
     },
     {
-      "ticker": "KXLIGAPORTUGALTOTAL-26NOV30CASBRA-2",
+      "ticker": "KXNBAGAME-26NOV30OKCBKN-OKC",
+      "yesNo": "Yes",
+      "side": "Thunder",
+      "game": "Brooklyn Nets vs Oklahoma City Thunder",
+      "startTs": 1796085000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV30OKCBKN-OKC10",
       "yesNo": "No",
-      "side": "Under 1.5",
-      "game": "Casa Pia AC vs SC Braga - More Markets",
-      "startTs": 1796069700,
-      "bt": "total",
+      "side": "Nets +9.5",
+      "game": "Brooklyn Nets vs Oklahoma City Thunder",
+      "startTs": 1796085000,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -301,11 +274,11 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC01MEMPHI-PHI",
+      "ticker": "KXWTACHALLENGERMATCH-26NOV30TEIALV-ALV",
       "yesNo": "Yes",
-      "side": "76ers",
-      "game": "Philadelphia 76ers vs Memphis Grizzlies",
-      "startTs": 1796169600,
+      "side": "Carolina M. Alves",
+      "game": "Carolina Alves vs Aran Teixido Garcia",
+      "startTs": 1796075400,
       "bt": "moneyline",
       "n": 1
     },
@@ -346,15 +319,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV30OKCBKN-OKC",
-      "yesNo": "Yes",
-      "side": "Thunder",
-      "game": "Brooklyn Nets vs Oklahoma City Thunder",
-      "startTs": 1796085000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNHLGAME-26NOV30CHIWPG-CHI",
       "yesNo": "Yes",
       "side": "Blackhawks",
@@ -364,29 +328,11 @@
       "n": 1
     },
     {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV30GUIHAI-GUI",
+      "ticker": "KXNBAGAME-26DEC01ATLMIA-MIA",
       "yesNo": "Yes",
-      "side": "Alvaro Guillen Meza",
-      "game": "Bogota 2: Alvaro Guillen Meza vs Stefan Haita",
-      "startTs": 1796068500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGAPORTUGALTOTAL-26NOV30CASBRA-2",
-      "yesNo": "No",
-      "side": "Under 1.5",
-      "game": "Casa Pia AC vs SC Braga - More Markets",
-      "startTs": 1796069700,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV30GUIHAI-GUI",
-      "yesNo": "Yes",
-      "side": "Alvaro Guillen Meza",
-      "game": "Bogota 2: Alvaro Guillen Meza vs Stefan Haita",
-      "startTs": 1796068500,
+      "side": "Heat",
+      "game": "Miami Heat vs Atlanta Hawks",
+      "startTs": 1796171400,
       "bt": "moneyline",
       "n": 1
     },
@@ -396,6 +342,42 @@
       "side": "Rockets",
       "game": "Houston Rockets vs Toronto Raptors",
       "startTs": 1796175000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30LALHOU-HOU",
+      "yesNo": "Yes",
+      "side": "Rockets",
+      "game": "Houston Rockets vs Los Angeles Lakers",
+      "startTs": 1796085000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV30SASMIL-225",
+      "yesNo": "No",
+      "side": "Under 224.5",
+      "game": "Milwaukee Bucks vs San Antonio Spurs",
+      "startTs": 1796086800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV30BOSDAL-BOS2",
+      "yesNo": "Yes",
+      "side": "Boston wins by over 1.5 points",
+      "game": "Dallas Mavericks vs Boston Celtics",
+      "startTs": 1796086800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30NOPSAC-NOP",
+      "yesNo": "Yes",
+      "side": "Pelicans",
+      "game": "Sacramento Kings vs New Orleans Pelicans",
+      "startTs": 1796094000,
       "bt": "moneyline",
       "n": 1
     }
