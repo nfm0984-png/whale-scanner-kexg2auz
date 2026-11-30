@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796060539,
-  "updatedAt": "Mon Nov 30 \u00b7 9:42 AM PT",
+  "ts": 1796060828,
+  "updatedAt": "Mon Nov 30 \u00b7 9:47 AM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-CAR",
@@ -61,6 +61,15 @@
       "ticker": "KXSERIEATOTAL-26NOV30LECATA-4",
       "yesNo": "No",
       "side": "Under 3.5",
+      "game": "Lecce vs Atalanta",
+      "startTs": 1796059800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEATOTAL-26NOV30LECATA-6",
+      "yesNo": "No",
+      "side": "Under 5.5",
       "game": "Lecce vs Atalanta",
       "startTs": 1796059800,
       "bt": "total",
@@ -130,6 +139,15 @@
       "n": 1
     },
     {
+      "ticker": "KXSUPERLIGGAME-26NOV30BESGAL-BES",
+      "yesNo": "Yes",
+      "side": "Be\u015fikta\u015f JK not to win",
+      "game": "Besiktas vs Galatasaray",
+      "startTs": 1796061600,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
       "ticker": "KXNHLGAME-26NOV30CARNYR-NYR",
       "yesNo": "Yes",
       "side": "Rangers",
@@ -164,15 +182,6 @@
       "startTs": 1796068800,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXSUPERLIGGAME-26NOV30BESGAL-BES",
-      "yesNo": "Yes",
-      "side": "Be\u015fikta\u015f JK not to win",
-      "game": "Besiktas vs Galatasaray",
-      "startTs": 1796061600,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXCS2GAME-26DEC010330FLY100T-FLY",
@@ -256,6 +265,24 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2MAP-26NOV301000TSALEO-2-TSA",
+      "yesNo": "Yes",
+      "side": "Spirit Academy",
+      "game": "Counter-Strike: Leo Team vs Spirit Academy",
+      "startTs": 1796050800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV301000TSALEO-LEO",
+      "yesNo": "Yes",
+      "side": "Leo Team",
+      "game": "Counter-Strike: Leo Team vs Spirit Academy",
+      "startTs": 1796050800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLSPREAD-26NOV30CARTB-TB3",
       "yesNo": "No",
       "side": "Panthers +2.5",
@@ -288,15 +315,6 @@
       "side": "Wake Forest",
       "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
       "startTs": 1796490000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2MAP-26NOV301000TSALEO-2-TSA",
-      "yesNo": "Yes",
-      "side": "Spirit Academy",
-      "game": "Counter-Strike: Leo Team vs Spirit Academy",
-      "startTs": 1796050800,
       "bt": "moneyline",
       "n": 1
     },
@@ -351,6 +369,15 @@
       "side": "76ers",
       "game": "Philadelphia 76ers vs Memphis Grizzlies",
       "startTs": 1796169600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC01TORHOU-HOU",
+      "yesNo": "Yes",
+      "side": "Rockets",
+      "game": "Houston Rockets vs Toronto Raptors",
+      "startTs": 1796175000,
       "bt": "moneyline",
       "n": 1
     }
