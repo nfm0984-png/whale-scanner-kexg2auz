@@ -1,8 +1,62 @@
 {
   "source": "whale",
-  "ts": 1796066080,
-  "updatedAt": "Mon Nov 30 \u00b7 11:14 AM PT",
+  "ts": 1796067316,
+  "updatedAt": "Mon Nov 30 \u00b7 11:35 AM PT",
   "picks": [
+    {
+      "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
+      "yesNo": "Yes",
+      "side": "Mavericks",
+      "game": "Dallas Mavericks vs Boston Celtics",
+      "startTs": 1796086800,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV30BOSDAL-BOS2",
+      "yesNo": "Yes",
+      "side": "Boston wins by over 1.5 points",
+      "game": "Dallas Mavericks vs Boston Celtics",
+      "startTs": 1796086800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV30BOSDAL-218",
+      "yesNo": "Yes",
+      "side": "Over 217.5",
+      "game": "Dallas Mavericks vs Boston Celtics",
+      "startTs": 1796086800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30SASMIL-SAS",
+      "yesNo": "Yes",
+      "side": "Spurs",
+      "game": "Milwaukee Bucks vs San Antonio Spurs",
+      "startTs": 1796086800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV30SASMIL-SAS14",
+      "yesNo": "Yes",
+      "side": "San Antonio wins by over 13.5 points",
+      "game": "Milwaukee Bucks vs San Antonio Spurs",
+      "startTs": 1796086800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV30SASMIL-SAS15",
+      "yesNo": "Yes",
+      "side": "San Antonio wins by over 14.5 points",
+      "game": "Milwaukee Bucks vs San Antonio Spurs",
+      "startTs": 1796086800,
+      "bt": "spread",
+      "n": 1
+    },
     {
       "ticker": "KXNBASPREAD-26NOV30DENDET-DET2",
       "yesNo": "No",
@@ -58,42 +112,6 @@
       "n": 1
     },
     {
-      "ticker": "KXSERIEAGAME-26NOV30LECATA-ATA",
-      "yesNo": "Yes",
-      "side": "Atalanta BC not to win",
-      "game": "Lecce vs Atalanta",
-      "startTs": 1796059800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXSERIEATOTAL-26NOV30LECATA-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Lecce vs Atalanta",
-      "startTs": 1796059800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
-      "yesNo": "Yes",
-      "side": "Mavericks",
-      "game": "Dallas Mavericks vs Boston Celtics",
-      "startTs": 1796086800,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXNBATOTAL-26NOV30BOSDAL-218",
-      "yesNo": "Yes",
-      "side": "Over 217.5",
-      "game": "Dallas Mavericks vs Boston Celtics",
-      "startTs": 1796086800,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXSERIEAGAME-26NOV30CAGACM-ACM",
       "yesNo": "Yes",
       "side": "AC Milan not to win",
@@ -139,15 +157,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV30SASMIL-SAS",
-      "yesNo": "Yes",
-      "side": "Spurs",
-      "game": "Milwaukee Bucks vs San Antonio Spurs",
-      "startTs": 1796086800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXNHLGAME-26NOV30OTTNSH-OTT",
       "yesNo": "Yes",
       "side": "Senators",
@@ -164,15 +173,6 @@
       "startTs": 1796061600,
       "bt": "total",
       "n": 1
-    },
-    {
-      "ticker": "KXSUPERLIGGAME-26NOV30BESGAL-BES",
-      "yesNo": "Yes",
-      "side": "Be\u015fikta\u015f JK not to win",
-      "game": "Besiktas vs Galatasaray",
-      "startTs": 1796061600,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXLIGAPORTUGALSPREAD-26NOV30CASBRA-BRA2",
@@ -274,15 +274,6 @@
       "n": 1
     },
     {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV30TENHER-HER",
-      "yesNo": "Yes",
-      "side": "Sergio Luis Hernandez Ramirez",
-      "game": "Bogota (Los Lagartos): Fermin Tenti vs Sergio Luis Hernandez Ramirez",
-      "startTs": 1796059200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26DEC01MEMPHI-PHI",
       "yesNo": "Yes",
       "side": "76ers",
@@ -328,20 +319,11 @@
       "n": 1
     },
     {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV30AGUZEB-AGU",
+      "ticker": "KXATPCHALLENGERMATCH-26NOV30FLOALV-ALV",
       "yesNo": "Yes",
-      "side": "Federico Aguilar Cardozo",
-      "game": "Temuco: Federico Aguilar Cardozo vs Federico Zeballos",
-      "startTs": 1796057700,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV30AGUZEB-ZEB",
-      "yesNo": "Yes",
-      "side": "Federico Zeballos",
-      "game": "Temuco: Federico Aguilar Cardozo vs Federico Zeballos",
-      "startTs": 1796057700,
+      "side": "Patricio Alvarado",
+      "game": "Bogota (Los Lagartos): Jesse Flores vs Patricio Alvarado",
+      "startTs": 1796060400,
       "bt": "moneyline",
       "n": 1
     },
@@ -369,6 +351,15 @@
       "side": "Thunder",
       "game": "Brooklyn Nets vs Oklahoma City Thunder",
       "startTs": 1796085000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV301400BANFIRE-FIRE",
+      "yesNo": "Yes",
+      "side": "Fire Flux Esports",
+      "game": "Counter-Strike: Fire Flux Esports vs BANGARANGA",
+      "startTs": 1796065200,
       "bt": "moneyline",
       "n": 1
     },
