@@ -1,8 +1,35 @@
 {
   "source": "whale",
-  "ts": 1796061740,
-  "updatedAt": "Mon Nov 30 \u00b7 10:02 AM PT",
+  "ts": 1796062027,
+  "updatedAt": "Mon Nov 30 \u00b7 10:07 AM PT",
   "picks": [
+    {
+      "ticker": "KXSERIEAGAME-26NOV30LECATA-ATA",
+      "yesNo": "No",
+      "side": "Atalanta BC not to win",
+      "game": "Lecce vs Atalanta",
+      "startTs": 1796059800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXSERIEATOTAL-26NOV30LECATA-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Lecce vs Atalanta",
+      "startTs": 1796059800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEATOTAL-26NOV30LECATA-5",
+      "yesNo": "No",
+      "side": "Under 4.5",
+      "game": "Lecce vs Atalanta",
+      "startTs": 1796059800,
+      "bt": "total",
+      "n": 1
+    },
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-CAR",
       "yesNo": "Yes",
@@ -46,33 +73,6 @@
       "game": "Tampa Bay Buccaneers vs Carolina Panthers",
       "startTs": 1796087700,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEAGAME-26NOV30LECATA-ATA",
-      "yesNo": "Yes",
-      "side": "Atalanta BC not to win",
-      "game": "Lecce vs Atalanta",
-      "startTs": 1796059800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXSERIEATOTAL-26NOV30LECATA-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Lecce vs Atalanta",
-      "startTs": 1796059800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEATOTAL-26NOV30LECATA-5",
-      "yesNo": "No",
-      "side": "Under 4.5",
-      "game": "Lecce vs Atalanta",
-      "startTs": 1796059800,
-      "bt": "total",
       "n": 1
     },
     {
@@ -176,7 +176,7 @@
     },
     {
       "ticker": "KXLALIGAGAME-26NOV30ESPGET-GET",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Getafe CF not to win",
       "game": "Espanyol vs Getafe",
       "startTs": 1796068800,
@@ -360,6 +360,15 @@
       "side": "Rockets",
       "game": "Houston Rockets vs Toronto Raptors",
       "startTs": 1796175000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26NOV30TENHER-HER",
+      "yesNo": "Yes",
+      "side": "Sergio Luis Hernandez Ramirez",
+      "game": "Bogota (Los Lagartos): Fermin Tenti vs Sergio Luis Hernandez Ramirez",
+      "startTs": 1796059200,
       "bt": "moneyline",
       "n": 1
     }
