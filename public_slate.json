@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796011665,
-  "updatedAt": "Sun Nov 29 \u00b7 8:07 PM PT",
+  "ts": 1796012150,
+  "updatedAt": "Sun Nov 29 \u00b7 8:15 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
@@ -37,6 +37,15 @@
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV29LVCLE-35",
+      "yesNo": "Yes",
+      "side": "Over 34.5",
+      "game": "Cleveland Browns vs Las Vegas Raiders",
+      "startTs": 1796001600,
+      "bt": "total",
       "n": 1
     },
     {
@@ -76,24 +85,6 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26NOV300600PV100T-PV",
-      "yesNo": "Yes",
-      "side": "PVISION",
-      "game": "Counter-Strike: 100 Thieves vs PVISION",
-      "startTs": 1796036400,
-      "bt": "moneyline",
-      "n": 4
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV300600PV100T-100T",
-      "yesNo": "Yes",
-      "side": "100 Thieves",
-      "game": "Counter-Strike: 100 Thieves vs PVISION",
-      "startTs": 1796036400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26NOV300100NEMIONE-ONE",
       "yesNo": "Yes",
       "side": "THE ONE",
@@ -108,6 +99,24 @@
       "side": "Nemiga",
       "game": "Counter-Strike: THE ONE vs Nemiga",
       "startTs": 1796018400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV300600PV100T-PV",
+      "yesNo": "Yes",
+      "side": "PVISION",
+      "game": "Counter-Strike: 100 Thieves vs PVISION",
+      "startTs": 1796036400,
+      "bt": "moneyline",
+      "n": 4
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV300600PV100T-100T",
+      "yesNo": "Yes",
+      "side": "100 Thieves",
+      "game": "Counter-Strike: 100 Thieves vs PVISION",
+      "startTs": 1796036400,
       "bt": "moneyline",
       "n": 1
     },
@@ -127,6 +136,24 @@
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV300330MGLZAST-AST",
+      "yesNo": "Yes",
+      "side": "Astralis",
+      "game": "Counter-Strike: Astralis vs TheMongolz",
+      "startTs": 1796027400,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV300330MGLZAST-MGLZ",
+      "yesNo": "Yes",
+      "side": "TheMongolz",
+      "game": "Counter-Strike: Astralis vs TheMongolz",
+      "startTs": 1796027400,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -193,15 +220,6 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26NOV300330MGLZAST-AST",
-      "yesNo": "Yes",
-      "side": "Astralis",
-      "game": "Counter-Strike: Astralis vs TheMongolz",
-      "startTs": 1796027400,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
       "yesNo": "Yes",
       "side": "Texas Tech",
@@ -244,6 +262,24 @@
       "game": "Tampa Bay Buccaneers vs Carolina Panthers",
       "startTs": 1796087700,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26DEC01VANWSH-WSH",
+      "yesNo": "Yes",
+      "side": "Capitals",
+      "game": "Washington Capitals vs Vancouver Canucks",
+      "startTs": 1796169600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAMBGAME-26NOV30BINGFDU-FDU",
+      "yesNo": "Yes",
+      "side": "Fairleigh Dickinson Knights",
+      "game": "Fairleigh Dickinson Knights vs Binghamton Bearcats",
+      "startTs": 1796083200,
+      "bt": "moneyline",
       "n": 1
     },
     {
