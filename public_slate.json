@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796022656,
-  "updatedAt": "Sun Nov 29 \u00b7 11:10 PM PT",
+  "ts": 1796023067,
+  "updatedAt": "Sun Nov 29 \u00b7 11:17 PM PT",
   "picks": [
     {
       "ticker": "KXCS2GAME-26NOV300100MIBRTL-TL",
@@ -10,7 +10,7 @@
       "game": "Counter-Strike: Liquid vs MIBR",
       "startTs": 1796018400,
       "bt": "moneyline",
-      "n": 3
+      "n": 2
     },
     {
       "ticker": "KXCS2GAME-26NOV300100MIBRTL-MIBR",
@@ -19,7 +19,7 @@
       "game": "Counter-Strike: Liquid vs MIBR",
       "startTs": 1796018400,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXCS2MAP-26NOV300100MIBRTL-2-MIBR",
@@ -37,12 +37,21 @@
       "game": "Counter-Strike: THE ONE vs Nemiga",
       "startTs": 1796018400,
       "bt": "moneyline",
-      "n": 4
+      "n": 2
     },
     {
       "ticker": "KXCS2MAP-26NOV300100NEMIONE-2-NEMI",
       "yesNo": "Yes",
       "side": "Nemiga",
+      "game": "Counter-Strike: THE ONE vs Nemiga",
+      "startTs": 1796018400,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXCS2MAP-26NOV300100NEMIONE-2-ONE",
+      "yesNo": "Yes",
+      "side": "THE ONE",
       "game": "Counter-Strike: THE ONE vs Nemiga",
       "startTs": 1796018400,
       "bt": "moneyline",
@@ -73,7 +82,7 @@
       "game": "Counter-Strike: FlyQuest vs Eternal Fire",
       "startTs": 1796027400,
       "bt": "moneyline",
-      "n": 2
+      "n": 1
     },
     {
       "ticker": "KXCS2GAME-26NOV300330EFFLY-EF",
@@ -83,6 +92,24 @@
       "startTs": 1796027400,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXCS2MAP-26NOV300330EFFLY-1-EF",
+      "yesNo": "Yes",
+      "side": "Eternal Fire",
+      "game": "Counter-Strike: FlyQuest vs Eternal Fire",
+      "startTs": 1796027400,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXCS2MAP-26NOV300330EFFLY-1-FLY",
+      "yesNo": "Yes",
+      "side": "FlyQuest",
+      "game": "Counter-Strike: FlyQuest vs Eternal Fire",
+      "startTs": 1796027400,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXCS2MAP-26NOV300330EFFLY-2-EF",
@@ -103,19 +130,10 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2MAP-26NOV300330EFFLY-1-EF",
+      "ticker": "KXCS2GAME-26NOV300330MGLZAST-MGLZ",
       "yesNo": "Yes",
-      "side": "Eternal Fire",
-      "game": "Counter-Strike: FlyQuest vs Eternal Fire",
-      "startTs": 1796027400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2MAP-26NOV300330EFFLY-1-FLY",
-      "yesNo": "Yes",
-      "side": "FlyQuest",
-      "game": "Counter-Strike: FlyQuest vs Eternal Fire",
+      "side": "TheMongolz",
+      "game": "Counter-Strike: Astralis vs TheMongolz",
       "startTs": 1796027400,
       "bt": "moneyline",
       "n": 1
@@ -127,16 +145,7 @@
       "game": "Counter-Strike: Astralis vs TheMongolz",
       "startTs": 1796027400,
       "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV300330MGLZAST-MGLZ",
-      "yesNo": "Yes",
-      "side": "TheMongolz",
-      "game": "Counter-Strike: Astralis vs TheMongolz",
-      "startTs": 1796027400,
-      "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXCS2GAME-26NOV300600NAVINIP-NAVI",
@@ -208,6 +217,15 @@
       "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
       "startTs": 1796490000,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGAPORTUGALSPREAD-26NOV30CASBRA-BRA2",
+      "yesNo": "No",
+      "side": "Casa Pia +1.5",
+      "game": "Casa Pia vs Braga",
+      "startTs": 1796069700,
+      "bt": "spread",
       "n": 1
     },
     {
