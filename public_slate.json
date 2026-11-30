@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796003670,
-  "updatedAt": "Sun Nov 29 \u00b7 5:54 PM PT",
+  "ts": 1796003950,
+  "updatedAt": "Sun Nov 29 \u00b7 5:59 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
@@ -22,36 +22,18 @@
       "n": 2
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
-      "yesNo": "No",
-      "side": "Raiders +4.5",
-      "game": "Cleveland Browns vs Las Vegas Raiders",
-      "startTs": 1796001600,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE7",
-      "yesNo": "No",
-      "side": "Raiders +6.5",
-      "game": "Cleveland Browns vs Las Vegas Raiders",
-      "startTs": 1796001600,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE6",
-      "yesNo": "No",
-      "side": "Raiders +5.5",
-      "game": "Cleveland Browns vs Las Vegas Raiders",
-      "startTs": 1796001600,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE4",
       "yesNo": "Yes",
       "side": "Cleveland wins by over 3.5 points",
+      "game": "Cleveland Browns vs Las Vegas Raiders",
+      "startTs": 1796001600,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE15",
+      "yesNo": "No",
+      "side": "Raiders +14.5",
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
       "bt": "spread",
@@ -83,6 +65,33 @@
       "startTs": 1796002200,
       "bt": "spread",
       "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV29MINSAC-SAC",
+      "yesNo": "Yes",
+      "side": "Kings",
+      "game": "Sacramento Kings vs Minnesota Timberwolves",
+      "startTs": 1796004000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV29MINSAC-MIN",
+      "yesNo": "Yes",
+      "side": "Timberwolves",
+      "game": "Sacramento Kings vs Minnesota Timberwolves",
+      "startTs": 1796004000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV29MINSAC-MIN10",
+      "yesNo": "Yes",
+      "side": "Minnesota wins by over 9.5 points",
+      "game": "Sacramento Kings vs Minnesota Timberwolves",
+      "startTs": 1796004000,
+      "bt": "spread",
+      "n": 4
     },
     {
       "ticker": "KXCS2GAME-26NOV300100MIBRTL-TL",
@@ -121,30 +130,21 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV29MINSAC-SAC",
+      "ticker": "KXCS2GAME-26NOV300600PV100T-PV",
       "yesNo": "Yes",
-      "side": "Kings",
-      "game": "Sacramento Kings vs Minnesota Timberwolves",
-      "startTs": 1796004000,
+      "side": "PVISION",
+      "game": "Counter-Strike: 100 Thieves vs PVISION",
+      "startTs": 1796036400,
       "bt": "moneyline",
-      "n": 1
+      "n": 4
     },
     {
-      "ticker": "KXNBAGAME-26NOV29MINSAC-MIN",
+      "ticker": "KXCS2GAME-26NOV300600PV100T-100T",
       "yesNo": "Yes",
-      "side": "Timberwolves",
-      "game": "Sacramento Kings vs Minnesota Timberwolves",
-      "startTs": 1796004000,
+      "side": "100 Thieves",
+      "game": "Counter-Strike: 100 Thieves vs PVISION",
+      "startTs": 1796036400,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV29MINSAC-MIN10",
-      "yesNo": "Yes",
-      "side": "Minnesota wins by over 9.5 points",
-      "game": "Sacramento Kings vs Minnesota Timberwolves",
-      "startTs": 1796004000,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -164,15 +164,6 @@
       "startTs": 1796018400,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV300600PV100T-PV",
-      "yesNo": "Yes",
-      "side": "PVISION",
-      "game": "Counter-Strike: 100 Thieves vs PVISION",
-      "startTs": 1796036400,
-      "bt": "moneyline",
-      "n": 3
     },
     {
       "ticker": "KXCS2MAP-26NOV300330EFFLY-2-EF",
