@@ -1,35 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796062337,
-  "updatedAt": "Mon Nov 30 \u00b7 10:12 AM PT",
+  "ts": 1796062643,
+  "updatedAt": "Mon Nov 30 \u00b7 10:17 AM PT",
   "picks": [
-    {
-      "ticker": "KXSERIEAGAME-26NOV30LECATA-ATA",
-      "yesNo": "Yes",
-      "side": "Atalanta BC not to win",
-      "game": "Lecce vs Atalanta",
-      "startTs": 1796059800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXSERIEATOTAL-26NOV30LECATA-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Lecce vs Atalanta",
-      "startTs": 1796059800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEATOTAL-26NOV30LECATA-5",
-      "yesNo": "No",
-      "side": "Under 4.5",
-      "game": "Lecce vs Atalanta",
-      "startTs": 1796059800,
-      "bt": "total",
-      "n": 1
-    },
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-CAR",
       "yesNo": "Yes",
@@ -76,20 +49,20 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
+      "ticker": "KXSERIEAGAME-26NOV30LECATA-ATA",
       "yesNo": "Yes",
-      "side": "Mavericks",
-      "game": "Dallas Mavericks vs Boston Celtics",
-      "startTs": 1796086800,
+      "side": "Atalanta BC not to win",
+      "game": "Lecce vs Atalanta",
+      "startTs": 1796059800,
       "bt": "moneyline",
-      "n": 3
+      "n": 2
     },
     {
-      "ticker": "KXNBATOTAL-26NOV30BOSDAL-218",
-      "yesNo": "Yes",
-      "side": "Over 217.5",
-      "game": "Dallas Mavericks vs Boston Celtics",
-      "startTs": 1796086800,
+      "ticker": "KXSERIEATOTAL-26NOV30LECATA-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Lecce vs Atalanta",
+      "startTs": 1796059800,
       "bt": "total",
       "n": 1
     },
@@ -109,6 +82,24 @@
       "game": "Nashville Predators vs Ottawa Senators",
       "startTs": 1796061600,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
+      "yesNo": "Yes",
+      "side": "Mavericks",
+      "game": "Dallas Mavericks vs Boston Celtics",
+      "startTs": 1796086800,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV30BOSDAL-218",
+      "yesNo": "Yes",
+      "side": "Over 217.5",
+      "game": "Dallas Mavericks vs Boston Celtics",
+      "startTs": 1796086800,
+      "bt": "total",
       "n": 1
     },
     {
@@ -319,6 +310,15 @@
       "n": 1
     },
     {
+      "ticker": "KXSERIEATOTAL-26NOV30LECATA-5",
+      "yesNo": "No",
+      "side": "Under 4.5",
+      "game": "Lecce vs Atalanta",
+      "startTs": 1796059800,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAMBGAME-26NOV30BINGFDU-FDU",
       "yesNo": "Yes",
       "side": "Fairleigh Dickinson Knights",
@@ -369,15 +369,6 @@
       "side": "Rockets",
       "game": "Houston Rockets vs Toronto Raptors",
       "startTs": 1796175000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV301300SKRMOUZN-SKR",
-      "yesNo": "Yes",
-      "side": "S\u00f6kerorg",
-      "game": "Counter-Strike: MOUZ NXT vs S\u00f6kerorg",
-      "startTs": 1796061600,
       "bt": "moneyline",
       "n": 1
     }
