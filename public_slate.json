@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796065005,
-  "updatedAt": "Mon Nov 30 \u00b7 10:56 AM PT",
+  "ts": 1796065309,
+  "updatedAt": "Mon Nov 30 \u00b7 11:01 AM PT",
   "picks": [
     {
       "ticker": "KXNBASPREAD-26NOV30DENDET-DET2",
@@ -94,6 +94,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26NOV30LALHOU-LAL",
+      "yesNo": "Yes",
+      "side": "Lakers",
+      "game": "Houston Rockets vs Los Angeles Lakers",
+      "startTs": 1796085000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXSERIEATOTAL-26NOV30CAGACM-3",
       "yesNo": "No",
       "side": "Under 2.5",
@@ -144,6 +153,33 @@
       "side": "Under 6.5",
       "game": "Nashville Predators vs Ottawa Senators",
       "startTs": 1796061600,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGAPORTUGALSPREAD-26NOV30CASBRA-BRA2",
+      "yesNo": "No",
+      "side": "Casa Pia +1.5",
+      "game": "Casa Pia AC vs SC Braga - More Markets",
+      "startTs": 1796069700,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGAPORTUGALTOTAL-26NOV30CASBRA-2",
+      "yesNo": "Yes",
+      "side": "Over 1.5",
+      "game": "Casa Pia AC vs SC Braga - More Markets",
+      "startTs": 1796069700,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGAPORTUGALTOTAL-26NOV30CASBRA-2",
+      "yesNo": "No",
+      "side": "Under 1.5",
+      "game": "Casa Pia AC vs SC Braga - More Markets",
+      "startTs": 1796069700,
       "bt": "total",
       "n": 1
     },
@@ -244,24 +280,6 @@
       "game": "Temuco: Federico Aguilar Cardozo vs Federico Zeballos",
       "startTs": 1796057700,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGAPORTUGALTOTAL-26NOV30CASBRA-2",
-      "yesNo": "Yes",
-      "side": "Over 1.5",
-      "game": "Casa Pia AC vs SC Braga - More Markets",
-      "startTs": 1796069700,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGAPORTUGALTOTAL-26NOV30CASBRA-2",
-      "yesNo": "No",
-      "side": "Under 1.5",
-      "game": "Casa Pia AC vs SC Braga - More Markets",
-      "startTs": 1796069700,
-      "bt": "total",
       "n": 1
     },
     {
