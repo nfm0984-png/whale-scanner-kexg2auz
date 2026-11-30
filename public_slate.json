@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796063201,
-  "updatedAt": "Mon Nov 30 \u00b7 10:26 AM PT",
+  "ts": 1796063509,
+  "updatedAt": "Mon Nov 30 \u00b7 10:31 AM PT",
   "picks": [
     {
       "ticker": "KXNBASPREAD-26NOV30DENDET-DET2",
@@ -10,6 +10,24 @@
       "game": "Detroit Pistons vs Denver Nuggets",
       "startTs": 1796083200,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEAGAME-26NOV30LECATA-ATA",
+      "yesNo": "Yes",
+      "side": "Atalanta BC not to win",
+      "game": "Lecce vs Atalanta",
+      "startTs": 1796059800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXSERIEATOTAL-26NOV30LECATA-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Lecce vs Atalanta",
+      "startTs": 1796059800,
+      "bt": "total",
       "n": 1
     },
     {
@@ -55,24 +73,6 @@
       "game": "Tampa Bay Buccaneers vs Carolina Panthers",
       "startTs": 1796087700,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEAGAME-26NOV30LECATA-ATA",
-      "yesNo": "Yes",
-      "side": "Atalanta BC not to win",
-      "game": "Lecce vs Atalanta",
-      "startTs": 1796059800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXSERIEATOTAL-26NOV30LECATA-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Lecce vs Atalanta",
-      "startTs": 1796059800,
-      "bt": "total",
       "n": 1
     },
     {
@@ -139,6 +139,24 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC010600NAVIMGLZ-MGLZ",
+      "yesNo": "Yes",
+      "side": "TheMongolz",
+      "game": "Counter-Strike: TheMongolz vs Natus Vincere",
+      "startTs": 1796122800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC010600NAVIMGLZ-NAVI",
+      "yesNo": "Yes",
+      "side": "Natus Vincere",
+      "game": "Counter-Strike: TheMongolz vs Natus Vincere",
+      "startTs": 1796122800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXLALIGAGAME-26NOV30ESPGET-TIE",
       "yesNo": "No",
       "side": "NO DRAW",
@@ -180,24 +198,6 @@
       "side": "100 Thieves",
       "game": "Counter-Strike: 100 Thieves vs FlyQuest",
       "startTs": 1796113800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC010600NAVIMGLZ-NAVI",
-      "yesNo": "Yes",
-      "side": "Natus Vincere",
-      "game": "Counter-Strike: TheMongolz vs Natus Vincere",
-      "startTs": 1796122800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC010600NAVIMGLZ-MGLZ",
-      "yesNo": "Yes",
-      "side": "TheMongolz",
-      "game": "Counter-Strike: TheMongolz vs Natus Vincere",
-      "startTs": 1796122800,
       "bt": "moneyline",
       "n": 1
     },
