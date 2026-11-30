@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796010464,
-  "updatedAt": "Sun Nov 29 \u00b7 7:47 PM PT",
+  "ts": 1796010765,
+  "updatedAt": "Sun Nov 29 \u00b7 7:52 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
@@ -10,16 +10,7 @@
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29LVCLE-LV",
-      "yesNo": "Yes",
-      "side": "Raiders",
-      "game": "Cleveland Browns vs Las Vegas Raiders",
-      "startTs": 1796001600,
-      "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
@@ -226,6 +217,33 @@
       "game": "Tampa Bay Buccaneers vs Carolina Panthers",
       "startTs": 1796087700,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB4",
+      "yesNo": "Yes",
+      "side": "Tampa Bay wins by over 3.5 points",
+      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "startTs": 1796087700,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV300100NEMIONE-ONE",
+      "yesNo": "Yes",
+      "side": "THE ONE",
+      "game": "Counter-Strike: THE ONE vs Nemiga",
+      "startTs": 1796018400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV300330EFFLY-FLY",
+      "yesNo": "Yes",
+      "side": "FlyQuest",
+      "game": "Counter-Strike: FlyQuest vs Eternal Fire",
+      "startTs": 1796027400,
+      "bt": "moneyline",
       "n": 1
     }
   ]
