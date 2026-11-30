@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796078623,
-  "updatedAt": "Mon Nov 30 \u00b7 2:43 PM PT",
+  "ts": 1796078915,
+  "updatedAt": "Mon Nov 30 \u00b7 2:48 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
@@ -31,47 +31,20 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV30SASMIL-SAS",
+      "ticker": "KXNBAGAME-26NOV30DENDET-DET",
       "yesNo": "Yes",
-      "side": "Spurs",
-      "game": "Milwaukee Bucks vs San Antonio Spurs",
-      "startTs": 1796086800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV30SASMIL-MIL",
-      "yesNo": "Yes",
-      "side": "Bucks",
-      "game": "Milwaukee Bucks vs San Antonio Spurs",
-      "startTs": 1796086800,
+      "side": "Pistons",
+      "game": "Detroit Pistons vs Denver Nuggets",
+      "startTs": 1796083200,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXNBASPREAD-26NOV30SASMIL-SAS13",
-      "yesNo": "Yes",
-      "side": "San Antonio wins by over 12.5 points",
-      "game": "Milwaukee Bucks vs San Antonio Spurs",
-      "startTs": 1796086800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV30SASMIL-SAS14",
-      "yesNo": "Yes",
-      "side": "San Antonio wins by over 13.5 points",
-      "game": "Milwaukee Bucks vs San Antonio Spurs",
-      "startTs": 1796086800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV30SASMIL-SAS15",
-      "yesNo": "Yes",
-      "side": "San Antonio wins by over 14.5 points",
-      "game": "Milwaukee Bucks vs San Antonio Spurs",
-      "startTs": 1796086800,
+      "ticker": "KXNBASPREAD-26NOV30DENDET-DET2",
+      "yesNo": "No",
+      "side": "Nuggets +1.5",
+      "game": "Detroit Pistons vs Denver Nuggets",
+      "startTs": 1796083200,
       "bt": "spread",
       "n": 1
     },
@@ -130,29 +103,47 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV30DENDET-DET",
+      "ticker": "KXNBAGAME-26NOV30SASMIL-MIL",
       "yesNo": "Yes",
-      "side": "Pistons",
-      "game": "Detroit Pistons vs Denver Nuggets",
-      "startTs": 1796083200,
+      "side": "Bucks",
+      "game": "Milwaukee Bucks vs San Antonio Spurs",
+      "startTs": 1796086800,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXNBASPREAD-26NOV30DENDET-DET2",
-      "yesNo": "No",
-      "side": "Nuggets +1.5",
-      "game": "Detroit Pistons vs Denver Nuggets",
-      "startTs": 1796083200,
+      "ticker": "KXNBAGAME-26NOV30SASMIL-SAS",
+      "yesNo": "Yes",
+      "side": "Spurs",
+      "game": "Milwaukee Bucks vs San Antonio Spurs",
+      "startTs": 1796086800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV30SASMIL-SAS13",
+      "yesNo": "Yes",
+      "side": "San Antonio wins by over 12.5 points",
+      "game": "Milwaukee Bucks vs San Antonio Spurs",
+      "startTs": 1796086800,
       "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNBASPREAD-26NOV30LALHOU-HOU8",
+      "ticker": "KXNBASPREAD-26NOV30SASMIL-SAS14",
       "yesNo": "Yes",
-      "side": "Houston wins by over 7.5 points",
-      "game": "Houston Rockets vs Los Angeles Lakers",
-      "startTs": 1796085000,
+      "side": "San Antonio wins by over 13.5 points",
+      "game": "Milwaukee Bucks vs San Antonio Spurs",
+      "startTs": 1796086800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV30SASMIL-SAS15",
+      "yesNo": "Yes",
+      "side": "San Antonio wins by over 14.5 points",
+      "game": "Milwaukee Bucks vs San Antonio Spurs",
+      "startTs": 1796086800,
       "bt": "spread",
       "n": 1
     },
@@ -163,6 +154,15 @@
       "game": "Charlotte Hornets vs Washington Wizards",
       "startTs": 1796083200,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV30WASCHA-CHA4",
+      "yesNo": "Yes",
+      "side": "Charlotte wins by over 3.5 points",
+      "game": "Charlotte Hornets vs Washington Wizards",
+      "startTs": 1796083200,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -181,6 +181,15 @@
       "game": "Charlotte Hornets vs Washington Wizards",
       "startTs": 1796083200,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV30LALHOU-HOU8",
+      "yesNo": "Yes",
+      "side": "Houston wins by over 7.5 points",
+      "game": "Houston Rockets vs Los Angeles Lakers",
+      "startTs": 1796085000,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -288,15 +297,6 @@
       "side": "Kings",
       "game": "Sacramento Kings vs New Orleans Pelicans",
       "startTs": 1796094000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXWTACHALLENGERMATCH-26NOV30TEIALV-ALV",
-      "yesNo": "Yes",
-      "side": "Carolina M. Alves",
-      "game": "Carolina Alves vs Aran Teixido Garcia",
-      "startTs": 1796075400,
       "bt": "moneyline",
       "n": 1
     },
