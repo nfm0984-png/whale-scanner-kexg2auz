@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796068215,
-  "updatedAt": "Mon Nov 30 \u00b7 11:50 AM PT",
+  "ts": 1796068517,
+  "updatedAt": "Mon Nov 30 \u00b7 11:55 AM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
@@ -67,40 +67,13 @@
       "n": 1
     },
     {
-      "ticker": "KXNBASPREAD-26NOV30DENDET-DET2",
-      "yesNo": "No",
-      "side": "Nuggets +1.5",
-      "game": "Detroit Pistons vs Denver Nuggets",
-      "startTs": 1796083200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEAGAME-26NOV30CAGACM-ACM",
-      "yesNo": "Yes",
-      "side": "AC Milan not to win",
-      "game": "Cagliari vs AC Milan",
-      "startTs": 1796067900,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEATOTAL-26NOV30CAGACM-3",
-      "yesNo": "No",
-      "side": "Under 2.5",
-      "game": "Cagliari vs AC Milan",
-      "startTs": 1796067900,
-      "bt": "total",
-      "n": 2
-    },
-    {
       "ticker": "KXNFLGAME-26NOV30CARTB-TB",
       "yesNo": "Yes",
       "side": "Buccaneers",
       "game": "Tampa Bay Buccaneers vs Carolina Panthers",
       "startTs": 1796087700,
       "bt": "moneyline",
-      "n": 2
+      "n": 3
     },
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-CAR",
@@ -130,20 +103,20 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB3",
-      "yesNo": "No",
-      "side": "Panthers +2.5",
+      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB5",
+      "yesNo": "Yes",
+      "side": "Tampa Bay wins by over 4.5 points",
       "game": "Tampa Bay Buccaneers vs Carolina Panthers",
       "startTs": 1796087700,
       "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB5",
-      "yesNo": "Yes",
-      "side": "Tampa Bay wins by over 4.5 points",
-      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "startTs": 1796087700,
+      "ticker": "KXNBASPREAD-26NOV30DENDET-DET2",
+      "yesNo": "No",
+      "side": "Nuggets +1.5",
+      "game": "Detroit Pistons vs Denver Nuggets",
+      "startTs": 1796083200,
       "bt": "spread",
       "n": 1
     },
@@ -173,6 +146,24 @@
       "startTs": 1796061600,
       "bt": "total",
       "n": 1
+    },
+    {
+      "ticker": "KXSERIEAGAME-26NOV30CAGACM-ACM",
+      "yesNo": "Yes",
+      "side": "AC Milan not to win",
+      "game": "Cagliari vs AC Milan",
+      "startTs": 1796067900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEATOTAL-26NOV30CAGACM-3",
+      "yesNo": "No",
+      "side": "Under 2.5",
+      "game": "Cagliari vs AC Milan",
+      "startTs": 1796067900,
+      "bt": "total",
+      "n": 2
     },
     {
       "ticker": "KXLALIGAGAME-26NOV30ESPGET-GET",
@@ -310,21 +301,12 @@
       "n": 1
     },
     {
-      "ticker": "KXSUPERLIGGAME-26NOV30BESGAL-GAL",
-      "yesNo": "Yes",
-      "side": "Galatasaray SK not to win",
-      "game": "Besiktas vs Galatasaray",
-      "startTs": 1796061600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXSUPERLIGGAME-26NOV30BESGAL-GAL",
-      "yesNo": "Yes",
-      "side": "Galatasaray SK not to win",
-      "game": "Besiktas vs Galatasaray",
-      "startTs": 1796061600,
-      "bt": "moneyline",
+      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB3",
+      "yesNo": "No",
+      "side": "Panthers +2.5",
+      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "startTs": 1796087700,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -391,11 +373,29 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV30LALHOU-LAL",
+      "ticker": "KXNBAGAME-26NOV30OKCBKN-OKC",
       "yesNo": "Yes",
       "side": "Thunder",
       "game": "Brooklyn Nets vs Oklahoma City Thunder",
       "startTs": 1796085000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30LALHOU-LAL",
+      "yesNo": "Yes",
+      "side": "Lakers",
+      "game": "Houston Rockets vs Los Angeles Lakers",
+      "startTs": 1796085000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC010100MIBRNEMI-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: Nemiga vs MIBR",
+      "startTs": 1796104800,
       "bt": "moneyline",
       "n": 1
     },
