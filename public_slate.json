@@ -1,44 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796012250,
-  "updatedAt": "Sun Nov 29 \u00b7 8:17 PM PT",
+  "ts": 1796014082,
+  "updatedAt": "Sun Nov 29 \u00b7 8:48 PM PT",
   "picks": [
-    {
-      "ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
-      "yesNo": "Yes",
-      "side": "Browns",
-      "game": "Cleveland Browns vs Las Vegas Raiders",
-      "startTs": 1796001600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26NOV29LVCLE-LV",
-      "yesNo": "Yes",
-      "side": "Raiders",
-      "game": "Cleveland Browns vs Las Vegas Raiders",
-      "startTs": 1796001600,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
-      "yesNo": "Yes",
-      "side": "Cleveland wins by over 4.5 points",
-      "game": "Cleveland Browns vs Las Vegas Raiders",
-      "startTs": 1796001600,
-      "bt": "spread",
-      "n": 2
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29LVCLE-LV3",
-      "yesNo": "No",
-      "side": "Browns +2.5",
-      "game": "Cleveland Browns vs Las Vegas Raiders",
-      "startTs": 1796001600,
-      "bt": "spread",
-      "n": 1
-    },
     {
       "ticker": "KXCS2GAME-26NOV300100MIBRTL-TL",
       "yesNo": "Yes",
@@ -112,30 +76,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
+      "ticker": "KXCS2GAME-26NOV300330MGLZAST-MGLZ",
       "yesNo": "Yes",
-      "side": "Browns",
-      "game": "Cleveland Browns vs Las Vegas Raiders",
-      "startTs": 1796001600,
+      "side": "TheMongolz",
+      "game": "Counter-Strike: Astralis vs TheMongolz",
+      "startTs": 1796027400,
       "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE4",
-      "yesNo": "Yes",
-      "side": "Cleveland wins by over 3.5 points",
-      "game": "Cleveland Browns vs Las Vegas Raiders",
-      "startTs": 1796001600,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV29LVCLE-35",
-      "yesNo": "Yes",
-      "side": "Over 34.5",
-      "game": "Cleveland Browns vs Las Vegas Raiders",
-      "startTs": 1796001600,
-      "bt": "total",
       "n": 1
     },
     {
@@ -148,10 +94,19 @@
       "n": 2
     },
     {
-      "ticker": "KXCS2GAME-26NOV300330MGLZAST-MGLZ",
+      "ticker": "KXCS2GAME-26NOV300330EFFLY-FLY",
       "yesNo": "Yes",
-      "side": "TheMongolz",
-      "game": "Counter-Strike: Astralis vs TheMongolz",
+      "side": "FlyQuest",
+      "game": "Counter-Strike: FlyQuest vs Eternal Fire",
+      "startTs": 1796027400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV300330EFFLY-EF",
+      "yesNo": "Yes",
+      "side": "Eternal Fire",
+      "game": "Counter-Strike: FlyQuest vs Eternal Fire",
       "startTs": 1796027400,
       "bt": "moneyline",
       "n": 1
@@ -193,20 +148,11 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26NOV300330EFFLY-FLY",
+      "ticker": "KXCS2GAME-26NOV300600NAVINIP-NAVI",
       "yesNo": "Yes",
-      "side": "FlyQuest",
-      "game": "Counter-Strike: FlyQuest vs Eternal Fire",
-      "startTs": 1796027400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV300330EFFLY-EF",
-      "yesNo": "Yes",
-      "side": "Eternal Fire",
-      "game": "Counter-Strike: FlyQuest vs Eternal Fire",
-      "startTs": 1796027400,
+      "side": "Natus Vincere",
+      "game": "Counter-Strike: NIP vs Natus Vincere",
+      "startTs": 1796036400,
       "bt": "moneyline",
       "n": 1
     },
@@ -217,6 +163,24 @@
       "game": "New York Rangers vs Carolina Hurricanes",
       "startTs": 1796083200,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV30WASCHA-215",
+      "yesNo": "Yes",
+      "side": "Over 214.5",
+      "game": "Charlotte Hornets vs Washington Wizards",
+      "startTs": 1796083200,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV30WASCHA-217",
+      "yesNo": "Yes",
+      "side": "Over 216.5",
+      "game": "Charlotte Hornets vs Washington Wizards",
+      "startTs": 1796083200,
+      "bt": "total",
       "n": 1
     },
     {
