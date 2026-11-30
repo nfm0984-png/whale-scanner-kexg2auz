@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796079519,
-  "updatedAt": "Mon Nov 30 \u00b7 2:58 PM PT",
+  "ts": 1796079820,
+  "updatedAt": "Mon Nov 30 \u00b7 3:03 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
@@ -85,6 +85,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26NOV30DENDET-DET",
+      "yesNo": "Yes",
+      "side": "Pistons",
+      "game": "Detroit Pistons vs Denver Nuggets",
+      "startTs": 1796083200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV30DENDET-DET2",
+      "yesNo": "No",
+      "side": "Nuggets +1.5",
+      "game": "Detroit Pistons vs Denver Nuggets",
+      "startTs": 1796083200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26NOV30SASMIL-MIL",
       "yesNo": "Yes",
       "side": "Bucks",
@@ -103,18 +121,18 @@
       "n": 2
     },
     {
-      "ticker": "KXNBASPREAD-26NOV30SASMIL-SAS13",
+      "ticker": "KXNBASPREAD-26NOV30SASMIL-SAS14",
       "yesNo": "Yes",
-      "side": "San Antonio wins by over 12.5 points",
+      "side": "San Antonio wins by over 13.5 points",
       "game": "Milwaukee Bucks vs San Antonio Spurs",
       "startTs": 1796086800,
       "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNBASPREAD-26NOV30SASMIL-SAS14",
+      "ticker": "KXNBASPREAD-26NOV30SASMIL-SAS13",
       "yesNo": "Yes",
-      "side": "San Antonio wins by over 13.5 points",
+      "side": "San Antonio wins by over 12.5 points",
       "game": "Milwaukee Bucks vs San Antonio Spurs",
       "startTs": 1796086800,
       "bt": "spread",
@@ -126,24 +144,6 @@
       "side": "San Antonio wins by over 14.5 points",
       "game": "Milwaukee Bucks vs San Antonio Spurs",
       "startTs": 1796086800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV30DENDET-DET",
-      "yesNo": "Yes",
-      "side": "Pistons",
-      "game": "Detroit Pistons vs Denver Nuggets",
-      "startTs": 1796083200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV30DENDET-DET2",
-      "yesNo": "No",
-      "side": "Nuggets +1.5",
-      "game": "Detroit Pistons vs Denver Nuggets",
-      "startTs": 1796083200,
       "bt": "spread",
       "n": 1
     },
