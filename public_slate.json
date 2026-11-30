@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796060231,
-  "updatedAt": "Mon Nov 30 \u00b7 9:37 AM PT",
+  "ts": 1796060539,
+  "updatedAt": "Mon Nov 30 \u00b7 9:42 AM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-CAR",
@@ -55,7 +55,7 @@
       "game": "Lecce vs Atalanta",
       "startTs": 1796059800,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXSERIEATOTAL-26NOV30LECATA-4",
@@ -63,6 +63,33 @@
       "side": "Under 3.5",
       "game": "Lecce vs Atalanta",
       "startTs": 1796059800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEATOTAL-26NOV30LECATA-5",
+      "yesNo": "No",
+      "side": "Under 4.5",
+      "game": "Lecce vs Atalanta",
+      "startTs": 1796059800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
+      "yesNo": "Yes",
+      "side": "Mavericks",
+      "game": "Dallas Mavericks vs Boston Celtics",
+      "startTs": 1796086800,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV30BOSDAL-218",
+      "yesNo": "Yes",
+      "side": "Over 217.5",
+      "game": "Dallas Mavericks vs Boston Celtics",
+      "startTs": 1796086800,
       "bt": "total",
       "n": 1
     },
@@ -100,33 +127,6 @@
       "game": "Charlotte Hornets vs Washington Wizards",
       "startTs": 1796083200,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
-      "yesNo": "Yes",
-      "side": "Mavericks",
-      "game": "Dallas Mavericks vs Boston Celtics",
-      "startTs": 1796086800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBATOTAL-26NOV30BOSDAL-218",
-      "yesNo": "Yes",
-      "side": "Over 217.5",
-      "game": "Dallas Mavericks vs Boston Celtics",
-      "startTs": 1796086800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXSUPERLIGGAME-26NOV30GOZTRA-TRA",
-      "yesNo": "Yes",
-      "side": "Trabzonspor to win",
-      "game": "Goztepe vs Trabzonspor",
-      "startTs": 1796054400,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -173,6 +173,24 @@
       "startTs": 1796061600,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC010330FLY100T-FLY",
+      "yesNo": "Yes",
+      "side": "FlyQuest",
+      "game": "Counter-Strike: 100 Thieves vs FlyQuest",
+      "startTs": 1796113800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC010330FLY100T-100T",
+      "yesNo": "Yes",
+      "side": "100 Thieves",
+      "game": "Counter-Strike: 100 Thieves vs FlyQuest",
+      "startTs": 1796113800,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXCS2GAME-26DEC010600NAVIMGLZ-NAVI",
@@ -274,11 +292,11 @@
       "n": 1
     },
     {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV30OUAGUL-GUL",
+      "ticker": "KXCS2MAP-26NOV301000TSALEO-2-TSA",
       "yesNo": "Yes",
-      "side": "Svyatoslav Gulin",
-      "game": "Soma Bay 2: Aziz Ouakaa vs Svyatoslav Gulin",
-      "startTs": 1796052900,
+      "side": "Spirit Academy",
+      "game": "Counter-Strike: Leo Team vs Spirit Academy",
+      "startTs": 1796050800,
       "bt": "moneyline",
       "n": 1
     },
@@ -297,15 +315,6 @@
       "side": "Nemiga",
       "game": "Counter-Strike: Nemiga vs MIBR",
       "startTs": 1796104800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC010330FLY100T-100T",
-      "yesNo": "Yes",
-      "side": "100 Thieves",
-      "game": "Counter-Strike: 100 Thieves vs FlyQuest",
-      "startTs": 1796113800,
       "bt": "moneyline",
       "n": 1
     },
@@ -342,15 +351,6 @@
       "side": "76ers",
       "game": "Philadelphia 76ers vs Memphis Grizzlies",
       "startTs": 1796169600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV30VILBEC-BEC",
-      "yesNo": "Yes",
-      "side": "Ignacio Antonio Becerra Otarola",
-      "game": "Temuco: Nicolas Villalon Valdes vs Ignacio Antonio Becerra Otarola",
-      "startTs": 1796056200,
       "bt": "moneyline",
       "n": 1
     }
