@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796059956,
-  "updatedAt": "Mon Nov 30 \u00b7 9:32 AM PT",
+  "ts": 1796060231,
+  "updatedAt": "Mon Nov 30 \u00b7 9:37 AM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-CAR",
@@ -121,6 +121,15 @@
       "n": 1
     },
     {
+      "ticker": "KXSUPERLIGGAME-26NOV30GOZTRA-TRA",
+      "yesNo": "Yes",
+      "side": "Trabzonspor to win",
+      "game": "Goztepe vs Trabzonspor",
+      "startTs": 1796054400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNHLGAME-26NOV30CARNYR-NYR",
       "yesNo": "Yes",
       "side": "Rangers",
@@ -137,6 +146,24 @@
       "startTs": 1796061600,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXLALIGAGAME-26NOV30ESPGET-TIE",
+      "yesNo": "No",
+      "side": "NO DRAW",
+      "game": "Espanyol vs Getafe",
+      "startTs": 1796068800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26NOV30ESPGET-GET",
+      "yesNo": "Yes",
+      "side": "Getafe CF not to win",
+      "game": "Espanyol vs Getafe",
+      "startTs": 1796068800,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXSUPERLIGGAME-26NOV30BESGAL-BES",
@@ -191,15 +218,6 @@
       "startTs": 1796086800,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC010100MIBRNEMI-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: Nemiga vs MIBR",
-      "startTs": 1796104800,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXLIGAPORTUGALTOTAL-26NOV30CASBRA-2",
@@ -274,6 +292,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC010100MIBRNEMI-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: Nemiga vs MIBR",
+      "startTs": 1796104800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC010330FLY100T-100T",
       "yesNo": "Yes",
       "side": "100 Thieves",
@@ -301,11 +328,20 @@
       "n": 1
     },
     {
-      "ticker": "KXLALIGAGAME-26NOV30ESPGET-GET",
-      "yesNo": "No",
-      "side": "Getafe CF not to win",
-      "game": "Espanyol vs Getafe",
-      "startTs": 1796068800,
+      "ticker": "KXCS2GAME-26DEC010100MIBRNEMI-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: Nemiga vs MIBR",
+      "startTs": 1796104800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC01MEMPHI-PHI",
+      "yesNo": "Yes",
+      "side": "76ers",
+      "game": "Philadelphia 76ers vs Memphis Grizzlies",
+      "startTs": 1796169600,
       "bt": "moneyline",
       "n": 1
     },
