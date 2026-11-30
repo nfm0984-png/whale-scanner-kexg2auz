@@ -1,8 +1,17 @@
 {
   "source": "whale",
-  "ts": 1796003950,
-  "updatedAt": "Sun Nov 29 \u00b7 5:59 PM PT",
+  "ts": 1796004262,
+  "updatedAt": "Sun Nov 29 \u00b7 6:04 PM PT",
   "picks": [
+    {
+      "ticker": "KXNFLGAME-26NOV29LVCLE-LV",
+      "yesNo": "Yes",
+      "side": "Raiders",
+      "game": "Cleveland Browns vs Las Vegas Raiders",
+      "startTs": 1796001600,
+      "bt": "moneyline",
+      "n": 2
+    },
     {
       "ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
       "yesNo": "Yes",
@@ -20,6 +29,24 @@
       "startTs": 1796001600,
       "bt": "spread",
       "n": 2
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
+      "yesNo": "No",
+      "side": "Raiders +4.5",
+      "game": "Cleveland Browns vs Las Vegas Raiders",
+      "startTs": 1796001600,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE6",
+      "yesNo": "No",
+      "side": "Raiders +5.5",
+      "game": "Cleveland Browns vs Las Vegas Raiders",
+      "startTs": 1796001600,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE4",
@@ -91,7 +118,7 @@
       "game": "Sacramento Kings vs Minnesota Timberwolves",
       "startTs": 1796004000,
       "bt": "spread",
-      "n": 4
+      "n": 3
     },
     {
       "ticker": "KXCS2GAME-26NOV300100MIBRTL-TL",
@@ -265,11 +292,29 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB3",
+      "yesNo": "No",
+      "side": "Panthers +2.5",
+      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "startTs": 1796087700,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLSPREAD-26NOV30CARTB-TB4",
       "yesNo": "Yes",
       "side": "Tampa Bay wins by over 3.5 points",
       "game": "Tampa Bay Buccaneers vs Carolina Panthers",
       "startTs": 1796087700,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV29MINSAC-MIN10",
+      "yesNo": "Yes",
+      "side": "Minnesota wins by over 9.5 points",
+      "game": "Sacramento Kings vs Minnesota Timberwolves",
+      "startTs": 1796004000,
       "bt": "spread",
       "n": 1
     }
