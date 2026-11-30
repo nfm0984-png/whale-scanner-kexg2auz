@@ -1,17 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796004551,
-  "updatedAt": "Sun Nov 29 \u00b7 6:09 PM PT",
+  "ts": 1796004860,
+  "updatedAt": "Sun Nov 29 \u00b7 6:14 PM PT",
   "picks": [
-    {
-      "ticker": "KXNFLGAME-26NOV29LVCLE-LV",
-      "yesNo": "Yes",
-      "side": "Raiders",
-      "game": "Cleveland Browns vs Las Vegas Raiders",
-      "startTs": 1796001600,
-      "bt": "moneyline",
-      "n": 3
-    },
     {
       "ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
       "yesNo": "Yes",
@@ -23,26 +14,17 @@
     },
     {
       "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
-      "yesNo": "No",
-      "side": "Raiders +4.5",
-      "game": "Cleveland Browns vs Las Vegas Raiders",
-      "startTs": 1796001600,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
       "yesNo": "Yes",
       "side": "Cleveland wins by over 4.5 points",
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
       "bt": "spread",
-      "n": 1
+      "n": 2
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE7",
+      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
       "yesNo": "No",
-      "side": "Raiders +6.5",
+      "side": "Raiders +4.5",
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
       "bt": "spread",
@@ -58,9 +40,9 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE6",
+      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE4",
       "yesNo": "No",
-      "side": "Raiders +5.5",
+      "side": "Raiders +3.5",
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
       "bt": "spread",
@@ -109,7 +91,7 @@
       "game": "Sacramento Kings vs Minnesota Timberwolves",
       "startTs": 1796004000,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXNBAGAME-26NOV29MINSAC-MIN",
@@ -127,7 +109,7 @@
       "game": "Sacramento Kings vs Minnesota Timberwolves",
       "startTs": 1796004000,
       "bt": "spread",
-      "n": 4
+      "n": 3
     },
     {
       "ticker": "KXCS2GAME-26NOV300100MIBRTL-TL",
