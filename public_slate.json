@@ -1,8 +1,26 @@
 {
   "source": "whale",
-  "ts": 1796065309,
-  "updatedAt": "Mon Nov 30 \u00b7 11:01 AM PT",
+  "ts": 1796065597,
+  "updatedAt": "Mon Nov 30 \u00b7 11:06 AM PT",
   "picks": [
+    {
+      "ticker": "KXSERIEAGAME-26NOV30LECATA-ATA",
+      "yesNo": "Yes",
+      "side": "Atalanta BC not to win",
+      "game": "Lecce vs Atalanta",
+      "startTs": 1796059800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXSERIEATOTAL-26NOV30LECATA-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Lecce vs Atalanta",
+      "startTs": 1796059800,
+      "bt": "total",
+      "n": 1
+    },
     {
       "ticker": "KXNBASPREAD-26NOV30DENDET-DET2",
       "yesNo": "No",
@@ -58,24 +76,6 @@
       "n": 1
     },
     {
-      "ticker": "KXSERIEAGAME-26NOV30LECATA-ATA",
-      "yesNo": "Yes",
-      "side": "Atalanta BC not to win",
-      "game": "Lecce vs Atalanta",
-      "startTs": 1796059800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXSERIEATOTAL-26NOV30LECATA-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Lecce vs Atalanta",
-      "startTs": 1796059800,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
       "yesNo": "Yes",
       "side": "Mavericks",
@@ -91,15 +91,6 @@
       "game": "Dallas Mavericks vs Boston Celtics",
       "startTs": 1796086800,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV30LALHOU-LAL",
-      "yesNo": "Yes",
-      "side": "Lakers",
-      "game": "Houston Rockets vs Los Angeles Lakers",
-      "startTs": 1796085000,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -301,15 +292,6 @@
       "n": 1
     },
     {
-      "ticker": "KXSUPERLIGGAME-26NOV30BESGAL-BES",
-      "yesNo": "Yes",
-      "side": "Be\u015fikta\u015f JK not to win",
-      "game": "Besiktas vs Galatasaray",
-      "startTs": 1796061600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLSPREAD-26NOV30CARTB-TB3",
       "yesNo": "No",
       "side": "Panthers +2.5",
@@ -386,6 +368,15 @@
       "yesNo": "Yes",
       "side": "Thunder",
       "game": "Brooklyn Nets vs Oklahoma City Thunder",
+      "startTs": 1796085000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30LALHOU-LAL",
+      "yesNo": "Yes",
+      "side": "Lakers",
+      "game": "Houston Rockets vs Los Angeles Lakers",
       "startTs": 1796085000,
       "bt": "moneyline",
       "n": 1
