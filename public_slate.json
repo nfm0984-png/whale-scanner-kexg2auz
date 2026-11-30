@@ -1,17 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796001422,
-  "updatedAt": "Sun Nov 29 \u00b7 5:17 PM PT",
+  "ts": 1796003670,
+  "updatedAt": "Sun Nov 29 \u00b7 5:54 PM PT",
   "picks": [
-    {
-      "ticker": "KXNFLGAME-26NOV29LVCLE-LV",
-      "yesNo": "Yes",
-      "side": "Raiders",
-      "game": "Cleveland Browns vs Las Vegas Raiders",
-      "startTs": 1796001600,
-      "bt": "moneyline",
-      "n": 2
-    },
     {
       "ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
       "yesNo": "Yes",
@@ -23,17 +14,17 @@
     },
     {
       "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
-      "yesNo": "No",
-      "side": "Raiders +4.5",
+      "yesNo": "Yes",
+      "side": "Cleveland wins by over 4.5 points",
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
       "bt": "spread",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE5",
-      "yesNo": "Yes",
-      "side": "Cleveland wins by over 4.5 points",
+      "yesNo": "No",
+      "side": "Raiders +4.5",
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
       "bt": "spread",
@@ -73,7 +64,7 @@
       "game": "Golden State Warriors vs LA Clippers",
       "startTs": 1796002200,
       "bt": "moneyline",
-      "n": 2
+      "n": 3
     },
     {
       "ticker": "KXNBASPREAD-26NOV29LACGSW-GSW3",
@@ -92,60 +83,6 @@
       "startTs": 1796002200,
       "bt": "spread",
       "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV29ORLDET-DET",
-      "yesNo": "Yes",
-      "side": "Pistons",
-      "game": "Detroit Pistons vs Orlando Magic",
-      "startTs": 1795993200,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV29ORLDET-ORL",
-      "yesNo": "Yes",
-      "side": "Magic",
-      "game": "Detroit Pistons vs Orlando Magic",
-      "startTs": 1795993200,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV29ORLDET-DET4",
-      "yesNo": "Yes",
-      "side": "Detroit wins by over 3.5 points",
-      "game": "Detroit Pistons vs Orlando Magic",
-      "startTs": 1795993200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV29DENTOR-DEN",
-      "yesNo": "Yes",
-      "side": "Nuggets",
-      "game": "Toronto Raptors vs Denver Nuggets",
-      "startTs": 1795993200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV29DENTOR-DEN4",
-      "yesNo": "Yes",
-      "side": "Denver wins by over 3.5 points",
-      "game": "Toronto Raptors vs Denver Nuggets",
-      "startTs": 1795993200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV29NOPPOR-POR",
-      "yesNo": "Yes",
-      "side": "Trail Blazers",
-      "game": "Portland Trail Blazers vs New Orleans Pelicans",
-      "startTs": 1795993200,
-      "bt": "moneyline",
-      "n": 4
     },
     {
       "ticker": "KXCS2GAME-26NOV300100MIBRTL-TL",
@@ -182,6 +119,60 @@
       "startTs": 1796018400,
       "bt": "moneyline",
       "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV29MINSAC-SAC",
+      "yesNo": "Yes",
+      "side": "Kings",
+      "game": "Sacramento Kings vs Minnesota Timberwolves",
+      "startTs": 1796004000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV29MINSAC-MIN",
+      "yesNo": "Yes",
+      "side": "Timberwolves",
+      "game": "Sacramento Kings vs Minnesota Timberwolves",
+      "startTs": 1796004000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV29MINSAC-MIN10",
+      "yesNo": "Yes",
+      "side": "Minnesota wins by over 9.5 points",
+      "game": "Sacramento Kings vs Minnesota Timberwolves",
+      "startTs": 1796004000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV300100NEMIONE-ONE",
+      "yesNo": "Yes",
+      "side": "THE ONE",
+      "game": "Counter-Strike: THE ONE vs Nemiga",
+      "startTs": 1796018400,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV300100NEMIONE-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: THE ONE vs Nemiga",
+      "startTs": 1796018400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26NOV300600PV100T-PV",
+      "yesNo": "Yes",
+      "side": "PVISION",
+      "game": "Counter-Strike: 100 Thieves vs PVISION",
+      "startTs": 1796036400,
+      "bt": "moneyline",
+      "n": 3
     },
     {
       "ticker": "KXCS2MAP-26NOV300330EFFLY-2-EF",
@@ -247,15 +238,6 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26NOV300600PV100T-PV",
-      "yesNo": "Yes",
-      "side": "PVISION",
-      "game": "Counter-Strike: 100 Thieves vs PVISION",
-      "startTs": 1796036400,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXCS2GAME-26NOV300330MGLZAST-AST",
       "yesNo": "Yes",
       "side": "Astralis",
@@ -263,33 +245,6 @@
       "startTs": 1796027400,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV300100NEMIONE-ONE",
-      "yesNo": "Yes",
-      "side": "THE ONE",
-      "game": "Counter-Strike: THE ONE vs Nemiga",
-      "startTs": 1796018400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26NOV300100NEMIONE-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: THE ONE vs Nemiga",
-      "startTs": 1796018400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV29MINSAC-MIN",
-      "yesNo": "Yes",
-      "side": "Timberwolves",
-      "game": "Sacramento Kings vs Minnesota Timberwolves",
-      "startTs": 1796004000,
-      "bt": "moneyline",
-      "n": 1
     },
     {
       "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
