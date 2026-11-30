@@ -1,48 +1,21 @@
 {
   "source": "whale",
-  "ts": 1796009577,
-  "updatedAt": "Sun Nov 29 \u00b7 7:32 PM PT",
+  "ts": 1796009854,
+  "updatedAt": "Sun Nov 29 \u00b7 7:37 PM PT",
   "picks": [
-    {
-      "ticker": "KXNBAGAME-26NOV29LACGSW-LAC",
-      "yesNo": "Yes",
-      "side": "Clippers",
-      "game": "Golden State Warriors vs LA Clippers",
-      "startTs": 1796002200,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV29LACGSW-GSW",
-      "yesNo": "Yes",
-      "side": "Warriors",
-      "game": "Golden State Warriors vs LA Clippers",
-      "startTs": 1796002200,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV29LACGSW-GSW3",
-      "yesNo": "Yes",
-      "side": "Golden State wins by over 2.5 points",
-      "game": "Golden State Warriors vs LA Clippers",
-      "startTs": 1796002200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV29LACGSW-GSW5",
-      "yesNo": "Yes",
-      "side": "Golden State wins by over 4.5 points",
-      "game": "Golden State Warriors vs LA Clippers",
-      "startTs": 1796002200,
-      "bt": "spread",
-      "n": 1
-    },
     {
       "ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
       "yesNo": "Yes",
       "side": "Browns",
+      "game": "Cleveland Browns vs Las Vegas Raiders",
+      "startTs": 1796001600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26NOV29LVCLE-LV",
+      "yesNo": "Yes",
+      "side": "Raiders",
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
       "bt": "moneyline",
@@ -72,6 +45,33 @@
       "side": "Browns +2.5",
       "game": "Cleveland Browns vs Las Vegas Raiders",
       "startTs": 1796001600,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV29LACGSW-GSW",
+      "yesNo": "Yes",
+      "side": "Warriors",
+      "game": "Golden State Warriors vs LA Clippers",
+      "startTs": 1796002200,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV29LACGSW-GSW3",
+      "yesNo": "Yes",
+      "side": "Golden State wins by over 2.5 points",
+      "game": "Golden State Warriors vs LA Clippers",
+      "startTs": 1796002200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV29LACGSW-GSW5",
+      "yesNo": "Yes",
+      "side": "Golden State wins by over 4.5 points",
+      "game": "Golden State Warriors vs LA Clippers",
+      "startTs": 1796002200,
       "bt": "spread",
       "n": 1
     },
@@ -211,24 +211,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV29MINSAC-SAC",
-      "yesNo": "Yes",
-      "side": "Kings",
-      "game": "Sacramento Kings vs Minnesota Timberwolves",
-      "startTs": 1796004000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV29MINSAC-MIN10",
-      "yesNo": "Yes",
-      "side": "Minnesota wins by over 9.5 points",
-      "game": "Sacramento Kings vs Minnesota Timberwolves",
-      "startTs": 1796004000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNHLGAME-26NOV30CARNYR-NYR",
       "yesNo": "Yes",
       "side": "Rangers",
@@ -245,6 +227,15 @@
       "startTs": 1796027400,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV29MINSAC-SAC",
+      "yesNo": "Yes",
+      "side": "Kings",
+      "game": "Sacramento Kings vs Minnesota Timberwolves",
+      "startTs": 1796004000,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
