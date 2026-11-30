@@ -45,8 +45,11 @@ interface KalshiCappersData {
 }
 interface HotCapper { wallet: string; name: string; w7: number; l7: number; n7: number; wr7: number; pnl7: number; w30: number; l30: number; pnl30: number }
 interface HotWeekData { ts?: number; cappers?: HotCapper[]; games?: ComingGame[] }
+interface AlertKalshi { ok?: boolean; action?: string | null; price?: number | null; ticker?: string | null; contract?: string | null; why?: string | null }
+interface AlertRow { id: string; ts: number; at?: string; fresh?: string; name: string; wallet?: string; lens?: string; usd: number; side?: string; label?: string; question?: string; league?: string; kind?: string; entry?: number | null; polyNow?: number | null; game?: string; startTs?: number | null; kalshi?: AlertKalshi; fills?: number }
+interface AlertsData { updatedAt?: string; updatedTs?: number; fetchedTs?: number; rule?: string; count?: number; alerts?: AlertRow[] }
 interface ScanData { scannedAt: string; ts: number; secs: number; settings: { cappers: number; min: number; wallets: number; markets: number; windowH: number }; coverage: { cappers: number; qualified: number; golden: number; marketsFound: number; marketsInWindow: number; marketsScanned: number; hedgedExcluded: number; twoSidedExcluded: number; walletsLoaded: number; positionsLoaded: number; bets: number; buysRaw: number; buys: number; orcaCalls: number; orcaErrors: string[]; kalshiSeries: number; kalshiMatched: number; espnLeagues: number; lb30?: { asOf: string | null; start: string | null; end: string | null; scanned: number; deepestRank: number; skippedNonSports: number; skippedNoPositions: number; endpoint?: string; params?: string }; lbAll?: { asOf: string | null; start: string | null; end: string | null; scanned: number; deepestRank: number; skippedNonSports: number; skippedNoPositions: number; endpoint?: string; params?: string }; notOnKalshi?: number }; signals: Pick[]; totalSignals: number; fun: Pick[]; totalFun: number; poly?: Pick[]; totalPoly?: number; glue?: Pick[]; totalGlue?: number; props?: Pick[]; totalProps?: number; longshots?: Pick[]; totalLongshots?: number; biggest?: Pick[]; totalBiggest?: number; upcoming?: Pick[]; totalUpcoming?: number; history: Hist[]; scans: Scan[]; buysC: Cols; betsC: Cols; tradersC: Cols; partNames: string[]; refreshedAt?: string; refreshTs?: number; capperHistory?: CapperHistory; capperSportRecords?: CapperSportRecords; provenPicks?: ProvenData; comingUp?: ComingGame[]; hotWeek?: HotWeekData;
-  missing_picks?: { wallet?: string; name?: string; q?: string; label?: string; cost?: number; reason?: string }[]; totalComingUp?: number; comingUpCappers?: number; kalshiCappers?: KalshiCappersData; orcaLenses?: OrcaLenses }
+  missing_picks?: { wallet?: string; name?: string; q?: string; label?: string; cost?: number; reason?: string }[]; totalComingUp?: number; comingUpCappers?: number; kalshiCappers?: KalshiCappersData; orcaLenses?: OrcaLenses; alerts?: AlertsData }
 interface BuyRaw { ts: number; firstTs: number; fills: number; wallet: string; name: string; wr: number | null; wpnl: number; top100: boolean; rank: number | null; golden: boolean; q: string; side: string; label: string; kind: string; league: string; price: number | null; now: number | null; usd: number; shares: number | null; posCost: number; hedged: boolean; agree60: number; agreeAll: number; score: number; parts: number[]; kAct: string | null; kPrice: number | null; kContract: string | null; kEdge: number | null; kWhy: string | null; start: string; src: string; startTs: number | null; phase: string; gDetail: string; gScore: string; rank30?: number | null; rankAll?: number | null; gName?: string }
 interface BetRaw { firstTs: number | null; lastBuyTs: number | null; wallet: string; name: string; wr: number | null; resolved: number | null; cpnl: number; rank: number | null; golden: boolean; skill: boolean; top100: boolean; src: string; q: string; side: string; label: string; outcome: string; kind: string; league: string; shares: number | null; avg: number | null; now: number | null; cost: number; value: number | null; upnl: number | null; upct: number | null; consYes: number | null; consNo: number | null; agree60: number; agreeAll: number; score: number; parts: number[]; kAct: string | null; kPrice: number | null; kContract: string | null; kEdge: number | null; kWhy: string | null; start: string; src2: string; startTs: number | null; phase: string; gDetail: string; gScore: string; rank30?: number | null; rankAll?: number | null; gName?: string }
 interface Trader { wallet: string; name: string; rank: number; pnl: number; wr: number | null; resolved: number | null; wins: number | null; losses: number | null; pf: number | null; skill: boolean; golden: boolean; qualified: boolean; bets: number; value: number; lastTs: number | null; skillEdge: number | null; rank30?: number | null; sportsPct?: number | null; rankAll?: number | null; pnl30?: number | null }
@@ -334,6 +337,22 @@ function sportFamilyOf(lg: string | null | undefined): string {
   const sp = sportOf(lg);
   if (SPORT_FAMILIES.indexOf(sp) >= 0) return sp;
   return FAMILY_FROM_SPORT[sp] || "Other";
+}
+function isSoccerLeague(lg?: string | null, ticker?: string | null): boolean {
+  if (sportFamilyOf(lg) === "Soccer") return true;
+  const u = (lg || "").toUpperCase();
+  if (/EPL|UCL|UEL|MLS|SERIE|LALIGA|\bLIGA\b|BUNDES|LIGUE|SOCCER|NWSL|WSL|AFCCL|EFL|EREDI|LIGAMX|SAUDI|WORLD.?CUP|\bEURO\b|COPA|CHAMPIONS|PREMIER/.test(u)) return true;
+  const tk = (ticker || "").toUpperCase();
+  return /^KX(EPL|UCL|UEL|MLS|LALIGA|SERIEA|BUNDESLIGA|LIGUE1|AFCCL|NWSL|WSL|EFL|EREDIVISIE)/.test(tk);
+}
+function isSoccerPick(p: UPick): boolean {
+  return isSoccerLeague(p.league, (p.view && p.view.ticker) || p.mid);
+}
+function soccerTabPicks(now: number): UPick[] {
+  return comingUpTabPicks(now).filter(isSoccerPick);
+}
+function soccerTabCount(now: number): number {
+  return rankedLists(hideBoardPicks(soccerTabPicks(now), now).picks).total;
 }
 function mergeFamilySports(sports: Record<string, { w: number; l: number; n: number; roi: number | null }> | undefined): Record<string, SportFamRec> {
   const acc: Record<string, { w: number; l: number; n: number; roiN: number }> = {};
@@ -6791,6 +6810,62 @@ function ComingUpTab(props: { now: number }) {
     </>
   );
 }
+
+function AlertsTab(props: { now: number }) {
+  const pack = ((DATA as any).alerts || {}) as AlertsData;
+  const rows = (pack.alerts || []).slice().sort((a: AlertRow, b: AlertRow) => (b.ts || 0) - (a.ts || 0));
+  const stamp = pack.updatedAt || (pack.updatedTs ? new Date((pack.updatedTs as number) * 1000).toLocaleString("en-US", { timeZone: "America/Los_Angeles" }) : "");
+  return (
+    <Section heading={"Alerts · " + rows.length} caption={"New $1,000+ buys by Proven or Smart whales in the last 12 hours. Display only — this does not change Golden or Ranked. " + (stamp ? ("Updated " + stamp + " PT. ") : "") + (pack.rule || "")}>
+      {rows.length === 0 ? <EmptyState title="No new proven or smart whale bets yet" body="This tab fills when a light refresh or full scan sees a $1,000+ sports buy from an Orca Proven or Smart whale in the last 12 hours." /> : null}
+      {rows.map((r: AlertRow) => {
+        const k = r.kalshi || {};
+        const kPrice = k.price != null ? Math.round(Number(k.price) * 100) + "¢" : null;
+        return (
+          <div key={r.id} data-alert-row={r.id} style={{ margin: "0 0 10px", padding: "12px 14px", borderRadius: 16, border: "1.5px solid #E4E4E7", background: "#FFFFFF" }}>
+            <div style={{ display: "flex", justifyContent: "space-between", gap: 10, flexWrap: "wrap" }}>
+              <div style={{ fontSize: 16, fontWeight: 850, color: "#18181B", overflowWrap: "anywhere" }}>{r.name + (r.lens ? " · " + r.lens : "")}</div>
+              <div style={{ fontSize: 18, fontWeight: 900, fontVariantNumeric: "tabular-nums" }}>{"$" + (r.usd || 0).toLocaleString()}</div>
+            </div>
+            <div style={{ fontSize: 15, fontWeight: 750, color: "#27272A", marginTop: 4, overflowWrap: "anywhere" }}>{(r.side ? r.side + " · " : "") + (r.label || r.question || r.game || "")}</div>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginTop: 8, fontSize: 13, fontWeight: 750, color: "#52525B" }}>
+              {r.fresh ? <span>{"Bought " + r.fresh}</span> : null}
+              {r.at ? <span>{"· " + r.at + " PT"}</span> : null}
+              {r.league ? <span>{"· " + r.league}</span> : null}
+              {k.ok && kPrice ? <span style={{ color: "#1D4ED8" }}>{"· Kalshi " + (k.action ? k.action + " " : "") + kPrice}</span> : <span>{"· Kalshi " + (k.why || "no matched book")}</span>}
+              {k.ticker ? <span>{"· " + k.ticker}</span> : null}
+            </div>
+          </div>
+        );
+      })}
+    </Section>
+  );
+}
+function SoccerTab(props: { now: number }) {
+  const coming = hideBoardPicks(soccerTabPicks(props.now), props.now).picks;
+  const gold = goldenUnits(props.now).filter((u) => u.picks.some(isSoccerPick)).map((u) => ({ ...u, picks: u.picks.filter(isSoccerPick) }));
+  const ranked = rankedLists(hideBoardPicks(allTabPicks(props.now).filter(isSoccerPick), props.now).picks);
+  const n = coming.length;
+  const units = orderUnits(coming, "start");
+  const rankOf: Record<string, number> = {};
+  ranked.list.forEach((c: RankedCard, i: number) => { rankOf[c.id] = i + 1; });
+  const liveUnits = units.filter((u) => u.picks[0].kind === "sports" && u.picks[0].live);
+  const upUnits = units.filter((u) => !(u.picks[0].kind === "sports" && u.picks[0].live));
+  return (
+    <>
+      <Section heading={"Soccer · Golden · " + gold.length} caption="Already-found Golden soccer picks, same ranks and records. Display only.">
+        {gold.length === 0 ? <EmptyState title="No Golden soccer picks right now" body="This tab only shows soccer games already on Golden, Ranked, or Coming Up." /> : <UnitList units={gold} all={allTabPicks(props.now)} now={props.now} stake="$2–4" noun="game" showStart showHit rankOf={(id: string) => { const i = gold.findIndex((u) => u.id === id); return i >= 0 ? i + 1 : undefined; }} />}
+      </Section>
+      <Section heading={"Soccer · Coming Up · " + n} caption="The scanner's already-found soccer picks, live first then soonest, with their existing ranks.">
+        {n === 0 && gold.length === 0 ? null : n === 0 ? <EmptyState title="No Coming Up soccer picks" body="Nothing soccer is on the current Coming Up slate." /> : null}
+        {liveUnits.length ? <div style={{ fontSize: 18, fontWeight: 900, margin: "4px 2px 2px" }}>{"Already started (" + liveUnits.length + ")"}</div> : null}
+        {liveUnits.length ? <UnitList units={liveUnits} all={coming} now={props.now} stake="$2–4" noun="game" showStart rankOf={(id: string) => rankOf[id]} /> : null}
+        {upUnits.length ? <div style={{ fontSize: 18, fontWeight: 900, margin: "10px 2px 2px" }}>{"Upcoming (" + upUnits.reduce((a, u) => a + u.picks.length, 0) + ")"}</div> : null}
+        {upUnits.length ? <UnitList units={upUnits} all={coming} now={props.now} stake="$2–4" noun="game" showStart rankOf={(id: string) => rankOf[id]} /> : null}
+      </Section>
+    </>
+  );
+}
 const PE_DAYS = 36500; // Politics & Econ has no settle window (every qualifying top-capper pick shows); the sports tabs stay at 24 hours
 function peTabCount(now: number): number { return combinedPicks(now, PE_DAYS).filter((p: UPick) => p.kind === "pe").length; }
 function PoliticsEconTab(props: { now: number }) {
@@ -7078,7 +7153,7 @@ export default function App() {
       if (q === "elite" || q === "ranked") return "elite";
       if (q === "golden" || q === "hot") return "hot";
       if (q === "double") return "double";
-      if (q === "coming" || q === "cappers" || q === "scorecard") return q;
+      if (q === "coming" || q === "cappers" || q === "scorecard" || q === "soccer" || q === "alerts") return q;
     } catch (e) { /* ignore */ }
     return "elite";
   });
@@ -7306,7 +7381,7 @@ export default function App() {
     return !!(b && b.sport === sportFilter);
   }) : hotCapAll;
   const hotCapRows = sortHotCappers(hotCapVisible, sortOf("hot"));
-  const tabRecord = tab === "top" ? "Top 20: " + wlTop.text : tab === "longfun" ? "Longshots: " + wlLong.text + " · Fun: " + wlFun.text : tab === "fun" ? "Fun: " + wlFun.text : tab === "poly" ? "Polymarket: " + wlPoly.text : tab === "props" ? "Player Props: " + wlProps.text : tab === "longshots" ? "Longshots: " + wlLong.text : tab === "biggest" ? "Biggest Bets: " + wlBig.text : tab === "upcoming" ? "Upcoming: " + wlUp.text : tab === "cappers" ? "Cappers: " + capWlW + "-" + capWlL + " (per capper; a shared pick can count more than once)" : tab === "picks" || tab === "coming" || tab === "elite" || tab === "kalshi" || tab === "hot" || tab === "pe" || tab === "double" ? "Journal: " + wins + "–" + (graded.length - wins) + (graded.length ? "  ·  " + Math.round((100 * wins) / graded.length) + "%  ·  " : "  ·  ") + nextScanLabel(now) : tab === "more" ? "Top 20 " + wlTop.text + " · Fun " + wlFun.text + " · Polymarket " + wlPoly.text + (wlGlue.w + wlGlue.l ? " · Glue " + wlGlue.text : "") + (wlProps.w + wlProps.l ? " · Props " + wlProps.text : "") + (wlLong.w + wlLong.l ? " · Longshots " + wlLong.text : "") + (wlBig.w + wlBig.l ? " · Biggest " + wlBig.text : "") + (wlUp.w + wlUp.l ? " · Upcoming " + wlUp.text : "") : "";
+  const tabRecord = tab === "top" ? "Top 20: " + wlTop.text : tab === "longfun" ? "Longshots: " + wlLong.text + " · Fun: " + wlFun.text : tab === "fun" ? "Fun: " + wlFun.text : tab === "poly" ? "Polymarket: " + wlPoly.text : tab === "props" ? "Player Props: " + wlProps.text : tab === "longshots" ? "Longshots: " + wlLong.text : tab === "biggest" ? "Biggest Bets: " + wlBig.text : tab === "upcoming" ? "Upcoming: " + wlUp.text : tab === "cappers" ? "Cappers: " + capWlW + "-" + capWlL + " (per capper; a shared pick can count more than once)" : tab === "picks" || tab === "coming" || tab === "elite" || tab === "kalshi" || tab === "hot" || tab === "pe" || tab === "double" || tab === "soccer" || tab === "alerts" ? "Journal: " + wins + "–" + (graded.length - wins) + (graded.length ? "  ·  " + Math.round((100 * wins) / graded.length) + "%  ·  " : "  ·  ") + nextScanLabel(now) : tab === "more" ? "Top 20 " + wlTop.text + " · Fun " + wlFun.text + " · Polymarket " + wlPoly.text + (wlGlue.w + wlGlue.l ? " · Glue " + wlGlue.text : "") + (wlProps.w + wlProps.l ? " · Props " + wlProps.text : "") + (wlLong.w + wlLong.l ? " · Longshots " + wlLong.text : "") + (wlBig.w + wlBig.l ? " · Biggest " + wlBig.text : "") + (wlUp.w + wlUp.l ? " · Upcoming " + wlUp.text : "") : "";
   const tabCaution = tab === "poly" && wlPoly.l > wlPoly.w ? "Caution: the Polymarket tab is losing so far (" + wlPoly.text + "). Bet smaller or skip until the record turns around." : "";
 
   const journalRows = DATA.history.filter((h: Hist) => journal === "all" || (journal === "won" && h.result === "W") || (journal === "lost" && h.result === "L") || (journal === "pending" && !h.result) || (journal === "top" && (h.tier === "top" || !h.tier)) || (journal === "fun" && h.tier === "fun") || (journal === "poly" && h.tier === "poly") || (journal === "glue" && h.tier === "glue") || (journal === "props" && h.tier === "props") || (journal === "longshots" && h.tier === "longshots") || (journal === "biggest" && h.tier === "biggest") || (journal === "upcoming" && h.tier === "upcoming"));
@@ -7416,7 +7491,7 @@ export default function App() {
       <div className="ws-tabs-flow" data-tab-bar="desktop">
         <div className="ws-tabs">
           <span className="ws-tabs-label">Today</span>
-          {[{ value: "hot", label: "Golden Picks", count: hotTabCount(now) }, { value: "double", label: "Double", count: bestDoubleCount(now) || undefined }, { value: "elite", label: "Ranked", count: eliteTabCount(now) }, { value: "coming", label: "Coming Up", count: comingUpTabCount(now) }, { value: "cappers", label: "Cappers", count: ((DATA as any).topCappers && (DATA as any).topCappers.cappers ? (DATA as any).topCappers.cappers.length : capRows.length) }, { value: "scorecard", label: "Scorecard" }].map((t) => {
+          {[{ value: "hot", label: "Golden Picks", count: hotTabCount(now) }, { value: "double", label: "Double", count: bestDoubleCount(now) || undefined }, { value: "elite", label: "Ranked", count: eliteTabCount(now) }, { value: "coming", label: "Coming Up", count: comingUpTabCount(now) }, { value: "soccer", label: "Soccer", count: soccerTabCount(now) || undefined }, { value: "alerts", label: "Alerts", count: ((((DATA as any).alerts || {}).alerts || []).length) || undefined }, { value: "cappers", label: "Cappers", count: ((DATA as any).topCappers && (DATA as any).topCappers.cappers ? (DATA as any).topCappers.cappers.length : capRows.length) }, { value: "scorecard", label: "Scorecard" }].map((t) => {
             const on = tab === t.value;
             return (
               <button key={t.value} type="button" onClick={() => { setTab(t.value); setSportFilter(""); }} style={{ flex: "0 0 auto", display: "inline-flex", alignItems: "center", gap: 7, padding: "8px 14px", borderRadius: 999, border: "0", background: on ? "#1D4ED8" : "transparent", color: on ? "#FFFFFF" : "#BFDBFE", fontWeight: 800, fontSize: 14, cursor: "pointer", fontFamily: "inherit", whiteSpace: "nowrap", touchAction: "manipulation" }}>
@@ -7532,6 +7607,8 @@ export default function App() {
       {tab === "double" ? <DoubleTab now={now} /> : null}
       {tab === "pe" ? <PoliticsEconTab now={now} /> : null}
       {tab === "scorecard" ? <ScorecardTab /> : null}
+      {tab === "soccer" ? <SoccerTab now={now} /> : null}
+      {tab === "alerts" ? <AlertsTab now={now} /> : null}
 
       {(
         <Section heading="More · bankroll, record, scan details" collapsible defaultOpen={false}>
@@ -7631,7 +7708,7 @@ export default function App() {
           <span style={{ fontSize: 11, fontWeight: 850, letterSpacing: "0.08em", textTransform: "uppercase", color: "#7C3AED", width: 38, flex: "none", lineHeight: "12px" }}>Today</span>
           <div style={{ flex: 1, minWidth: 0 }}>
             <PillTabs bare
-              options={[{ value: "hot", label: "Golden Picks", count: hotTabCount(now) }, { value: "double", label: "Double", count: bestDoubleCount(now) || undefined }, { value: "elite", label: "Ranked", count: eliteTabCount(now) }, { value: "coming", label: "Coming Up", count: comingUpTabCount(now) }, { value: "cappers", label: "Cappers", count: ((DATA as any).topCappers && (DATA as any).topCappers.cappers ? (DATA as any).topCappers.cappers.length : capRows.length) }, { value: "scorecard", label: "Scorecard" }]}
+              options={[{ value: "hot", label: "Golden Picks", count: hotTabCount(now) }, { value: "double", label: "Double", count: bestDoubleCount(now) || undefined }, { value: "elite", label: "Ranked", count: eliteTabCount(now) }, { value: "coming", label: "Coming Up", count: comingUpTabCount(now) }, { value: "soccer", label: "Soccer", count: soccerTabCount(now) || undefined }, { value: "alerts", label: "Alerts", count: ((((DATA as any).alerts || {}).alerts || []).length) || undefined }, { value: "cappers", label: "Cappers", count: ((DATA as any).topCappers && (DATA as any).topCappers.cappers ? (DATA as any).topCappers.cappers.length : capRows.length) }, { value: "scorecard", label: "Scorecard" }]}
               value={tab === "pe" ? "" : tab}
               onChange={(v: string) => { setTab(v); setSportFilter(""); }}
             />

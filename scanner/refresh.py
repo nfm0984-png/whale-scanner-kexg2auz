@@ -553,6 +553,14 @@ try:
         print("bestDouble failed:", _e, flush=True)
 except Exception as _e:
     print('bet size labels failed:', _e, flush=True)
+try:
+    import alerts as _al
+    # Light refresh may do one small proven/smart whale-alerts pull if the last
+    # fetch is older than 20 minutes and the rate-limit remaining is not 0.
+    _al.build(emb, now=NOW, fetch=True, log=print, kalshi_fetch=lambda tk: kalshi_market(tk))
+except Exception as _e:
+    print("alerts failed:", _e, flush=True)
+    emb.setdefault("alerts", {"updatedAt": "", "count": 0, "alerts": []})
 json.dump(emb, open(os.path.join(HERE, 'page_embed.json'), 'w'), separators=(',', ':'))
 subprocess.run([sys.executable, os.path.join(HERE, 'compact.py')])
 print(f"{('light refreshed' if LIGHT else 'refreshed')} {pt(NOW)}: {len(emb['signals'])} top + {len(emb['fun'])} fun + {len(emb['poly'])} poly + {len(emb.get('glue') or [])} glue + {len(emb.get('props') or [])} props + {len(emb.get('longshots') or [])} longshots + {len(emb.get('biggest') or [])} biggest + {len(emb.get('upcoming') or [])} upcoming + {len(emb.get('comingUp') or [])} coming-up, ESPN games matched {n_espn}, times/opponents filled {n_filled}, Kalshi checks {n_k}, started/ended removed (top/fun/poly/glue/props/longshots/biggest/upcoming/bets/buys) {removed}, OrcaLayer calls 0")

@@ -1621,6 +1621,12 @@ try:
             print("quality gate summary failed:", _e, flush=True)
     except Exception as _e:
         print("bestDouble failed:", _e, flush=True)
+    try:
+        import alerts as _al
+        _al.build(emb, now=NOW, fetch=False, log=print)
+    except Exception as _e:
+        print("alerts failed:", _e, flush=True)
+        emb.setdefault("alerts", {"updatedAt": "", "count": 0, "alerts": []})
 except Exception as _e:
     print('bet size labels failed:', _e)
 json.dump(emb, open(os.path.join(HERE, 'page_embed.json'), 'w'), separators=(',', ':'))
