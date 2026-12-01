@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796094048,
-  "updatedAt": "Mon Nov 30 \u00b7 7:00 PM PT",
+  "ts": 1796094348,
+  "updatedAt": "Mon Nov 30 \u00b7 7:05 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-TB",
@@ -31,6 +31,15 @@
       "n": 3
     },
     {
+      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB4",
+      "yesNo": "No",
+      "side": "Panthers +3.5",
+      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "startTs": 1796087700,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLSPREAD-26NOV30CARTB-TB7",
       "yesNo": "Yes",
       "side": "Tampa Bay wins by over 6.5 points",
@@ -49,6 +58,15 @@
       "n": 2
     },
     {
+      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB3",
+      "yesNo": "No",
+      "side": "Buccaneers +2.5",
+      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "startTs": 1796087700,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLSPREAD-26NOV30CARTB-TB6",
       "yesNo": "Yes",
       "side": "Tampa Bay wins by over 5.5 points",
@@ -64,6 +82,15 @@
       "game": "Tampa Bay Buccaneers vs Carolina Panthers",
       "startTs": 1796087700,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30SASMIL-SAS",
+      "yesNo": "Yes",
+      "side": "Spurs",
+      "game": "Milwaukee Bucks vs San Antonio Spurs",
+      "startTs": 1796086800,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -85,36 +112,9 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV30SASMIL-SAS",
-      "yesNo": "Yes",
-      "side": "Spurs",
-      "game": "Milwaukee Bucks vs San Antonio Spurs",
-      "startTs": 1796086800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV30SASMIL-MIL",
-      "yesNo": "Yes",
-      "side": "Bucks",
-      "game": "Milwaukee Bucks vs San Antonio Spurs",
-      "startTs": 1796086800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNBATOTAL-26NOV30BOSDAL-218",
       "yesNo": "Yes",
       "side": "Over 217.5",
-      "game": "Dallas Mavericks vs Boston Celtics",
-      "startTs": 1796086800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBATOTAL-26NOV30BOSDAL-222",
-      "yesNo": "No",
-      "side": "Under 221.5",
       "game": "Dallas Mavericks vs Boston Celtics",
       "startTs": 1796086800,
       "bt": "total",
@@ -157,30 +157,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNHLGAME-26NOV30MTLUTA-MTL",
-      "yesNo": "Yes",
-      "side": "Canadiens",
-      "game": "Utah Mammoth vs Montreal Canadiens",
-      "startTs": 1796092200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26DEC01TORHOU-HOU",
       "yesNo": "Yes",
       "side": "Rockets",
       "game": "Houston Rockets vs Toronto Raptors",
       "startTs": 1796175000,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBATOTAL-26NOV30LALHOU-212",
-      "yesNo": "Yes",
-      "side": "Over 211.5",
-      "game": "Houston Rockets vs Toronto Raptors",
-      "startTs": 1796175000,
-      "bt": "total",
       "n": 1
     },
     {
@@ -225,6 +207,15 @@
       "side": "Knicks",
       "game": "Chicago Bulls vs New York Knicks",
       "startTs": 1796173200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26NOV30MTLUTA-MTL",
+      "yesNo": "Yes",
+      "side": "Canadiens",
+      "game": "Utah Mammoth vs Montreal Canadiens",
+      "startTs": 1796092200,
       "bt": "moneyline",
       "n": 1
     },
@@ -288,15 +279,6 @@
       "side": "Wake Forest",
       "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
       "startTs": 1796490000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLGAME-26NOV30CHIWPG-CHI",
-      "yesNo": "Yes",
-      "side": "Blackhawks",
-      "game": "Winnipeg Jets vs Chicago Blackhawks",
-      "startTs": 1796085000,
       "bt": "moneyline",
       "n": 1
     },
