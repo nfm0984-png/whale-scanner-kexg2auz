@@ -1,8 +1,26 @@
 {
   "source": "whale",
-  "ts": 1796152371,
-  "updatedAt": "Tue Dec 1 \u00b7 11:12 AM PT",
+  "ts": 1796153297,
+  "updatedAt": "Tue Dec 1 \u00b7 11:28 AM PT",
   "picks": [
+    {
+      "ticker": "KXNBAGAME-26DEC01INDCLE-CLE",
+      "yesNo": "Yes",
+      "side": "Cavaliers",
+      "game": "Cleveland Cavaliers vs Indiana Pacers",
+      "startTs": 1796169600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC01INDCLE-CLE5",
+      "yesNo": "Yes",
+      "side": "Cleveland wins by over 4.5 points",
+      "game": "Cleveland Cavaliers vs Indiana Pacers",
+      "startTs": 1796169600,
+      "bt": "spread",
+      "n": 1
+    },
     {
       "ticker": "KXNBAGAME-26DEC01NYKCHI-NYK",
       "yesNo": "Yes",
@@ -27,15 +45,6 @@
       "side": "New York wins by over 7.5 points",
       "game": "Chicago Bulls vs New York Knicks",
       "startTs": 1796173200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01INDCLE-CLE5",
-      "yesNo": "Yes",
-      "side": "Cleveland wins by over 4.5 points",
-      "game": "Cleveland Cavaliers vs Indiana Pacers",
-      "startTs": 1796169600,
       "bt": "spread",
       "n": 1
     },
@@ -118,6 +127,33 @@
       "game": "Washington Capitals vs Vancouver Canucks",
       "startTs": 1796169600,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC020400NEMIBB-BB",
+      "yesNo": "Yes",
+      "side": "BetBoom Team",
+      "game": "Counter-Strike: BetBoom Team vs Nemiga",
+      "startTs": 1796202000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC01FANMAR-FAN",
+      "yesNo": "Yes",
+      "side": "Thomas Fancutt",
+      "game": "Temuco: Thomas Fancutt vs Igor Ribeiro Marcondes",
+      "startTs": 1796148900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC01FANMAR-MAR",
+      "yesNo": "Yes",
+      "side": "Igor Ribeiro Marcondes",
+      "game": "Temuco: Thomas Fancutt vs Igor Ribeiro Marcondes",
+      "startTs": 1796148900,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -216,15 +252,6 @@
       "side": "Stars",
       "game": "Seattle Kraken vs Dallas Stars",
       "startTs": 1796179200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC01UTAGSW-UTA",
-      "yesNo": "Yes",
-      "side": "Jazz",
-      "game": "Golden State Warriors vs Utah Jazz",
-      "startTs": 1796180400,
       "bt": "moneyline",
       "n": 1
     },
