@@ -1,26 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796109285,
-  "updatedAt": "Mon Nov 30 \u00b7 11:14 PM PT",
+  "ts": 1796118489,
+  "updatedAt": "Tue Dec 1 \u00b7 1:48 AM PT",
   "picks": [
-    {
-      "ticker": "KXCS2GAME-26DEC010100MIBRNEMI-MIBR",
-      "yesNo": "Yes",
-      "side": "MIBR",
-      "game": "Counter-Strike: Nemiga vs MIBR",
-      "startTs": 1796104800,
-      "bt": "moneyline",
-      "n": 5
-    },
-    {
-      "ticker": "KXCS2MAP-26DEC010100MIBRNEMI-2-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: Nemiga vs MIBR",
-      "startTs": 1796104800,
-      "bt": "moneyline",
-      "n": 2
-    },
     {
       "ticker": "KXCS2GAME-26DEC010330FLY100T-FLY",
       "yesNo": "Yes",
@@ -31,9 +13,18 @@
       "n": 5
     },
     {
-      "ticker": "KXCS2GAME-26DEC010330FLY100T-100T",
+      "ticker": "KXCS2MAP-26DEC010330FLY100T-2-100T",
       "yesNo": "Yes",
       "side": "100 Thieves",
+      "game": "Counter-Strike: 100 Thieves vs FlyQuest",
+      "startTs": 1796113800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXCS2MAP-26DEC010330FLY100T-2-FLY",
+      "yesNo": "Yes",
+      "side": "FlyQuest",
       "game": "Counter-Strike: 100 Thieves vs FlyQuest",
       "startTs": 1796113800,
       "bt": "moneyline",
@@ -58,11 +49,11 @@
       "n": 1
     },
     {
-      "ticker": "KXNHLGAME-26DEC01VANWSH-WSH",
+      "ticker": "KXNBAGAME-26DEC01NYKCHI-NYK",
       "yesNo": "Yes",
-      "side": "Capitals",
-      "game": "Washington Capitals vs Vancouver Canucks",
-      "startTs": 1796169600,
+      "side": "Knicks",
+      "game": "Chicago Bulls vs New York Knicks",
+      "startTs": 1796173200,
       "bt": "moneyline",
       "n": 1
     },
@@ -72,6 +63,24 @@
       "side": "Sangal",
       "game": "Counter-Strike: Sangal vs Iberian Soul",
       "startTs": 1796122800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC010600ISSNG-IS",
+      "yesNo": "Yes",
+      "side": "Iberian Soul",
+      "game": "Counter-Strike: Sangal vs Iberian Soul",
+      "startTs": 1796122800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26DEC01VANWSH-WSH",
+      "yesNo": "Yes",
+      "side": "Capitals",
+      "game": "Washington Capitals vs Vancouver Canucks",
+      "startTs": 1796169600,
       "bt": "moneyline",
       "n": 1
     },
@@ -112,11 +121,29 @@
       "n": 1
     },
     {
+      "ticker": "KXDFBPOKALGAME-26DEC01HOKKOE-KOE",
+      "yesNo": "No",
+      "side": "1. FC K\u00f6ln not to win",
+      "game": "Holstein Kiel vs FC Cologne",
+      "startTs": 1796144400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC01ALBILK-ALB",
+      "yesNo": "Yes",
+      "side": "Radu Albot",
+      "game": "Chisinau 2: Radu Albot vs Cem Ilkel",
+      "startTs": 1796114100,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXATPCHALLENGERMATCH-26NOV30KRAPEN-KRA",
       "yesNo": "Yes",
       "side": "Georgii Kravchenko",
       "game": "Hersonissos 5: Georgii Kravchenko vs Ryan Peniston",
-      "startTs": 1796122800,
+      "startTs": 1796130000,
       "bt": "moneyline",
       "n": 1
     },
@@ -154,6 +181,15 @@
       "game": "Seattle Seahawks vs Dallas Cowboys",
       "startTs": 1796692500,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC01BARDUR-DUR",
+      "yesNo": "Yes",
+      "side": "Viktor Durasovic",
+      "game": "Soma Bay 2: Petr Bar Biryukov vs Viktor Durasovic",
+      "startTs": 1796115900,
+      "bt": "moneyline",
       "n": 1
     }
   ]
