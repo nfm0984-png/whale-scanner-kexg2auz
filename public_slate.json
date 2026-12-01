@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796093737,
-  "updatedAt": "Mon Nov 30 \u00b7 6:55 PM PT",
+  "ts": 1796094048,
+  "updatedAt": "Mon Nov 30 \u00b7 7:00 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-TB",
@@ -67,13 +67,40 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
+      "ticker": "KXNBAGAME-26NOV30NOPSAC-SAC",
       "yesNo": "Yes",
-      "side": "Mavericks",
-      "game": "Dallas Mavericks vs Boston Celtics",
+      "side": "Kings",
+      "game": "Sacramento Kings vs New Orleans Pelicans",
+      "startTs": 1796094000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30NOPSAC-NOP",
+      "yesNo": "Yes",
+      "side": "Pelicans",
+      "game": "Sacramento Kings vs New Orleans Pelicans",
+      "startTs": 1796094000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30SASMIL-SAS",
+      "yesNo": "Yes",
+      "side": "Spurs",
+      "game": "Milwaukee Bucks vs San Antonio Spurs",
       "startTs": 1796086800,
       "bt": "moneyline",
-      "n": 4
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30SASMIL-MIL",
+      "yesNo": "Yes",
+      "side": "Bucks",
+      "game": "Milwaukee Bucks vs San Antonio Spurs",
+      "startTs": 1796086800,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXNBATOTAL-26NOV30BOSDAL-218",
@@ -91,42 +118,6 @@
       "game": "Dallas Mavericks vs Boston Celtics",
       "startTs": 1796086800,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV30LALHOU-LAL",
-      "yesNo": "Yes",
-      "side": "Lakers",
-      "game": "Houston Rockets vs Los Angeles Lakers",
-      "startTs": 1796085000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV30SASMIL-SAS",
-      "yesNo": "Yes",
-      "side": "Spurs",
-      "game": "Milwaukee Bucks vs San Antonio Spurs",
-      "startTs": 1796086800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV30NOPSAC-SAC",
-      "yesNo": "Yes",
-      "side": "Kings",
-      "game": "Sacramento Kings vs New Orleans Pelicans",
-      "startTs": 1796094000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV30NOPSAC-NOP",
-      "yesNo": "Yes",
-      "side": "Pelicans",
-      "game": "Sacramento Kings vs New Orleans Pelicans",
-      "startTs": 1796094000,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -297,6 +288,15 @@
       "side": "Wake Forest",
       "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
       "startTs": 1796490000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26NOV30CHIWPG-CHI",
+      "yesNo": "Yes",
+      "side": "Blackhawks",
+      "game": "Winnipeg Jets vs Chicago Blackhawks",
+      "startTs": 1796085000,
       "bt": "moneyline",
       "n": 1
     },
