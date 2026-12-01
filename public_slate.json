@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796159772,
-  "updatedAt": "Tue Dec 1 \u00b7 1:16 PM PT",
+  "ts": 1796161242,
+  "updatedAt": "Tue Dec 1 \u00b7 1:40 PM PT",
   "picks": [
     {
       "ticker": "KXNBASPREAD-26DEC01ATLMIA-MIA2",
@@ -67,6 +67,24 @@
       "n": 1
     },
     {
+      "ticker": "KXEPLGAME-26DEC01COVIPS-COV",
+      "yesNo": "Yes",
+      "side": "Coventry City FC not to win",
+      "game": "Coventry City vs Ipswich Town",
+      "startTs": 1796155200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC01COVIPS-2",
+      "yesNo": "Yes",
+      "side": "Over 1.5",
+      "game": "Coventry City vs Ipswich Town",
+      "startTs": 1796155200,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNHLGAME-26DEC01CGYDET-CGY",
       "yesNo": "Yes",
       "side": "Flames",
@@ -94,13 +112,13 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLTOTAL-26DEC01COVIPS-3",
-      "yesNo": "No",
-      "side": "Under 2.5",
-      "game": "Coventry City vs Ipswich Town",
-      "startTs": 1796155200,
-      "bt": "total",
-      "n": 1
+      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
+      "yesNo": "Yes",
+      "side": "Wake Forest",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
+      "bt": "moneyline",
+      "n": 2
     },
     {
       "ticker": "KXNHLGAME-26DEC01FLANYI-FLA",
@@ -130,6 +148,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCOPPAITALIATOTAL-26DEC01INTGEN-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Internazionale vs Genoa",
+      "startTs": 1796155200,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC0206301WINAUR-1WIN",
       "yesNo": "Yes",
       "side": "1WIN",
@@ -145,24 +172,6 @@
       "game": "Washington Capitals vs Vancouver Canucks",
       "startTs": 1796169600,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
-      "yesNo": "Yes",
-      "side": "Wake Forest",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDFBPOKALGAME-26DEC01BMGD98-BMG",
-      "yesNo": "Yes",
-      "side": "Borussia M\u00f6nchengladbach to win",
-      "game": "Borussia M\u00f6nchengladbach vs SV Darmstadt 98",
-      "startTs": 1796154300,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -265,56 +274,11 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC01COVIPS-TIE",
-      "yesNo": "No",
-      "side": "NO DRAW",
-      "game": "Coventry City vs Ipswich Town",
-      "startTs": 1796155200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC01COVIPS-COV",
-      "yesNo": "No",
-      "side": "Coventry City FC not to win",
-      "game": "Coventry City vs Ipswich Town",
-      "startTs": 1796155200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26DEC01COVIPS-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Coventry City vs Ipswich Town",
-      "startTs": 1796155200,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC01UTAGSW-UTA",
-      "yesNo": "Yes",
-      "side": "Jazz",
-      "game": "Golden State Warriors vs Utah Jazz",
-      "startTs": 1796180400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXEPLTOTAL-26DEC02AVLEVE-3",
       "yesNo": "Yes",
       "side": "Over 2.5",
       "game": "Aston Villa FC vs Everton FC - More Markets",
       "startTs": 1796242500,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXCOPPAITALIATOTAL-26DEC01INTGEN-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "Internazionale vs Genoa",
-      "startTs": 1796155200,
       "bt": "total",
       "n": 1
     },
@@ -355,6 +319,15 @@
       "n": 1
     },
     {
+      "ticker": "KXWTACHALLENGERMATCH-26DEC01WOLSTR-WOL",
+      "yesNo": "Yes",
+      "side": "Vivian Wolff",
+      "game": "Valeriya Strakhova vs Vivian Wolff",
+      "startTs": 1796152800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXEPLGAME-26DEC02MCILEE-MCI",
       "yesNo": "Yes",
       "side": "Manchester City FC to win",
@@ -379,15 +352,6 @@
       "game": "Seattle Seahawks vs Dallas Cowboys",
       "startTs": 1796692500,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXCOPADELREYTOTAL-26DEC02ANDEIB-1",
-      "yesNo": "No",
-      "side": "Under 0.5",
-      "game": "Ponferradina vs FC Andorra",
-      "startTs": 1796151600,
-      "bt": "total",
       "n": 1
     }
   ]
