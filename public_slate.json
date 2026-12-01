@@ -1,8 +1,17 @@
 {
   "source": "whale",
-  "ts": 1796153297,
-  "updatedAt": "Tue Dec 1 \u00b7 11:28 AM PT",
+  "ts": 1796157368,
+  "updatedAt": "Tue Dec 1 \u00b7 12:36 PM PT",
   "picks": [
+    {
+      "ticker": "KXNBASPREAD-26DEC01ATLMIA-MIA2",
+      "yesNo": "No",
+      "side": "Hawks +1.5",
+      "game": "Miami Heat vs Atlanta Hawks",
+      "startTs": 1796171400,
+      "bt": "spread",
+      "n": 1
+    },
     {
       "ticker": "KXNBAGAME-26DEC01INDCLE-CLE",
       "yesNo": "Yes",
@@ -78,7 +87,7 @@
     {
       "ticker": "KXEPLGAME-26DEC01COVIPS-COV",
       "yesNo": "Yes",
-      "side": "Coventry City FC not to win",
+      "side": "Coventry City FC to win",
       "game": "Coventry City vs Ipswich Town",
       "startTs": 1796155200,
       "bt": "moneyline",
@@ -130,29 +139,20 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
+      "yesNo": "Yes",
+      "side": "Wake Forest",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC020400NEMIBB-BB",
       "yesNo": "Yes",
       "side": "BetBoom Team",
       "game": "Counter-Strike: BetBoom Team vs Nemiga",
       "startTs": 1796202000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26DEC01FANMAR-FAN",
-      "yesNo": "Yes",
-      "side": "Thomas Fancutt",
-      "game": "Temuco: Thomas Fancutt vs Igor Ribeiro Marcondes",
-      "startTs": 1796148900,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26DEC01FANMAR-MAR",
-      "yesNo": "Yes",
-      "side": "Igor Ribeiro Marcondes",
-      "game": "Temuco: Thomas Fancutt vs Igor Ribeiro Marcondes",
-      "startTs": 1796148900,
       "bt": "moneyline",
       "n": 1
     },
@@ -256,39 +256,21 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26DEC01UTAGSW-UTA",
+      "yesNo": "Yes",
+      "side": "Jazz",
+      "game": "Golden State Warriors vs Utah Jazz",
+      "startTs": 1796180400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXEPLTOTAL-26DEC02AVLEVE-3",
       "yesNo": "Yes",
       "side": "Over 2.5",
       "game": "Aston Villa FC vs Everton FC - More Markets",
       "startTs": 1796242500,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXCOPPAITALIATOTAL-26DEC01INTGEN-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "Internazionale vs Genoa",
-      "startTs": 1796155200,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXCOPADELREYTOTAL-26DEC01HUEGIR-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Huesca vs Girona",
-      "startTs": 1796149800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26DEC01FANMAR-FAN",
-      "yesNo": "Yes",
-      "side": "Thomas Fancutt",
-      "game": "Temuco: Thomas Fancutt vs Igor Ribeiro Marcondes",
-      "startTs": 1796148900,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -316,15 +298,6 @@
       "game": "Buffalo Bulls vs Toledo Rockets",
       "startTs": 1796490000,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
-      "yesNo": "Yes",
-      "side": "Wake Forest",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -364,11 +337,20 @@
       "n": 1
     },
     {
-      "ticker": "KXWTACHALLENGERMATCH-26DEC01AKLCHE-CHE",
+      "ticker": "KXCS2GAME-26DEC011300SPEBAKS-BAKS",
       "yesNo": "Yes",
-      "side": "Diletta Cherubini",
-      "game": "Diletta Cherubini vs Ayana Akli",
-      "startTs": 1796145000,
+      "side": "BakS eSports",
+      "game": "Counter-Strike: BakS eSports vs Spectre Esports",
+      "startTs": 1796148000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC01COVIPS-COV",
+      "yesNo": "Yes",
+      "side": "Coventry City FC not to win",
+      "game": "Coventry City vs Ipswich Town",
+      "startTs": 1796155200,
       "bt": "moneyline",
       "n": 1
     }
