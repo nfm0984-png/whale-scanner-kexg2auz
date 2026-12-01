@@ -1,17 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796101107,
-  "updatedAt": "Mon Nov 30 \u00b7 8:58 PM PT",
+  "ts": 1796101396,
+  "updatedAt": "Mon Nov 30 \u00b7 9:03 PM PT",
   "picks": [
-    {
-      "ticker": "KXNBAGAME-26NOV30NOPSAC-SAC",
-      "yesNo": "Yes",
-      "side": "Kings",
-      "game": "Sacramento Kings vs New Orleans Pelicans",
-      "startTs": 1796094000,
-      "bt": "moneyline",
-      "n": 5
-    },
     {
       "ticker": "KXNBAGAME-26NOV30NOPSAC-NOP",
       "yesNo": "Yes",
@@ -19,7 +10,16 @@
       "game": "Sacramento Kings vs New Orleans Pelicans",
       "startTs": 1796094000,
       "bt": "moneyline",
-      "n": 2
+      "n": 3
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30NOPSAC-SAC",
+      "yesNo": "Yes",
+      "side": "Kings",
+      "game": "Sacramento Kings vs New Orleans Pelicans",
+      "startTs": 1796094000,
+      "bt": "moneyline",
+      "n": 3
     },
     {
       "ticker": "KXNBATOTAL-26NOV30NOPSAC-225",
@@ -40,22 +40,13 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC010330FLY100T-FLY",
-      "yesNo": "Yes",
-      "side": "FlyQuest",
-      "game": "Counter-Strike: 100 Thieves vs FlyQuest",
-      "startTs": 1796113800,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
       "ticker": "KXCS2GAME-26DEC010100MIBRNEMI-NEMI",
       "yesNo": "Yes",
       "side": "Nemiga",
       "game": "Counter-Strike: Nemiga vs MIBR",
       "startTs": 1796104800,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXCS2GAME-26DEC010100MIBRNEMI-MIBR",
@@ -65,6 +56,15 @@
       "startTs": 1796104800,
       "bt": "moneyline",
       "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC010330FLY100T-FLY",
+      "yesNo": "Yes",
+      "side": "FlyQuest",
+      "game": "Counter-Strike: 100 Thieves vs FlyQuest",
+      "startTs": 1796113800,
+      "bt": "moneyline",
+      "n": 3
     },
     {
       "ticker": "KXCS2GAME-26DEC010600NAVIMGLZ-NAVI",
@@ -193,12 +193,30 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
+      "yesNo": "Yes",
+      "side": "Jaguars",
+      "game": "Chicago Bears vs Jacksonville Jaguars",
+      "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLGAME-26DEC06WASTEN-TEN",
       "yesNo": "Yes",
       "side": "Titans",
       "game": "Tennessee Titans vs Washington Commanders",
       "startTs": 1796580000,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC07DALSEA-SEA7",
+      "yesNo": "No",
+      "side": "Cowboys +6.5",
+      "game": "Seattle Seahawks vs Dallas Cowboys",
+      "startTs": 1796692500,
+      "bt": "spread",
       "n": 1
     }
   ]
