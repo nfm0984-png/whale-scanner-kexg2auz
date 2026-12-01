@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796140710,
-  "updatedAt": "Tue Dec 1 \u00b7 7:58 AM PT",
+  "ts": 1796141008,
+  "updatedAt": "Tue Dec 1 \u00b7 8:03 AM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC01NYKCHI-NYK",
@@ -121,6 +121,78 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLGAME-26DEC06BUFNE-BUF",
+      "yesNo": "Yes",
+      "side": "Bills",
+      "game": "New England Patriots vs Buffalo Bills",
+      "startTs": 1796592300,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
+      "yesNo": "Yes",
+      "side": "Buffalo wins by over 9.5 points",
+      "game": "New England Patriots vs Buffalo Bills",
+      "startTs": 1796592300,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
+      "yesNo": "No",
+      "side": "Patriots +9.5",
+      "game": "New England Patriots vs Buffalo Bills",
+      "startTs": 1796592300,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06JACCHI-CHI",
+      "yesNo": "Yes",
+      "side": "Bears",
+      "game": "Chicago Bears vs Jacksonville Jaguars",
+      "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
+      "yesNo": "Yes",
+      "side": "Jaguars",
+      "game": "Chicago Bears vs Jacksonville Jaguars",
+      "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06WASTEN-WAS",
+      "yesNo": "Yes",
+      "side": "Commanders",
+      "game": "Tennessee Titans vs Washington Commanders",
+      "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06WASTEN-TEN",
+      "yesNo": "Yes",
+      "side": "Titans",
+      "game": "Tennessee Titans vs Washington Commanders",
+      "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26DEC05BARRCC-BAR",
+      "yesNo": "Yes",
+      "side": "FC Barcelona to win",
+      "game": "Barcelona vs Celta Vigo",
+      "startTs": 1796500800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNHLGAME-26DEC01COLBOS-COL",
       "yesNo": "Yes",
       "side": "Avalanche",
@@ -175,30 +247,30 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
+      "ticker": "KXNFLGAME-26DEC06CINCLE-CIN",
       "yesNo": "Yes",
-      "side": "Jaguars",
-      "game": "Chicago Bears vs Jacksonville Jaguars",
+      "side": "Bengals",
+      "game": "Cleveland Browns vs Cincinnati Bengals",
       "startTs": 1796580000,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26DEC06WASTEN-TEN",
+      "ticker": "KXEPLGAME-26DEC02MCILEE-MCI",
       "yesNo": "Yes",
-      "side": "Titans",
-      "game": "Tennessee Titans vs Washington Commanders",
-      "startTs": 1796580000,
+      "side": "Manchester City FC to win",
+      "game": "Manchester City FC vs Leeds United FC",
+      "startTs": 1796239800,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
-      "yesNo": "No",
-      "side": "Patriots +9.5",
-      "game": "New England Patriots vs Buffalo Bills",
-      "startTs": 1796592300,
-      "bt": "spread",
+      "ticker": "KXLALIGAGAME-26DEC02BARATM-BAR",
+      "yesNo": "Yes",
+      "side": "FC Barcelona to win",
+      "game": "Barcelona vs Atl\u00e9tico Madrid",
+      "startTs": 1796243400,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -211,6 +283,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC010915PURESNG-SNG",
+      "yesNo": "Yes",
+      "side": "Sangal",
+      "game": "Counter-Strike: Sangal vs PURE",
+      "startTs": 1796134500,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXATPCHALLENGERMATCH-26NOV30KRAPEN-KRA",
       "yesNo": "Yes",
       "side": "Georgii Kravchenko",
@@ -220,11 +301,11 @@
       "n": 1
     },
     {
-      "ticker": "KXATPCHALLENGERMATCH-26DEC01DICFER-DIC",
+      "ticker": "KXATPCHALLENGERMATCH-26DEC01EHAMAR-MAR",
       "yesNo": "Yes",
-      "side": "Ryan Dickerson",
-      "game": "Temuco: Ryan Dickerson vs Bruno Fernandez",
-      "startTs": 1796137500,
+      "side": "Ivan Marrero",
+      "game": "Soma Bay 2: Marwan Ehab vs Ivan Marrero",
+      "startTs": 1796137200,
       "bt": "moneyline",
       "n": 1
     }
