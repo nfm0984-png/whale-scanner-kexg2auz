@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796093439,
-  "updatedAt": "Mon Nov 30 \u00b7 6:50 PM PT",
+  "ts": 1796093737,
+  "updatedAt": "Mon Nov 30 \u00b7 6:55 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-TB",
@@ -10,7 +10,7 @@
       "game": "Tampa Bay Buccaneers vs Carolina Panthers",
       "startTs": 1796087700,
       "bt": "moneyline",
-      "n": 6
+      "n": 5
     },
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-CAR",
@@ -28,7 +28,7 @@
       "game": "Tampa Bay Buccaneers vs Carolina Panthers",
       "startTs": 1796087700,
       "bt": "spread",
-      "n": 4
+      "n": 3
     },
     {
       "ticker": "KXNFLSPREAD-26NOV30CARTB-TB7",
@@ -67,6 +67,33 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
+      "yesNo": "Yes",
+      "side": "Mavericks",
+      "game": "Dallas Mavericks vs Boston Celtics",
+      "startTs": 1796086800,
+      "bt": "moneyline",
+      "n": 4
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV30BOSDAL-218",
+      "yesNo": "Yes",
+      "side": "Over 217.5",
+      "game": "Dallas Mavericks vs Boston Celtics",
+      "startTs": 1796086800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV30BOSDAL-222",
+      "yesNo": "No",
+      "side": "Under 221.5",
+      "game": "Dallas Mavericks vs Boston Celtics",
+      "startTs": 1796086800,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26NOV30LALHOU-LAL",
       "yesNo": "Yes",
       "side": "Lakers",
@@ -79,15 +106,6 @@
       "ticker": "KXNBAGAME-26NOV30SASMIL-SAS",
       "yesNo": "Yes",
       "side": "Spurs",
-      "game": "Milwaukee Bucks vs San Antonio Spurs",
-      "startTs": 1796086800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV30SASMIL-MIL",
-      "yesNo": "Yes",
-      "side": "Bucks",
       "game": "Milwaukee Bucks vs San Antonio Spurs",
       "startTs": 1796086800,
       "bt": "moneyline",
@@ -227,6 +245,24 @@
       "startTs": 1796169600,
       "bt": "moneyline",
       "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB2",
+      "yesNo": "No",
+      "side": "Panthers +1.5",
+      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "startTs": 1796087700,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV30CARTB-43",
+      "yesNo": "No",
+      "side": "Under 42.5",
+      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "startTs": 1796087700,
+      "bt": "total",
+      "n": 2
     },
     {
       "ticker": "KXNBAGAME-26DEC01MINPOR-POR",
