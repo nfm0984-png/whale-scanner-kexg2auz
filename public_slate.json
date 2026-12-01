@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796092350,
-  "updatedAt": "Mon Nov 30 \u00b7 6:32 PM PT",
+  "ts": 1796092534,
+  "updatedAt": "Mon Nov 30 \u00b7 6:35 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-TB",
@@ -58,6 +58,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLTOTAL-26NOV30CARTB-43",
+      "yesNo": "No",
+      "side": "Under 42.5",
+      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "startTs": 1796087700,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV30CARTB-43",
+      "yesNo": "Yes",
+      "side": "Over 42.5",
+      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "startTs": 1796087700,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLTOTAL-26NOV30CARTB-41",
       "yesNo": "No",
       "side": "Under 40.5",
@@ -109,7 +127,7 @@
       "game": "Houston Rockets vs Los Angeles Lakers",
       "startTs": 1796085000,
       "bt": "moneyline",
-      "n": 2
+      "n": 1
     },
     {
       "ticker": "KXNBASPREAD-26NOV30LALHOU-HOU8",
@@ -121,20 +139,20 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV30SASMIL-SAS",
-      "yesNo": "Yes",
-      "side": "Spurs",
-      "game": "Milwaukee Bucks vs San Antonio Spurs",
-      "startTs": 1796086800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26NOV30OKCBKN-OKC",
       "yesNo": "Yes",
       "side": "Thunder",
       "game": "Brooklyn Nets vs Oklahoma City Thunder",
       "startTs": 1796085000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30SASMIL-SAS",
+      "yesNo": "Yes",
+      "side": "Spurs",
+      "game": "Milwaukee Bucks vs San Antonio Spurs",
+      "startTs": 1796086800,
       "bt": "moneyline",
       "n": 1
     },
@@ -256,33 +274,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB3",
-      "yesNo": "No",
-      "side": "Panthers +2.5",
-      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "startTs": 1796087700,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB2",
-      "yesNo": "No",
-      "side": "Panthers +1.5",
-      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "startTs": 1796087700,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV30CARTB-43",
-      "yesNo": "No",
-      "side": "Under 42.5",
-      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "startTs": 1796087700,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26DEC01ATLMIA-MIA",
       "yesNo": "Yes",
       "side": "Heat",
@@ -301,12 +292,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNBASPREAD-26NOV30SASMIL-SAS13",
+      "ticker": "KXNBAGAME-26NOV30LALHOU-LAL",
       "yesNo": "Yes",
-      "side": "San Antonio wins by over 12.5 points",
-      "game": "Milwaukee Bucks vs San Antonio Spurs",
-      "startTs": 1796086800,
-      "bt": "spread",
+      "side": "Lakers",
+      "game": "Houston Rockets vs Los Angeles Lakers",
+      "startTs": 1796085000,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -343,6 +334,24 @@
       "game": "Hersonissos 5: Georgii Kravchenko vs Ryan Peniston",
       "startTs": 1796122800,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB2",
+      "yesNo": "No",
+      "side": "Panthers +1.5",
+      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "startTs": 1796087700,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV30CARTB-43",
+      "yesNo": "No",
+      "side": "Under 42.5",
+      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "startTs": 1796087700,
+      "bt": "total",
       "n": 1
     }
   ]
