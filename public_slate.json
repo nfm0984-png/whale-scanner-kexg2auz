@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796092855,
-  "updatedAt": "Mon Nov 30 \u00b7 6:40 PM PT",
+  "ts": 1796093129,
+  "updatedAt": "Mon Nov 30 \u00b7 6:45 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-TB",
@@ -67,6 +67,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNBATOTAL-26NOV30BOSDAL-218",
+      "yesNo": "Yes",
+      "side": "Over 217.5",
+      "game": "Dallas Mavericks vs Boston Celtics",
+      "startTs": 1796086800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30LALHOU-LAL",
+      "yesNo": "Yes",
+      "side": "Lakers",
+      "game": "Houston Rockets vs Los Angeles Lakers",
+      "startTs": 1796085000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26NOV30NOPSAC-SAC",
       "yesNo": "Yes",
       "side": "Kings",
@@ -74,6 +92,15 @@
       "startTs": 1796094000,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30NOPSAC-NOP",
+      "yesNo": "Yes",
+      "side": "Pelicans",
+      "game": "Sacramento Kings vs New Orleans Pelicans",
+      "startTs": 1796094000,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXCS2GAME-26DEC010330FLY100T-FLY",
@@ -108,33 +135,6 @@
       "side": "76ers",
       "game": "Philadelphia 76ers vs Memphis Grizzlies",
       "startTs": 1796169600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC010100MIBRNEMI-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: Nemiga vs MIBR",
-      "startTs": 1796104800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC010100MIBRNEMI-MIBR",
-      "yesNo": "Yes",
-      "side": "MIBR",
-      "game": "Counter-Strike: Nemiga vs MIBR",
-      "startTs": 1796104800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC01NYKCHI-NYK",
-      "yesNo": "Yes",
-      "side": "Knicks",
-      "game": "Chicago Bulls vs New York Knicks",
-      "startTs": 1796173200,
       "bt": "moneyline",
       "n": 1
     },
@@ -175,6 +175,42 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC010100MIBRNEMI-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: Nemiga vs MIBR",
+      "startTs": 1796104800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC010100MIBRNEMI-MIBR",
+      "yesNo": "Yes",
+      "side": "MIBR",
+      "game": "Counter-Strike: Nemiga vs MIBR",
+      "startTs": 1796104800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC01ATLMIA-MIA",
+      "yesNo": "Yes",
+      "side": "Heat",
+      "game": "Miami Heat vs Atlanta Hawks",
+      "startTs": 1796171400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC01NYKCHI-NYK",
+      "yesNo": "Yes",
+      "side": "Knicks",
+      "game": "Chicago Bulls vs New York Knicks",
+      "startTs": 1796173200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNHLGAME-26DEC01VANWSH-WSH",
       "yesNo": "Yes",
       "side": "Capitals",
@@ -200,15 +236,6 @@
       "startTs": 1796087700,
       "bt": "total",
       "n": 2
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC01ATLMIA-MIA",
-      "yesNo": "Yes",
-      "side": "Heat",
-      "game": "Miami Heat vs Atlanta Hawks",
-      "startTs": 1796171400,
-      "bt": "moneyline",
-      "n": 1
     },
     {
       "ticker": "KXNBAGAME-26DEC01MINPOR-POR",
