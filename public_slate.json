@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796100810,
-  "updatedAt": "Mon Nov 30 \u00b7 8:53 PM PT",
+  "ts": 1796101107,
+  "updatedAt": "Mon Nov 30 \u00b7 8:58 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26NOV30NOPSAC-SAC",
@@ -20,6 +20,24 @@
       "startTs": 1796094000,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV30NOPSAC-225",
+      "yesNo": "No",
+      "side": "Under 224.5",
+      "game": "Sacramento Kings vs New Orleans Pelicans",
+      "startTs": 1796094000,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV30NOPSAC-209",
+      "yesNo": "No",
+      "side": "Under 208.5",
+      "game": "Sacramento Kings vs New Orleans Pelicans",
+      "startTs": 1796094000,
+      "bt": "total",
+      "n": 1
     },
     {
       "ticker": "KXCS2GAME-26DEC010330FLY100T-FLY",
@@ -171,6 +189,15 @@
       "side": "Georgii Kravchenko",
       "game": "Hersonissos 5: Georgii Kravchenko vs Ryan Peniston",
       "startTs": 1796122800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06WASTEN-TEN",
+      "yesNo": "Yes",
+      "side": "Titans",
+      "game": "Tennessee Titans vs Washington Commanders",
+      "startTs": 1796580000,
       "bt": "moneyline",
       "n": 1
     }
