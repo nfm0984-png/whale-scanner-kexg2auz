@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796136973,
-  "updatedAt": "Tue Dec 1 \u00b7 6:56 AM PT",
+  "ts": 1796139510,
+  "updatedAt": "Tue Dec 1 \u00b7 7:38 AM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC01NYKCHI-NYK",
@@ -31,24 +31,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC01TORHOU-HOU",
-      "yesNo": "Yes",
-      "side": "Rockets",
-      "game": "Houston Rockets vs Toronto Raptors",
-      "startTs": 1796175000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLGAME-26DEC01BUFEDM-EDM",
-      "yesNo": "Yes",
-      "side": "Oilers",
-      "game": "Edmonton Oilers vs Buffalo Sabres",
-      "startTs": 1796173200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXDFBPOKALGAME-26DEC01HOKKOE-KOE",
       "yesNo": "Yes",
       "side": "1. FC K\u00f6ln to win",
@@ -67,6 +49,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26DEC01TORHOU-HOU",
+      "yesNo": "Yes",
+      "side": "Rockets",
+      "game": "Houston Rockets vs Toronto Raptors",
+      "startTs": 1796175000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26DEC01BUFEDM-EDM",
+      "yesNo": "Yes",
+      "side": "Oilers",
+      "game": "Edmonton Oilers vs Buffalo Sabres",
+      "startTs": 1796173200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNBASPREAD-26DEC01MEMPHI-PHI6",
       "yesNo": "Yes",
       "side": "Philadelphia wins by over 5.5 points",
@@ -81,6 +81,15 @@
       "side": "Capitals",
       "game": "Washington Capitals vs Vancouver Canucks",
       "startTs": 1796169600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26DEC01COLBOS-COL",
+      "yesNo": "Yes",
+      "side": "Avalanche",
+      "game": "Boston Bruins vs Colorado Avalanche",
+      "startTs": 1796173200,
       "bt": "moneyline",
       "n": 1
     },
@@ -148,11 +157,11 @@
       "n": 1
     },
     {
-      "ticker": "KXATPCHALLENGERMATCH-26NOV30KRAPEN-KRA",
+      "ticker": "KXATPCHALLENGERMATCH-26DEC01EHAMAR-MAR",
       "yesNo": "Yes",
-      "side": "Georgii Kravchenko",
-      "game": "Hersonissos 5: Georgii Kravchenko vs Ryan Peniston",
-      "startTs": 1796136900,
+      "side": "Ivan Marrero",
+      "game": "Soma Bay 2: Marwan Ehab vs Ivan Marrero",
+      "startTs": 1796137200,
       "bt": "moneyline",
       "n": 1
     },
@@ -190,6 +199,24 @@
       "game": "Seattle Seahawks vs Dallas Cowboys",
       "startTs": 1796692500,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26NOV30KRAPEN-KRA",
+      "yesNo": "Yes",
+      "side": "Georgii Kravchenko",
+      "game": "Hersonissos 5: Georgii Kravchenko vs Ryan Peniston",
+      "startTs": 1796136900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC01DICFER-DIC",
+      "yesNo": "Yes",
+      "side": "Ryan Dickerson",
+      "game": "Temuco: Ryan Dickerson vs Bruno Fernandez",
+      "startTs": 1796137500,
+      "bt": "moneyline",
       "n": 1
     }
   ]
