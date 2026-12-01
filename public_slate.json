@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796094636,
-  "updatedAt": "Mon Nov 30 \u00b7 7:10 PM PT",
+  "ts": 1796094934,
+  "updatedAt": "Mon Nov 30 \u00b7 7:15 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-TB",
@@ -58,22 +58,13 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLTOTAL-26NOV30CARTB-41",
-      "yesNo": "No",
-      "side": "Under 40.5",
-      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "startTs": 1796087700,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26NOV30NOPSAC-SAC",
       "yesNo": "Yes",
       "side": "Kings",
       "game": "Sacramento Kings vs New Orleans Pelicans",
       "startTs": 1796094000,
       "bt": "moneyline",
-      "n": 2
+      "n": 3
     },
     {
       "ticker": "KXNBAGAME-26NOV30NOPSAC-NOP",
@@ -82,7 +73,7 @@
       "game": "Sacramento Kings vs New Orleans Pelicans",
       "startTs": 1796094000,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXNBATOTAL-26NOV30BOSDAL-218",
@@ -139,6 +130,33 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB2",
+      "yesNo": "No",
+      "side": "Panthers +1.5",
+      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "startTs": 1796087700,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV30CARTB-43",
+      "yesNo": "No",
+      "side": "Under 42.5",
+      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "startTs": 1796087700,
+      "bt": "total",
+      "n": 2
+    },
+    {
+      "ticker": "KXNFLTOTAL-26NOV30CARTB-41",
+      "yesNo": "No",
+      "side": "Under 40.5",
+      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "startTs": 1796087700,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC010100MIBRNEMI-NEMI",
       "yesNo": "Yes",
       "side": "Nemiga",
@@ -191,33 +209,6 @@
       "startTs": 1796169600,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB2",
-      "yesNo": "No",
-      "side": "Panthers +1.5",
-      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "startTs": 1796087700,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB3",
-      "yesNo": "No",
-      "side": "Buccaneers +2.5",
-      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "startTs": 1796087700,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26NOV30CARTB-43",
-      "yesNo": "No",
-      "side": "Under 42.5",
-      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "startTs": 1796087700,
-      "bt": "total",
-      "n": 2
     },
     {
       "ticker": "KXNBAGAME-26DEC01TORHOU-HOU",
