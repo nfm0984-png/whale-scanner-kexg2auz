@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796159463,
-  "updatedAt": "Tue Dec 1 \u00b7 1:11 PM PT",
+  "ts": 1796159772,
+  "updatedAt": "Tue Dec 1 \u00b7 1:16 PM PT",
   "picks": [
     {
       "ticker": "KXNBASPREAD-26DEC01ATLMIA-MIA2",
@@ -94,15 +94,6 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLTOTAL-26DEC01COVIPS-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Coventry City vs Ipswich Town",
-      "startTs": 1796155200,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXEPLTOTAL-26DEC01COVIPS-3",
       "yesNo": "No",
       "side": "Under 2.5",
@@ -166,30 +157,21 @@
       "n": 1
     },
     {
+      "ticker": "KXDFBPOKALGAME-26DEC01BMGD98-BMG",
+      "yesNo": "Yes",
+      "side": "Borussia M\u00f6nchengladbach to win",
+      "game": "Borussia M\u00f6nchengladbach vs SV Darmstadt 98",
+      "startTs": 1796154300,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC020400NEMIBB-BB",
       "yesNo": "Yes",
       "side": "BetBoom Team",
       "game": "Counter-Strike: BetBoom Team vs Nemiga",
       "startTs": 1796202000,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCOPPAITALIAGAME-26DEC01INTGEN-INT",
-      "yesNo": "Yes",
-      "side": "FC Internazionale Milano to win",
-      "game": "Internazionale vs Genoa",
-      "startTs": 1796155200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCOPPAITALIATOTAL-26DEC01INTGEN-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "Internazionale vs Genoa",
-      "startTs": 1796155200,
-      "bt": "total",
       "n": 1
     },
     {
@@ -283,6 +265,33 @@
       "n": 1
     },
     {
+      "ticker": "KXEPLGAME-26DEC01COVIPS-TIE",
+      "yesNo": "No",
+      "side": "NO DRAW",
+      "game": "Coventry City vs Ipswich Town",
+      "startTs": 1796155200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC01COVIPS-COV",
+      "yesNo": "No",
+      "side": "Coventry City FC not to win",
+      "game": "Coventry City vs Ipswich Town",
+      "startTs": 1796155200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC01COVIPS-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Coventry City vs Ipswich Town",
+      "startTs": 1796155200,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26DEC01UTAGSW-UTA",
       "yesNo": "Yes",
       "side": "Jazz",
@@ -297,6 +306,15 @@
       "side": "Over 2.5",
       "game": "Aston Villa FC vs Everton FC - More Markets",
       "startTs": 1796242500,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXCOPPAITALIATOTAL-26DEC01INTGEN-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Internazionale vs Genoa",
+      "startTs": 1796155200,
       "bt": "total",
       "n": 1
     },
@@ -370,33 +388,6 @@
       "game": "Ponferradina vs FC Andorra",
       "startTs": 1796151600,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXWTACHALLENGERMATCH-26NOV30REAOSB-REA",
-      "yesNo": "Yes",
-      "side": "Mell Elizabeth Reasco",
-      "game": "Alexandra Osborne vs Mell Reasco Gonzalez",
-      "startTs": 1796154900,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC01COVIPS-TIE",
-      "yesNo": "No",
-      "side": "NO DRAW",
-      "game": "Coventry City vs Ipswich Town",
-      "startTs": 1796155200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC01COVIPS-COV",
-      "yesNo": "Yes",
-      "side": "Coventry City FC not to win",
-      "game": "Coventry City vs Ipswich Town",
-      "startTs": 1796155200,
-      "bt": "moneyline",
       "n": 1
     }
   ]
