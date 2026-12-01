@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796084210,
-  "updatedAt": "Mon Nov 30 \u00b7 4:16 PM PT",
+  "ts": 1796084940,
+  "updatedAt": "Mon Nov 30 \u00b7 4:29 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26NOV30DENDET-DEN",
@@ -10,15 +10,15 @@
       "game": "Detroit Pistons vs Denver Nuggets",
       "startTs": 1796083200,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
-      "ticker": "KXNBASPREAD-26NOV30DENDET-DET5",
-      "yesNo": "No",
-      "side": "Nuggets +4.5",
+      "ticker": "KXNBAGAME-26NOV30DENDET-DET",
+      "yesNo": "Yes",
+      "side": "Pistons",
       "game": "Detroit Pistons vs Denver Nuggets",
       "startTs": 1796083200,
-      "bt": "spread",
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -38,15 +38,6 @@
       "startTs": 1796083200,
       "bt": "spread",
       "n": 1
-    },
-    {
-      "ticker": "KXNBATOTAL-26NOV30DENDET-220",
-      "yesNo": "No",
-      "side": "Under 219.5",
-      "game": "Detroit Pistons vs Denver Nuggets",
-      "startTs": 1796083200,
-      "bt": "total",
-      "n": 2
     },
     {
       "ticker": "KXNBAGAME-26NOV30WASCHA-CHA",
@@ -85,6 +76,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNBATOTAL-26NOV30WASCHA-215",
+      "yesNo": "Yes",
+      "side": "Over 214.5",
+      "game": "Charlotte Hornets vs Washington Wizards",
+      "startTs": 1796083200,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNBATOTAL-26NOV30WASCHA-217",
       "yesNo": "Yes",
       "side": "Over 216.5",
@@ -100,7 +100,7 @@
       "game": "Tampa Bay Buccaneers vs Carolina Panthers",
       "startTs": 1796087700,
       "bt": "moneyline",
-      "n": 3
+      "n": 2
     },
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-CAR",
@@ -109,15 +109,6 @@
       "game": "Tampa Bay Buccaneers vs Carolina Panthers",
       "startTs": 1796087700,
       "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB4",
-      "yesNo": "Yes",
-      "side": "Tampa Bay wins by over 3.5 points",
-      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "startTs": 1796087700,
-      "bt": "spread",
       "n": 2
     },
     {
@@ -137,6 +128,15 @@
       "startTs": 1796087700,
       "bt": "spread",
       "n": 2
+    },
+    {
+      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB4",
+      "yesNo": "Yes",
+      "side": "Tampa Bay wins by over 3.5 points",
+      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "startTs": 1796087700,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXNFLSPREAD-26NOV30CARTB-TB2",
@@ -162,33 +162,6 @@
       "side": "Under 42.5",
       "game": "Tampa Bay Buccaneers vs Carolina Panthers",
       "startTs": 1796087700,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
-      "yesNo": "Yes",
-      "side": "Mavericks",
-      "game": "Dallas Mavericks vs Boston Celtics",
-      "startTs": 1796086800,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV30BOSDAL-BOS2",
-      "yesNo": "Yes",
-      "side": "Boston wins by over 1.5 points",
-      "game": "Dallas Mavericks vs Boston Celtics",
-      "startTs": 1796086800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBATOTAL-26NOV30BOSDAL-218",
-      "yesNo": "Yes",
-      "side": "Over 217.5",
-      "game": "Dallas Mavericks vs Boston Celtics",
-      "startTs": 1796086800,
       "bt": "total",
       "n": 1
     },
@@ -238,6 +211,33 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26NOV30BOSDAL-DAL",
+      "yesNo": "Yes",
+      "side": "Mavericks",
+      "game": "Dallas Mavericks vs Boston Celtics",
+      "startTs": 1796086800,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV30BOSDAL-BOS2",
+      "yesNo": "Yes",
+      "side": "Boston wins by over 1.5 points",
+      "game": "Dallas Mavericks vs Boston Celtics",
+      "startTs": 1796086800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26NOV30BOSDAL-218",
+      "yesNo": "Yes",
+      "side": "Over 217.5",
+      "game": "Dallas Mavericks vs Boston Celtics",
+      "startTs": 1796086800,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26NOV30LALHOU-HOU",
       "yesNo": "Yes",
       "side": "Rockets",
@@ -263,6 +263,24 @@
       "startTs": 1796113800,
       "bt": "moneyline",
       "n": 3
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30OKCBKN-OKC",
+      "yesNo": "Yes",
+      "side": "Thunder",
+      "game": "Brooklyn Nets vs Oklahoma City Thunder",
+      "startTs": 1796085000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26NOV30OKCBKN-OKC10",
+      "yesNo": "No",
+      "side": "Nets +9.5",
+      "game": "Brooklyn Nets vs Oklahoma City Thunder",
+      "startTs": 1796085000,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXCS2GAME-26DEC010600NAVIMGLZ-MGLZ",
@@ -292,6 +310,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26DEC01NYKCHI-NYK",
+      "yesNo": "Yes",
+      "side": "Knicks",
+      "game": "Chicago Bulls vs New York Knicks",
+      "startTs": 1796173200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNHLGAME-26NOV30PHITOR-TOR",
       "yesNo": "Yes",
       "side": "Maple Leafs",
@@ -306,6 +333,15 @@
       "side": "Kings",
       "game": "Sacramento Kings vs New Orleans Pelicans",
       "startTs": 1796094000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26NOV30CARNYR-NYR",
+      "yesNo": "Yes",
+      "side": "Rangers",
+      "game": "New York Rangers vs Carolina Hurricanes",
+      "startTs": 1796083200,
       "bt": "moneyline",
       "n": 1
     },
@@ -328,48 +364,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26NOV30OKCBKN-OKC",
-      "yesNo": "Yes",
-      "side": "Thunder",
-      "game": "Brooklyn Nets vs Oklahoma City Thunder",
-      "startTs": 1796085000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV30OKCBKN-OKC10",
-      "yesNo": "No",
-      "side": "Nets +9.5",
-      "game": "Brooklyn Nets vs Oklahoma City Thunder",
-      "startTs": 1796085000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV30NOPSAC-NOP",
-      "yesNo": "Yes",
-      "side": "Pelicans",
-      "game": "Sacramento Kings vs New Orleans Pelicans",
-      "startTs": 1796094000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXNBAGAME-26DEC01MINPOR-POR",
       "yesNo": "Yes",
       "side": "Trail Blazers",
       "game": "Portland Trail Blazers vs Minnesota Timberwolves",
       "startTs": 1796184000,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB4",
-      "yesNo": "No",
-      "side": "Panthers +3.5",
-      "game": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "startTs": 1796087700,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -401,6 +401,15 @@
     },
     {
       "ticker": "KXATPCHALLENGERMATCH-26NOV30KRAPEN-KRA",
+      "yesNo": "Yes",
+      "side": "Georgii Kravchenko",
+      "game": "Hersonissos 5: Georgii Kravchenko vs Ryan Peniston",
+      "startTs": 1796122800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAMBGAME-26NOV30BINGFDU-FDU",
       "yesNo": "Yes",
       "side": "Georgii Kravchenko",
       "game": "Hersonissos 5: Georgii Kravchenko vs Ryan Peniston",
@@ -451,33 +460,6 @@
       "game": "Houston Rockets vs Toronto Raptors",
       "startTs": 1796175000,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26NOV30LALHOU-HOU",
-      "yesNo": "Yes",
-      "side": "Rockets",
-      "game": "Houston Rockets vs Los Angeles Lakers",
-      "startTs": 1796085000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBATOTAL-26NOV30SASMIL-225",
-      "yesNo": "No",
-      "side": "Under 224.5",
-      "game": "Milwaukee Bucks vs San Antonio Spurs",
-      "startTs": 1796086800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26NOV30BOSDAL-BOS2",
-      "yesNo": "Yes",
-      "side": "Boston wins by over 1.5 points",
-      "game": "Dallas Mavericks vs Boston Celtics",
-      "startTs": 1796086800,
-      "bt": "spread",
       "n": 1
     }
   ]
