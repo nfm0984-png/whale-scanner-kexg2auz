@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796140109,
-  "updatedAt": "Tue Dec 1 \u00b7 7:48 AM PT",
+  "ts": 1796140405,
+  "updatedAt": "Tue Dec 1 \u00b7 7:53 AM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC01NYKCHI-NYK",
@@ -19,6 +19,15 @@
       "game": "Chicago Bulls vs New York Knicks",
       "startTs": 1796173200,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC01NYKCHI-NYK8",
+      "yesNo": "Yes",
+      "side": "New York wins by over 7.5 points",
+      "game": "Chicago Bulls vs New York Knicks",
+      "startTs": 1796173200,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -85,21 +94,30 @@
       "n": 1
     },
     {
-      "ticker": "KXNBASPREAD-26DEC01MEMPHI-PHI6",
-      "yesNo": "Yes",
-      "side": "Philadelphia wins by over 5.5 points",
-      "game": "Philadelphia 76ers vs Memphis Grizzlies",
-      "startTs": 1796169600,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNHLGAME-26DEC01VANWSH-WSH",
       "yesNo": "Yes",
       "side": "Capitals",
       "game": "Washington Capitals vs Vancouver Canucks",
       "startTs": 1796169600,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLTOTAL-26DEC01VANWSH-7",
+      "yesNo": "No",
+      "side": "Under 6.5",
+      "game": "Washington Capitals vs Vancouver Canucks",
+      "startTs": 1796169600,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC01MEMPHI-PHI6",
+      "yesNo": "Yes",
+      "side": "Philadelphia wins by over 5.5 points",
+      "game": "Philadelphia 76ers vs Memphis Grizzlies",
+      "startTs": 1796169600,
+      "bt": "spread",
       "n": 1
     },
     {
