@@ -1,17 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796101396,
-  "updatedAt": "Mon Nov 30 \u00b7 9:03 PM PT",
+  "ts": 1796101710,
+  "updatedAt": "Mon Nov 30 \u00b7 9:08 PM PT",
   "picks": [
-    {
-      "ticker": "KXNBAGAME-26NOV30NOPSAC-NOP",
-      "yesNo": "Yes",
-      "side": "Pelicans",
-      "game": "Sacramento Kings vs New Orleans Pelicans",
-      "startTs": 1796094000,
-      "bt": "moneyline",
-      "n": 3
-    },
     {
       "ticker": "KXNBAGAME-26NOV30NOPSAC-SAC",
       "yesNo": "Yes",
@@ -19,7 +10,16 @@
       "game": "Sacramento Kings vs New Orleans Pelicans",
       "startTs": 1796094000,
       "bt": "moneyline",
-      "n": 3
+      "n": 5
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30NOPSAC-NOP",
+      "yesNo": "Yes",
+      "side": "Pelicans",
+      "game": "Sacramento Kings vs New Orleans Pelicans",
+      "startTs": 1796094000,
+      "bt": "moneyline",
+      "n": 2
     },
     {
       "ticker": "KXNBATOTAL-26NOV30NOPSAC-225",
@@ -208,6 +208,15 @@
       "game": "Tennessee Titans vs Washington Commanders",
       "startTs": 1796580000,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
+      "yesNo": "No",
+      "side": "Patriots +9.5",
+      "game": "New England Patriots vs Buffalo Bills",
+      "startTs": 1796592300,
+      "bt": "spread",
       "n": 1
     },
     {
