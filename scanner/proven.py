@@ -112,6 +112,9 @@ def sport_bars(c):
     out.sort(key=lambda x: (-x['roi'], -x['n']))
     return out
 
+ELITE_HOT_MIN_N = 10
+ELITE_HOT_WR = 0.55
+
 def elite_rank_score(c):
     """Quality, plus bonuses for overall +20% ROI and 60% win rate, plus best sport ROI."""
     q = float(c.get('quality') or 0)
@@ -149,6 +152,12 @@ def elite_check(c):
         why.append('Cold')
     if c.get('formCooling'):
         why.append('Cooling (14d ROI negative)')
+    # Elite model (Noel, Dec 1 2026): only hot cappers anchor. Cold form never counts.
+    if c.get('formCold'):
+        why.append('cold form (' + str(c['formCold']) + ')')
+    l20 = c.get('last20') or {}
+    if (l20.get('n') or 0) >= ELITE_HOT_MIN_N and (l20.get('w') or 0) < ELITE_HOT_WR * (l20.get('n') or 0):
+        why.append('not hot (last 20 %d-%d, needs %d%%+)' % (l20.get('w') or 0, l20.get('l') or 0, round(ELITE_HOT_WR * 100)))
     cp = c.get('copies') or {}
     if (cp.get('n') or 0) >= 3 and (cp.get('l') or 0) > (cp.get('w') or 0):
         why.append('losing on your copies')
@@ -453,7 +462,7 @@ def build(emb, store=None, write=True, window_rows=None):
             'startTs': ts, 'start': pt(ts) if ts else (bf.slug_date(p['slug']) or '') + ' (time TBD)',
             'cost': round(p['cost']), 'avg': p['avg'], 'now': p.get('now'), 'usual': med, 'mult': mult,
             'kalshi': k, 'sportRec': srec, 'f14': c.get('f14'), 'rec': [c.get('cw'), c.get('cl')], 'roi': c.get('croi'),
-            'badge': c.get('badge'), 'verdict': verdict, 'why': reasons, 'smallSample': False, 'cn': c.get('cn'),
+            'badge': c.get('badge'), 'quality': c.get('quality'), 'verdict': verdict, 'why': reasons, 'smallSample': False, 'cn': c.get('cn'),
             'pinned': bool(c.get('pinned') or c.get('_goldenSrc') == 'pinned'),
             'proven': bool(c.get('proven') or c.get('_goldenSrc') == 'proven'),
             'elite': bool(c.get('_goldenSrc') == 'elite' or (c.get('wallet') or '').lower() in elite_ok),
@@ -470,8 +479,7 @@ def build(emb, store=None, write=True, window_rows=None):
         if key not in best or r['cost'] > best[key]['cost']:
             best[key] = r
     out = list(best.values())
-    # Hide true coin-flip / even elite splits. Keep the heavy majority side of a
-    # lopsided split (e.g. 3 vs 1, or 2:1 caps with 2.5x dollars). Hedged events stay hidden.
+    # Elite model (Dec 1): splits resolved by capper quality (split_policy). Hedged events stay hidden.
     import split_policy as _sp
     split_events = set(k for k in hedge_events if k)
     by_ev = {}
@@ -514,18 +522,18 @@ def build(emb, store=None, write=True, window_rows=None):
             ck = _comp(k)
             if len(ck) < 2:
                 continue
-            camps = [(gk, groups[gk], len(groups[gk]), sum((x.get('cost') or 0) for x in groups[gk])) for gk in ck]
-            # Merge to two camps when possible (yes/no or two picks); otherwise treat as contested.
+            camps = [(gk, groups[gk], len(groups[gk]), _sp.side_quality(groups[gk])) for gk in ck]
+            # Elite model (Dec 1): the side with the clearly better elite capper wins; headcount/dollars don't.
             if len(camps) == 2:
-                (k1, v1, n1, u1), (k2, v2, n2, u2) = camps
-                if _sp.is_lopsided_majority(n1, u1, n2, u2):
+                (k1, v1, n1, q1), (k2, v2, n2, q2) = camps
+                if _sp.stance(q1, q2) == 'majority':
                     for r in v1:
-                        r['splitNote'] = _sp.badge(n1, n2)
+                        r['splitNote'] = 'better capper'
                     for r in v2:
                         hide_row.add(id(r))
-                elif _sp.is_lopsided_majority(n2, u2, n1, u1):
+                elif _sp.stance(q2, q1) == 'majority':
                     for r in v2:
-                        r['splitNote'] = _sp.badge(n2, n1)
+                        r['splitNote'] = 'better capper'
                     for r in v1:
                         hide_row.add(id(r))
                 else:

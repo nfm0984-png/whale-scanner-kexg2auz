@@ -104,12 +104,14 @@ def sport_of(league):
 
 # Display / Ranked-tab families (Noel, Nov 21). Fine-grained sport_of buckets still feed
 # proven/elite sport-ROI bars. These ten names are what the Ranked tab shows and scores with.
-SPORT_FAMILIES = ('NBA', 'NFL', 'NCAAF', 'NCAAB', 'NHL', 'MLB', 'Soccer', 'Tennis', 'UFC/MMA', 'Other')
+SPORT_FAMILIES = ('NBA', 'NFL', 'NCAAF', 'NCAAB', 'NHL', 'MLB', 'Soccer', 'Tennis', 'UFC/MMA', 'Esports', 'Other')
 FAMILY_MIN_N = 5  # sport record is used for ranking / "Best at" only at this sample; else overall
 _FAMILY_FROM_SPORT = {
     'NBA': 'NBA', 'NFL': 'NFL', 'NCAAF': 'NCAAF', 'NCAAB': 'NCAAB',
-    'NHL': 'NHL', 'MLB': 'MLB', 'Soccer': 'Soccer', 'Tennis': 'Tennis', 'MMA': 'UFC/MMA',
+    'NHL': 'NHL', 'MLB': 'MLB', 'Soccer': 'Soccer', 'Tennis': 'Tennis', 'MMA': 'UFC/MMA', 'Esports': 'Esports',
 }
+
+_BUCKETS = set(SPORT_EXACT.values()) | {'Basketball (intl)', 'Cricket', 'Soccer'}
 
 def family_of(name):
     """Map a sport bucket or league code to one of SPORT_FAMILIES. Unknown -> Other. Never invents a record."""
@@ -120,6 +122,10 @@ def family_of(name):
         return raw
     if raw in _FAMILY_FROM_SPORT:
         return _FAMILY_FROM_SPORT[raw]
+    # A fine-grained bucket name (e.g. 'Esports', 'Golf', 'Boxing') is not a league code:
+    # never let it fall through to sport_of()'s Soccer default (Dec 1 fix).
+    if raw in _BUCKETS:
+        return _FAMILY_FROM_SPORT.get(raw, 'Other')
     sp = sport_of(raw)
     if sp in SPORT_FAMILIES:
         return sp

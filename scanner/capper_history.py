@@ -449,6 +449,16 @@ def apply_quality(caps):
             c['quality'] = round(c['quality'] - c.get('hotBoost', 0) - FORM_COOL_PENALTY, 2)
             c['hotBoost'] = 0.0
             c['proven'] = False
+        # Elite model (Noel, Dec 1 2026): cold recent form is Cold, whatever the P&L windows say.
+        why = form_cold_why(c)
+        if why:
+            c['quality'] = round(min(c['quality'], 0) - COLD_PENALTY, 2)
+            c['hotBoost'] = 0.0
+            c['proven'] = False
+            c['demoted'] = True
+            c['formCold'] = why
+            if c.get('badge') != 'n/a':
+                c['badge'] = 'Cold'
     for c in caps:
         if c.get('formCooling') and (c.get('cn') or 0) < MIN_QUALITY_SAMPLE:
             c['quality'] = round(min(c.get('quality') or 0, 0) - FORM_COOL_PENALTY, 2)
@@ -879,6 +889,21 @@ def apply_records(c, bf=None, cp=None):
 
 
 LAST20_N = 20
+
+FORM_COLD_MIN_N = 10   # last-20 sample needed before W<L counts as cold
+
+def form_cold_why(c):
+    """Elite model (Dec 1): last 20 under .500 (10+ settled), last-20 P&L negative, or month P&L negative."""
+    l20 = c.get('last20') or {}
+    n = l20.get('n') or 0
+    if n >= FORM_COLD_MIN_N and (l20.get('w') or 0) < (l20.get('l') or 0):
+        return 'last 20 %d-%d' % (l20.get('w') or 0, l20.get('l') or 0)
+    if n >= FORM_COLD_MIN_N and (l20.get('pnl') or 0) < 0:
+        return 'last-20 P&L -$%s' % format(int(round(-l20['pnl'])), ',')
+    m = ((c.get('win') or {}).get('month') or {}).get('pnl')
+    if m is not None and m < 0:
+        return 'month P&L negative'
+    return ''
 
 def attach_last20(c):
     """Store the most recent settled W/L results (up to 20) on the capper.

@@ -328,9 +328,9 @@ function sportOf(lg: string | null | undefined): string {
   const ex: Record<string, string> = { NBA: "NBA", WNBA: "WNBA", CBB: "NCAAB", CWBB: "NCAAB", NFL: "NFL", CFB: "NCAAF", NHL: "NHL", MLB: "MLB", ATP: "Tennis", WTA: "Tennis", ITF: "Tennis", UFC: "MMA", CS2: "Esports", DOTA2: "Esports", LOL: "Esports", VAL: "Esports", OW: "Esports" };
   return ex[L] || (L.indexOf("BK") === 0 ? "Basketball (intl)" : "Soccer");
 }
-const SPORT_FAMILIES = ["NBA", "NFL", "NCAAF", "NCAAB", "NHL", "MLB", "Soccer", "Tennis", "UFC/MMA", "Other"];
+const SPORT_FAMILIES = ["NBA", "NFL", "NCAAF", "NCAAB", "NHL", "MLB", "Soccer", "Tennis", "UFC/MMA", "Esports", "Other"];
 const FAMILY_MIN_N = 5;
-const FAMILY_FROM_SPORT: Record<string, string> = { NBA: "NBA", NFL: "NFL", NCAAF: "NCAAF", NCAAB: "NCAAB", NHL: "NHL", MLB: "MLB", Soccer: "Soccer", Tennis: "Tennis", MMA: "UFC/MMA" };
+const FAMILY_FROM_SPORT: Record<string, string> = { NBA: "NBA", NFL: "NFL", NCAAF: "NCAAF", NCAAB: "NCAAB", NHL: "NHL", MLB: "MLB", Soccer: "Soccer", Tennis: "Tennis", MMA: "UFC/MMA", Esports: "Esports" };
 function sportFamilyOf(lg: string | null | undefined): string {
   const L = (lg || "").toUpperCase();
   if (DATA.capperHistory && DATA.capperHistory.sportFamilyMap && DATA.capperHistory.sportFamilyMap[L]) return DATA.capperHistory.sportFamilyMap[L];
@@ -722,15 +722,25 @@ function namesClash(a: string | null | undefined, b: string | null | undefined):
   if (yy.indexOf("over ") === 0 || yy.indexOf("under ") === 0 || yy === "over" || yy === "under") return false;
   return xx === yy || (xx.length >= 4 && yy.indexOf(xx) >= 0) || (yy.length >= 4 && xx.indexOf(yy) >= 0);
 }
-const SPLIT_CAP_RATIO = 2;
-const SPLIT_USD_RATIO = 2.5;
-function isLopsidedMajority(ownN: number, ownUsd: number, oppN: number, oppUsd: number): boolean {
-  if (!(ownN >= 1) || !(oppN >= 1)) return false;
-  if (ownN >= 3 && oppN === 1) return true;
-  return ownN >= SPLIT_CAP_RATIO * oppN && ownUsd >= SPLIT_USD_RATIO * (oppUsd || 0);
+// Elite model (Noel, Dec 1 2026): splits are resolved by capper QUALITY, not headcount or dollars.
+// A side's quality is its best elite capper (PROVEN.elite: proven + hot last 20, never Cold).
+const SPLIT_Q_MARGIN = 8;
+function walletQ(wallet: string | null | undefined): number {
+  const w = (wallet || "").toLowerCase();
+  if (!ELITE_W[w]) return 0;
+  const r = QMAP[w];
+  if (r && r.badge === "Cold") return 0;
+  return Math.max((r && r.quality) || 0, 1);
 }
-function isCoinFlipSplit(aN: number, aUsd: number, bN: number, bUsd: number): boolean {
-  return !isLopsidedMajority(aN, aUsd, bN, bUsd) && !isLopsidedMajority(bN, bUsd, aN, aUsd);
+function sideQuality(rows: { wallet?: string | null }[] | null | undefined): number {
+  return (rows || []).reduce((m: number, r) => Math.max(m, walletQ(r.wallet)), 0);
+}
+function qualityMajority(own: { wallet?: string | null }[], opp: { wallet?: string | null }[]): boolean {
+  const a = sideQuality(own), b = sideQuality(opp);
+  return a > 0 && a >= b + SPLIT_Q_MARGIN;
+}
+function qualityCoinFlip(a: { wallet?: string | null }[], b: { wallet?: string | null }[]): boolean {
+  return !qualityMajority(a, b) && !qualityMajority(b, a);
 }
 function backersUsd(backers: { cost?: number }[] | null | undefined): number {
   return (backers || []).reduce((s, b) => s + (b.cost || 0), 0);
@@ -742,7 +752,7 @@ const SPLIT_GAMES: Record<string, boolean> = (() => {
     (((DATA as any)[k] || []) as Pick[]).forEach((p: Pick) => {
       const eliteBackers = (p.backers || []).filter((b: Backer) => ELITE_W[(b.wallet || "").toLowerCase()]);
       const eliteOpp = ((p.opposing || []) as Opp[]).filter((o: Opp) => ELITE_W[(o.wallet || "").toLowerCase()]);
-      if (eliteBackers.length && eliteOpp.length && isCoinFlipSplit(eliteBackers.length, backersUsd(eliteBackers), eliteOpp.length, backersUsd(eliteOpp))) m[evKey(p.slug)] = true;
+      if (eliteBackers.length && eliteOpp.length && qualityCoinFlip(eliteBackers, eliteOpp)) m[evKey(p.slug)] = true;
     });
   });
   const byEv: Record<string, ProvenRow[]> = {};
@@ -763,7 +773,7 @@ const SPLIT_GAMES: Record<string, boolean> = (() => {
     const campKeys = Object.keys(camps);
     if (campKeys.length === 2) {
       const a = camps[campKeys[0]], b = camps[campKeys[1]];
-      if (isCoinFlipSplit(a.length, backersUsd(a), b.length, backersUsd(b))) m[k] = true;
+      if (qualityCoinFlip(a, b)) m[k] = true;
     } else if (Object.keys(mk).some((market: string) => Object.keys(mk[market]).length > 1)) {
       m[k] = true;
     }
@@ -773,7 +783,7 @@ const SPLIT_GAMES: Record<string, boolean> = (() => {
           const pickA = (rs[i].pick || "").trim().toLowerCase();
           const pickB = (rs[j].pick || "").trim().toLowerCase();
           const a = (camps[pickA] || [rs[i]]), b = (camps[pickB] || [rs[j]]);
-          if (isCoinFlipSplit(a.length, backersUsd(a), b.length, backersUsd(b))) m[k] = true;
+          if (qualityCoinFlip(a, b)) m[k] = true;
           break;
         }
       }
@@ -5258,9 +5268,11 @@ function splitInfo(p: UPick, now?: number, pool?: UPick[]): { oppN: number; oppL
   let oppN = 0;
   let oppUsd = 0;
   let oppLabel = "";
+  const oppAll: UBacker[] = [];
   opp.forEach((q: UPick) => {
     const n = (q.backers || []).length;
     if (!n) return;
+    (q.backers || []).forEach((b: UBacker) => oppAll.push(b));
     oppN += n;
     oppUsd += backersUsd(q.backers);
     if (!oppLabel) oppLabel = q.big || (q.view && (q.view.backing || q.view.outcome)) || "other side";
@@ -5268,7 +5280,7 @@ function splitInfo(p: UPick, now?: number, pool?: UPick[]): { oppN: number; oppL
   const ownN = (p.backers || []).length;
   const ownUsd = backersUsd(p.backers);
   if (oppN < 1 || !ownN) return null;
-  const stance: "majority" | "hide" = isLopsidedMajority(ownN, ownUsd, oppN, oppUsd) ? "majority" : "hide";
+  const stance: "majority" | "hide" = qualityMajority(p.backers || [], oppAll) ? "majority" : "hide";
   return { oppN, oppLabel, ownN, ownUsd, oppUsd, stance };
 }
 function PickFlags(props: { p: UPick }): React.ReactElement | null {
@@ -5284,7 +5296,7 @@ function PickFlags(props: { p: UPick }): React.ReactElement | null {
   const agreeN = (p.backers || []).length;
   if (agreeN >= 2) out.push(<span key="ag" data-agree="1" title="Two or more cappers who pass the quality filter are on this pick. Label only; ranking unchanged." style={flagChip("#EEF2FF", "#3730A3", "#818CF8")}>{agreeN + " agree"}</span>);
   const split = splitInfo(p);
-  if (split && split.stance === "majority") out.push(<span key="sp" data-split="1" title={"Lopsided split: " + split.ownN + " quality cappers on this side vs " + split.oppN + " on " + split.oppLabel + ". Showing the heavy majority."} style={flagChip("#FFFBEB", "#B45309", "#F59E0B")}>{"Split · " + split.ownN + "–" + split.oppN}</span>);
+  if (split && split.stance === "majority") out.push(<span key="sp" data-split="1" title={"Split resolved by capper quality: this side has the clearly better elite capper vs " + split.oppLabel + ". Headcount and dollars do not decide splits."} style={flagChip("#FFFBEB", "#B45309", "#F59E0B")}>{"Split · better capper"}</span>);
   const both = slateHitForPick(p);
   if (both) out.push(<span key="bo" data-both-scanners="1" title={"A top Kalshi capper is also on this same contract" + (both.n ? " (" + both.n + " capper" + (both.n === 1 ? "" : "s") + ")" : "") + "."} style={flagChip("#ECFDF5", "#047857", "#34D399")}>{"Both scanners"}</span>);
   const lensChips: { key: string; label: string; title: string }[] = [];
@@ -5962,11 +5974,11 @@ function goldenHitOk(p: UPick, all: UPick[]): boolean {
     const seen: Record<string, boolean> = {};
     oppPicks.forEach((q: UPick) => q.backers.forEach((b: UBacker) => { if (seen[b.wallet] || mine.some((m) => m.wallet === b.wallet)) return; seen[b.wallet] = true; oppB.push(b); }));
     if (oppB.length >= 1 && mine.length >= 1) {
-      if (isLopsidedMajority(mine.length, backersUsd(mine), oppB.length, backersUsd(oppB))) {
+      if (qualityMajority(mine, oppB)) {
         // keep the heavy majority side on Golden Picks
-      } else if (isLopsidedMajority(oppB.length, backersUsd(oppB), mine.length, backersUsd(mine))) {
+      } else if (qualityMajority(oppB, mine)) {
         return false;
-      } else if (isCoinFlipSplit(mine.length, backersUsd(mine), oppB.length, backersUsd(oppB))) {
+      } else if (qualityCoinFlip(mine, oppB)) {
         return false;
       } else if (sideHasProven(oppB, p.league)) {
         const own = recOfBackers(mine, "sports", p.league);

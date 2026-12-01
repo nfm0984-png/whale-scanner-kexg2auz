@@ -8,39 +8,24 @@ import split_policy as sp
 
 
 class SplitPolicyTests(unittest.TestCase):
-    def test_1v1_is_coin_flip(self):
-        self.assertTrue(sp.is_coin_flip(1, 10000, 1, 9000))
-        self.assertEqual(sp.stance(1, 10000, 1, 9000), 'hide')
+    """Elite model (Dec 1): splits by capper quality, not headcount or dollars."""
+    def test_cold_pile_loses_to_one_elite(self):
+        pile = [{'elite': False, 'quality': 50}, {'elite': False, 'quality': 40}, {'elite': True, 'formCold': 'last 20 8-12', 'quality': 60}]
+        one = [{'elite': True, 'quality': 35}]
+        qa, qb = sp.side_quality(one), sp.side_quality(pile)
+        self.assertEqual(qb, 0.0)
+        self.assertEqual(sp.stance(qa, qb), 'majority')
+        self.assertEqual(sp.stance(qb, qa), 'hide')
 
-    def test_2v2_is_coin_flip(self):
-        self.assertTrue(sp.is_coin_flip(2, 20000, 2, 18000))
-        self.assertEqual(sp.stance(2, 20000, 2, 5000), 'hide')  # equal caps, dollars don't save 1:1 caps
+    def test_close_quality_is_coin_flip(self):
+        self.assertTrue(sp.is_coin_flip(40, 35))
+        self.assertFalse(sp.is_coin_flip(50, 35))
 
-    def test_3v1_always_shows_majority(self):
-        # even if dollars were closer, 3 vs 1 is lopsided
-        self.assertTrue(sp.is_lopsided_majority(3, 29000, 1, 20000))
-        self.assertTrue(sp.is_lopsided_majority(3, 5000, 1, 40000))
-        self.assertEqual(sp.stance(3, 29000, 1, 5000), 'majority')
-        self.assertEqual(sp.stance(1, 5000, 3, 29000), 'hide')
-        self.assertFalse(sp.is_coin_flip(3, 29000, 1, 5000))
+    def test_no_elite_either_side_hidden(self):
+        self.assertTrue(sp.is_coin_flip(0, 0))
+
+    def test_badge(self):
         self.assertEqual(sp.badge(3, 1), '3–1')
-
-    def test_2v1_needs_dollar_majority(self):
-        # 2:1 caps but equal dollars → hide
-        self.assertFalse(sp.is_lopsided_majority(2, 10000, 1, 10000))
-        self.assertEqual(sp.stance(2, 10000, 1, 10000), 'hide')
-        # 2:1 caps and 2.5x dollars → show
-        self.assertTrue(sp.is_lopsided_majority(2, 25000, 1, 10000))
-        self.assertEqual(sp.stance(2, 25000, 1, 10000), 'majority')
-
-    def test_4v2_needs_dollar_majority(self):
-        self.assertTrue(sp.is_lopsided_majority(4, 25000, 2, 10000))
-        self.assertFalse(sp.is_lopsided_majority(4, 11000, 2, 10000))
-
-    def test_5v3_is_coin_flip(self):
-        # 5/3 < 2x caps
-        self.assertTrue(sp.is_coin_flip(5, 100000, 3, 10000))
-        self.assertEqual(sp.stance(5, 100000, 3, 10000), 'hide')
 
 
 class ComingUpWindowTests(unittest.TestCase):
