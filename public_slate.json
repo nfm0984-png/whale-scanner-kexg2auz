@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796093122,
-  "updatedAt": "Mon Nov 30 \u00b7 6:45 PM PT",
+  "ts": 1796093439,
+  "updatedAt": "Mon Nov 30 \u00b7 6:50 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26NOV30CARTB-TB",
@@ -76,12 +76,21 @@
       "n": 1
     },
     {
-      "ticker": "KXNBATOTAL-26NOV30BOSDAL-218",
+      "ticker": "KXNBAGAME-26NOV30SASMIL-SAS",
       "yesNo": "Yes",
-      "side": "Over 217.5",
-      "game": "Dallas Mavericks vs Boston Celtics",
+      "side": "Spurs",
+      "game": "Milwaukee Bucks vs San Antonio Spurs",
       "startTs": 1796086800,
-      "bt": "total",
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26NOV30SASMIL-MIL",
+      "yesNo": "Yes",
+      "side": "Bucks",
+      "game": "Milwaukee Bucks vs San Antonio Spurs",
+      "startTs": 1796086800,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -157,18 +166,18 @@
       "n": 1
     },
     {
-      "ticker": "KXNBATOTAL-26NOV30LALHOU-216",
+      "ticker": "KXNBATOTAL-26NOV30LALHOU-212",
       "yesNo": "Yes",
-      "side": "Over 215.5",
+      "side": "Over 211.5",
       "game": "Houston Rockets vs Toronto Raptors",
       "startTs": 1796175000,
       "bt": "total",
       "n": 1
     },
     {
-      "ticker": "KXNBATOTAL-26NOV30LALHOU-212",
+      "ticker": "KXNBATOTAL-26NOV30LALHOU-216",
       "yesNo": "Yes",
-      "side": "Over 211.5",
+      "side": "Over 215.5",
       "game": "Houston Rockets vs Toronto Raptors",
       "startTs": 1796175000,
       "bt": "total",
