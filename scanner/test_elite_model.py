@@ -23,6 +23,28 @@ class FormCold(unittest.TestCase):
         self.assertEqual(ch.form_cold_why({'last20': {'w': 2, 'l': 5, 'n': 7, 'pnl': -100}}), '')
 
 
+class SmallLoss(unittest.TestCase):
+    """Noel Dec 1 8:17 AM: a winning last 20 beats a small dollar loss (<10% of last-20 volume)."""
+    def test_jiaowobaba_13_7_small_loss_not_cold(self):
+        c = {'last20': {'w': 13, 'l': 7, 'n': 20, 'pnl': -767, 'vol': 60000}, 'win': {'month': {'pnl': 100}}}
+        self.assertEqual(ch.form_cold_why(c), '')
+    def test_big_loss_still_cold(self):
+        c = {'last20': {'w': 13, 'l': 7, 'n': 20, 'pnl': -9000, 'vol': 60000}}
+        self.assertTrue(ch.form_cold_why(c))
+    def test_not_55pct_still_cold(self):
+        c = {'last20': {'w': 10, 'l': 10, 'n': 20, 'pnl': -100, 'vol': 60000}}
+        self.assertTrue(ch.form_cold_why(c))
+    def test_fallback_usual_bet(self):
+        ok = {'last20': {'w': 12, 'l': 8, 'n': 20, 'pnl': -1500}, 'bf': {'med': 1000}}
+        bad = {'last20': {'w': 12, 'l': 8, 'n': 20, 'pnl': -2500}, 'bf': {'med': 1000}}
+        self.assertEqual(ch.form_cold_why(ok), '')
+        self.assertTrue(ch.form_cold_why(bad))
+    def test_last20_has_volume(self):
+        c = {'picks': [{'id': 'a', 'result': 'W', 'cost': 1000, 'avg': 0.5, 'startTs': 1}, {'id': 'b', 'result': 'L', 'cost': 500, 'avg': 0.5, 'startTs': 2}]}
+        ch.attach_last20(c)
+        self.assertEqual(c['last20']['vol'], 1500.0)
+
+
 class Esports(unittest.TestCase):
     def test_esports_family(self):
         self.assertIn('Esports', bf.SPORT_FAMILIES)

@@ -892,13 +892,30 @@ LAST20_N = 20
 
 FORM_COLD_MIN_N = 10   # last-20 sample needed before W<L counts as cold
 
+SMALL_LOSS_HOT_WR = 0.55   # Noel Dec 1 8:17 AM: a winning last 20 (55%+) beats a small dollar loss
+SMALL_LOSS_VOL_SHARE = 0.10  # "small" = loss under 10% of last-20 volume
+SMALL_LOSS_USUAL_X = 2.0     # fallback when volume is unknown: loss under 2x their usual bet
+
+def small_loss_ok(c):
+    """True when last-20 is 55%+ and the last-20 dollar loss is small."""
+    l20 = c.get('last20') or {}
+    n = l20.get('n') or 0
+    if not n or (l20.get('w') or 0) < SMALL_LOSS_HOT_WR * n:
+        return False
+    loss = -(l20.get('pnl') or 0)
+    vol = l20.get('vol') or 0
+    if vol > 0:
+        return loss < SMALL_LOSS_VOL_SHARE * vol
+    med = (c.get('bf') or {}).get('med') or 0
+    return bool(med) and loss < SMALL_LOSS_USUAL_X * med
+
 def form_cold_why(c):
     """Elite model (Dec 1): last 20 under .500 (10+ settled), last-20 P&L negative, or month P&L negative."""
     l20 = c.get('last20') or {}
     n = l20.get('n') or 0
     if n >= FORM_COLD_MIN_N and (l20.get('w') or 0) < (l20.get('l') or 0):
         return 'last 20 %d-%d' % (l20.get('w') or 0, l20.get('l') or 0)
-    if n >= FORM_COLD_MIN_N and (l20.get('pnl') or 0) < 0:
+    if n >= FORM_COLD_MIN_N and (l20.get('pnl') or 0) < 0 and not small_loss_ok(c):
         return 'last-20 P&L -$%s' % format(int(round(-l20['pnl'])), ',')
     m = ((c.get('win') or {}).get('month') or {}).get('pnl')
     if m is not None and m < 0:
@@ -927,7 +944,7 @@ def attach_last20(c):
         if key in seen:
             continue
         seen.add(key)
-        rows.append((float(ts or 0), res, float(pr or 0)))
+        rows.append((float(ts or 0), res, float(pr or 0), float(cost or 0)))
     for pck in c.get('picks') or []:
         res = pck.get('result')
         if res not in ('W', 'L'):
@@ -942,12 +959,12 @@ def attach_last20(c):
         pr = pck.get('profit')
         if pr is None:
             pr = profit_of(pck.get('cost'), pck.get('avg'), res)
-        rows.append((float(_pick_ts(pck) or 0), res, float(pr or 0)))
+        rows.append((float(_pick_ts(pck) or 0), res, float(pr or 0), float(pck.get('cost') or 0)))
     rows.sort(key=lambda r: r[0], reverse=True)
     rows = rows[:LAST20_N]
     rows.reverse()
     if not rows:
-        c['last20'] = {'dots': '', 'w': 0, 'l': 0, 'n': 0, 'pnl': 0.0}
+        c['last20'] = {'dots': '', 'w': 0, 'l': 0, 'n': 0, 'pnl': 0.0, 'vol': 0.0}
         return
     w = sum(1 for r in rows if r[1] == 'W')
     l = len(rows) - w
@@ -955,6 +972,7 @@ def attach_last20(c):
         'dots': ''.join(r[1] for r in rows),
         'w': w, 'l': l, 'n': w + l,
         'pnl': round(sum(r[2] for r in rows), 2),
+        'vol': round(sum(r[3] for r in rows), 2),
     }
 
 def proven_ok(c):
