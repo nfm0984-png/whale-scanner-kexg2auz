@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796252809,
-  "updatedAt": "Wed Dec 2 \u00b7 3:06 PM PT",
+  "ts": 1796252936,
+  "updatedAt": "Wed Dec 2 \u00b7 3:08 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
@@ -382,6 +382,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO2",
+      "yesNo": "Yes",
+      "side": "Georgia Southern wins by over 1.5 points",
+      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
+      "startTs": 1796428800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC022300NEMITS-TS",
       "yesNo": "Yes",
       "side": "Spirit",
@@ -405,6 +414,15 @@
       "side": "Legacy",
       "game": "Counter-Strike: BetBoom Team vs Legacy",
       "startTs": 1796279400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC030600SAWGL-GL",
+      "yesNo": "Yes",
+      "side": "GamerLegion",
+      "game": "Counter-Strike: GamerLegion vs SAW",
+      "startTs": 1796295600,
       "bt": "moneyline",
       "n": 1
     },
