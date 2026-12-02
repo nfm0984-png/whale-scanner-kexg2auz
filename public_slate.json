@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796226756,
-  "updatedAt": "Wed Dec 2 \u00b7 7:52 AM PT",
+  "ts": 1796227043,
+  "updatedAt": "Wed Dec 2 \u00b7 7:57 AM PT",
   "picks": [
     {
       "ticker": "KXEPLGAME-26DEC02NEWMUN-NEW",
@@ -59,7 +59,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC02BREARS-ARS",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Arsenal FC not to win",
       "game": "Brentford vs Arsenal",
       "startTs": 1796242500,
@@ -85,15 +85,6 @@
       "n": 2
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC020930FRO1WIN-1-FRO",
-      "yesNo": "Yes",
-      "side": "Froglings",
-      "game": "1win vs Froglings",
-      "startTs": 1796221800,
-      "bt": "moneyline",
-      "n": 4
-    },
-    {
       "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
       "yesNo": "Yes",
       "side": "Real Madrid CF not to win",
@@ -110,6 +101,15 @@
       "startTs": 1796234400,
       "bt": "spread",
       "n": 3
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC020930FRO1WIN-1-1WIN",
+      "yesNo": "Yes",
+      "side": "1win",
+      "game": "1win vs Froglings",
+      "startTs": 1796221800,
+      "bt": "moneyline",
+      "n": 2
     },
     {
       "ticker": "KXLALIGAGAME-26DEC02BARATM-BAR",
@@ -166,13 +166,22 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC020930TTOG-1-OG",
-      "yesNo": "Yes",
-      "side": "OG",
-      "game": "OG vs Team Tidebound",
-      "startTs": 1796221800,
+      "ticker": "KXEPLGAME-26DEC02HULNFO-NFO",
+      "yesNo": "No",
+      "side": "Nottingham Forest FC not to win",
+      "game": "Hull City AFC vs Nottingham Forest FC",
+      "startTs": 1796239800,
       "bt": "moneyline",
-      "n": 3
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC02HULNFO-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Hull City AFC vs Nottingham Forest FC",
+      "startTs": 1796239800,
+      "bt": "total",
+      "n": 1
     },
     {
       "ticker": "KXNFLGAME-26DEC06BUFNE-BUF",
@@ -243,15 +252,6 @@
       "side": "FC Barcelona to win",
       "game": "Barcelona vs Celta Vigo",
       "startTs": 1796500800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC02HULNFO-NFO",
-      "yesNo": "Yes",
-      "side": "Nottingham Forest FC not to win",
-      "game": "Hull City AFC vs Nottingham Forest FC",
-      "startTs": 1796239800,
       "bt": "moneyline",
       "n": 1
     },
