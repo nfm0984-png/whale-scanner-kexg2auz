@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796251588,
-  "updatedAt": "Wed Dec 2 \u00b7 2:46 PM PT",
+  "ts": 1796251908,
+  "updatedAt": "Wed Dec 2 \u00b7 2:51 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
@@ -58,15 +58,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
-      "yesNo": "Yes",
-      "side": "Celtics",
-      "game": "Boston Celtics vs Charlotte Hornets",
-      "startTs": 1796257800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26DEC02DENPHI-PHI",
       "yesNo": "Yes",
       "side": "76ers",
@@ -81,6 +72,24 @@
       "side": "Nuggets",
       "game": "Philadelphia 76ers vs Denver Nuggets",
       "startTs": 1796256000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
+      "yesNo": "Yes",
+      "side": "Celtics",
+      "game": "Boston Celtics vs Charlotte Hornets",
+      "startTs": 1796257800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02CHABOS-CHA",
+      "yesNo": "Yes",
+      "side": "Hornets",
+      "game": "Boston Celtics vs Charlotte Hornets",
+      "startTs": 1796257800,
       "bt": "moneyline",
       "n": 1
     },
@@ -166,6 +175,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC030130G2FUT-G2",
+      "yesNo": "Yes",
+      "side": "G2",
+      "game": "Counter-Strike: FUT Esports vs G2",
+      "startTs": 1796279400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC022300100TMOUZ-100T",
       "yesNo": "Yes",
       "side": "100 Thieves",
@@ -248,7 +266,7 @@
     },
     {
       "ticker": "KXBRASILEIROGAME-26DEC02CRUINT-CRU",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Cruzeiro EC not to win",
       "game": "Cruzeiro vs Internacional",
       "startTs": 1796257800,
