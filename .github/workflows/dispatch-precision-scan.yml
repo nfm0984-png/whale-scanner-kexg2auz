@@ -1,0 +1,23 @@
+name: Dispatch Precision scan
+# In-page Precision "Refresh now" starts here. The page token can dispatch this
+# repo, and this job starts nfm0984-png/precision-scanner with a repo secret.
+# Requires SCAN_DISPATCH_TOKEN (or KALSHI_DISPATCH_TOKEN): a PAT with Actions
+# write on nfm0984-png/precision-scanner. Never put that token in the public
+# site, config.js, or this file.
+on:
+  workflow_dispatch:
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Trigger precision-scanner
+        env:
+          GH_TOKEN: ${{ secrets.SCAN_DISPATCH_TOKEN || secrets.KALSHI_DISPATCH_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${GH_TOKEN:-}" ]; then
+            echo "Missing SCAN_DISPATCH_TOKEN (a PAT with Actions write on nfm0984-png/precision-scanner)."
+            exit 1
+          fi
+          gh workflow run "Precision Scan" --repo nfm0984-png/precision-scanner --ref main

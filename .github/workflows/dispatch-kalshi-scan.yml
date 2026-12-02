@@ -1,8 +1,9 @@
 name: Dispatch Kalshi scan
-# In-page Kalshi "Run Scan" falls back here when the shared PAT cannot
+# In-page Kalshi "Refresh now" falls back here when the shared page token cannot
 # dispatch nfm0984-png/kalshi-scanner (no Actions write on that repo).
-# Requires repo secret KALSHI_DISPATCH_TOKEN: a PAT with Actions write
-# on nfm0984-png/kalshi-scanner.
+# Requires repo secret SCAN_DISPATCH_TOKEN (or KALSHI_DISPATCH_TOKEN): a PAT
+# with Actions write on nfm0984-png/kalshi-scanner. Never put that token in
+# the public site, config.js, or this file.
 on:
   workflow_dispatch:
     inputs:
@@ -23,13 +24,13 @@ jobs:
     steps:
       - name: Trigger kalshi-scanner
         env:
-          GH_TOKEN: ${{ secrets.KALSHI_DISPATCH_TOKEN }}
+          GH_TOKEN: ${{ secrets.SCAN_DISPATCH_TOKEN || secrets.KALSHI_DISPATCH_TOKEN }}
           NEW_NAMES: ${{ inputs.new_names }}
           MODE: ${{ inputs.mode }}
         run: |
           set -euo pipefail
           if [ -z "${GH_TOKEN:-}" ]; then
-            echo "Missing repo secret KALSHI_DISPATCH_TOKEN (a PAT with Actions write on nfm0984-png/kalshi-scanner)."
+            echo "Missing SCAN_DISPATCH_TOKEN (a PAT with Actions write on nfm0984-png/kalshi-scanner)."
             exit 1
           fi
           gh workflow run scanner.yml --repo nfm0984-png/kalshi-scanner --ref main \
