@@ -1,12 +1,21 @@
 {
   "source": "whale",
-  "ts": 1796233480,
-  "updatedAt": "Wed Dec 2 \u00b7 9:44 AM PT",
+  "ts": 1796235946,
+  "updatedAt": "Wed Dec 2 \u00b7 10:25 AM PT",
   "picks": [
     {
       "ticker": "KXEPLGAME-26DEC02NEWMUN-NEW",
       "yesNo": "Yes",
       "side": "Newcastle United FC not to win",
+      "game": "Newcastle United FC vs Manchester United FC",
+      "startTs": 1796242500,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02NEWMUN-NEW",
+      "yesNo": "Yes",
+      "side": "Newcastle United FC to win",
       "game": "Newcastle United FC vs Manchester United FC",
       "startTs": 1796242500,
       "bt": "moneyline",
@@ -22,18 +31,108 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
+      "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
       "yesNo": "Yes",
-      "side": "Nuggets",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "side": "Grizzlies",
+      "game": "Detroit Pistons vs Memphis Grizzlies",
       "startTs": 1796256000,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC02MEMDET-DET7",
+      "yesNo": "Yes",
+      "side": "Detroit wins by over 6.5 points",
+      "game": "Detroit Pistons vs Memphis Grizzlies",
+      "startTs": 1796256000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
+      "yesNo": "Yes",
+      "side": "Chelsea FC to win",
+      "game": "Chelsea vs Crystal Palace",
+      "startTs": 1796239800,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
+      "yesNo": "Yes",
+      "side": "Chelsea FC not to win",
+      "game": "Chelsea vs Crystal Palace",
+      "startTs": 1796239800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXEPLSPREAD-26DEC02CFCCRY-CFC2",
+      "yesNo": "Yes",
+      "side": "Chelsea wins by over 1.5",
+      "game": "Chelsea vs Crystal Palace",
+      "startTs": 1796239800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC02CFCCRY-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Chelsea vs Crystal Palace",
+      "startTs": 1796239800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
+      "yesNo": "Yes",
+      "side": "Real Madrid CF not to win",
+      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
+      "yesNo": "Yes",
+      "side": "Real Madrid CF to win",
+      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGASPREAD-26DEC02RSORMA-RMA2",
+      "yesNo": "Yes",
+      "side": "Real Madrid CF - More Markets wins by over 1.5",
+      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
+      "bt": "spread",
+      "n": 2
+    },
+    {
+      "ticker": "KXLALIGATOTAL-26DEC02RSORMA-4",
+      "yesNo": "Yes",
+      "side": "Over 3.5",
+      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
+      "bt": "total",
       "n": 1
     },
     {
       "ticker": "KXNBAGAME-26DEC02DENPHI-PHI",
       "yesNo": "Yes",
       "side": "76ers",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
+      "yesNo": "Yes",
+      "side": "Nuggets",
       "game": "Philadelphia 76ers vs Denver Nuggets",
       "startTs": 1796256000,
       "bt": "moneyline",
@@ -49,22 +148,13 @@
       "n": 1
     },
     {
-      "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
+      "ticker": "KXNBAGAME-26DEC02INDATL-ATL",
       "yesNo": "Yes",
-      "side": "Real Madrid CF not to win",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
+      "side": "Hawks",
+      "game": "Atlanta Hawks vs Indiana Pacers",
+      "startTs": 1796259600,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXLALIGASPREAD-26DEC02RSORMA-RMA2",
-      "yesNo": "Yes",
-      "side": "Real Madrid CF - More Markets wins by over 1.5",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
-      "bt": "spread",
-      "n": 2
     },
     {
       "ticker": "KXLALIGAGAME-26DEC02BARATM-BAR",
@@ -85,31 +175,13 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
+      "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
       "yesNo": "Yes",
-      "side": "Chelsea FC not to win",
-      "game": "Chelsea vs Crystal Palace",
-      "startTs": 1796239800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
-      "yesNo": "Yes",
-      "side": "Chelsea FC to win",
-      "game": "Chelsea vs Crystal Palace",
-      "startTs": 1796239800,
+      "side": "Spurs",
+      "game": "San Antonio Spurs vs Toronto Raptors",
+      "startTs": 1796259600,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC020930FRO1WIN-2-1WIN",
-      "yesNo": "Yes",
-      "side": "1win",
-      "game": "1win vs Froglings",
-      "startTs": 1796221800,
-      "bt": "moneyline",
-      "n": 3
     },
     {
       "ticker": "KXEPLGAME-26DEC02BREARS-ARS",
@@ -130,15 +202,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
-      "yesNo": "Yes",
-      "side": "Spurs",
-      "game": "San Antonio Spurs vs Toronto Raptors",
-      "startTs": 1796259600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
       "side": "Wake Forest",
@@ -148,11 +211,38 @@
       "n": 2
     },
     {
-      "ticker": "KXNBAGAME-26DEC02INDATL-ATL",
+      "ticker": "KXBRASILEIROGAME-26DEC02GPAMIR-GPA",
       "yesNo": "Yes",
-      "side": "Hawks",
-      "game": "Atlanta Hawks vs Indiana Pacers",
-      "startTs": 1796259600,
+      "side": "Gr\u00eamio FBPA to win",
+      "game": "Gr\u00eamio vs Mirassol",
+      "startTs": 1796257800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXBRASILEIROGAME-26DEC02GPAMIR-GPA",
+      "yesNo": "Yes",
+      "side": "Gr\u00eamio FBPA not to win",
+      "game": "Gr\u00eamio vs Mirassol",
+      "startTs": 1796257800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXBRASILEIROTOTAL-26DEC02GPAMIR-2",
+      "yesNo": "Yes",
+      "side": "Over 1.5",
+      "game": "Gr\u00eamio vs Mirassol",
+      "startTs": 1796257800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC021300CHLIQUID-1-CH",
+      "yesNo": "Yes",
+      "side": "CyberHero",
+      "game": "Team Liquid vs CyberHero",
+      "startTs": 1796234400,
       "bt": "moneyline",
       "n": 1
     },
@@ -194,7 +284,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC02HULNFO-NFO",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Nottingham Forest FC not to win",
       "game": "Hull City AFC vs Nottingham Forest FC",
       "startTs": 1796239800,
@@ -203,7 +293,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC02HULNFO-HUL",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Hull City AFC not to win",
       "game": "Hull City AFC vs Nottingham Forest FC",
       "startTs": 1796239800,
@@ -220,13 +310,40 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2GAME-26DEC020930RISEGL-GL",
+      "ticker": "KXNFLGAME-26DEC06WASTEN-WAS",
       "yesNo": "Yes",
-      "side": "GamerLegion",
-      "game": "GamerLegion vs RISE",
-      "startTs": 1796221800,
+      "side": "Commanders",
+      "game": "Tennessee Titans vs Washington Commanders",
+      "startTs": 1796580000,
       "bt": "moneyline",
-      "n": 3
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06WASTEN-TEN",
+      "yesNo": "Yes",
+      "side": "Titans",
+      "game": "Tennessee Titans vs Washington Commanders",
+      "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02LFCSUN-LFC",
+      "yesNo": "Yes",
+      "side": "Liverpool FC to win",
+      "game": "Liverpool vs Sunderland",
+      "startTs": 1796239800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLSPREAD-26DEC02LFCSUN-LFC2",
+      "yesNo": "Yes",
+      "side": "Liverpool wins by over 1.5",
+      "game": "Liverpool vs Sunderland",
+      "startTs": 1796239800,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXDFBPOKALGAME-26DEC02FCKSCF-FCK",
@@ -238,12 +355,12 @@
       "n": 1
     },
     {
-      "ticker": "KXDFBPOKALTOTAL-26DEC02FCKSCF-3",
+      "ticker": "KXDFBPOKALGAME-26DEC02FCKSCF-SCF",
       "yesNo": "Yes",
-      "side": "Over 2.5",
+      "side": "SC Freiburg to win",
       "game": "Kaiserslautern vs SC Freiburg",
       "startTs": 1796230800,
-      "bt": "total",
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -301,29 +418,29 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26DEC06WASTEN-WAS",
-      "yesNo": "Yes",
-      "side": "Commanders",
-      "game": "Tennessee Titans vs Washington Commanders",
-      "startTs": 1796580000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC06WASTEN-TEN",
-      "yesNo": "Yes",
-      "side": "Titans",
-      "game": "Tennessee Titans vs Washington Commanders",
-      "startTs": 1796580000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXLALIGAGAME-26DEC05BARRCC-BAR",
       "yesNo": "Yes",
       "side": "FC Barcelona to win",
       "game": "Barcelona vs Celta Vigo",
       "startTs": 1796500800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC02VILJAN-JAN",
+      "yesNo": "Yes",
+      "side": "Maxime Janvier",
+      "game": "Temuco: Gonzalo Villanueva vs Maxime Janvier",
+      "startTs": 1796229900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC02VILJAN-VIL",
+      "yesNo": "Yes",
+      "side": "Gonzalo Villanueva",
+      "game": "Temuco: Gonzalo Villanueva vs Maxime Janvier",
+      "startTs": 1796229900,
       "bt": "moneyline",
       "n": 1
     },
@@ -337,7 +454,7 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2MAP-26DEC022300100TMOUZ-2-MOUZ",
+      "ticker": "KXCS2MAP-26DEC022300100TMOUZ-1-MOUZ",
       "yesNo": "Yes",
       "side": "MOUZ",
       "game": "Counter-Strike: MOUZ vs 100 Thieves",
@@ -346,7 +463,7 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2MAP-26DEC022300100TMOUZ-1-MOUZ",
+      "ticker": "KXCS2MAP-26DEC022300100TMOUZ-2-MOUZ",
       "yesNo": "Yes",
       "side": "MOUZ",
       "game": "Counter-Strike: MOUZ vs 100 Thieves",
@@ -391,20 +508,11 @@
       "n": 1
     },
     {
-      "ticker": "KXWTACHALLENGERMATCH-26DEC02RIEALV-RIE",
-      "yesNo": "Yes",
-      "side": "Julia Riera",
-      "game": "Carolina Alves vs Julia Riera",
-      "startTs": 1796231700,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXATPCHALLENGERMATCH-26DEC02RAQOLI-RAQ",
       "yesNo": "Yes",
       "side": "Leo Raquillet",
       "game": "Hersonissos 5: Leo Raquillet vs Yshai Oliel",
-      "startTs": 1796234400,
+      "startTs": 1796284800,
       "bt": "moneyline",
       "n": 1
     },
@@ -423,24 +531,6 @@
       "side": "Botafogo FR not to win",
       "game": "Santos vs Botafogo",
       "startTs": 1796257800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXBRASILEIROTOTAL-26DEC02GPAMIR-2",
-      "yesNo": "Yes",
-      "side": "Over 1.5",
-      "game": "Gr\u00eamio vs Mirassol",
-      "startTs": 1796257800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2GAME-26DEC021300YESNAVI-NAVI",
-      "yesNo": "Yes",
-      "side": "Natus Vincere",
-      "game": "Natus Vincere vs Yellow Submarine",
-      "startTs": 1796234400,
       "bt": "moneyline",
       "n": 1
     },
