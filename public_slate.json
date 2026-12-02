@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796227043,
-  "updatedAt": "Wed Dec 2 \u00b7 7:57 AM PT",
+  "ts": 1796227353,
+  "updatedAt": "Wed Dec 2 \u00b7 8:02 AM PT",
   "picks": [
     {
       "ticker": "KXEPLGAME-26DEC02NEWMUN-NEW",
@@ -59,7 +59,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC02BREARS-ARS",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Arsenal FC not to win",
       "game": "Brentford vs Arsenal",
       "startTs": 1796242500,
@@ -85,33 +85,6 @@
       "n": 2
     },
     {
-      "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
-      "yesNo": "Yes",
-      "side": "Real Madrid CF not to win",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGASPREAD-26DEC02RSORMA-RMA2",
-      "yesNo": "Yes",
-      "side": "Real Madrid CF - More Markets wins by over 1.5",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
-      "bt": "spread",
-      "n": 3
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC020930FRO1WIN-1-1WIN",
-      "yesNo": "Yes",
-      "side": "1win",
-      "game": "1win vs Froglings",
-      "startTs": 1796221800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXLALIGAGAME-26DEC02BARATM-BAR",
       "yesNo": "Yes",
       "side": "FC Barcelona to win",
@@ -128,6 +101,24 @@
       "startTs": 1796243400,
       "bt": "spread",
       "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
+      "yesNo": "Yes",
+      "side": "Real Madrid CF not to win",
+      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGASPREAD-26DEC02RSORMA-RMA2",
+      "yesNo": "Yes",
+      "side": "Real Madrid CF - More Markets wins by over 1.5",
+      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
+      "bt": "spread",
+      "n": 3
     },
     {
       "ticker": "KXEPLGAME-26DEC02AVLEVE-AVL",
@@ -169,6 +160,15 @@
       "ticker": "KXEPLGAME-26DEC02HULNFO-NFO",
       "yesNo": "No",
       "side": "Nottingham Forest FC not to win",
+      "game": "Hull City AFC vs Nottingham Forest FC",
+      "startTs": 1796239800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02HULNFO-HUL",
+      "yesNo": "No",
+      "side": "Hull City AFC not to win",
       "game": "Hull City AFC vs Nottingham Forest FC",
       "startTs": 1796239800,
       "bt": "moneyline",
@@ -301,6 +301,15 @@
       "n": 1
     },
     {
+      "ticker": "KXDOTA2MAP-26DEC020930FRO1WIN-1-FRO",
+      "yesNo": "Yes",
+      "side": "Froglings",
+      "game": "1win vs Froglings",
+      "startTs": 1796221800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXATPCHALLENGERMATCH-26DEC02RAQOLI-RAQ",
       "yesNo": "Yes",
       "side": "Leo Raquillet",
@@ -320,7 +329,7 @@
     },
     {
       "ticker": "KXBRASILEIROGAME-26DEC02SANBOT-BOT",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Botafogo FR not to win",
       "game": "Santos vs Botafogo",
       "startTs": 1796257800,
