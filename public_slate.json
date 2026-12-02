@@ -1,53 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796173889,
-  "updatedAt": "Tue Dec 1 \u00b7 5:11 PM PT",
+  "ts": 1796174197,
+  "updatedAt": "Tue Dec 1 \u00b7 5:16 PM PT",
   "picks": [
-    {
-      "ticker": "KXNBAGAME-26DEC01NYKCHI-NYK",
-      "yesNo": "Yes",
-      "side": "Knicks",
-      "game": "Chicago Bulls vs New York Knicks",
-      "startTs": 1796173200,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC01NYKCHI-CHI",
-      "yesNo": "Yes",
-      "side": "Bulls",
-      "game": "Chicago Bulls vs New York Knicks",
-      "startTs": 1796173200,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01NYKCHI-NYK9",
-      "yesNo": "Yes",
-      "side": "New York wins by over 8.5 points",
-      "game": "Chicago Bulls vs New York Knicks",
-      "startTs": 1796173200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01NYKCHI-NYK8",
-      "yesNo": "Yes",
-      "side": "New York wins by over 7.5 points",
-      "game": "Chicago Bulls vs New York Knicks",
-      "startTs": 1796173200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC01NYKCHI-221",
-      "yesNo": "Yes",
-      "side": "Over 220.5",
-      "game": "Chicago Bulls vs New York Knicks",
-      "startTs": 1796173200,
-      "bt": "total",
-      "n": 1
-    },
     {
       "ticker": "KXNBAGAME-26DEC01ATLMIA-ATL",
       "yesNo": "Yes",
@@ -74,6 +29,42 @@
       "startTs": 1796171400,
       "bt": "spread",
       "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC01TORHOU-HOU",
+      "yesNo": "Yes",
+      "side": "Rockets",
+      "game": "Houston Rockets vs Toronto Raptors",
+      "startTs": 1796175000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC01TORHOU-TOR",
+      "yesNo": "Yes",
+      "side": "Raptors",
+      "game": "Houston Rockets vs Toronto Raptors",
+      "startTs": 1796175000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC01TORHOU-HOU6",
+      "yesNo": "No",
+      "side": "Raptors +5.5",
+      "game": "Houston Rockets vs Toronto Raptors",
+      "startTs": 1796175000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC01TORHOU-HOU6",
+      "yesNo": "Yes",
+      "side": "Houston wins by over 5.5 points",
+      "game": "Houston Rockets vs Toronto Raptors",
+      "startTs": 1796175000,
+      "bt": "spread",
+      "n": 2
     },
     {
       "ticker": "KXNBAGAME-26DEC01INDCLE-CLE",
@@ -112,15 +103,6 @@
       "n": 2
     },
     {
-      "ticker": "KXNBAGAME-26DEC01MEMPHI-MEM",
-      "yesNo": "Yes",
-      "side": "Grizzlies",
-      "game": "Philadelphia 76ers vs Memphis Grizzlies",
-      "startTs": 1796169600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNBASPREAD-26DEC01MEMPHI-PHI6",
       "yesNo": "Yes",
       "side": "Philadelphia wins by over 5.5 points",
@@ -130,40 +112,13 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC01TORHOU-HOU",
+      "ticker": "KXNBAGAME-26DEC01NYKCHI-CHI",
       "yesNo": "Yes",
-      "side": "Rockets",
-      "game": "Houston Rockets vs Toronto Raptors",
-      "startTs": 1796175000,
+      "side": "Bulls",
+      "game": "Chicago Bulls vs New York Knicks",
+      "startTs": 1796173200,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC01TORHOU-TOR",
-      "yesNo": "Yes",
-      "side": "Raptors",
-      "game": "Houston Rockets vs Toronto Raptors",
-      "startTs": 1796175000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01TORHOU-HOU6",
-      "yesNo": "Yes",
-      "side": "Houston wins by over 5.5 points",
-      "game": "Houston Rockets vs Toronto Raptors",
-      "startTs": 1796175000,
-      "bt": "spread",
       "n": 2
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01TORHOU-HOU6",
-      "yesNo": "No",
-      "side": "Raptors +5.5",
-      "game": "Houston Rockets vs Toronto Raptors",
-      "startTs": 1796175000,
-      "bt": "spread",
-      "n": 1
     },
     {
       "ticker": "KXNHLGAME-26DEC01BUFEDM-EDM",
@@ -441,6 +396,15 @@
       "side": "Spirit",
       "game": "Counter-Strike: Spirit vs Astralis",
       "startTs": 1796202000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC01MEMPHI-MEM",
+      "yesNo": "Yes",
+      "side": "Grizzlies",
+      "game": "Philadelphia 76ers vs Memphis Grizzlies",
+      "startTs": 1796169600,
       "bt": "moneyline",
       "n": 1
     },
