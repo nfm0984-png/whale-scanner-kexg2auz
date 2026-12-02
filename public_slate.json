@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796184327,
-  "updatedAt": "Tue Dec 1 \u00b7 8:05 PM PT",
+  "ts": 1796184742,
+  "updatedAt": "Tue Dec 1 \u00b7 8:12 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC01MINPOR-MIN",
@@ -13,15 +13,6 @@
       "n": 3
     },
     {
-      "ticker": "KXNBAGAME-26DEC01MINPOR-POR",
-      "yesNo": "Yes",
-      "side": "Trail Blazers",
-      "game": "Portland Trail Blazers vs Minnesota Timberwolves",
-      "startTs": 1796184000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNBASPREAD-26DEC01MINPOR-POR4",
       "yesNo": "No",
       "side": "Timberwolves +3.5",
@@ -31,21 +22,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNBASPREAD-26DEC01MINPOR-POR3",
-      "yesNo": "Yes",
-      "side": "Portland wins by over 2.5 points",
+      "ticker": "KXNBATOTAL-26DEC01MINPOR-220",
+      "yesNo": "No",
+      "side": "Under 219.5",
       "game": "Portland Trail Blazers vs Minnesota Timberwolves",
       "startTs": 1796184000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01UTAGSW-GSW5",
-      "yesNo": "No",
-      "side": "Jazz +4.5",
-      "game": "Golden State Warriors vs Utah Jazz",
-      "startTs": 1796180400,
-      "bt": "spread",
+      "bt": "total",
       "n": 1
     },
     {
@@ -67,6 +49,15 @@
       "n": 2
     },
     {
+      "ticker": "KXNBASPREAD-26DEC01UTAGSW-GSW5",
+      "yesNo": "No",
+      "side": "Jazz +4.5",
+      "game": "Golden State Warriors vs Utah Jazz",
+      "startTs": 1796180400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
       "side": "Wake Forest",
@@ -76,45 +67,9 @@
       "n": 2
     },
     {
-      "ticker": "KXCS2GAME-26DEC020400NEMIBB-BB",
+      "ticker": "KXNBAGAME-26DEC01LACPHX-LAC",
       "yesNo": "Yes",
-      "side": "BetBoom Team",
-      "game": "Counter-Strike: BetBoom Team vs Nemiga",
-      "startTs": 1796202000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC020400NEMIBB-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: BetBoom Team vs Nemiga",
-      "startTs": 1796202000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC020630100TFAL-FAL",
-      "yesNo": "Yes",
-      "side": "Team Falcons",
-      "game": "Counter-Strike: Team Falcons vs 100 Thieves",
-      "startTs": 1796211000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC020630100TFAL-100T",
-      "yesNo": "Yes",
-      "side": "100 Thieves",
-      "game": "Counter-Strike: Team Falcons vs 100 Thieves",
-      "startTs": 1796211000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC01LACPHX-PHX",
-      "yesNo": "Yes",
-      "side": "Suns",
+      "side": "Clippers",
       "game": "Phoenix Suns vs LA Clippers",
       "startTs": 1796176800,
       "bt": "moneyline",
@@ -127,6 +82,15 @@
       "game": "Phoenix Suns vs LA Clippers",
       "startTs": 1796176800,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC020400NEMIBB-BB",
+      "yesNo": "Yes",
+      "side": "BetBoom Team",
+      "game": "Counter-Strike: BetBoom Team vs Nemiga",
+      "startTs": 1796202000,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -145,6 +109,24 @@
       "game": "Golden State Warriors vs Utah Jazz",
       "startTs": 1796180400,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26DEC01MINANA-ANA",
+      "yesNo": "Yes",
+      "side": "Ducks",
+      "game": "Anaheim Ducks vs Minnesota Wild",
+      "startTs": 1796180400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLTOTAL-26DEC01MINANA-7",
+      "yesNo": "No",
+      "side": "Under 6.5",
+      "game": "Anaheim Ducks vs Minnesota Wild",
+      "startTs": 1796180400,
+      "bt": "total",
       "n": 1
     },
     {
@@ -229,6 +211,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC020630100TFAL-100T",
+      "yesNo": "Yes",
+      "side": "100 Thieves",
+      "game": "Counter-Strike: Team Falcons vs 100 Thieves",
+      "startTs": 1796211000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
       "yesNo": "Yes",
       "side": "Spurs",
@@ -298,15 +289,6 @@
       "game": "Buffalo Bulls vs Toledo Rockets",
       "startTs": 1796490000,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAMBGAME-26DEC01MISSVT-VT",
-      "yesNo": "Yes",
-      "side": "Virginia Tech Hokies",
-      "game": "Virginia Tech Hokies vs Ole Miss Rebels",
-      "startTs": 1796176800,
-      "bt": "moneyline",
       "n": 1
     },
     {
