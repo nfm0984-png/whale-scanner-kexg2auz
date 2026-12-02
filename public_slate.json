@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796227640,
-  "updatedAt": "Wed Dec 2 \u00b7 8:07 AM PT",
+  "ts": 1796227949,
+  "updatedAt": "Wed Dec 2 \u00b7 8:12 AM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
@@ -40,24 +40,6 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC020930FRO1WIN-1-FRO",
-      "yesNo": "Yes",
-      "side": "Froglings",
-      "game": "1win vs Froglings",
-      "startTs": 1796221800,
-      "bt": "moneyline",
-      "n": 4
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC020930FRO1WIN-1-1WIN",
-      "yesNo": "Yes",
-      "side": "1win",
-      "game": "1win vs Froglings",
-      "startTs": 1796221800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
       "yesNo": "Yes",
       "side": "Chelsea FC not to win",
@@ -72,6 +54,24 @@
       "side": "Chelsea FC to win",
       "game": "Chelsea vs Crystal Palace",
       "startTs": 1796239800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC020930FRO1WIN-1-1WIN",
+      "yesNo": "Yes",
+      "side": "1win",
+      "game": "1win vs Froglings",
+      "startTs": 1796221800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC020930FRO1WIN-1-FRO",
+      "yesNo": "Yes",
+      "side": "Froglings",
+      "game": "1win vs Froglings",
+      "startTs": 1796221800,
       "bt": "moneyline",
       "n": 1
     },
@@ -199,6 +199,24 @@
       "game": "Hull City AFC vs Nottingham Forest FC",
       "startTs": 1796239800,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC020930RISEGL-2-GL",
+      "yesNo": "Yes",
+      "side": "GamerLegion",
+      "game": "GamerLegion vs RISE",
+      "startTs": 1796221800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC020930RISEGL-2-RISE",
+      "yesNo": "Yes",
+      "side": "RISE",
+      "game": "GamerLegion vs RISE",
+      "startTs": 1796221800,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -332,7 +350,7 @@
       "yesNo": "Yes",
       "side": "Leo Raquillet",
       "game": "Hersonissos 5: Leo Raquillet vs Yshai Oliel",
-      "startTs": 1796229000,
+      "startTs": 1796230800,
       "bt": "moneyline",
       "n": 1
     },
@@ -347,7 +365,7 @@
     },
     {
       "ticker": "KXBRASILEIROGAME-26DEC02SANBOT-BOT",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Botafogo FR not to win",
       "game": "Santos vs Botafogo",
       "startTs": 1796257800,
@@ -373,11 +391,11 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC020930RISEGL-2-GL",
+      "ticker": "KXCS2GAME-26DEC021300MOUZNBTF-MOUZN",
       "yesNo": "Yes",
-      "side": "GamerLegion",
-      "game": "GamerLegion vs RISE",
-      "startTs": 1796221800,
+      "side": "MOUZ NXT",
+      "game": "Counter-Strike: Butterfly vs MOUZ NXT",
+      "startTs": 1796234400,
       "bt": "moneyline",
       "n": 1
     },
