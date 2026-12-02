@@ -1,8 +1,35 @@
 {
   "source": "whale",
-  "ts": 1796252936,
-  "updatedAt": "Wed Dec 2 \u00b7 3:08 PM PT",
+  "ts": 1796254167,
+  "updatedAt": "Wed Dec 2 \u00b7 3:29 PM PT",
   "picks": [
+    {
+      "ticker": "KXNBAGAME-26DEC02DENPHI-PHI",
+      "yesNo": "Yes",
+      "side": "76ers",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
+      "yesNo": "Yes",
+      "side": "Nuggets",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC02DENPHI-229",
+      "yesNo": "No",
+      "side": "Under 228.5",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "total",
+      "n": 2
+    },
     {
       "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
       "yesNo": "Yes",
@@ -28,7 +55,7 @@
       "game": "Detroit Pistons vs Memphis Grizzlies",
       "startTs": 1796256000,
       "bt": "spread",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXNBASPREAD-26DEC02MINLAC-MIN5",
@@ -55,24 +82,6 @@
       "game": "LA Clippers vs Minnesota Timberwolves",
       "startTs": 1796268600,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02DENPHI-PHI",
-      "yesNo": "Yes",
-      "side": "76ers",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
-      "yesNo": "Yes",
-      "side": "Nuggets",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -265,8 +274,35 @@
       "n": 1
     },
     {
-      "ticker": "KXBRASILEIROGAME-26DEC02CRUINT-CRU",
+      "ticker": "KXNBATOTAL-26DEC02SACPHX-220",
       "yesNo": "Yes",
+      "side": "Over 219.5",
+      "game": "Phoenix Suns vs Sacramento Kings",
+      "startTs": 1796263200,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC030600SAWGL-GL",
+      "yesNo": "Yes",
+      "side": "GamerLegion",
+      "game": "Counter-Strike: GamerLegion vs SAW",
+      "startTs": 1796295600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC030600SAWGL-SAW",
+      "yesNo": "Yes",
+      "side": "SAW",
+      "game": "Counter-Strike: GamerLegion vs SAW",
+      "startTs": 1796295600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXBRASILEIROGAME-26DEC02CRUINT-CRU",
+      "yesNo": "No",
       "side": "Cruzeiro EC not to win",
       "game": "Cruzeiro vs Internacional",
       "startTs": 1796257800,
@@ -301,29 +337,11 @@
       "n": 1
     },
     {
-      "ticker": "KXNBATOTAL-26DEC02SACPHX-220",
-      "yesNo": "Yes",
-      "side": "Over 219.5",
-      "game": "Phoenix Suns vs Sacramento Kings",
-      "startTs": 1796263200,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXVALORANTGAME-26DEC031330CGNMIR-CGN",
       "yesNo": "Yes",
       "side": "CGN Esports",
       "game": "MIR vs CGN Esports",
       "startTs": 1796322600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
-      "yesNo": "Yes",
-      "side": "Spurs",
-      "game": "San Antonio Spurs vs Toronto Raptors",
-      "startTs": 1796259600,
       "bt": "moneyline",
       "n": 1
     },
@@ -347,7 +365,7 @@
     },
     {
       "ticker": "KXBRASILEIROGAME-26DEC02SANBOT-BOT",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Botafogo FR not to win",
       "game": "Santos vs Botafogo",
       "startTs": 1796257800,
@@ -418,10 +436,10 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC030600SAWGL-GL",
+      "ticker": "KXCS2GAME-26DEC030600EYEBIG-BIG",
       "yesNo": "Yes",
-      "side": "GamerLegion",
-      "game": "Counter-Strike: GamerLegion vs SAW",
+      "side": "BIG",
+      "game": "Counter-Strike: BIG vs EYEBALLERS",
       "startTs": 1796295600,
       "bt": "moneyline",
       "n": 1
