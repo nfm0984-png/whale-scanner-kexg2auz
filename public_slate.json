@@ -1,88 +1,16 @@
 {
   "source": "whale",
-  "ts": 1796180410,
-  "updatedAt": "Tue Dec 1 \u00b7 7:00 PM PT",
+  "ts": 1796183132,
+  "updatedAt": "Tue Dec 1 \u00b7 7:45 PM PT",
   "picks": [
     {
-      "ticker": "KXNBAGAME-26DEC01ATLMIA-ATL",
+      "ticker": "KXNBAGAME-26DEC01TORHOU-TOR",
       "yesNo": "Yes",
-      "side": "Hawks",
-      "game": "Miami Heat vs Atlanta Hawks",
-      "startTs": 1796171400,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC01ATLMIA-MIA",
-      "yesNo": "Yes",
-      "side": "Heat",
-      "game": "Miami Heat vs Atlanta Hawks",
-      "startTs": 1796171400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01ATLMIA-MIA5",
-      "yesNo": "Yes",
-      "side": "Miami wins by over 4.5 points",
-      "game": "Miami Heat vs Atlanta Hawks",
-      "startTs": 1796171400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01ATLMIA-MIA2",
-      "yesNo": "No",
-      "side": "Hawks +1.5",
-      "game": "Miami Heat vs Atlanta Hawks",
-      "startTs": 1796171400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01ATLMIA-MIA4",
-      "yesNo": "Yes",
-      "side": "Miami wins by over 3.5 points",
-      "game": "Miami Heat vs Atlanta Hawks",
-      "startTs": 1796171400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC01NYKCHI-NYK",
-      "yesNo": "Yes",
-      "side": "Knicks",
-      "game": "Chicago Bulls vs New York Knicks",
-      "startTs": 1796173200,
+      "side": "Raptors",
+      "game": "Houston Rockets vs Toronto Raptors",
+      "startTs": 1796175000,
       "bt": "moneyline",
       "n": 3
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC01NYKCHI-CHI",
-      "yesNo": "Yes",
-      "side": "Bulls",
-      "game": "Chicago Bulls vs New York Knicks",
-      "startTs": 1796173200,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01NYKCHI-NYK8",
-      "yesNo": "Yes",
-      "side": "New York wins by over 7.5 points",
-      "game": "Chicago Bulls vs New York Knicks",
-      "startTs": 1796173200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01NYKCHI-NYK9",
-      "yesNo": "Yes",
-      "side": "New York wins by over 8.5 points",
-      "game": "Chicago Bulls vs New York Knicks",
-      "startTs": 1796173200,
-      "bt": "spread",
-      "n": 1
     },
     {
       "ticker": "KXNBAGAME-26DEC01TORHOU-HOU",
@@ -91,32 +19,14 @@
       "game": "Houston Rockets vs Toronto Raptors",
       "startTs": 1796175000,
       "bt": "moneyline",
-      "n": 1
+      "n": 3
     },
     {
       "ticker": "KXNBASPREAD-26DEC01TORHOU-HOU6",
-      "yesNo": "Yes",
-      "side": "Houston wins by over 5.5 points",
+      "yesNo": "No",
+      "side": "Raptors +5.5",
       "game": "Houston Rockets vs Toronto Raptors",
       "startTs": 1796175000,
-      "bt": "spread",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC01LACPHX-PHX",
-      "yesNo": "Yes",
-      "side": "Suns",
-      "game": "Phoenix Suns vs LA Clippers",
-      "startTs": 1796176800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01LACPHX-PHX7",
-      "yesNo": "Yes",
-      "side": "Phoenix wins by over 6.5 points",
-      "game": "Phoenix Suns vs LA Clippers",
-      "startTs": 1796176800,
       "bt": "spread",
       "n": 1
     },
@@ -127,7 +37,7 @@
       "game": "Portland Trail Blazers vs Minnesota Timberwolves",
       "startTs": 1796184000,
       "bt": "moneyline",
-      "n": 1
+      "n": 3
     },
     {
       "ticker": "KXNBAGAME-26DEC01MINPOR-POR",
@@ -157,24 +67,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNHLGAME-26DEC01BUFEDM-EDM",
-      "yesNo": "Yes",
-      "side": "Oilers",
-      "game": "Edmonton Oilers vs Buffalo Sabres",
-      "startTs": 1796173200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLTOTAL-26DEC01BUFEDM-7",
-      "yesNo": "Yes",
-      "side": "Over 6.5",
-      "game": "Edmonton Oilers vs Buffalo Sabres",
-      "startTs": 1796173200,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26DEC0206301WINAUR-AUR",
       "yesNo": "Yes",
       "side": "Aurora Gaming",
@@ -193,13 +85,40 @@
       "n": 2
     },
     {
-      "ticker": "KXNHLGAME-26DEC01DALSEA-DAL",
+      "ticker": "KXNBAGAME-26DEC01LACPHX-PHX",
       "yesNo": "Yes",
-      "side": "Stars",
-      "game": "Seattle Kraken vs Dallas Stars",
-      "startTs": 1796179200,
+      "side": "Suns",
+      "game": "Phoenix Suns vs LA Clippers",
+      "startTs": 1796176800,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC01LACPHX-PHX7",
+      "yesNo": "Yes",
+      "side": "Phoenix wins by over 6.5 points",
+      "game": "Phoenix Suns vs LA Clippers",
+      "startTs": 1796176800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC01UTAGSW-GSW5",
+      "yesNo": "No",
+      "side": "Jazz +4.5",
+      "game": "Golden State Warriors vs Utah Jazz",
+      "startTs": 1796180400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26DEC01BUFEDM-EDM",
+      "yesNo": "Yes",
+      "side": "Oilers",
+      "game": "Edmonton Oilers vs Buffalo Sabres",
+      "startTs": 1796173200,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -236,24 +155,6 @@
       "startTs": 1796202000,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXNHLGAME-26DEC01MINANA-ANA",
-      "yesNo": "Yes",
-      "side": "Ducks",
-      "game": "Anaheim Ducks vs Minnesota Wild",
-      "startTs": 1796180400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLTOTAL-26DEC01MINANA-7",
-      "yesNo": "No",
-      "side": "Under 6.5",
-      "game": "Anaheim Ducks vs Minnesota Wild",
-      "startTs": 1796180400,
-      "bt": "total",
-      "n": 1
     },
     {
       "ticker": "KXNFLGAME-26DEC06BUFNE-BUF",
@@ -337,6 +238,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26DEC01UTAGSW-UTA",
+      "yesNo": "Yes",
+      "side": "Jazz",
+      "game": "Golden State Warriors vs Utah Jazz",
+      "startTs": 1796180400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
       "yesNo": "Yes",
       "side": "Spurs",
@@ -400,6 +310,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC012300G2VIT-VIT",
+      "yesNo": "Yes",
+      "side": "Vitality",
+      "game": "Counter-Strike: Vitality vs G2",
+      "startTs": 1796184000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC020400ASTTS-TS",
       "yesNo": "Yes",
       "side": "Spirit",
@@ -442,6 +361,15 @@
       "game": "Seattle Seahawks vs Dallas Cowboys",
       "startTs": 1796692500,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLTOTAL-26DEC01BUFEDM-7",
+      "yesNo": "Yes",
+      "side": "Over 6.5",
+      "game": "Edmonton Oilers vs Buffalo Sabres",
+      "startTs": 1796173200,
+      "bt": "total",
       "n": 1
     }
   ]
