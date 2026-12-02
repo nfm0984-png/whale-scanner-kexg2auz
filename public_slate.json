@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796184926,
-  "updatedAt": "Tue Dec 1 \u00b7 8:15 PM PT",
+  "ts": 1796185066,
+  "updatedAt": "Tue Dec 1 \u00b7 8:17 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC01MINPOR-MIN",
@@ -22,12 +22,66 @@
       "n": 1
     },
     {
+      "ticker": "KXNBASPREAD-26DEC01MINPOR-POR5",
+      "yesNo": "No",
+      "side": "Timberwolves +4.5",
+      "game": "Portland Trail Blazers vs Minnesota Timberwolves",
+      "startTs": 1796184000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNBATOTAL-26DEC01MINPOR-220",
       "yesNo": "No",
       "side": "Under 219.5",
       "game": "Portland Trail Blazers vs Minnesota Timberwolves",
       "startTs": 1796184000,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC01LACPHX-PHX",
+      "yesNo": "Yes",
+      "side": "Suns",
+      "game": "Phoenix Suns vs LA Clippers",
+      "startTs": 1796176800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC01LACPHX-LAC",
+      "yesNo": "Yes",
+      "side": "Clippers",
+      "game": "Phoenix Suns vs LA Clippers",
+      "startTs": 1796176800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC01LACPHX-PHX7",
+      "yesNo": "Yes",
+      "side": "Phoenix wins by over 6.5 points",
+      "game": "Phoenix Suns vs LA Clippers",
+      "startTs": 1796176800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC020400NEMIBB-BB",
+      "yesNo": "Yes",
+      "side": "BetBoom Team",
+      "game": "Counter-Strike: BetBoom Team vs Nemiga",
+      "startTs": 1796202000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC020400NEMIBB-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: BetBoom Team vs Nemiga",
+      "startTs": 1796202000,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -49,24 +103,6 @@
       "n": 2
     },
     {
-      "ticker": "KXNBAGAME-26DEC01LACPHX-LAC",
-      "yesNo": "Yes",
-      "side": "Clippers",
-      "game": "Phoenix Suns vs LA Clippers",
-      "startTs": 1796176800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01LACPHX-PHX7",
-      "yesNo": "Yes",
-      "side": "Phoenix wins by over 6.5 points",
-      "game": "Phoenix Suns vs LA Clippers",
-      "startTs": 1796176800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNBASPREAD-26DEC01UTAGSW-GSW5",
       "yesNo": "No",
       "side": "Jazz +4.5",
@@ -85,128 +121,11 @@
       "n": 2
     },
     {
-      "ticker": "KXCS2GAME-26DEC020400NEMIBB-BB",
-      "yesNo": "Yes",
-      "side": "BetBoom Team",
-      "game": "Counter-Strike: BetBoom Team vs Nemiga",
-      "startTs": 1796202000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC020400NEMIBB-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: BetBoom Team vs Nemiga",
-      "startTs": 1796202000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26DEC020630100TFAL-100T",
       "yesNo": "Yes",
       "side": "100 Thieves",
       "game": "Counter-Strike: Team Falcons vs 100 Thieves",
       "startTs": 1796211000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC01UTAGSW-UTA",
-      "yesNo": "Yes",
-      "side": "Jazz",
-      "game": "Golden State Warriors vs Utah Jazz",
-      "startTs": 1796180400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC01UTAGSW-GSW",
-      "yesNo": "Yes",
-      "side": "Warriors",
-      "game": "Golden State Warriors vs Utah Jazz",
-      "startTs": 1796180400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLGAME-26DEC01MINANA-ANA",
-      "yesNo": "Yes",
-      "side": "Ducks",
-      "game": "Anaheim Ducks vs Minnesota Wild",
-      "startTs": 1796180400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLTOTAL-26DEC01MINANA-7",
-      "yesNo": "No",
-      "side": "Under 6.5",
-      "game": "Anaheim Ducks vs Minnesota Wild",
-      "startTs": 1796180400,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC06BUFNE-BUF",
-      "yesNo": "Yes",
-      "side": "Bills",
-      "game": "New England Patriots vs Buffalo Bills",
-      "startTs": 1796592300,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
-      "yesNo": "Yes",
-      "side": "Buffalo wins by over 9.5 points",
-      "game": "New England Patriots vs Buffalo Bills",
-      "startTs": 1796592300,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
-      "yesNo": "No",
-      "side": "Patriots +9.5",
-      "game": "New England Patriots vs Buffalo Bills",
-      "startTs": 1796592300,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC06JACCHI-CHI",
-      "yesNo": "Yes",
-      "side": "Bears",
-      "game": "Chicago Bears vs Jacksonville Jaguars",
-      "startTs": 1796580000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
-      "yesNo": "Yes",
-      "side": "Jaguars",
-      "game": "Chicago Bears vs Jacksonville Jaguars",
-      "startTs": 1796580000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC06WASTEN-WAS",
-      "yesNo": "Yes",
-      "side": "Commanders",
-      "game": "Tennessee Titans vs Washington Commanders",
-      "startTs": 1796580000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC06WASTEN-TEN",
-      "yesNo": "Yes",
-      "side": "Titans",
-      "game": "Tennessee Titans vs Washington Commanders",
-      "startTs": 1796580000,
       "bt": "moneyline",
       "n": 1
     },
@@ -220,11 +139,11 @@
       "n": 1
     },
     {
-      "ticker": "KXLALIGAGAME-26DEC05BARRCC-BAR",
+      "ticker": "KXNHLGAME-26DEC01MINANA-ANA",
       "yesNo": "Yes",
-      "side": "FC Barcelona to win",
-      "game": "Barcelona vs Celta Vigo",
-      "startTs": 1796500800,
+      "side": "Ducks",
+      "game": "Anaheim Ducks vs Minnesota Wild",
+      "startTs": 1796180400,
       "bt": "moneyline",
       "n": 1
     },
@@ -238,15 +157,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAMBGAME-26DEC05TXSTHOU-HOU",
-      "yesNo": "Yes",
-      "side": "Houston Cougars",
-      "game": "Houston Cougars vs Texas State Bobcats",
-      "startTs": 1796509800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXEPLTOTAL-26DEC02AVLEVE-3",
       "yesNo": "Yes",
       "side": "Over 2.5",
@@ -256,11 +166,11 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC020400NEMIBB-BB",
+      "ticker": "KXNCAAMBGAME-26DEC05TXSTHOU-HOU",
       "yesNo": "Yes",
-      "side": "BetBoom Team",
-      "game": "Counter-Strike: BetBoom Team vs Nemiga",
-      "startTs": 1796202000,
+      "side": "Houston Cougars",
+      "game": "Houston Cougars vs Texas State Bobcats",
+      "startTs": 1796509800,
       "bt": "moneyline",
       "n": 1
     },
@@ -328,30 +238,30 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26DEC06CINCLE-CIN",
+      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
       "yesNo": "Yes",
-      "side": "Bengals",
-      "game": "Cleveland Browns vs Cincinnati Bengals",
+      "side": "Jaguars",
+      "game": "Chicago Bears vs Jacksonville Jaguars",
       "startTs": 1796580000,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC02MCILEE-MCI",
+      "ticker": "KXNFLGAME-26DEC06WASTEN-TEN",
       "yesNo": "Yes",
-      "side": "Manchester City FC to win",
-      "game": "Manchester City FC vs Leeds United FC",
-      "startTs": 1796239800,
+      "side": "Titans",
+      "game": "Tennessee Titans vs Washington Commanders",
+      "startTs": 1796580000,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXLALIGAGAME-26DEC02BARATM-BAR",
-      "yesNo": "Yes",
-      "side": "FC Barcelona to win",
-      "game": "Barcelona vs Atl\u00e9tico Madrid",
-      "startTs": 1796243400,
-      "bt": "moneyline",
+      "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
+      "yesNo": "No",
+      "side": "Patriots +9.5",
+      "game": "New England Patriots vs Buffalo Bills",
+      "startTs": 1796592300,
+      "bt": "spread",
       "n": 1
     },
     {
