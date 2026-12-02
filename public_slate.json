@@ -1,68 +1,59 @@
 {
   "source": "whale",
-  "ts": 1796185066,
-  "updatedAt": "Tue Dec 1 \u00b7 8:17 PM PT",
+  "ts": 1796191602,
+  "updatedAt": "Tue Dec 1 \u00b7 10:06 PM PT",
   "picks": [
     {
-      "ticker": "KXNBAGAME-26DEC01MINPOR-MIN",
+      "ticker": "KXNBAGAME-26DEC01MINPOR-POR",
       "yesNo": "Yes",
-      "side": "Timberwolves",
+      "side": "Trail Blazers",
       "game": "Portland Trail Blazers vs Minnesota Timberwolves",
       "startTs": 1796184000,
       "bt": "moneyline",
-      "n": 3
+      "n": 1
     },
     {
-      "ticker": "KXNBASPREAD-26DEC01MINPOR-POR4",
-      "yesNo": "No",
-      "side": "Timberwolves +3.5",
+      "ticker": "KXNBASPREAD-26DEC01MINPOR-POR3",
+      "yesNo": "Yes",
+      "side": "Portland wins by over 2.5 points",
       "game": "Portland Trail Blazers vs Minnesota Timberwolves",
       "startTs": 1796184000,
       "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNBASPREAD-26DEC01MINPOR-POR5",
+      "ticker": "KXNBASPREAD-26DEC01MINPOR-MIN2",
       "yesNo": "No",
-      "side": "Timberwolves +4.5",
+      "side": "Blazers +1.5",
       "game": "Portland Trail Blazers vs Minnesota Timberwolves",
       "startTs": 1796184000,
       "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNBATOTAL-26DEC01MINPOR-220",
+      "ticker": "KXNBASPREAD-26DEC01MINPOR-MIN5",
       "yesNo": "No",
-      "side": "Under 219.5",
+      "side": "Blazers +4.5",
       "game": "Portland Trail Blazers vs Minnesota Timberwolves",
       "startTs": 1796184000,
-      "bt": "total",
+      "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC01LACPHX-PHX",
+      "ticker": "KXNBASPREAD-26DEC01MINPOR-POR2",
       "yesNo": "Yes",
-      "side": "Suns",
-      "game": "Phoenix Suns vs LA Clippers",
-      "startTs": 1796176800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC01LACPHX-LAC",
-      "yesNo": "Yes",
-      "side": "Clippers",
-      "game": "Phoenix Suns vs LA Clippers",
-      "startTs": 1796176800,
-      "bt": "moneyline",
+      "side": "Portland wins by over 1.5 points",
+      "game": "Portland Trail Blazers vs Minnesota Timberwolves",
+      "startTs": 1796184000,
+      "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNBASPREAD-26DEC01LACPHX-PHX7",
+      "ticker": "KXNBASPREAD-26DEC01MINPOR-POR9",
       "yesNo": "Yes",
-      "side": "Phoenix wins by over 6.5 points",
-      "game": "Phoenix Suns vs LA Clippers",
-      "startTs": 1796176800,
+      "side": "Portland wins by over 8.5 points",
+      "game": "Portland Trail Blazers vs Minnesota Timberwolves",
+      "startTs": 1796184000,
       "bt": "spread",
       "n": 1
     },
@@ -81,6 +72,24 @@
       "side": "Nemiga",
       "game": "Counter-Strike: BetBoom Team vs Nemiga",
       "startTs": 1796202000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC020630100TFAL-FAL",
+      "yesNo": "Yes",
+      "side": "Team Falcons",
+      "game": "Counter-Strike: Team Falcons vs 100 Thieves",
+      "startTs": 1796211000,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC020630100TFAL-100T",
+      "yesNo": "Yes",
+      "side": "100 Thieves",
+      "game": "Counter-Strike: Team Falcons vs 100 Thieves",
+      "startTs": 1796211000,
       "bt": "moneyline",
       "n": 1
     },
@@ -103,15 +112,6 @@
       "n": 2
     },
     {
-      "ticker": "KXNBASPREAD-26DEC01UTAGSW-GSW5",
-      "yesNo": "No",
-      "side": "Jazz +4.5",
-      "game": "Golden State Warriors vs Utah Jazz",
-      "startTs": 1796180400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
       "side": "Wake Forest",
@@ -121,31 +121,13 @@
       "n": 2
     },
     {
-      "ticker": "KXCS2GAME-26DEC020630100TFAL-100T",
-      "yesNo": "Yes",
-      "side": "100 Thieves",
-      "game": "Counter-Strike: Team Falcons vs 100 Thieves",
-      "startTs": 1796211000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26DEC012300FUTMOUZ-MOUZ",
       "yesNo": "Yes",
       "side": "MOUZ",
       "game": "Counter-Strike: MOUZ vs FUT Esports",
       "startTs": 1796184000,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLGAME-26DEC01MINANA-ANA",
-      "yesNo": "Yes",
-      "side": "Ducks",
-      "game": "Anaheim Ducks vs Minnesota Wild",
-      "startTs": 1796180400,
-      "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
@@ -166,12 +148,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAMBGAME-26DEC05TXSTHOU-HOU",
+      "ticker": "KXBRASILEIROTOTAL-26DEC02VDGVIT-3",
       "yesNo": "Yes",
-      "side": "Houston Cougars",
-      "game": "Houston Cougars vs Texas State Bobcats",
-      "startTs": 1796509800,
-      "bt": "moneyline",
+      "side": "Over 2.5",
+      "game": "Vasco da Gama vs Vit\u00f3ria",
+      "startTs": 1796257800,
+      "bt": "total",
       "n": 1
     },
     {
@@ -202,15 +184,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC01MINPOR-POR",
-      "yesNo": "Yes",
-      "side": "Trail Blazers",
-      "game": "Portland Trail Blazers vs Minnesota Timberwolves",
-      "startTs": 1796184000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26DEC020630NIPFURIA-NIP",
       "yesNo": "Yes",
       "side": "NIP",
@@ -220,20 +193,11 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC012300G2VIT-VIT",
+      "ticker": "KXCS2GAME-26DEC020600NXSICE-ICE",
       "yesNo": "Yes",
-      "side": "Vitality",
-      "game": "Counter-Strike: Vitality vs G2",
-      "startTs": 1796184000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC020400ASTTS-TS",
-      "yesNo": "Yes",
-      "side": "Spirit",
-      "game": "Counter-Strike: Spirit vs Astralis",
-      "startTs": 1796202000,
+      "side": "Inner Circle Esports",
+      "game": "Counter-Strike: Inner Circle Esports vs Nexus",
+      "startTs": 1796209200,
       "bt": "moneyline",
       "n": 1
     },
@@ -271,6 +235,15 @@
       "game": "Seattle Seahawks vs Dallas Cowboys",
       "startTs": 1796692500,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC02RAQOLI-RAQ",
+      "yesNo": "Yes",
+      "side": "Leo Raquillet",
+      "game": "Hersonissos 5: Leo Raquillet vs Yshai Oliel",
+      "startTs": 1796198400,
+      "bt": "moneyline",
       "n": 1
     }
   ]
