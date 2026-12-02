@@ -1,8 +1,35 @@
 {
   "source": "whale",
-  "ts": 1796237575,
-  "updatedAt": "Wed Dec 2 \u00b7 10:52 AM PT",
+  "ts": 1796237879,
+  "updatedAt": "Wed Dec 2 \u00b7 10:57 AM PT",
   "picks": [
+    {
+      "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
+      "yesNo": "Yes",
+      "side": "Grizzlies",
+      "game": "Detroit Pistons vs Memphis Grizzlies",
+      "startTs": 1796256000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC02MEMDET-DET7",
+      "yesNo": "Yes",
+      "side": "Detroit wins by over 6.5 points",
+      "game": "Detroit Pistons vs Memphis Grizzlies",
+      "startTs": 1796256000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC02MEMDET-DET5",
+      "yesNo": "No",
+      "side": "Grizzlies +4.5",
+      "game": "Detroit Pistons vs Memphis Grizzlies",
+      "startTs": 1796256000,
+      "bt": "spread",
+      "n": 1
+    },
     {
       "ticker": "KXEPLGAME-26DEC02NEWMUN-NEW",
       "yesNo": "Yes",
@@ -64,33 +91,6 @@
       "game": "Chelsea vs Crystal Palace",
       "startTs": 1796239800,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
-      "yesNo": "Yes",
-      "side": "Grizzlies",
-      "game": "Detroit Pistons vs Memphis Grizzlies",
-      "startTs": 1796256000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC02MEMDET-DET7",
-      "yesNo": "Yes",
-      "side": "Detroit wins by over 6.5 points",
-      "game": "Detroit Pistons vs Memphis Grizzlies",
-      "startTs": 1796256000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC02MEMDET-DET5",
-      "yesNo": "No",
-      "side": "Grizzlies +4.5",
-      "game": "Detroit Pistons vs Memphis Grizzlies",
-      "startTs": 1796256000,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -499,11 +499,11 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2MAP-26DEC021300MOUZNBTF-1-BTF",
+      "ticker": "KXCOPPAITALIAGAME-26DEC02COMCRE-COM",
       "yesNo": "Yes",
-      "side": "Butterfly",
-      "game": "Counter-Strike: Butterfly vs MOUZ NXT",
-      "startTs": 1796234400,
+      "side": "Como 1907 to win",
+      "game": "Como vs Cremonese",
+      "startTs": 1796241600,
       "bt": "moneyline",
       "n": 1
     },
@@ -544,6 +544,24 @@
       "n": 1
     },
     {
+      "ticker": "KXMLSTOTAL-26DEC02STLLAFC-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "St. Louis CITY SC vs LAFC",
+      "startTs": 1796261400,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC021300LYNXPARI-1-PARI",
+      "yesNo": "Yes",
+      "side": "PARIVISION",
+      "game": "PARIVISION vs Team Lynx",
+      "startTs": 1796234400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLSPREAD-26DEC07DALSEA-SEA7",
       "yesNo": "No",
       "side": "Cowboys +6.5",
@@ -566,6 +584,15 @@
       "yesNo": "Yes",
       "side": "Samuel Heredia",
       "game": "Bogota 2: Samuel Heredia vs Stefan Haita",
+      "startTs": 1796234400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC021300MOUZNBTF-MOUZN",
+      "yesNo": "Yes",
+      "side": "MOUZ NXT",
+      "game": "Counter-Strike: Butterfly vs MOUZ NXT",
       "startTs": 1796234400,
       "bt": "moneyline",
       "n": 1
