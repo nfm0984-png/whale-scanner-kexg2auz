@@ -1,21 +1,12 @@
 {
   "source": "whale",
-  "ts": 1796244375,
-  "updatedAt": "Wed Dec 2 \u00b7 12:46 PM PT",
+  "ts": 1796244857,
+  "updatedAt": "Wed Dec 2 \u00b7 12:54 PM PT",
   "picks": [
     {
       "ticker": "KXEPLTOTAL-26DEC02MCILEE-4",
       "yesNo": "No",
       "side": "Under 3.5",
-      "game": "Manchester City FC vs Leeds United FC - More Markets",
-      "startTs": 1796239800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26DEC02MCILEE-5",
-      "yesNo": "No",
-      "side": "Under 4.5",
       "game": "Manchester City FC vs Leeds United FC - More Markets",
       "startTs": 1796239800,
       "bt": "total",
@@ -122,7 +113,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC02BOUBRI-BRI",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Brighton & Hove Albion FC not to win",
       "game": "AFC Bournemouth vs Brighton & Hove Albion FC",
       "startTs": 1796242500,
@@ -184,7 +175,16 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC02ORLDAL-DAL",
+      "ticker": "KXNBAREB-26DEC02ORLDAL-ORLABLACK0-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Dallas Mavericks vs Orlando Magic",
+      "startTs": 1796259600,
+      "bt": "prop",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02INDATL-ATL",
       "yesNo": "Yes",
       "side": "Mavericks",
       "game": "Dallas Mavericks vs Orlando Magic",
@@ -208,7 +208,43 @@
       "game": "Liverpool vs Sunderland",
       "startTs": 1796239800,
       "bt": "spread",
-      "n": 2
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC02NEWMUN-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Newcastle United FC vs Manchester United FC",
+      "startTs": 1796242500,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26DEC02BARATM-BAR",
+      "yesNo": "Yes",
+      "side": "FC Barcelona to win",
+      "game": "Barcelona vs Atl\u00e9tico Madrid",
+      "startTs": 1796243400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGATOTAL-26DEC02BARATM-4",
+      "yesNo": "Yes",
+      "side": "Over 3.5",
+      "game": "Barcelona vs Atl\u00e9tico Madrid",
+      "startTs": 1796243400,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC03KCLAR-KC",
+      "yesNo": "Yes",
+      "side": "Chiefs",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -337,6 +373,24 @@
       "n": 1
     },
     {
+      "ticker": "KXCOPADELREYGAME-26DEC02MIRLEG-MIR",
+      "yesNo": "Yes",
+      "side": "CD Mirand\u00e9s to win",
+      "game": "Mirand\u00e9s vs Legan\u00e9s",
+      "startTs": 1796238000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCOPADELREYGAME-26DEC02MIRLEG-LEG",
+      "yesNo": "Yes",
+      "side": "CD Legan\u00e9s to win",
+      "game": "Mirand\u00e9s vs Legan\u00e9s",
+      "startTs": 1796238000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC022300100TMOUZ-MOUZ",
       "yesNo": "Yes",
       "side": "MOUZ",
@@ -369,6 +423,15 @@
       "side": "Aston Villa FC to win",
       "game": "Aston Villa FC vs Crystal Palace FC",
       "startTs": 1796482800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXBRASILEIROGAME-26DEC02CRUINT-CRU",
+      "yesNo": "Yes",
+      "side": "Cruzeiro EC not to win",
+      "game": "Cruzeiro vs Internacional",
+      "startTs": 1796257800,
       "bt": "moneyline",
       "n": 1
     },
@@ -472,11 +535,11 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC021300MOUZNBTF-MOUZN",
+      "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
       "yesNo": "Yes",
-      "side": "MOUZ NXT",
-      "game": "Counter-Strike: Butterfly vs MOUZ NXT",
-      "startTs": 1796234400,
+      "side": "Chelsea FC to win",
+      "game": "Chelsea vs Crystal Palace",
+      "startTs": 1796239800,
       "bt": "moneyline",
       "n": 1
     },
