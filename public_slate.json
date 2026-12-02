@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796238466,
-  "updatedAt": "Wed Dec 2 \u00b7 11:07 AM PT",
+  "ts": 1796238631,
+  "updatedAt": "Wed Dec 2 \u00b7 11:10 AM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
@@ -109,7 +109,7 @@
       "game": "Manchester City FC vs Leeds United FC",
       "startTs": 1796239800,
       "bt": "moneyline",
-      "n": 3
+      "n": 4
     },
     {
       "ticker": "KXEPLGAME-26DEC02MCILEE-MCI",
@@ -126,42 +126,6 @@
       "side": "Over 3.5",
       "game": "Manchester City FC vs Leeds United FC",
       "startTs": 1796239800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
-      "yesNo": "Yes",
-      "side": "Real Madrid CF not to win",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGAGAME-26DEC02RSORMA-TIE",
-      "yesNo": "Yes",
-      "side": "DRAW",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGASPREAD-26DEC02RSORMA-RMA2",
-      "yesNo": "Yes",
-      "side": "Real Madrid CF - More Markets wins by over 1.5",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
-      "bt": "spread",
-      "n": 2
-    },
-    {
-      "ticker": "KXLALIGATOTAL-26DEC02RSORMA-4",
-      "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
       "bt": "total",
       "n": 1
     },
@@ -211,6 +175,51 @@
       "n": 2
     },
     {
+      "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
+      "yesNo": "Yes",
+      "side": "Real Madrid CF not to win",
+      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXLALIGAGAME-26DEC02RSORMA-TIE",
+      "yesNo": "Yes",
+      "side": "DRAW",
+      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGASPREAD-26DEC02RSORMA-RMA2",
+      "yesNo": "Yes",
+      "side": "Real Madrid CF - More Markets wins by over 1.5",
+      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGATOTAL-26DEC02RSORMA-4",
+      "yesNo": "Yes",
+      "side": "Over 3.5",
+      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGATOTAL-26DEC02RSORMA-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
       "yesNo": "Yes",
       "side": "Celtics",
@@ -220,12 +229,48 @@
       "n": 1
     },
     {
+      "ticker": "KXEPLTOTAL-26DEC02BOUBRI-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "AFC Bournemouth vs Brighton & Hove Albion FC - More Markets",
+      "startTs": 1796242500,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC02BOUBRI-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "AFC Bournemouth vs Brighton & Hove Albion FC - More Markets",
+      "startTs": 1796242500,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26DEC02INDATL-ATL",
       "yesNo": "Yes",
       "side": "Hawks",
       "game": "Atlanta Hawks vs Indiana Pacers",
       "startTs": 1796259600,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02BREARS-ARS",
+      "yesNo": "Yes",
+      "side": "Arsenal FC not to win",
+      "game": "Brentford vs Arsenal",
+      "startTs": 1796242500,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC02BREARS-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Brentford vs Arsenal",
+      "startTs": 1796242500,
+      "bt": "total",
       "n": 1
     },
     {
@@ -292,29 +337,11 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLTOTAL-26DEC02BOUBRI-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "AFC Bournemouth vs Brighton & Hove Albion FC - More Markets",
-      "startTs": 1796242500,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
       "yesNo": "Yes",
       "side": "Spurs",
       "game": "San Antonio Spurs vs Toronto Raptors",
       "startTs": 1796259600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC02BREARS-ARS",
-      "yesNo": "Yes",
-      "side": "Arsenal FC not to win",
-      "game": "Brentford vs Arsenal",
-      "startTs": 1796242500,
       "bt": "moneyline",
       "n": 1
     },
@@ -472,6 +499,24 @@
       "n": 1
     },
     {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC02VILJAN-JAN",
+      "yesNo": "Yes",
+      "side": "Maxime Janvier",
+      "game": "Temuco: Gonzalo Villanueva vs Maxime Janvier",
+      "startTs": 1796229900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC02VILJAN-VIL",
+      "yesNo": "Yes",
+      "side": "Gonzalo Villanueva",
+      "game": "Temuco: Gonzalo Villanueva vs Maxime Janvier",
+      "startTs": 1796229900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC022300100TMOUZ-MOUZ",
       "yesNo": "Yes",
       "side": "MOUZ",
@@ -544,11 +589,20 @@
       "n": 1
     },
     {
-      "ticker": "KXATPCHALLENGERMATCH-26DEC02VILJAN-JAN",
+      "ticker": "KXCOPADELREYGAME-26DEC02CEUCAD-TIE",
       "yesNo": "Yes",
-      "side": "Maxime Janvier",
-      "game": "Temuco: Gonzalo Villanueva vs Maxime Janvier",
-      "startTs": 1796229900,
+      "side": "DRAW",
+      "game": "AD Ceuta FC vs C\u00e1diz CF",
+      "startTs": 1796232600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2MAP-26DEC021300MOUZNBTF-1-BTF",
+      "yesNo": "Yes",
+      "side": "Butterfly",
+      "game": "Counter-Strike: Butterfly vs MOUZ NXT",
+      "startTs": 1796234400,
       "bt": "moneyline",
       "n": 1
     },
@@ -607,19 +661,19 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC021300PLATAUR-1-AUR",
+      "ticker": "KXATPCHALLENGERMATCH-26DEC02HERHAI-HER",
       "yesNo": "Yes",
-      "side": "Aurora",
-      "game": "Aurora vs PlayTime",
+      "side": "Samuel Heredia",
+      "game": "Bogota 2: Samuel Heredia vs Stefan Haita",
       "startTs": 1796234400,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC021300MOUZNBTF-MOUZN",
+      "ticker": "KXDOTA2MAP-26DEC021300PLATAUR-1-AUR",
       "yesNo": "Yes",
-      "side": "MOUZ NXT",
-      "game": "Counter-Strike: Butterfly vs MOUZ NXT",
+      "side": "Aurora",
+      "game": "Aurora vs PlayTime",
       "startTs": 1796234400,
       "bt": "moneyline",
       "n": 1
