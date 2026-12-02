@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796238207,
-  "updatedAt": "Wed Dec 2 \u00b7 11:03 AM PT",
+  "ts": 1796238466,
+  "updatedAt": "Wed Dec 2 \u00b7 11:07 AM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
@@ -58,6 +58,15 @@
       "n": 1
     },
     {
+      "ticker": "KXEPLTOTAL-26DEC02NEWMUN-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Newcastle United FC vs Manchester United FC",
+      "startTs": 1796242500,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
       "yesNo": "Yes",
       "side": "Chelsea FC to win",
@@ -90,6 +99,69 @@
       "side": "Over 2.5",
       "game": "Chelsea vs Crystal Palace",
       "startTs": 1796239800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02MCILEE-MCI",
+      "yesNo": "Yes",
+      "side": "Manchester City FC not to win",
+      "game": "Manchester City FC vs Leeds United FC",
+      "startTs": 1796239800,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02MCILEE-MCI",
+      "yesNo": "Yes",
+      "side": "Manchester City FC to win",
+      "game": "Manchester City FC vs Leeds United FC",
+      "startTs": 1796239800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC02MCILEE-4",
+      "yesNo": "Yes",
+      "side": "Over 3.5",
+      "game": "Manchester City FC vs Leeds United FC",
+      "startTs": 1796239800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
+      "yesNo": "Yes",
+      "side": "Real Madrid CF not to win",
+      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26DEC02RSORMA-TIE",
+      "yesNo": "Yes",
+      "side": "DRAW",
+      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGASPREAD-26DEC02RSORMA-RMA2",
+      "yesNo": "Yes",
+      "side": "Real Madrid CF - More Markets wins by over 1.5",
+      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
+      "bt": "spread",
+      "n": 2
+    },
+    {
+      "ticker": "KXLALIGATOTAL-26DEC02RSORMA-4",
+      "yesNo": "Yes",
+      "side": "Over 3.5",
+      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
       "bt": "total",
       "n": 1
     },
@@ -137,60 +209,6 @@
       "startTs": 1796239800,
       "bt": "spread",
       "n": 2
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC02MCILEE-MCI",
-      "yesNo": "Yes",
-      "side": "Manchester City FC not to win",
-      "game": "Manchester City FC vs Leeds United FC",
-      "startTs": 1796239800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC02MCILEE-MCI",
-      "yesNo": "Yes",
-      "side": "Manchester City FC to win",
-      "game": "Manchester City FC vs Leeds United FC",
-      "startTs": 1796239800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26DEC02MCILEE-4",
-      "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Manchester City FC vs Leeds United FC",
-      "startTs": 1796239800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
-      "yesNo": "Yes",
-      "side": "Real Madrid CF not to win",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGASPREAD-26DEC02RSORMA-RMA2",
-      "yesNo": "Yes",
-      "side": "Real Madrid CF - More Markets wins by over 1.5",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
-      "bt": "spread",
-      "n": 2
-    },
-    {
-      "ticker": "KXLALIGATOTAL-26DEC02RSORMA-4",
-      "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
-      "bt": "total",
-      "n": 1
     },
     {
       "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
@@ -274,6 +292,15 @@
       "n": 1
     },
     {
+      "ticker": "KXEPLTOTAL-26DEC02BOUBRI-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "AFC Bournemouth vs Brighton & Hove Albion FC - More Markets",
+      "startTs": 1796242500,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
       "yesNo": "Yes",
       "side": "Spurs",
@@ -350,15 +377,6 @@
       "yesNo": "Yes",
       "side": "Over 2.5",
       "game": "Aston Villa FC vs Everton FC",
-      "startTs": 1796242500,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26DEC02BOUBRI-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "AFC Bournemouth vs Brighton & Hove Albion FC - More Markets",
       "startTs": 1796242500,
       "bt": "total",
       "n": 1
@@ -526,15 +544,6 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2MAP-26DEC021300MOUZNBTF-1-BTF",
-      "yesNo": "Yes",
-      "side": "Butterfly",
-      "game": "Counter-Strike: Butterfly vs MOUZ NXT",
-      "startTs": 1796234400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXATPCHALLENGERMATCH-26DEC02VILJAN-JAN",
       "yesNo": "Yes",
       "side": "Maxime Janvier",
@@ -580,15 +589,6 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC021300LYNXPARI-1-PARI",
-      "yesNo": "Yes",
-      "side": "PARIVISION",
-      "game": "PARIVISION vs Team Lynx",
-      "startTs": 1796234400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLSPREAD-26DEC07DALSEA-SEA7",
       "yesNo": "No",
       "side": "Cowboys +6.5",
@@ -602,6 +602,24 @@
       "yesNo": "Yes",
       "side": "Real Madrid CF to win",
       "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC021300PLATAUR-1-AUR",
+      "yesNo": "Yes",
+      "side": "Aurora",
+      "game": "Aurora vs PlayTime",
+      "startTs": 1796234400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC021300MOUZNBTF-MOUZN",
+      "yesNo": "Yes",
+      "side": "MOUZ NXT",
+      "game": "Counter-Strike: Butterfly vs MOUZ NXT",
       "startTs": 1796234400,
       "bt": "moneyline",
       "n": 1
