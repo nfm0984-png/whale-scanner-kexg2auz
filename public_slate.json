@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796250283,
-  "updatedAt": "Wed Dec 2 \u00b7 2:24 PM PT",
+  "ts": 1796250393,
+  "updatedAt": "Wed Dec 2 \u00b7 2:26 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
@@ -109,15 +109,6 @@
       "game": "Boston Celtics vs Charlotte Hornets",
       "startTs": 1796257800,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGATOTAL-26DEC02BARATM-4",
-      "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Barcelona vs Atl\u00e9tico Madrid",
-      "startTs": 1796243400,
-      "bt": "total",
       "n": 1
     },
     {
@@ -256,8 +247,26 @@
       "n": 1
     },
     {
-      "ticker": "KXBRASILEIROGAME-26DEC02CRUINT-CRU",
+      "ticker": "KXLALIGASPREAD-26DEC02BARATM-BAR2",
       "yesNo": "Yes",
+      "side": "Barcelona wins by over 1.5",
+      "game": "Barcelona vs Atl\u00e9tico Madrid",
+      "startTs": 1796243400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGATOTAL-26DEC02BARATM-4",
+      "yesNo": "Yes",
+      "side": "Over 3.5",
+      "game": "Barcelona vs Atl\u00e9tico Madrid",
+      "startTs": 1796243400,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXBRASILEIROGAME-26DEC02CRUINT-CRU",
+      "yesNo": "No",
       "side": "Cruzeiro EC not to win",
       "game": "Cruzeiro vs Internacional",
       "startTs": 1796257800,
@@ -316,15 +325,6 @@
       "game": "San Antonio Spurs vs Toronto Raptors",
       "startTs": 1796259600,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGASPREAD-26DEC02BARATM-BAR2",
-      "yesNo": "Yes",
-      "side": "Barcelona wins by over 1.5",
-      "game": "Barcelona vs Atl\u00e9tico Madrid",
-      "startTs": 1796243400,
-      "bt": "spread",
       "n": 1
     },
     {
