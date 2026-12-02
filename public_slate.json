@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796236977,
-  "updatedAt": "Wed Dec 2 \u00b7 10:42 AM PT",
+  "ts": 1796237266,
+  "updatedAt": "Wed Dec 2 \u00b7 10:47 AM PT",
   "picks": [
     {
       "ticker": "KXEPLGAME-26DEC02NEWMUN-NEW",
@@ -28,24 +28,6 @@
       "game": "Newcastle United FC vs Manchester United FC",
       "startTs": 1796242500,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
-      "yesNo": "Yes",
-      "side": "Grizzlies",
-      "game": "Detroit Pistons vs Memphis Grizzlies",
-      "startTs": 1796256000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC02MEMDET-DET7",
-      "yesNo": "Yes",
-      "side": "Detroit wins by over 6.5 points",
-      "game": "Detroit Pistons vs Memphis Grizzlies",
-      "startTs": 1796256000,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -82,6 +64,33 @@
       "game": "Chelsea vs Crystal Palace",
       "startTs": 1796239800,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
+      "yesNo": "Yes",
+      "side": "Grizzlies",
+      "game": "Detroit Pistons vs Memphis Grizzlies",
+      "startTs": 1796256000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC02MEMDET-DET7",
+      "yesNo": "Yes",
+      "side": "Detroit wins by over 6.5 points",
+      "game": "Detroit Pistons vs Memphis Grizzlies",
+      "startTs": 1796256000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC02MEMDET-DET5",
+      "yesNo": "No",
+      "side": "Grizzlies +4.5",
+      "game": "Detroit Pistons vs Memphis Grizzlies",
+      "startTs": 1796256000,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -311,7 +320,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC02HULNFO-NFO",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Nottingham Forest FC not to win",
       "game": "Hull City AFC vs Nottingham Forest FC",
       "startTs": 1796239800,
@@ -320,7 +329,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC02HULNFO-HUL",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Hull City AFC not to win",
       "game": "Hull City AFC vs Nottingham Forest FC",
       "startTs": 1796239800,
@@ -370,15 +379,6 @@
       "game": "Manchester City FC vs Leeds United FC - More Markets",
       "startTs": 1796239800,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC021300YESNAVI-1-NAVI",
-      "yesNo": "Yes",
-      "side": "Natus Vincere",
-      "game": "Natus Vincere vs Yellow Submarine",
-      "startTs": 1796234400,
-      "bt": "moneyline",
       "n": 1
     },
     {
