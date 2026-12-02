@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796183427,
-  "updatedAt": "Tue Dec 1 \u00b7 7:50 PM PT",
+  "ts": 1796183731,
+  "updatedAt": "Tue Dec 1 \u00b7 7:55 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC01MINPOR-MIN",
@@ -40,29 +40,11 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC01TORHOU-TOR",
-      "yesNo": "Yes",
-      "side": "Raptors",
-      "game": "Houston Rockets vs Toronto Raptors",
-      "startTs": 1796175000,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC01TORHOU-HOU",
-      "yesNo": "Yes",
-      "side": "Rockets",
-      "game": "Houston Rockets vs Toronto Raptors",
-      "startTs": 1796175000,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01TORHOU-HOU6",
+      "ticker": "KXNBASPREAD-26DEC01UTAGSW-GSW5",
       "yesNo": "No",
-      "side": "Raptors +5.5",
-      "game": "Houston Rockets vs Toronto Raptors",
-      "startTs": 1796175000,
+      "side": "Jazz +4.5",
+      "game": "Golden State Warriors vs Utah Jazz",
+      "startTs": 1796180400,
       "bt": "spread",
       "n": 1
     },
@@ -85,24 +67,6 @@
       "n": 2
     },
     {
-      "ticker": "KXNBASPREAD-26DEC01UTAGSW-GSW5",
-      "yesNo": "No",
-      "side": "Jazz +4.5",
-      "game": "Golden State Warriors vs Utah Jazz",
-      "startTs": 1796180400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
-      "yesNo": "Yes",
-      "side": "Wake Forest",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXNBAGAME-26DEC01LACPHX-PHX",
       "yesNo": "Yes",
       "side": "Suns",
@@ -117,6 +81,33 @@
       "side": "Phoenix wins by over 6.5 points",
       "game": "Phoenix Suns vs LA Clippers",
       "startTs": 1796176800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
+      "yesNo": "Yes",
+      "side": "Wake Forest",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC01TORHOU-HOU6",
+      "yesNo": "Yes",
+      "side": "Houston wins by over 5.5 points",
+      "game": "Houston Rockets vs Toronto Raptors",
+      "startTs": 1796175000,
+      "bt": "spread",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC01TORHOU-HOU6",
+      "yesNo": "No",
+      "side": "Raptors +5.5",
+      "game": "Houston Rockets vs Toronto Raptors",
+      "startTs": 1796175000,
       "bt": "spread",
       "n": 1
     },
