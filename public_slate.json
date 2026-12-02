@@ -1,62 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796191602,
-  "updatedAt": "Tue Dec 1 \u00b7 10:06 PM PT",
+  "ts": 1796193425,
+  "updatedAt": "Tue Dec 1 \u00b7 10:37 PM PT",
   "picks": [
-    {
-      "ticker": "KXNBAGAME-26DEC01MINPOR-POR",
-      "yesNo": "Yes",
-      "side": "Trail Blazers",
-      "game": "Portland Trail Blazers vs Minnesota Timberwolves",
-      "startTs": 1796184000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01MINPOR-POR3",
-      "yesNo": "Yes",
-      "side": "Portland wins by over 2.5 points",
-      "game": "Portland Trail Blazers vs Minnesota Timberwolves",
-      "startTs": 1796184000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01MINPOR-MIN2",
-      "yesNo": "No",
-      "side": "Blazers +1.5",
-      "game": "Portland Trail Blazers vs Minnesota Timberwolves",
-      "startTs": 1796184000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01MINPOR-MIN5",
-      "yesNo": "No",
-      "side": "Blazers +4.5",
-      "game": "Portland Trail Blazers vs Minnesota Timberwolves",
-      "startTs": 1796184000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01MINPOR-POR2",
-      "yesNo": "Yes",
-      "side": "Portland wins by over 1.5 points",
-      "game": "Portland Trail Blazers vs Minnesota Timberwolves",
-      "startTs": 1796184000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01MINPOR-POR9",
-      "yesNo": "Yes",
-      "side": "Portland wins by over 8.5 points",
-      "game": "Portland Trail Blazers vs Minnesota Timberwolves",
-      "startTs": 1796184000,
-      "bt": "spread",
-      "n": 1
-    },
     {
       "ticker": "KXCS2GAME-26DEC020400NEMIBB-BB",
       "yesNo": "Yes",
@@ -65,33 +11,6 @@
       "startTs": 1796202000,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC020400NEMIBB-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: BetBoom Team vs Nemiga",
-      "startTs": 1796202000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC020630100TFAL-FAL",
-      "yesNo": "Yes",
-      "side": "Team Falcons",
-      "game": "Counter-Strike: Team Falcons vs 100 Thieves",
-      "startTs": 1796211000,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC020630100TFAL-100T",
-      "yesNo": "Yes",
-      "side": "100 Thieves",
-      "game": "Counter-Strike: Team Falcons vs 100 Thieves",
-      "startTs": 1796211000,
-      "bt": "moneyline",
-      "n": 1
     },
     {
       "ticker": "KXCS2GAME-26DEC0206301WINAUR-AUR",
@@ -112,6 +31,15 @@
       "n": 2
     },
     {
+      "ticker": "KXCS2GAME-26DEC012300FUTMOUZ-MOUZ",
+      "yesNo": "Yes",
+      "side": "MOUZ",
+      "game": "Counter-Strike: MOUZ vs FUT Esports",
+      "startTs": 1796184000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
       "side": "Wake Forest",
@@ -121,13 +49,13 @@
       "n": 2
     },
     {
-      "ticker": "KXCS2GAME-26DEC012300FUTMOUZ-MOUZ",
+      "ticker": "KXCS2GAME-26DEC020630100TFAL-100T",
       "yesNo": "Yes",
-      "side": "MOUZ",
-      "game": "Counter-Strike: MOUZ vs FUT Esports",
-      "startTs": 1796184000,
+      "side": "100 Thieves",
+      "game": "Counter-Strike: Team Falcons vs 100 Thieves",
+      "startTs": 1796211000,
       "bt": "moneyline",
-      "n": 2
+      "n": 4
     },
     {
       "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
@@ -235,6 +163,15 @@
       "game": "Seattle Seahawks vs Dallas Cowboys",
       "startTs": 1796692500,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
+      "yesNo": "No",
+      "side": "Real Madrid CF not to win",
+      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF",
+      "startTs": 1796234400,
+      "bt": "moneyline",
       "n": 1
     },
     {
