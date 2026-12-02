@@ -1,8 +1,53 @@
 {
   "source": "whale",
-  "ts": 1796238631,
-  "updatedAt": "Wed Dec 2 \u00b7 11:10 AM PT",
+  "ts": 1796243660,
+  "updatedAt": "Wed Dec 2 \u00b7 12:34 PM PT",
   "picks": [
+    {
+      "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
+      "yesNo": "Yes",
+      "side": "Chelsea FC to win",
+      "game": "Chelsea vs Crystal Palace",
+      "startTs": 1796239800,
+      "bt": "moneyline",
+      "n": 4
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02CFCCRY-TIE",
+      "yesNo": "No",
+      "side": "NO DRAW",
+      "game": "Chelsea vs Crystal Palace",
+      "startTs": 1796239800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLSPREAD-26DEC02CFCCRY-CFC2",
+      "yesNo": "Yes",
+      "side": "Chelsea wins by over 1.5",
+      "game": "Chelsea vs Crystal Palace",
+      "startTs": 1796239800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC02CFCCRY-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Chelsea vs Crystal Palace",
+      "startTs": 1796239800,
+      "bt": "total",
+      "n": 2
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC02CFCCRY-2",
+      "yesNo": "Yes",
+      "side": "Over 1.5",
+      "game": "Chelsea vs Crystal Palace",
+      "startTs": 1796239800,
+      "bt": "total",
+      "n": 1
+    },
     {
       "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
       "yesNo": "Yes",
@@ -10,7 +55,7 @@
       "game": "Detroit Pistons vs Memphis Grizzlies",
       "startTs": 1796256000,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXNBASPREAD-26DEC02MEMDET-DET7",
@@ -40,22 +85,13 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC02NEWMUN-NEW",
-      "yesNo": "Yes",
-      "side": "Newcastle United FC to win",
-      "game": "Newcastle United FC vs Manchester United FC",
-      "startTs": 1796242500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXEPLGAME-26DEC02NEWMUN-TIE",
       "yesNo": "No",
       "side": "NO DRAW",
       "game": "Newcastle United FC vs Manchester United FC",
       "startTs": 1796242500,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXEPLTOTAL-26DEC02NEWMUN-3",
@@ -67,64 +103,19 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
-      "yesNo": "Yes",
-      "side": "Chelsea FC to win",
-      "game": "Chelsea vs Crystal Palace",
-      "startTs": 1796239800,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
-      "yesNo": "Yes",
-      "side": "Chelsea FC not to win",
-      "game": "Chelsea vs Crystal Palace",
-      "startTs": 1796239800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXEPLSPREAD-26DEC02CFCCRY-CFC2",
-      "yesNo": "Yes",
-      "side": "Chelsea wins by over 1.5",
-      "game": "Chelsea vs Crystal Palace",
-      "startTs": 1796239800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26DEC02CFCCRY-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "Chelsea vs Crystal Palace",
+      "ticker": "KXEPLTOTAL-26DEC02MCILEE-5",
+      "yesNo": "No",
+      "side": "Under 4.5",
+      "game": "Manchester City FC vs Leeds United FC - More Markets",
       "startTs": 1796239800,
       "bt": "total",
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC02MCILEE-MCI",
-      "yesNo": "Yes",
-      "side": "Manchester City FC not to win",
-      "game": "Manchester City FC vs Leeds United FC",
-      "startTs": 1796239800,
-      "bt": "moneyline",
-      "n": 4
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC02MCILEE-MCI",
-      "yesNo": "Yes",
-      "side": "Manchester City FC to win",
-      "game": "Manchester City FC vs Leeds United FC",
-      "startTs": 1796239800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXEPLTOTAL-26DEC02MCILEE-4",
-      "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Manchester City FC vs Leeds United FC",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Manchester City FC vs Leeds United FC - More Markets",
       "startTs": 1796239800,
       "bt": "total",
       "n": 1
@@ -150,7 +141,7 @@
     {
       "ticker": "KXEPLGAME-26DEC02LFCSUN-LFC",
       "yesNo": "Yes",
-      "side": "Liverpool FC not to win",
+      "side": "Liverpool FC to win",
       "game": "Liverpool vs Sunderland",
       "startTs": 1796239800,
       "bt": "moneyline",
@@ -159,7 +150,7 @@
     {
       "ticker": "KXEPLGAME-26DEC02LFCSUN-LFC",
       "yesNo": "Yes",
-      "side": "Liverpool FC to win",
+      "side": "Liverpool FC not to win",
       "game": "Liverpool vs Sunderland",
       "startTs": 1796239800,
       "bt": "moneyline",
@@ -173,132 +164,6 @@
       "startTs": 1796239800,
       "bt": "spread",
       "n": 2
-    },
-    {
-      "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
-      "yesNo": "Yes",
-      "side": "Real Madrid CF not to win",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXLALIGAGAME-26DEC02RSORMA-TIE",
-      "yesNo": "Yes",
-      "side": "DRAW",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGASPREAD-26DEC02RSORMA-RMA2",
-      "yesNo": "Yes",
-      "side": "Real Madrid CF - More Markets wins by over 1.5",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGATOTAL-26DEC02RSORMA-4",
-      "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGATOTAL-26DEC02RSORMA-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
-      "yesNo": "Yes",
-      "side": "Celtics",
-      "game": "Boston Celtics vs Charlotte Hornets",
-      "startTs": 1796257800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26DEC02BOUBRI-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "AFC Bournemouth vs Brighton & Hove Albion FC - More Markets",
-      "startTs": 1796242500,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26DEC02BOUBRI-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "AFC Bournemouth vs Brighton & Hove Albion FC - More Markets",
-      "startTs": 1796242500,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02INDATL-ATL",
-      "yesNo": "Yes",
-      "side": "Hawks",
-      "game": "Atlanta Hawks vs Indiana Pacers",
-      "startTs": 1796259600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC02BREARS-ARS",
-      "yesNo": "Yes",
-      "side": "Arsenal FC not to win",
-      "game": "Brentford vs Arsenal",
-      "startTs": 1796242500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26DEC02BREARS-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "Brentford vs Arsenal",
-      "startTs": 1796242500,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC06JACCHI-CHI",
-      "yesNo": "Yes",
-      "side": "Bears",
-      "game": "Chicago Bears vs Jacksonville Jaguars",
-      "startTs": 1796580000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
-      "yesNo": "Yes",
-      "side": "Jaguars",
-      "game": "Chicago Bears vs Jacksonville Jaguars",
-      "startTs": 1796580000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC06JACCHI-CHI4",
-      "yesNo": "Yes",
-      "side": "Chicago wins by over 3.5 points",
-      "game": "Chicago Bears vs Jacksonville Jaguars",
-      "startTs": 1796580000,
-      "bt": "spread",
-      "n": 1
     },
     {
       "ticker": "KXLALIGAGAME-26DEC02BARATM-BAR",
@@ -316,6 +181,78 @@
       "game": "Barcelona vs Atl\u00e9tico Madrid",
       "startTs": 1796243400,
       "bt": "spread",
+      "n": 2
+    },
+    {
+      "ticker": "KXLALIGATOTAL-26DEC02BARATM-4",
+      "yesNo": "Yes",
+      "side": "Over 3.5",
+      "game": "Barcelona vs Atl\u00e9tico Madrid",
+      "startTs": 1796243400,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
+      "yesNo": "Yes",
+      "side": "Celtics",
+      "game": "Boston Celtics vs Charlotte Hornets",
+      "startTs": 1796257800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02BOUBRI-BRI",
+      "yesNo": "Yes",
+      "side": "Brighton & Hove Albion FC not to win",
+      "game": "AFC Bournemouth vs Brighton & Hove Albion FC",
+      "startTs": 1796242500,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC02BOUBRI-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "AFC Bournemouth vs Brighton & Hove Albion FC",
+      "startTs": 1796242500,
+      "bt": "total",
+      "n": 2
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02BREARS-ARS",
+      "yesNo": "Yes",
+      "side": "Arsenal FC not to win",
+      "game": "Brentford vs Arsenal",
+      "startTs": 1796242500,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXEPLSPREAD-26DEC02BREARS-ARS2",
+      "yesNo": "No",
+      "side": "Brentford +1.5",
+      "game": "Brentford vs Arsenal",
+      "startTs": 1796242500,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC02BREARS-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Brentford vs Arsenal",
+      "startTs": 1796242500,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02INDATL-ATL",
+      "yesNo": "Yes",
+      "side": "Hawks",
+      "game": "Atlanta Hawks vs Indiana Pacers",
+      "startTs": 1796259600,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -332,15 +269,6 @@
       "yesNo": "Yes",
       "side": "Mavericks",
       "game": "Dallas Mavericks vs Orlando Magic",
-      "startTs": 1796259600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
-      "yesNo": "Yes",
-      "side": "Spurs",
-      "game": "San Antonio Spurs vs Toronto Raptors",
       "startTs": 1796259600,
       "bt": "moneyline",
       "n": 1
@@ -391,48 +319,48 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC02AVLEVE-AVL",
+      "ticker": "KXDOTA2MAP-26DEC021300LYNXPARI-2-PARI",
       "yesNo": "Yes",
-      "side": "Aston Villa FC not to win",
-      "game": "Aston Villa FC vs Everton FC",
-      "startTs": 1796242500,
+      "side": "PARIVISION",
+      "game": "PARIVISION vs Team Lynx",
+      "startTs": 1796234400,
       "bt": "moneyline",
-      "n": 1
+      "n": 4
     },
     {
-      "ticker": "KXEPLTOTAL-26DEC02AVLEVE-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "Aston Villa FC vs Everton FC",
+      "ticker": "KXEPLTOTAL-26DEC02AVLEVE-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Aston Villa FC vs Everton FC - More Markets",
       "startTs": 1796242500,
       "bt": "total",
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC02HULNFO-NFO",
+      "ticker": "KXNFLGAME-26DEC06JACCHI-CHI",
       "yesNo": "Yes",
-      "side": "Nottingham Forest FC not to win",
-      "game": "Hull City AFC vs Nottingham Forest FC",
-      "startTs": 1796239800,
+      "side": "Bears",
+      "game": "Chicago Bears vs Jacksonville Jaguars",
+      "startTs": 1796580000,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC02HULNFO-HUL",
+      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
       "yesNo": "Yes",
-      "side": "Hull City AFC not to win",
-      "game": "Hull City AFC vs Nottingham Forest FC",
-      "startTs": 1796239800,
+      "side": "Jaguars",
+      "game": "Chicago Bears vs Jacksonville Jaguars",
+      "startTs": 1796580000,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXEPLTOTAL-26DEC02HULNFO-3",
+      "ticker": "KXNFLSPREAD-26DEC06JACCHI-CHI4",
       "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "Hull City AFC vs Nottingham Forest FC",
-      "startTs": 1796239800,
-      "bt": "total",
+      "side": "Chicago wins by over 3.5 points",
+      "game": "Chicago Bears vs Jacksonville Jaguars",
+      "startTs": 1796580000,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -454,11 +382,29 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC030630NIPAUR-AUR",
+      "yesNo": "Yes",
+      "side": "Aurora Gaming",
+      "game": "Counter-Strike: Aurora Gaming vs NIP",
+      "startTs": 1796297400,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
       "ticker": "KXCS2GAME-26DEC030630NAVIFURIA-NAVI",
       "yesNo": "Yes",
       "side": "Natus Vincere",
       "game": "Counter-Strike: FURIA vs Natus Vincere",
       "startTs": 1796297400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02HULNFO-HUL",
+      "yesNo": "Yes",
+      "side": "Hull City AFC not to win",
+      "game": "AFC Bournemouth vs Brighton & Hove Albion",
+      "startTs": 1796239800,
       "bt": "moneyline",
       "n": 1
     },
@@ -499,20 +445,20 @@
       "n": 1
     },
     {
-      "ticker": "KXATPCHALLENGERMATCH-26DEC02VILJAN-JAN",
+      "ticker": "KXDOTA2MAP-26DEC021300PLATAUR-1-AUR",
       "yesNo": "Yes",
-      "side": "Maxime Janvier",
-      "game": "Temuco: Gonzalo Villanueva vs Maxime Janvier",
-      "startTs": 1796229900,
+      "side": "Aurora",
+      "game": "Aurora vs PlayTime",
+      "startTs": 1796234400,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXATPCHALLENGERMATCH-26DEC02VILJAN-VIL",
+      "ticker": "KXDOTA2MAP-26DEC021300PLATAUR-1-PLAT",
       "yesNo": "Yes",
-      "side": "Gonzalo Villanueva",
-      "game": "Temuco: Gonzalo Villanueva vs Maxime Janvier",
-      "startTs": 1796229900,
+      "side": "PlayTime",
+      "game": "Aurora vs PlayTime",
+      "startTs": 1796234400,
       "bt": "moneyline",
       "n": 1
     },
@@ -571,10 +517,28 @@
       "n": 1
     },
     {
+      "ticker": "KXNBATOTAL-26DEC02SACPHX-220",
+      "yesNo": "Yes",
+      "side": "Over 219.5",
+      "game": "Phoenix Suns vs Sacramento Kings",
+      "startTs": 1796263200,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLGAME-26DEC06CINCLE-CIN",
       "yesNo": "Yes",
       "side": "Bengals",
       "game": "Cleveland Browns vs Cincinnati Bengals",
+      "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06LACTB-TB",
+      "yesNo": "Yes",
+      "side": "Buccaneers",
+      "game": "Tampa Bay Buccaneers vs Los Angeles Chargers",
       "startTs": 1796580000,
       "bt": "moneyline",
       "n": 1
@@ -589,20 +553,11 @@
       "n": 1
     },
     {
-      "ticker": "KXCOPADELREYGAME-26DEC02CEUCAD-TIE",
+      "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
       "yesNo": "Yes",
-      "side": "DRAW",
-      "game": "AD Ceuta FC vs C\u00e1diz CF",
-      "startTs": 1796232600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2MAP-26DEC021300MOUZNBTF-1-BTF",
-      "yesNo": "Yes",
-      "side": "Butterfly",
-      "game": "Counter-Strike: Butterfly vs MOUZ NXT",
-      "startTs": 1796234400,
+      "side": "Spurs",
+      "game": "San Antonio Spurs vs Toronto Raptors",
+      "startTs": 1796259600,
       "bt": "moneyline",
       "n": 1
     },
@@ -652,29 +607,20 @@
       "n": 1
     },
     {
-      "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
+      "ticker": "KXCS2GAME-26DEC021300MOUZNBTF-MOUZN",
       "yesNo": "Yes",
-      "side": "Real Madrid CF to win",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "side": "MOUZ NXT",
+      "game": "Counter-Strike: Butterfly vs MOUZ NXT",
       "startTs": 1796234400,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXATPCHALLENGERMATCH-26DEC02HERHAI-HER",
+      "ticker": "KXEPLGAME-26DEC02NEWMUN-NEW",
       "yesNo": "Yes",
-      "side": "Samuel Heredia",
-      "game": "Bogota 2: Samuel Heredia vs Stefan Haita",
-      "startTs": 1796234400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC021300PLATAUR-1-AUR",
-      "yesNo": "Yes",
-      "side": "Aurora",
-      "game": "Aurora vs PlayTime",
-      "startTs": 1796234400,
+      "side": "Newcastle United FC to win",
+      "game": "Newcastle United FC vs Manchester United FC",
+      "startTs": 1796242500,
       "bt": "moneyline",
       "n": 1
     },
@@ -693,6 +639,24 @@
       "side": "Spirit",
       "game": "Counter-Strike: Spirit vs Nemiga",
       "startTs": 1796270400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC030130LGCBB-LGC",
+      "yesNo": "Yes",
+      "side": "Legacy",
+      "game": "Counter-Strike: BetBoom Team vs Legacy",
+      "startTs": 1796279400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCOPADELREYGAME-26DEC02MIRLEG-LEG",
+      "yesNo": "Yes",
+      "side": "CD Legan\u00e9s to win",
+      "game": "Mirand\u00e9s vs Legan\u00e9s",
+      "startTs": 1796238000,
       "bt": "moneyline",
       "n": 1
     },
