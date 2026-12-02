@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796236666,
-  "updatedAt": "Wed Dec 2 \u00b7 10:37 AM PT",
+  "ts": 1796236977,
+  "updatedAt": "Wed Dec 2 \u00b7 10:42 AM PT",
   "picks": [
     {
       "ticker": "KXEPLGAME-26DEC02NEWMUN-NEW",
@@ -103,42 +103,6 @@
       "n": 1
     },
     {
-      "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
-      "yesNo": "Yes",
-      "side": "Real Madrid CF not to win",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGASPREAD-26DEC02RSORMA-RMA2",
-      "yesNo": "Yes",
-      "side": "Real Madrid CF - More Markets wins by over 1.5",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
-      "bt": "spread",
-      "n": 2
-    },
-    {
-      "ticker": "KXLALIGATOTAL-26DEC02RSORMA-3",
-      "yesNo": "No",
-      "side": "Under 2.5",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGATOTAL-26DEC02RSORMA-4",
-      "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
-      "startTs": 1796234400,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXEPLGAME-26DEC02LFCSUN-LFC",
       "yesNo": "Yes",
       "side": "Liverpool FC not to win",
@@ -172,6 +136,24 @@
       "game": "Boston Celtics vs Charlotte Hornets",
       "startTs": 1796257800,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGASPREAD-26DEC02RSORMA-RMA2",
+      "yesNo": "Yes",
+      "side": "Real Madrid CF - More Markets wins by over 1.5",
+      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
+      "bt": "spread",
+      "n": 2
+    },
+    {
+      "ticker": "KXLALIGATOTAL-26DEC02RSORMA-4",
+      "yesNo": "Yes",
+      "side": "Over 3.5",
+      "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
+      "bt": "total",
       "n": 1
     },
     {
@@ -329,7 +311,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC02HULNFO-NFO",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Nottingham Forest FC not to win",
       "game": "Hull City AFC vs Nottingham Forest FC",
       "startTs": 1796239800,
@@ -338,7 +320,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC02HULNFO-HUL",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Hull City AFC not to win",
       "game": "Hull City AFC vs Nottingham Forest FC",
       "startTs": 1796239800,
@@ -388,6 +370,24 @@
       "game": "Manchester City FC vs Leeds United FC - More Markets",
       "startTs": 1796239800,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC021300YESNAVI-1-NAVI",
+      "yesNo": "Yes",
+      "side": "Natus Vincere",
+      "game": "Natus Vincere vs Yellow Submarine",
+      "startTs": 1796234400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC030630NAVIFURIA-NAVI",
+      "yesNo": "Yes",
+      "side": "Natus Vincere",
+      "game": "Counter-Strike: FURIA vs Natus Vincere",
+      "startTs": 1796297400,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -472,15 +472,6 @@
       "n": 1
     },
     {
-      "ticker": "KXDFBPOKALTOTAL-26DEC02FCKSCF-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "Kaiserslautern vs SC Freiburg",
-      "startTs": 1796230800,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLGAME-26DEC06HOUPIT-PIT",
       "yesNo": "Yes",
       "side": "Steelers",
@@ -557,6 +548,24 @@
       "yesNo": "Yes",
       "side": "Real Madrid CF to win",
       "game": "Real Sociedad de F\u00fatbol vs Real Madrid CF - More Markets",
+      "startTs": 1796234400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC02HERHAI-HER",
+      "yesNo": "Yes",
+      "side": "Samuel Heredia",
+      "game": "Bogota 2: Samuel Heredia vs Stefan Haita",
+      "startTs": 1796234400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC021300MOUZNBTF-MOUZN",
+      "yesNo": "Yes",
+      "side": "MOUZ NXT",
+      "game": "Counter-Strike: Butterfly vs MOUZ NXT",
       "startTs": 1796234400,
       "bt": "moneyline",
       "n": 1
