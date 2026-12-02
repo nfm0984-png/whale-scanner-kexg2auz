@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796251908,
-  "updatedAt": "Wed Dec 2 \u00b7 2:51 PM PT",
+  "ts": 1796252189,
+  "updatedAt": "Wed Dec 2 \u00b7 2:56 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
@@ -28,7 +28,7 @@
       "game": "Detroit Pistons vs Memphis Grizzlies",
       "startTs": 1796256000,
       "bt": "spread",
-      "n": 2
+      "n": 1
     },
     {
       "ticker": "KXNBASPREAD-26DEC02MINLAC-MIN5",
@@ -58,24 +58,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC02DENPHI-PHI",
-      "yesNo": "Yes",
-      "side": "76ers",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
-      "yesNo": "Yes",
-      "side": "Nuggets",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
       "yesNo": "Yes",
       "side": "Celtics",
@@ -90,6 +72,24 @@
       "side": "Hornets",
       "game": "Boston Celtics vs Charlotte Hornets",
       "startTs": 1796257800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02DENPHI-PHI",
+      "yesNo": "Yes",
+      "side": "76ers",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
+      "yesNo": "Yes",
+      "side": "Nuggets",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
       "bt": "moneyline",
       "n": 1
     },
@@ -328,6 +328,15 @@
       "n": 1
     },
     {
+      "ticker": "KXDOTA2GAME-26DEC020930RISEGL-RISE",
+      "yesNo": "Yes",
+      "side": "RISE",
+      "game": "GamerLegion vs RISE",
+      "startTs": 1796221800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXATPCHALLENGERMATCH-26DEC02RAQOLI-RAQ",
       "yesNo": "Yes",
       "side": "Leo Raquillet",
@@ -347,7 +356,7 @@
     },
     {
       "ticker": "KXBRASILEIROGAME-26DEC02SANBOT-BOT",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Botafogo FR not to win",
       "game": "Santos vs Botafogo",
       "startTs": 1796257800,
