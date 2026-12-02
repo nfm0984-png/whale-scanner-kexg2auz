@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796235946,
-  "updatedAt": "Wed Dec 2 \u00b7 10:25 AM PT",
+  "ts": 1796236068,
+  "updatedAt": "Wed Dec 2 \u00b7 10:27 AM PT",
   "picks": [
     {
       "ticker": "KXEPLGAME-26DEC02NEWMUN-NEW",
@@ -157,6 +157,33 @@
       "n": 1
     },
     {
+      "ticker": "KXEPLGAME-26DEC02LFCSUN-LFC",
+      "yesNo": "Yes",
+      "side": "Liverpool FC not to win",
+      "game": "Liverpool vs Sunderland",
+      "startTs": 1796239800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02LFCSUN-LFC",
+      "yesNo": "Yes",
+      "side": "Liverpool FC to win",
+      "game": "Liverpool vs Sunderland",
+      "startTs": 1796239800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLSPREAD-26DEC02LFCSUN-LFC2",
+      "yesNo": "Yes",
+      "side": "Liverpool wins by over 1.5",
+      "game": "Liverpool vs Sunderland",
+      "startTs": 1796239800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXLALIGAGAME-26DEC02BARATM-BAR",
       "yesNo": "Yes",
       "side": "FC Barcelona to win",
@@ -211,6 +238,42 @@
       "n": 2
     },
     {
+      "ticker": "KXDFBPOKALGAME-26DEC02LEVRBL-LEV",
+      "yesNo": "No",
+      "side": "Bayer 04 Leverkusen not to win",
+      "game": "Bayer Leverkusen vs RB Leipzig",
+      "startTs": 1796230800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06JACCHI-CHI",
+      "yesNo": "Yes",
+      "side": "Bears",
+      "game": "Chicago Bears vs Jacksonville Jaguars",
+      "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
+      "yesNo": "Yes",
+      "side": "Jaguars",
+      "game": "Chicago Bears vs Jacksonville Jaguars",
+      "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC06JACCHI-CHI4",
+      "yesNo": "Yes",
+      "side": "Chicago wins by over 3.5 points",
+      "game": "Chicago Bears vs Jacksonville Jaguars",
+      "startTs": 1796580000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXBRASILEIROGAME-26DEC02GPAMIR-GPA",
       "yesNo": "Yes",
       "side": "Gr\u00eamio FBPA to win",
@@ -225,24 +288,6 @@
       "side": "Gr\u00eamio FBPA not to win",
       "game": "Gr\u00eamio vs Mirassol",
       "startTs": 1796257800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXBRASILEIROTOTAL-26DEC02GPAMIR-2",
-      "yesNo": "Yes",
-      "side": "Over 1.5",
-      "game": "Gr\u00eamio vs Mirassol",
-      "startTs": 1796257800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC021300CHLIQUID-1-CH",
-      "yesNo": "Yes",
-      "side": "CyberHero",
-      "game": "Team Liquid vs CyberHero",
-      "startTs": 1796234400,
       "bt": "moneyline",
       "n": 1
     },
@@ -328,21 +373,21 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC02LFCSUN-LFC",
+      "ticker": "KXEPLGAME-26DEC02MCILEE-MCI",
       "yesNo": "Yes",
-      "side": "Liverpool FC to win",
-      "game": "Liverpool vs Sunderland",
+      "side": "Manchester City FC to win",
+      "game": "Manchester City FC vs Leeds United FC - More Markets",
       "startTs": 1796239800,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXEPLSPREAD-26DEC02LFCSUN-LFC2",
+      "ticker": "KXEPLTOTAL-26DEC02MCILEE-4",
       "yesNo": "Yes",
-      "side": "Liverpool wins by over 1.5",
-      "game": "Liverpool vs Sunderland",
+      "side": "Over 3.5",
+      "game": "Manchester City FC vs Leeds United FC - More Markets",
       "startTs": 1796239800,
-      "bt": "spread",
+      "bt": "total",
       "n": 1
     },
     {
@@ -360,15 +405,6 @@
       "side": "SC Freiburg to win",
       "game": "Kaiserslautern vs SC Freiburg",
       "startTs": 1796230800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC02MCILEE-MCI",
-      "yesNo": "Yes",
-      "side": "Manchester City FC to win",
-      "game": "Manchester City FC vs Leeds United FC",
-      "startTs": 1796239800,
       "bt": "moneyline",
       "n": 1
     },
@@ -400,47 +436,11 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26DEC06JACCHI-CHI",
-      "yesNo": "Yes",
-      "side": "Bears",
-      "game": "Chicago Bears vs Jacksonville Jaguars",
-      "startTs": 1796580000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
-      "yesNo": "Yes",
-      "side": "Jaguars",
-      "game": "Chicago Bears vs Jacksonville Jaguars",
-      "startTs": 1796580000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXLALIGAGAME-26DEC05BARRCC-BAR",
       "yesNo": "Yes",
       "side": "FC Barcelona to win",
       "game": "Barcelona vs Celta Vigo",
       "startTs": 1796500800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26DEC02VILJAN-JAN",
-      "yesNo": "Yes",
-      "side": "Maxime Janvier",
-      "game": "Temuco: Gonzalo Villanueva vs Maxime Janvier",
-      "startTs": 1796229900,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26DEC02VILJAN-VIL",
-      "yesNo": "Yes",
-      "side": "Gonzalo Villanueva",
-      "game": "Temuco: Gonzalo Villanueva vs Maxime Janvier",
-      "startTs": 1796229900,
       "bt": "moneyline",
       "n": 1
     },
@@ -504,6 +504,15 @@
       "side": "Bengals",
       "game": "Cleveland Browns vs Cincinnati Bengals",
       "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC02VILJAN-JAN",
+      "yesNo": "Yes",
+      "side": "Maxime Janvier",
+      "game": "Temuco: Gonzalo Villanueva vs Maxime Janvier",
+      "startTs": 1796229900,
       "bt": "moneyline",
       "n": 1
     },
