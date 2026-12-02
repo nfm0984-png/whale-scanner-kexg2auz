@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796243958,
-  "updatedAt": "Wed Dec 2 \u00b7 12:39 PM PT",
+  "ts": 1796244245,
+  "updatedAt": "Wed Dec 2 \u00b7 12:44 PM PT",
   "picks": [
     {
       "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
@@ -37,7 +37,7 @@
       "game": "Chelsea vs Crystal Palace",
       "startTs": 1796239800,
       "bt": "total",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
@@ -67,12 +67,21 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC02NEWMUN-NEW",
-      "yesNo": "Yes",
-      "side": "Newcastle United FC not to win",
-      "game": "Newcastle United FC vs Manchester United FC",
-      "startTs": 1796242500,
-      "bt": "moneyline",
+      "ticker": "KXEPLTOTAL-26DEC02MCILEE-5",
+      "yesNo": "No",
+      "side": "Under 4.5",
+      "game": "Manchester City FC vs Leeds United FC - More Markets",
+      "startTs": 1796239800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC02MCILEE-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Manchester City FC vs Leeds United FC - More Markets",
+      "startTs": 1796239800,
+      "bt": "total",
       "n": 1
     },
     {
@@ -94,47 +103,11 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC02MCILEE-MCI",
-      "yesNo": "No",
-      "side": "Manchester City FC not to win",
-      "game": "Manchester City FC vs Leeds United FC - More Markets",
-      "startTs": 1796239800,
-      "bt": "moneyline",
-      "n": 4
-    },
-    {
-      "ticker": "KXEPLTOTAL-26DEC02MCILEE-5",
-      "yesNo": "No",
-      "side": "Under 4.5",
-      "game": "Manchester City FC vs Leeds United FC - More Markets",
-      "startTs": 1796239800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26DEC02MCILEE-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Manchester City FC vs Leeds United FC - More Markets",
-      "startTs": 1796239800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02DENPHI-PHI",
+      "ticker": "KXEPLGAME-26DEC02BREARS-ARS",
       "yesNo": "Yes",
-      "side": "76ers",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
-      "yesNo": "Yes",
-      "side": "Nuggets",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
+      "side": "Arsenal FC to win",
+      "game": "Brentford vs Arsenal",
+      "startTs": 1796242500,
       "bt": "moneyline",
       "n": 1
     },
@@ -166,6 +139,51 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26DEC02DENPHI-PHI",
+      "yesNo": "Yes",
+      "side": "76ers",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
+      "yesNo": "Yes",
+      "side": "Nuggets",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02LFCSUN-LFC",
+      "yesNo": "Yes",
+      "side": "Liverpool FC to win",
+      "game": "Liverpool vs Sunderland",
+      "startTs": 1796239800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02LFCSUN-LFC",
+      "yesNo": "Yes",
+      "side": "Liverpool FC not to win",
+      "game": "Liverpool vs Sunderland",
+      "startTs": 1796239800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLSPREAD-26DEC02LFCSUN-LFC2",
+      "yesNo": "Yes",
+      "side": "Liverpool wins by over 1.5",
+      "game": "Liverpool vs Sunderland",
+      "startTs": 1796239800,
+      "bt": "spread",
+      "n": 2
+    },
+    {
       "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
       "yesNo": "Yes",
       "side": "Celtics",
@@ -176,7 +194,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC02BOUBRI-BRI",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Brighton & Hove Albion FC not to win",
       "game": "AFC Bournemouth vs Brighton & Hove Albion FC",
       "startTs": 1796242500,
@@ -190,24 +208,6 @@
       "game": "AFC Bournemouth vs Brighton & Hove Albion FC",
       "startTs": 1796242500,
       "bt": "total",
-      "n": 2
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC02LFCSUN-LFC",
-      "yesNo": "Yes",
-      "side": "Liverpool FC to win",
-      "game": "Liverpool vs Sunderland",
-      "startTs": 1796239800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXEPLSPREAD-26DEC02LFCSUN-LFC2",
-      "yesNo": "Yes",
-      "side": "Liverpool wins by over 1.5",
-      "game": "Liverpool vs Sunderland",
-      "startTs": 1796239800,
-      "bt": "spread",
       "n": 2
     },
     {
@@ -310,12 +310,12 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLTOTAL-26DEC02AVLEVE-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Aston Villa FC vs Everton FC - More Markets",
-      "startTs": 1796242500,
-      "bt": "total",
+      "ticker": "KXWTACHALLENGERMATCH-26DEC02PRIPIG-PRI",
+      "yesNo": "Yes",
+      "side": "Elena Pridankina",
+      "game": "Lisa Pigato vs Elena Pridankina",
+      "startTs": 1796240100,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -383,7 +383,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC02HULNFO-HUL",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Hull City AFC not to win",
       "game": "AFC Bournemouth vs Brighton & Hove Albion",
       "startTs": 1796239800,
@@ -425,33 +425,6 @@
       "startTs": 1796500800,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXCOPADELREYGAME-26DEC02MIRLEG-MIR",
-      "yesNo": "Yes",
-      "side": "CD Mirand\u00e9s to win",
-      "game": "Mirand\u00e9s vs Legan\u00e9s",
-      "startTs": 1796238000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCOPADELREYGAME-26DEC02MIRLEG-LEG",
-      "yesNo": "Yes",
-      "side": "CD Legan\u00e9s to win",
-      "game": "Mirand\u00e9s vs Legan\u00e9s",
-      "startTs": 1796238000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC021300PLATAUR-1-AUR",
-      "yesNo": "Yes",
-      "side": "Aurora",
-      "game": "Aurora vs PlayTime",
-      "startTs": 1796234400,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXCS2GAME-26DEC022300100TMOUZ-MOUZ",
