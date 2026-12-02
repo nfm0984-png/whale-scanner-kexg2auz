@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796184742,
-  "updatedAt": "Tue Dec 1 \u00b7 8:12 PM PT",
+  "ts": 1796184926,
+  "updatedAt": "Tue Dec 1 \u00b7 8:15 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC01MINPOR-MIN",
@@ -49,6 +49,24 @@
       "n": 2
     },
     {
+      "ticker": "KXNBAGAME-26DEC01LACPHX-LAC",
+      "yesNo": "Yes",
+      "side": "Clippers",
+      "game": "Phoenix Suns vs LA Clippers",
+      "startTs": 1796176800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC01LACPHX-PHX7",
+      "yesNo": "Yes",
+      "side": "Phoenix wins by over 6.5 points",
+      "game": "Phoenix Suns vs LA Clippers",
+      "startTs": 1796176800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNBASPREAD-26DEC01UTAGSW-GSW5",
       "yesNo": "No",
       "side": "Jazz +4.5",
@@ -67,29 +85,29 @@
       "n": 2
     },
     {
-      "ticker": "KXNBAGAME-26DEC01LACPHX-LAC",
-      "yesNo": "Yes",
-      "side": "Clippers",
-      "game": "Phoenix Suns vs LA Clippers",
-      "startTs": 1796176800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01LACPHX-PHX7",
-      "yesNo": "Yes",
-      "side": "Phoenix wins by over 6.5 points",
-      "game": "Phoenix Suns vs LA Clippers",
-      "startTs": 1796176800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26DEC020400NEMIBB-BB",
       "yesNo": "Yes",
       "side": "BetBoom Team",
       "game": "Counter-Strike: BetBoom Team vs Nemiga",
       "startTs": 1796202000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC020400NEMIBB-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: BetBoom Team vs Nemiga",
+      "startTs": 1796202000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC020630100TFAL-100T",
+      "yesNo": "Yes",
+      "side": "100 Thieves",
+      "game": "Counter-Strike: Team Falcons vs 100 Thieves",
+      "startTs": 1796211000,
       "bt": "moneyline",
       "n": 1
     },
@@ -211,15 +229,6 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC020630100TFAL-100T",
-      "yesNo": "Yes",
-      "side": "100 Thieves",
-      "game": "Counter-Strike: Team Falcons vs 100 Thieves",
-      "startTs": 1796211000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
       "yesNo": "Yes",
       "side": "Spurs",
@@ -244,15 +253,6 @@
       "game": "Aston Villa FC vs Everton FC - More Markets",
       "startTs": 1796242500,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC01LACPHX-PHX",
-      "yesNo": "Yes",
-      "side": "Suns",
-      "game": "Phoenix Suns vs LA Clippers",
-      "startTs": 1796176800,
-      "bt": "moneyline",
       "n": 1
     },
     {
