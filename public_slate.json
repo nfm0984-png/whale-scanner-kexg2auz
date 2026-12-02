@@ -1,8 +1,26 @@
 {
   "source": "whale",
-  "ts": 1796227353,
-  "updatedAt": "Wed Dec 2 \u00b7 8:02 AM PT",
+  "ts": 1796227640,
+  "updatedAt": "Wed Dec 2 \u00b7 8:07 AM PT",
   "picks": [
+    {
+      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
+      "yesNo": "Yes",
+      "side": "Nuggets",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02DENPHI-PHI",
+      "yesNo": "Yes",
+      "side": "76ers",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "moneyline",
+      "n": 1
+    },
     {
       "ticker": "KXEPLGAME-26DEC02NEWMUN-NEW",
       "yesNo": "Yes",
@@ -22,20 +40,20 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC02DENPHI-PHI",
+      "ticker": "KXDOTA2MAP-26DEC020930FRO1WIN-1-FRO",
       "yesNo": "Yes",
-      "side": "76ers",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
+      "side": "Froglings",
+      "game": "1win vs Froglings",
+      "startTs": 1796221800,
       "bt": "moneyline",
-      "n": 1
+      "n": 4
     },
     {
-      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
+      "ticker": "KXDOTA2MAP-26DEC020930FRO1WIN-1-1WIN",
       "yesNo": "Yes",
-      "side": "Nuggets",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
+      "side": "1win",
+      "game": "1win vs Froglings",
+      "startTs": 1796221800,
       "bt": "moneyline",
       "n": 1
     },
@@ -158,7 +176,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC02HULNFO-NFO",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Nottingham Forest FC not to win",
       "game": "Hull City AFC vs Nottingham Forest FC",
       "startTs": 1796239800,
@@ -167,7 +185,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC02HULNFO-HUL",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Hull City AFC not to win",
       "game": "Hull City AFC vs Nottingham Forest FC",
       "startTs": 1796239800,
@@ -283,6 +301,15 @@
       "n": 1
     },
     {
+      "ticker": "KXDFBPOKALGAME-26DEC02FCKSCF-FCK",
+      "yesNo": "Yes",
+      "side": "1. FC Kaiserslautern to win",
+      "game": "Kaiserslautern vs SC Freiburg",
+      "startTs": 1796230800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLGAME-26DEC06CINCLE-CIN",
       "yesNo": "Yes",
       "side": "Bengals",
@@ -297,15 +324,6 @@
       "side": "Manchester City FC to win",
       "game": "Manchester City FC vs Leeds United FC",
       "startTs": 1796239800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC020930FRO1WIN-1-FRO",
-      "yesNo": "Yes",
-      "side": "Froglings",
-      "game": "1win vs Froglings",
-      "startTs": 1796221800,
       "bt": "moneyline",
       "n": 1
     },
@@ -352,6 +370,15 @@
       "game": "Seattle Seahawks vs Dallas Cowboys",
       "startTs": 1796692500,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC020930RISEGL-2-GL",
+      "yesNo": "Yes",
+      "side": "GamerLegion",
+      "game": "GamerLegion vs RISE",
+      "startTs": 1796221800,
+      "bt": "moneyline",
       "n": 1
     },
     {
