@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796228246,
-  "updatedAt": "Wed Dec 2 \u00b7 8:17 AM PT",
+  "ts": 1796228551,
+  "updatedAt": "Wed Dec 2 \u00b7 8:22 AM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
@@ -54,24 +54,6 @@
       "side": "Chelsea FC to win",
       "game": "Chelsea vs Crystal Palace",
       "startTs": 1796239800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC020930FRO1WIN-1-1WIN",
-      "yesNo": "Yes",
-      "side": "1win",
-      "game": "1win vs Froglings",
-      "startTs": 1796221800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC020930FRO1WIN-1-FRO",
-      "yesNo": "Yes",
-      "side": "Froglings",
-      "game": "1win vs Froglings",
-      "startTs": 1796221800,
       "bt": "moneyline",
       "n": 1
     },
@@ -130,6 +112,15 @@
       "n": 2
     },
     {
+      "ticker": "KXDOTA2MAP-26DEC020930FRO1WIN-1-FRO",
+      "yesNo": "Yes",
+      "side": "Froglings",
+      "game": "1win vs Froglings",
+      "startTs": 1796221800,
+      "bt": "moneyline",
+      "n": 4
+    },
+    {
       "ticker": "KXLALIGAGAME-26DEC02RSORMA-RMA",
       "yesNo": "No",
       "side": "Real Madrid CF not to win",
@@ -146,33 +137,6 @@
       "startTs": 1796234400,
       "bt": "spread",
       "n": 3
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC020930FRO1WIN-1-1WIN",
-      "yesNo": "Yes",
-      "side": "1win",
-      "game": "1win vs Froglings",
-      "startTs": 1796221800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC020930RISEGL-2-RISE",
-      "yesNo": "Yes",
-      "side": "RISE",
-      "game": "GamerLegion vs RISE",
-      "startTs": 1796221800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC020930RISEGL-2-GL",
-      "yesNo": "Yes",
-      "side": "GamerLegion",
-      "game": "GamerLegion vs RISE",
-      "startTs": 1796221800,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXEPLGAME-26DEC02AVLEVE-AVL",
@@ -310,6 +274,15 @@
       "n": 1
     },
     {
+      "ticker": "KXDOTA2MAP-26DEC020930RISEGL-2-GL",
+      "yesNo": "Yes",
+      "side": "GamerLegion",
+      "game": "GamerLegion vs RISE",
+      "startTs": 1796221800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
       "ticker": "KXNFLGAME-26DEC06HOUPIT-PIT",
       "yesNo": "Yes",
       "side": "Steelers",
@@ -383,7 +356,7 @@
     },
     {
       "ticker": "KXBRASILEIROGAME-26DEC02SANBOT-BOT",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Botafogo FR not to win",
       "game": "Santos vs Botafogo",
       "startTs": 1796257800,
