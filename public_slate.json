@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796245143,
-  "updatedAt": "Wed Dec 2 \u00b7 12:59 PM PT",
+  "ts": 1796245447,
+  "updatedAt": "Wed Dec 2 \u00b7 1:04 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
@@ -28,7 +28,7 @@
       "game": "Detroit Pistons vs Memphis Grizzlies",
       "startTs": 1796256000,
       "bt": "spread",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXEPLGAME-26DEC02CFCCRY-CFC",
@@ -46,15 +46,6 @@
       "game": "Chelsea vs Crystal Palace",
       "startTs": 1796239800,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLSPREAD-26DEC02CFCCRY-CFC2",
-      "yesNo": "Yes",
-      "side": "Chelsea wins by over 1.5",
-      "game": "Chelsea vs Crystal Palace",
-      "startTs": 1796239800,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -94,6 +85,60 @@
       "n": 1
     },
     {
+      "ticker": "KXLALIGAGAME-26DEC02BARATM-BAR",
+      "yesNo": "Yes",
+      "side": "FC Barcelona to win",
+      "game": "Barcelona vs Atl\u00e9tico Madrid",
+      "startTs": 1796243400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26DEC02BARATM-BAR",
+      "yesNo": "No",
+      "side": "FC Barcelona not to win",
+      "game": "Barcelona vs Atl\u00e9tico Madrid",
+      "startTs": 1796243400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26DEC02BARATM-TIE",
+      "yesNo": "No",
+      "side": "NO DRAW",
+      "game": "Barcelona vs Atl\u00e9tico Madrid",
+      "startTs": 1796243400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGASPREAD-26DEC02BARATM-BAR2",
+      "yesNo": "No",
+      "side": "Atl\u00e9tico Madrid +1.5",
+      "game": "Barcelona vs Atl\u00e9tico Madrid",
+      "startTs": 1796243400,
+      "bt": "spread",
+      "n": 2
+    },
+    {
+      "ticker": "KXLALIGASPREAD-26DEC02BARATM-BAR2",
+      "yesNo": "Yes",
+      "side": "Barcelona wins by over 1.5",
+      "game": "Barcelona vs Atl\u00e9tico Madrid",
+      "startTs": 1796243400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC02MINLAC-MIN6",
+      "yesNo": "No",
+      "side": "Clippers +5.5",
+      "game": "LA Clippers vs Minnesota Timberwolves",
+      "startTs": 1796268600,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXEPLGAME-26DEC02BREARS-ARS",
       "yesNo": "Yes",
       "side": "Arsenal FC not to win",
@@ -109,15 +154,6 @@
       "game": "Brentford vs Arsenal",
       "startTs": 1796242500,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26DEC02BREARS-3",
-      "yesNo": "No",
-      "side": "Under 2.5",
-      "game": "Brentford vs Arsenal",
-      "startTs": 1796242500,
-      "bt": "total",
       "n": 1
     },
     {
@@ -166,15 +202,6 @@
       "n": 1
     },
     {
-      "ticker": "KXLALIGASPREAD-26DEC02BARATM-BAR2",
-      "yesNo": "No",
-      "side": "Atl\u00e9tico Madrid +1.5",
-      "game": "Barcelona vs Atl\u00e9tico Madrid",
-      "startTs": 1796243400,
-      "bt": "spread",
-      "n": 2
-    },
-    {
       "ticker": "KXEPLGAME-26DEC02BOUBRI-BRI",
       "yesNo": "Yes",
       "side": "Brighton & Hove Albion FC not to win",
@@ -191,6 +218,15 @@
       "startTs": 1796242500,
       "bt": "total",
       "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC02AVLEVE-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Aston Villa FC vs Everton FC - More Markets",
+      "startTs": 1796242500,
+      "bt": "total",
+      "n": 2
     },
     {
       "ticker": "KXNBAGAME-26DEC02INDATL-ATL",
@@ -217,6 +253,33 @@
       "game": "Liverpool vs Sunderland",
       "startTs": 1796239800,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02NEWMUN-NEW",
+      "yesNo": "Yes",
+      "side": "Newcastle United FC not to win",
+      "game": "Newcastle United FC vs Manchester United FC",
+      "startTs": 1796242500,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02NEWMUN-TIE",
+      "yesNo": "No",
+      "side": "NO DRAW",
+      "game": "Newcastle United FC vs Manchester United FC",
+      "startTs": 1796242500,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXEPLSPREAD-26DEC02NEWMUN-NEW3",
+      "yesNo": "No",
+      "side": "Markets +2.5",
+      "game": "Newcastle United FC vs Manchester United FC",
+      "startTs": 1796242500,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -256,30 +319,30 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC02NEWMUN-NEW",
+      "ticker": "KXWTACHALLENGERMATCH-26DEC02PRIPIG-PRI",
       "yesNo": "Yes",
-      "side": "Newcastle United FC not to win",
-      "game": "Newcastle United FC vs Manchester United FC",
-      "startTs": 1796242500,
+      "side": "Elena Pridankina",
+      "game": "Lisa Pigato vs Elena Pridankina",
+      "startTs": 1796240100,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC02NEWMUN-TIE",
-      "yesNo": "No",
-      "side": "NO DRAW",
-      "game": "Newcastle United FC vs Manchester United FC",
-      "startTs": 1796242500,
+      "ticker": "KXWTACHALLENGERMATCH-26DEC02PRIPIG-PIG",
+      "yesNo": "Yes",
+      "side": "Lisa Pigato",
+      "game": "Lisa Pigato vs Elena Pridankina",
+      "startTs": 1796240100,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXEPLSPREAD-26DEC02NEWMUN-NEW3",
-      "yesNo": "No",
-      "side": "Markets +2.5",
-      "game": "Newcastle United FC vs Manchester United FC",
-      "startTs": 1796242500,
-      "bt": "spread",
+      "ticker": "KXEPLGAME-26DEC02HULNFO-HUL",
+      "yesNo": "Yes",
+      "side": "Hull City AFC not to win",
+      "game": "AFC Bournemouth vs Brighton & Hove Albion",
+      "startTs": 1796239800,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -324,15 +387,6 @@
       "side": "Titans",
       "game": "Tennessee Titans vs Washington Commanders",
       "startTs": 1796580000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXWTACHALLENGERMATCH-26DEC02PRIPIG-PRI",
-      "yesNo": "Yes",
-      "side": "Elena Pridankina",
-      "game": "Lisa Pigato vs Elena Pridankina",
-      "startTs": 1796240100,
       "bt": "moneyline",
       "n": 1
     },
@@ -490,6 +544,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC021300MOUZNBTF-MOUZN",
+      "yesNo": "Yes",
+      "side": "MOUZ NXT",
+      "game": "Counter-Strike: Butterfly vs MOUZ NXT",
+      "startTs": 1796234400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC022300NEMITS-TS",
       "yesNo": "Yes",
       "side": "Spirit",
@@ -513,15 +576,6 @@
       "side": "Legacy",
       "game": "Counter-Strike: BetBoom Team vs Legacy",
       "startTs": 1796279400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCOPADELREYGAME-26DEC02MIRLEG-LEG",
-      "yesNo": "Yes",
-      "side": "CD Legan\u00e9s to win",
-      "game": "Mirand\u00e9s vs Legan\u00e9s",
-      "startTs": 1796238000,
       "bt": "moneyline",
       "n": 1
     },
