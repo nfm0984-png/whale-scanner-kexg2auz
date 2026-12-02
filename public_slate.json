@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796183731,
-  "updatedAt": "Tue Dec 1 \u00b7 7:55 PM PT",
+  "ts": 1796184034,
+  "updatedAt": "Tue Dec 1 \u00b7 8:00 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC01MINPOR-MIN",
@@ -19,7 +19,7 @@
       "game": "Portland Trail Blazers vs Minnesota Timberwolves",
       "startTs": 1796184000,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXNBASPREAD-26DEC01MINPOR-POR4",
@@ -37,6 +37,15 @@
       "game": "Portland Trail Blazers vs Minnesota Timberwolves",
       "startTs": 1796184000,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC01UTAGSW-GSW",
+      "yesNo": "Yes",
+      "side": "Warriors",
+      "game": "Golden State Warriors vs Utah Jazz",
+      "startTs": 1796180400,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -67,6 +76,15 @@
       "n": 2
     },
     {
+      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
+      "yesNo": "Yes",
+      "side": "Wake Forest",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
       "ticker": "KXNBAGAME-26DEC01LACPHX-PHX",
       "yesNo": "Yes",
       "side": "Suns",
@@ -81,33 +99,6 @@
       "side": "Phoenix wins by over 6.5 points",
       "game": "Phoenix Suns vs LA Clippers",
       "startTs": 1796176800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
-      "yesNo": "Yes",
-      "side": "Wake Forest",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01TORHOU-HOU6",
-      "yesNo": "Yes",
-      "side": "Houston wins by over 5.5 points",
-      "game": "Houston Rockets vs Toronto Raptors",
-      "startTs": 1796175000,
-      "bt": "spread",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC01TORHOU-HOU6",
-      "yesNo": "No",
-      "side": "Raptors +5.5",
-      "game": "Houston Rockets vs Toronto Raptors",
-      "startTs": 1796175000,
       "bt": "spread",
       "n": 1
     },
@@ -128,15 +119,6 @@
       "startTs": 1796211000,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC020400NEMIBB-BB",
-      "yesNo": "Yes",
-      "side": "BetBoom Team",
-      "game": "Counter-Strike: BetBoom Team vs Nemiga",
-      "startTs": 1796202000,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXNFLGAME-26DEC06BUFNE-BUF",
@@ -220,6 +202,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC020400NEMIBB-BB",
+      "yesNo": "Yes",
+      "side": "BetBoom Team",
+      "game": "Counter-Strike: BetBoom Team vs Nemiga",
+      "startTs": 1796202000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26DEC01UTAGSW-UTA",
       "yesNo": "Yes",
       "side": "Jazz",
@@ -261,6 +252,15 @@
       "side": "Suns",
       "game": "Phoenix Suns vs LA Clippers",
       "startTs": 1796176800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC020400NEMIBB-BB",
+      "yesNo": "Yes",
+      "side": "BetBoom Team",
+      "game": "Counter-Strike: BetBoom Team vs Nemiga",
+      "startTs": 1796202000,
       "bt": "moneyline",
       "n": 1
     },
