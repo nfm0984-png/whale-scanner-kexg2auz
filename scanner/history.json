@@ -1,22 +1,6 @@
 {
  "scans": [
   {
-   "ts": 1795818020,
-   "signals": 20,
-   "fun": 153,
-   "poly": 80,
-   "glue": 6,
-   "props": 1,
-   "longshots": 1,
-   "biggest": 338,
-   "upcoming": 184,
-   "calls": 425,
-   "cappers": 319,
-   "bets": 507,
-   "buys": 56,
-   "wallets": 319
-  },
-  {
    "ts": 1795830256,
    "signals": 20,
    "fun": 157,
@@ -799,6 +783,22 @@
    "bets": 125,
    "buys": 18,
    "wallets": 316
+  },
+  {
+   "ts": 1796195862,
+   "signals": 2,
+   "fun": 46,
+   "poly": 6,
+   "glue": 0,
+   "props": 0,
+   "longshots": 0,
+   "biggest": 64,
+   "upcoming": 59,
+   "calls": 218,
+   "cappers": 258,
+   "bets": 82,
+   "buys": 2,
+   "wallets": 173
   }
  ],
  "picks": {
@@ -130030,7 +130030,8 @@
    "first_seen": 1795986819,
    "scans": 1,
    "first_score": 22,
-   "result": null
+   "result": "W",
+   "graded": 1796195862
   },
   "0x9d6bcd2beee1ff9fcc9cf51b9176b617293441668e9167a4a0263e724d63dfe2:yes": {
    "tier": "poly",
@@ -138688,7 +138689,8 @@
    "first_seen": 1796103134,
    "scans": 2,
    "first_score": 51,
-   "result": null
+   "result": "L",
+   "graded": 1796195862
   },
   "0x36576210b048b8b0300cccf98ee024683df46cf4c5aab82c4826a7e32d527439:no": {
    "tier": "poly",
@@ -138804,11 +138806,11 @@
    "whales": 1,
    "invested": 3089,
    "start": "Wed Dec 2 \u00b7 12:15 PM PT",
-   "kalshi": "BUY YES Nottingham Forest @ 50\u00a2",
-   "kprice": 0.5,
-   "last_seen": 1796179527,
+   "kalshi": "BUY YES Nottingham Forest @ 49\u00a2",
+   "kprice": 0.49,
+   "last_seen": 1796195862,
    "first_seen": 1796117226,
-   "scans": 8,
+   "scans": 9,
    "first_score": 35,
    "result": null
   },
@@ -138879,15 +138881,15 @@
    "slug": "lal-rso-rea-2026-12-02-rea",
    "market_id": "7319687",
    "side": "yes",
-   "score": 18,
+   "score": 16,
    "whales": 1,
    "invested": 10000,
    "start": "Wed Dec 2 \u00b7 10:00 AM PT",
    "kalshi": "BUY YES Real Madrid @ 71\u00a2",
    "kprice": 0.71,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796117226,
-   "scans": 10,
+   "scans": 11,
    "first_score": 17,
    "result": null
   },
@@ -138975,21 +138977,21 @@
    "graded": 1796189678
   },
   "0x192323245948fd7cdfd699146e704224e9e5b2707fba3a03f24eca571a16675f:no": {
-   "tier": "fun",
+   "tier": "top",
    "q": "Will Newcastle United FC win on 2026-12-02?",
    "label": "Newcastle United FC NOT TO WIN",
    "slug": "epl-new-mun-2026-12-02-new",
    "market_id": "7325476",
    "side": "no",
-   "score": 22,
-   "whales": 1,
-   "invested": 1574,
+   "score": 31,
+   "whales": 2,
+   "invested": 6770,
    "start": "Wed Dec 2 \u00b7 12:15 PM PT",
-   "kalshi": "BUY NO Newcastle @ 59\u00a2",
-   "kprice": 0.59,
-   "last_seen": 1796117226,
+   "kalshi": "BUY NO Newcastle @ 61\u00a2",
+   "kprice": 0.61,
+   "last_seen": 1796195862,
    "first_seen": 1796117226,
-   "scans": 1,
+   "scans": 2,
    "first_score": 22,
    "result": null
   },
@@ -139186,9 +139188,9 @@
    "start": "Wed Dec 2 \u00b7 11:30 AM PT",
    "kalshi": "BUY YES Liverpool wins by more than 1.5 goals @ 52\u00a2",
    "kprice": 0.52,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796117226,
-   "scans": 4,
+   "scans": 5,
    "first_score": 16,
    "result": null
   },
@@ -139199,15 +139201,15 @@
    "slug": "lal-rso-rea-2026-12-02-rea",
    "market_id": "7319687",
    "side": "no",
-   "score": 17,
-   "whales": 2,
-   "invested": 4346,
+   "score": 25,
+   "whales": 3,
+   "invested": 7014,
    "start": "Wed Dec 2 \u00b7 10:00 AM PT",
    "kalshi": "BUY NO Real Madrid @ 30\u00a2",
    "kprice": 0.3,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796117226,
-   "scans": 10,
+   "scans": 11,
    "first_score": 20,
    "result": null
   },
@@ -139238,34 +139240,34 @@
    "slug": "lal-bar-mad-2026-12-02-mad",
    "market_id": "7326648",
    "side": "no",
-   "score": 30,
-   "whales": 2,
-   "invested": 5344,
+   "score": 24,
+   "whales": 1,
+   "invested": 3831,
    "start": "Wed Dec 2 \u00b7 12:30 PM PT",
    "kalshi": "BUY NO Atletico @ 86\u00a2",
    "kprice": 0.86,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796117226,
-   "scans": 9,
+   "scans": 10,
    "first_score": 27,
    "result": null
   },
   "0x25c5b7a7b5f3362ad7a79b21f5a3ffa336fd7af197cd9c3a38fb0340f8a97ff5:no": {
-   "tier": "top",
+   "tier": "fun",
    "q": "Will AFC Bournemouth win on 2026-12-02?",
    "label": "AFC Bournemouth NOT TO WIN",
    "slug": "epl-bou-bri-2026-12-02-bou",
    "market_id": "7325479",
    "side": "no",
-   "score": 36,
-   "whales": 2,
-   "invested": 3968,
+   "score": 23,
+   "whales": 1,
+   "invested": 2855,
    "start": "Wed Dec 2 \u00b7 12:15 PM PT",
    "kalshi": "BUY NO Bournemouth @ 55\u00a2",
    "kprice": 0.55,
-   "last_seen": 1796179527,
+   "last_seen": 1796195862,
    "first_seen": 1796117226,
-   "scans": 8,
+   "scans": 9,
    "first_score": 23,
    "result": null
   },
@@ -139282,9 +139284,9 @@
    "start": "Wed Dec 2 \u00b7 11:30 AM PT",
    "kalshi": "BUY NO Liverpool wins by more than 1.5 goals @ 49\u00a2",
    "kprice": 0.49,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796117226,
-   "scans": 3,
+   "scans": 4,
    "first_score": 12,
    "result": null
   },
@@ -139676,9 +139678,9 @@
    "start": "Wed Dec 2 \u00b7 12:30 PM PT",
    "kalshi": "BUY YES Barcelona @ 70\u00a2",
    "kprice": 0.7,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796135703,
-   "scans": 3,
+   "scans": 4,
    "first_score": 56,
    "result": null
   },
@@ -139735,9 +139737,9 @@
    "start": "2026-12-02",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796135703,
-   "scans": 9,
+   "scans": 10,
    "first_score": 22,
    "result": null
   },
@@ -140543,9 +140545,9 @@
    "start": "Wed Dec 2 \u00b7 12:15 PM PT",
    "kalshi": "BUY NO Brighton @ 72\u00a2",
    "kprice": 0.72,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796145213,
-   "scans": 8,
+   "scans": 9,
    "first_score": 23,
    "result": null
   },
@@ -142325,15 +142327,15 @@
    "slug": "nba-tor-sas-2026-12-02",
    "market_id": "7413324",
    "side": "no",
-   "score": 21,
+   "score": 27,
    "whales": 1,
-   "invested": 1321,
+   "invested": 2428,
    "start": "Wed Dec 2 \u00b7 5:00 PM PT",
-   "kalshi": "BUY YES San Antonio @ 82\u00a2",
-   "kprice": 0.82,
-   "last_seen": 1796189678,
+   "kalshi": "BUY YES San Antonio @ 84\u00a2",
+   "kprice": 0.84,
+   "last_seen": 1796195862,
    "first_seen": 1796165825,
-   "scans": 5,
+   "scans": 6,
    "first_score": 30,
    "result": null
   },
@@ -142344,15 +142346,15 @@
    "slug": "cs2-ts7-ast10-2026-12-02",
    "market_id": "7499713",
    "side": "yes",
-   "score": 47,
-   "whales": 3,
-   "invested": 28437,
+   "score": 42,
+   "whales": 4,
+   "invested": 47307,
    "start": "Wed Dec 2 \u00b7 1:00 AM PT",
-   "kalshi": "BUY YES Spirit @ 81\u00a2",
-   "kprice": 0.81,
-   "last_seen": 1796189678,
+   "kalshi": "BUY YES Spirit @ 87\u00a2",
+   "kprice": 0.87,
+   "last_seen": 1796195862,
    "first_seen": 1796165825,
-   "scans": 5,
+   "scans": 6,
    "first_score": 30,
    "result": null
   },
@@ -142369,9 +142371,9 @@
    "start": "Wed Dec 2 \u00b7 4:30 PM PT",
    "kalshi": "BUY YES Boston @ 84\u00a2",
    "kprice": 0.84,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796165825,
-   "scans": 2,
+   "scans": 3,
    "first_score": 24,
    "result": null
   },
@@ -142382,15 +142384,15 @@
    "slug": "cs2-lgc-navi-2026-12-02",
    "market_id": "7504305",
    "side": "no",
-   "score": 29,
-   "whales": 2,
-   "invested": 3865,
+   "score": 36,
+   "whales": 3,
+   "invested": 5700,
    "start": "Wed Dec 2 \u00b7 1:00 AM PT",
    "kalshi": "BUY YES Natus Vincere @ 71\u00a2",
    "kprice": 0.71,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796165825,
-   "scans": 4,
+   "scans": 5,
    "first_score": 29,
    "result": null
   },
@@ -142407,9 +142409,9 @@
    "start": "Wed Dec 2 \u00b7 10:00 AM PT",
    "kalshi": "BUY YES Natus Vincere @ 74\u00a2",
    "kprice": 0.74,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796165825,
-   "scans": 4,
+   "scans": 5,
    "first_score": 21,
    "result": null
   },
@@ -142530,10 +142532,11 @@
    "first_seen": 1796165825,
    "scans": 4,
    "first_score": 22,
-   "result": null,
+   "result": "L",
    "ended": 1796193367,
    "finalScore": "POR 104 \u2013 MIN 113",
-   "active": false
+   "active": false,
+   "graded": 1796195862
   },
   "0x4278ca7002ffea2e2ce612ebc8cf649a0b9213908f1541de219d89512747d11f:no": {
    "tier": "poly",
@@ -142592,7 +142595,8 @@
    "first_seen": 1796165825,
    "scans": 3,
    "first_score": 21,
-   "result": null
+   "result": "L",
+   "graded": 1796195862
   },
   "0x3094b734f6ead6e8993c8d894fabb32063d65e840445fbd7eefb5dbfa7f892be:no": {
    "tier": "poly",
@@ -143015,7 +143019,8 @@
    "first_seen": 1796169683,
    "scans": 1,
    "first_score": 22,
-   "result": null
+   "result": "L",
+   "graded": 1796195862
   },
   "0xda9c7dcf17ad9ab0d208bea7eafe541d75f64113ff3dc31a1ec302c10877065a:no": {
    "tier": "props",
@@ -143064,15 +143069,15 @@
    "slug": "cs2-furia-nip-2026-12-02",
    "market_id": "7504316",
    "side": "yes",
-   "score": 27,
+   "score": 28,
    "whales": 1,
-   "invested": 63370,
+   "invested": 75205,
    "start": "Wed Dec 2 \u00b7 3:30 AM PT",
-   "kalshi": "BUY YES FURIA @ 76\u00a2",
-   "kprice": 0.76,
-   "last_seen": 1796189678,
+   "kalshi": "BUY YES FURIA @ 77\u00a2",
+   "kprice": 0.77,
+   "last_seen": 1796195862,
    "first_seen": 1796169683,
-   "scans": 4,
+   "scans": 5,
    "first_score": 27,
    "result": null
   },
@@ -143089,9 +143094,9 @@
    "start": "Wed Dec 2 \u00b7 3:30 AM PT",
    "kalshi": "No Kalshi match",
    "kprice": null,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796169683,
-   "scans": 4,
+   "scans": 5,
    "first_score": 18,
    "result": null
   },
@@ -143298,10 +143303,11 @@
    "first_seen": 1796179527,
    "scans": 3,
    "first_score": 37,
-   "result": null,
+   "result": "L",
    "ended": 1796193367,
    "finalScore": "POR 104 \u2013 MIN 113",
-   "active": false
+   "active": false,
+   "graded": 1796195862
   },
   "0x6f23004a910002b8433fd195247bf039ab0b956e61ab5ab1c30f9f32eb23c566:yes": {
    "tier": "fun",
@@ -143320,7 +143326,8 @@
    "first_seen": 1796179527,
    "scans": 1,
    "first_score": 34,
-   "result": null
+   "result": "L",
+   "graded": 1796195862
   },
   "0xce762c93ded9903f46115fa0d445a8d843029d9963f3d5d20fef5e0b97b79f1c:no": {
    "tier": "fun",
@@ -143339,7 +143346,8 @@
    "first_seen": 1796179527,
    "scans": 1,
    "first_score": 23,
-   "result": null
+   "result": "L",
+   "graded": 1796195862
   },
   "0xff406df391f93c33dc0e31e484498976ac10e61d9e6aec22f6776bce5cae2a28:no": {
    "tier": "fun",
@@ -143358,7 +143366,8 @@
    "first_seen": 1796179527,
    "scans": 1,
    "first_score": 31,
-   "result": null
+   "result": "W",
+   "graded": 1796195862
   },
   "0xa9c48dbd69f7537124e89d1cd4ec19f1ca87da03ff1d261c64f4bd56e2b660dd:yes": {
    "tier": "fun",
@@ -143420,7 +143429,8 @@
    "first_seen": 1796179527,
    "scans": 2,
    "first_score": 20,
-   "result": null
+   "result": "L",
+   "graded": 1796195862
   },
   "0x5b8af1616de7cf53ca9ddca3f99afea9598eb3ebe9ae955dcf7fbb88826654f9:yes": {
    "tier": "fun",
@@ -143435,9 +143445,9 @@
    "start": "Wed Dec 2 \u00b7 3:30 AM PT",
    "kalshi": "BUY YES FURIA @ 66\u00a2",
    "kprice": 0.66,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796179527,
-   "scans": 3,
+   "scans": 4,
    "first_score": 24,
    "result": null
   },
@@ -143448,15 +143458,15 @@
    "slug": "cs2-ts7-ast10-2026-12-02-map-handicap-away-1pt5",
    "market_id": "7499715",
    "side": "no",
-   "score": 33,
-   "whales": 2,
-   "invested": 11911,
+   "score": 28,
+   "whales": 3,
+   "invested": 23389,
    "start": "Wed Dec 2 \u00b7 1:00 AM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796179527,
-   "scans": 3,
+   "scans": 4,
    "first_score": 32,
    "result": null
   },
@@ -143473,9 +143483,9 @@
    "start": "Wed Dec 2 \u00b7 3:30 AM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796179527,
-   "scans": 3,
+   "scans": 4,
    "first_score": 30,
    "result": null
   },
@@ -143496,7 +143506,8 @@
    "first_seen": 1796179527,
    "scans": 1,
    "first_score": 22,
-   "result": null
+   "result": "W",
+   "graded": 1796195862
   },
   "0x44c1fa4333a19c1001371e6b41a633c7fff7b120213603fadc382203d5c89983:no": {
    "tier": "poly",
@@ -143538,7 +143549,8 @@
    "first_seen": 1796179527,
    "scans": 2,
    "first_score": 15,
-   "result": null
+   "result": "W",
+   "graded": 1796195862
   },
   "0x50b53d77fc97a9c569f73966a5537cb6cbb5bb6a2c8de79be32f1b853607803a:no": {
    "tier": "poly",
@@ -143573,9 +143585,9 @@
    "start": "Wed Dec 2 \u00b7 5:00 PM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796179527,
-   "scans": 3,
+   "scans": 4,
    "first_score": 21,
    "result": null
   },
@@ -143616,7 +143628,8 @@
    "first_seen": 1796179527,
    "scans": 2,
    "first_score": 20,
-   "result": null
+   "result": "W",
+   "graded": 1796195862
   },
   "0xcc9ffe11b4d1ceb71ac3483fb2faf9632a8d67a2f9103f5748f58f183324f42e:no": {
    "tier": "longshots",
@@ -143658,10 +143671,11 @@
    "first_seen": 1796179527,
    "scans": 3,
    "first_score": 34,
-   "result": null,
+   "result": "W",
    "ended": 1796193367,
    "finalScore": "POR 104 \u2013 MIN 113",
-   "active": false
+   "active": false,
+   "graded": 1796195862
   },
   "0xa79f36b92bc8b6ff4d1119e650c3078abdb11875d9bda291670d4aa70a5ef6eb:yes": {
    "tier": "fun",
@@ -143892,10 +143906,11 @@
    "first_seen": 1796179527,
    "scans": 3,
    "first_score": 25,
-   "result": null,
+   "result": "L",
    "ended": 1796193367,
    "finalScore": "POR 104 \u2013 MIN 113",
-   "active": false
+   "active": false,
+   "graded": 1796195862
   },
   "0x9ab322530dcf3dc32791b1512d3f35cf6360042195cb0b75b716bff00c8f2d39:yes": {
    "tier": "fun",
@@ -143914,7 +143929,8 @@
    "first_seen": 1796179527,
    "scans": 1,
    "first_score": 33,
-   "result": null
+   "result": "L",
+   "graded": 1796195862
   },
   "0xb9731c5f5e19eb0463a692cceb79e000b27322b0c55014c050414b1be735d670:no": {
    "tier": "poly",
@@ -143933,7 +143949,8 @@
    "first_seen": 1796179527,
    "scans": 1,
    "first_score": 18,
-   "result": null
+   "result": "W",
+   "graded": 1796195862
   },
   "0x06bc1f1871ef41d9616f5a43d67c8d61329cb19d1efcfe4a0652166cbc44aaad:no": {
    "tier": "fun",
@@ -143952,7 +143969,8 @@
    "first_seen": 1796179527,
    "scans": 2,
    "first_score": 62,
-   "result": null
+   "result": "W",
+   "graded": 1796195862
   },
   "0x9ab322530dcf3dc32791b1512d3f35cf6360042195cb0b75b716bff00c8f2d39:no": {
    "tier": "fun",
@@ -143971,10 +143989,11 @@
    "first_seen": 1796179527,
    "scans": 2,
    "first_score": 9,
-   "result": null,
+   "result": "W",
    "ended": 1796193367,
    "finalScore": "POR 104 \u2013 MIN 113",
-   "active": false
+   "active": false,
+   "graded": 1796195862
   },
   "0xdfab5f7623ffadc4ee5a8502b44cfe09d139ac5991db149d1284c238d38f5040:yes": {
    "tier": "fun",
@@ -143993,7 +144012,8 @@
    "first_seen": 1796179527,
    "scans": 1,
    "first_score": 22,
-   "result": null
+   "result": "L",
+   "graded": 1796195862
   },
   "0xa82b3e6952bd4dbeab3297dbb9bea596b36974af829e17cad3397156dd203cfb:no": {
    "tier": "fun",
@@ -144031,7 +144051,8 @@
    "first_seen": 1796179527,
    "scans": 1,
    "first_score": 18,
-   "result": null
+   "result": "L",
+   "graded": 1796195862
   },
   "0x54e7dc2258aaa5a71ec02291fd87579169c805ab690b4b9939e76e99f09ffe80:yes": {
    "tier": "fun",
@@ -144050,7 +144071,8 @@
    "first_seen": 1796179527,
    "scans": 1,
    "first_score": 31,
-   "result": null
+   "result": "L",
+   "graded": 1796195862
   },
   "0x240d18beb0fa42a9242d55b2f1bc4bf7bc45a25f46ea5c6d7f926ae305952b9c:yes": {
    "tier": "top",
@@ -144069,7 +144091,8 @@
    "first_seen": 1796184327,
    "scans": 1,
    "first_score": 38,
-   "result": null
+   "result": "L",
+   "graded": 1796195862
   },
   "0x3446dd625a2bbfa6ec69be647aa49d718cc8987b15516d739db057ab872fe9f3:yes": {
    "tier": "top",
@@ -144089,10 +144112,7 @@
    "scans": 2,
    "first_score": 34,
    "result": "W",
-   "graded": 1796195768,
-   "ended": 1796195768,
-   "finalScore": "",
-   "active": false
+   "graded": 1796195862
   },
   "0xdfab5f7623ffadc4ee5a8502b44cfe09d139ac5991db149d1284c238d38f5040:no": {
    "tier": "top",
@@ -144111,10 +144131,11 @@
    "first_seen": 1796184327,
    "scans": 2,
    "first_score": 37,
-   "result": null,
+   "result": "W",
    "ended": 1796193367,
    "finalScore": "POR 104 \u2013 MIN 113",
-   "active": false
+   "active": false,
+   "graded": 1796195862
   },
   "0x2cee5511fb3d206d49c65b0966fdb039fde713876437fd235a5d1fae8c03e396:yes": {
    "tier": "top",
@@ -144288,11 +144309,11 @@
    "whales": 1,
    "invested": 1729,
    "start": "Wed Dec 2 \u00b7 1:00 AM PT",
-   "kalshi": "BUY YES Spirit @ 74\u00a2",
-   "kprice": 0.74,
-   "last_seen": 1796189678,
+   "kalshi": "BUY YES Spirit @ 76\u00a2",
+   "kprice": 0.76,
+   "last_seen": 1796195862,
    "first_seen": 1796184327,
-   "scans": 2,
+   "scans": 3,
    "first_score": 22,
    "result": null
   },
@@ -144309,9 +144330,9 @@
    "start": "Wed Dec 2 \u00b7 12:15 PM PT",
    "kalshi": "BUY NO Hull City @ 76\u00a2",
    "kprice": 0.76,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796184327,
-   "scans": 2,
+   "scans": 3,
    "first_score": 20,
    "result": null
   },
@@ -144332,10 +144353,11 @@
    "first_seen": 1796184327,
    "scans": 2,
    "first_score": 33,
-   "result": null,
+   "result": "W",
    "ended": 1796193367,
    "finalScore": "POR 104 \u2013 MIN 113",
-   "active": false
+   "active": false,
+   "graded": 1796195862
   },
   "0x140fa16c589b3a407a74d1ec216b8b4ebe6735757878adf09f30bfe5c380c424:yes": {
    "tier": "poly",
@@ -144354,7 +144376,8 @@
    "first_seen": 1796184327,
    "scans": 1,
    "first_score": 20,
-   "result": null
+   "result": "W",
+   "graded": 1796195862
   },
   "0x72148b5a444b9796e7fea8c5f72fb80fd74d3917afd7a68405fbc1f3ce76ec15:no": {
    "tier": "poly",
@@ -144373,7 +144396,8 @@
    "first_seen": 1796184327,
    "scans": 1,
    "first_score": 31,
-   "result": null
+   "result": "W",
+   "graded": 1796195862
   },
   "0x6f1df87e3ba56c91e487d346f904ccfdc59517b9acd12df83583929e04b1775a:yes": {
    "tier": "poly",
@@ -144392,7 +144416,8 @@
    "first_seen": 1796184327,
    "scans": 1,
    "first_score": 22,
-   "result": null
+   "result": "L",
+   "graded": 1796195862
   },
   "0x38a1a0ac450e4d4a8e86e2e66217be8e7f8eb79b3d816fc23df21e8dfa7428b0:no": {
    "tier": "poly",
@@ -144431,7 +144456,8 @@
    "first_seen": 1796184327,
    "scans": 1,
    "first_score": 20,
-   "result": null
+   "result": "W",
+   "graded": 1796195862
   },
   "0x4eabfdcbfdf8b17a992a45b7dce3494e8b17d1b9a63ed7d003ee455276ad99ca:no": {
    "tier": "poly",
@@ -144485,9 +144511,9 @@
    "start": "Wed Dec 2 \u00b7 3:00 AM PT",
    "kalshi": "BUY YES Nexus @ 36\u00a2",
    "kprice": 0.36,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796184327,
-   "scans": 2,
+   "scans": 3,
    "first_score": 17,
    "result": null
   },
@@ -144527,9 +144553,9 @@
    "start": "Wed Dec 2 \u00b7 1:00 AM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796184327,
-   "scans": 2,
+   "scans": 3,
    "first_score": 20,
    "result": null
   },
@@ -144542,13 +144568,13 @@
    "side": "yes",
    "score": 30,
    "whales": 2,
-   "invested": 24129,
+   "invested": 24475,
    "start": "Wed Dec 2 \u00b7 3:00 AM PT",
    "kalshi": "BUY YES Inner Circle Esports @ 64\u00a2",
    "kprice": 0.64,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796184327,
-   "scans": 2,
+   "scans": 3,
    "first_score": 15,
    "result": null
   },
@@ -144565,9 +144591,9 @@
    "start": "Wed Dec 2 \u00b7 3:00 AM PT",
    "kalshi": "BUY YES Team Yandex @ 88\u00a2",
    "kprice": 0.88,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796184327,
-   "scans": 2,
+   "scans": 3,
    "first_score": 20,
    "result": null
   },
@@ -144582,11 +144608,11 @@
    "whales": 1,
    "invested": 1032,
    "start": "Wed Dec 2 \u00b7 3:00 AM PT",
-   "kalshi": "BUY YES Envy @ 60\u00a2",
-   "kprice": 0.6,
-   "last_seen": 1796189678,
+   "kalshi": "BUY YES Envy @ 59\u00a2",
+   "kprice": 0.59,
+   "last_seen": 1796195862,
    "first_seen": 1796184327,
-   "scans": 2,
+   "scans": 3,
    "first_score": 20,
    "result": null
   },
@@ -144599,13 +144625,13 @@
    "side": "no",
    "score": 26,
    "whales": 1,
-   "invested": 6014,
+   "invested": 6445,
    "start": "Wed Dec 2 \u00b7 3:30 AM PT",
    "kalshi": "BUY YES 1WIN @ 36\u00a2",
    "kprice": 0.36,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796184327,
-   "scans": 2,
+   "scans": 3,
    "first_score": 26,
    "result": null
   },
@@ -144626,7 +144652,8 @@
    "first_seen": 1796184327,
    "scans": 1,
    "first_score": 12,
-   "result": null
+   "result": "L",
+   "graded": 1796195862
   },
   "0xcfab9edbbc297a206f58d9f88af365e5f92a37efb2fa5ac7e44fb63be7aa3ce7:no": {
    "tier": "top",
@@ -144641,9 +144668,9 @@
    "start": "Wed Dec 2 \u00b7 3:30 AM PT",
    "kalshi": "BUY YES NIP @ 24\u00a2",
    "kprice": 0.24,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796184327,
-   "scans": 2,
+   "scans": 3,
    "first_score": 16,
    "result": null
   },
@@ -144685,10 +144712,7 @@
    "scans": 2,
    "first_score": 13,
    "result": "L",
-   "graded": 1796195768,
-   "ended": 1796195768,
-   "finalScore": "",
-   "active": false
+   "graded": 1796195862
   },
   "0xee7a81138c50185910477833094cce2e5cde24f74a9e242f4c5d35cca3e5c2f7:no": {
    "tier": "poly",
@@ -144720,11 +144744,11 @@
    "whales": 1,
    "invested": 1748,
    "start": "Wed Dec 2 \u00b7 4:30 PM PT",
-   "kalshi": "BUY YES Over 2.5 goals scored @ 57\u00a2",
-   "kprice": 0.57,
-   "last_seen": 1796189678,
+   "kalshi": "BUY YES Over 2.5 goals scored @ 58\u00a2",
+   "kprice": 0.58,
+   "last_seen": 1796195862,
    "first_seen": 1796189678,
-   "scans": 1,
+   "scans": 2,
    "first_score": 22,
    "result": null
   },
@@ -144745,10 +144769,11 @@
    "first_seen": 1796189678,
    "scans": 1,
    "first_score": 15,
-   "result": null,
+   "result": "L",
    "ended": 1796193367,
    "finalScore": "POR 104 \u2013 MIN 113",
-   "active": false
+   "active": false,
+   "graded": 1796195862
   },
   "0x7a02d4790313baba58be4d1bd097af462bc5e282c336bfbe4a5457a4003a1ef5:yes": {
    "tier": "fun",
@@ -144763,9 +144788,9 @@
    "start": "Wed Dec 2 \u00b7 7:30 PM PT",
    "kalshi": "BUY YES Minnesota @ 66\u00a2",
    "kprice": 0.66,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796189678,
-   "scans": 1,
+   "scans": 2,
    "first_score": 22,
    "result": null
   },
@@ -144782,9 +144807,9 @@
    "start": "2026-12-02",
    "kalshi": "BUY YES Leo Raquillet @ 67\u00a2",
    "kprice": 0.67,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796189678,
-   "scans": 1,
+   "scans": 2,
    "first_score": 32,
    "result": null
   },
@@ -144805,10 +144830,11 @@
    "first_seen": 1796189678,
    "scans": 1,
    "first_score": 21,
-   "result": null,
+   "result": "W",
    "ended": 1796193367,
    "finalScore": "POR 104 \u2013 MIN 113",
-   "active": false
+   "active": false,
+   "graded": 1796195862
   },
   "0x5d365cfefe30f3534c00606f525bf089b2bbb423ca1a0c27478fd0ebbf0f5c89:no": {
    "tier": "fun",
@@ -144823,9 +144849,9 @@
    "start": "2026-12-02",
    "kalshi": "BUY NO Tie @ 75\u00a2",
    "kprice": 0.75,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796189678,
-   "scans": 1,
+   "scans": 2,
    "first_score": 26,
    "result": null
   },
@@ -144884,10 +144910,11 @@
    "first_seen": 1796189678,
    "scans": 1,
    "first_score": 26,
-   "result": null,
+   "result": "W",
    "ended": 1796193367,
    "finalScore": "POR 104 \u2013 MIN 113",
-   "active": false
+   "active": false,
+   "graded": 1796195862
   },
   "0xdd89176a9570f392fa52bc3c7d12f22c0d9bcbc29749d1f5f429bca7cffe8fdd:yes": {
    "tier": "poly",
@@ -144906,10 +144933,11 @@
    "first_seen": 1796189678,
    "scans": 1,
    "first_score": 25,
-   "result": null,
+   "result": "L",
    "ended": 1796193367,
    "finalScore": "POR 104 \u2013 MIN 113",
-   "active": false
+   "active": false,
+   "graded": 1796195862
   },
   "0x381f13603d550efc0a99a4b0679ff5a161764b842792b8863e38ffb71a84f783:no": {
    "tier": "poly",
@@ -144943,9 +144971,9 @@
    "start": "Wed Dec 2 \u00b7 11:30 AM PT",
    "kalshi": "Polymarket only",
    "kprice": null,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796189678,
-   "scans": 1,
+   "scans": 2,
    "first_score": 57,
    "result": null
   },
@@ -144966,10 +144994,11 @@
    "first_seen": 1796189678,
    "scans": 1,
    "first_score": 28,
-   "result": null,
+   "result": "W",
    "ended": 1796193367,
    "finalScore": "POR 104 \u2013 MIN 113",
-   "active": false
+   "active": false,
+   "graded": 1796195862
   },
   "0xf217f8ceb784003474cb94a73616f22cb8358ceb37240321855878faee5b705f:no": {
    "tier": "biggest",
@@ -144988,27 +145017,28 @@
    "first_seen": 1796189678,
    "scans": 1,
    "first_score": 17,
-   "result": null,
+   "result": "W",
    "ended": 1796193367,
    "finalScore": "POR 104 \u2013 MIN 113",
-   "active": false
+   "active": false,
+   "graded": 1796195862
   },
   "0xa22e3096d06d37da21eaca1f991cdc2e9e2f9d3fda9c17d819baf09e226d299d:no": {
-   "tier": "fun",
+   "tier": "top",
    "q": "Will Chelsea FC win on 2026-12-02?",
    "label": "Chelsea FC NOT TO WIN",
    "slug": "epl-che-cry-2026-12-02-che",
    "market_id": "7323753",
    "side": "no",
-   "score": 22,
+   "score": 13,
    "whales": 1,
    "invested": 1840,
    "start": "Wed Dec 2 \u00b7 11:30 AM PT",
    "kalshi": "BUY NO Chelsea @ 40\u00a2",
    "kprice": 0.4,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796189678,
-   "scans": 1,
+   "scans": 2,
    "first_score": 22,
    "result": null
   },
@@ -145019,15 +145049,15 @@
    "slug": "epl-liv-sun-2026-12-02-liv",
    "market_id": "7323756",
    "side": "no",
-   "score": 23,
+   "score": 24,
    "whales": 1,
-   "invested": 1734,
+   "invested": 2114,
    "start": "Wed Dec 2 \u00b7 11:30 AM PT",
    "kalshi": "BUY NO Liverpool @ 25\u00a2",
    "kprice": 0.25,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796189678,
-   "scans": 1,
+   "scans": 2,
    "first_score": 23,
    "result": null
   },
@@ -145044,9 +145074,9 @@
    "start": "Wed Dec 2 \u00b7 11:30 AM PT",
    "kalshi": "BUY YES Over 0.5 goals scored @ 96\u00a2",
    "kprice": 0.96,
-   "last_seen": 1796189678,
+   "last_seen": 1796195862,
    "first_seen": 1796189678,
-   "scans": 1,
+   "scans": 2,
    "first_score": 22,
    "result": null
   },
@@ -145061,12 +145091,221 @@
    "whales": 1,
    "invested": 1666,
    "start": "Wed Dec 2 \u00b7 11:30 AM PT",
-   "kalshi": "BUY YES Manchester City @ 59\u00a2",
-   "kprice": 0.59,
-   "last_seen": 1796189678,
+   "kalshi": "BUY YES Manchester City @ 58\u00a2",
+   "kprice": 0.58,
+   "last_seen": 1796195862,
    "first_seen": 1796189678,
-   "scans": 1,
+   "scans": 2,
    "first_score": 51,
+   "result": null
+  },
+  "0x5aadf43217a9ab0ace72c613892464919ff8631c02436776c65fe5380a5c2747:yes": {
+   "tier": "fun",
+   "q": "Will Manchester United FC win on 2026-12-02?",
+   "label": "Manchester United FC WIN",
+   "slug": "epl-new-mun-2026-12-02-mun",
+   "market_id": "7325478",
+   "side": "yes",
+   "score": 27,
+   "whales": 2,
+   "invested": 7564,
+   "start": "Wed Dec 2 \u00b7 12:15 PM PT",
+   "kalshi": "BUY YES Manchester United @ 36\u00a2",
+   "kprice": 0.36,
+   "last_seen": 1796195862,
+   "first_seen": 1796195862,
+   "scans": 1,
+   "first_score": 27,
+   "result": null
+  },
+  "0x31606bdec05b7a56fa9a62866719244caf4ea1d0865b94bd123fdbe23e0e9177:no": {
+   "tier": "fun",
+   "q": "Grizzlies vs. Pistons",
+   "label": "Pistons",
+   "slug": "nba-mem-det-2026-12-02",
+   "market_id": "7136781",
+   "side": "no",
+   "score": 21,
+   "whales": 1,
+   "invested": 1045,
+   "start": "Wed Dec 2 \u00b7 4:00 PM PT",
+   "kalshi": "BUY YES Detroit @ 69\u00a2",
+   "kprice": 0.69,
+   "last_seen": 1796195862,
+   "first_seen": 1796195862,
+   "scans": 1,
+   "first_score": 21,
+   "result": null
+  },
+  "0x149fff8842223f0c5eaeaa82fbc00007b0b0511584142d76c94b6f3b2e68d02c:yes": {
+   "tier": "fun",
+   "q": "Lakers vs. Pelicans",
+   "label": "Lakers",
+   "slug": "nba-lal-nop-2026-12-02",
+   "market_id": "7136806",
+   "side": "yes",
+   "score": 21,
+   "whales": 1,
+   "invested": 1115,
+   "start": "Wed Dec 2 \u00b7 5:00 PM PT",
+   "kalshi": "BUY YES Los Angeles L @ 79\u00a2",
+   "kprice": 0.79,
+   "last_seen": 1796195862,
+   "first_seen": 1796195862,
+   "scans": 1,
+   "first_score": 21,
+   "result": null
+  },
+  "0x6af4cd8d2586e6d6ecd78332b099eef77670df43d53ee6525c94fc6bd438457f:no": {
+   "tier": "fun",
+   "q": "Spread: Newcastle United FC (-1.5)",
+   "label": "Newcastle United FC +1.5 or better for the other side",
+   "slug": "epl-new-mun-2026-12-02-spread-home-1pt5",
+   "market_id": "7326567",
+   "side": "no",
+   "score": 23,
+   "whales": 1,
+   "invested": 2795,
+   "start": "Wed Dec 2 \u00b7 12:15 PM PT",
+   "kalshi": "BUY NO Newcastle wins by more than 1.5 goals @ 80\u00a2",
+   "kprice": 0.8,
+   "last_seen": 1796195862,
+   "first_seen": 1796195862,
+   "scans": 1,
+   "first_score": 23,
+   "result": null
+  },
+  "0x16cab54ad0c74f1124735a1edec126d25baabb9d62503afab42063acf5341af2:yes": {
+   "tier": "fun",
+   "q": "W15 Gurugram: Jaya Kapoor vs Fang An Lin",
+   "label": "Jaya Kapoor",
+   "slug": "itf-kapoor1-lin1-2026-12-02",
+   "market_id": "7500623",
+   "side": "yes",
+   "score": 22,
+   "whales": 1,
+   "invested": 1613,
+   "start": "2026-12-02",
+   "kalshi": "BUY YES Jaya Kapoor @ 65\u00a2",
+   "kprice": 0.65,
+   "last_seen": 1796195862,
+   "first_seen": 1796195862,
+   "scans": 1,
+   "first_score": 22,
+   "result": null
+  },
+  "0xdea0165ba24e2f044c34f1ea735f5b1eb4497d514dd941005a4ef69aa35f4a3e:no": {
+   "tier": "top",
+   "q": "Counter-Strike: Spirit vs Astralis (BO3) - PGL Major Singapore Stage 3",
+   "label": "Astralis",
+   "slug": "cs2-ts7-ast10-2026-12-02",
+   "market_id": "7499713",
+   "side": "no",
+   "score": 28,
+   "whales": 3,
+   "invested": 32951,
+   "start": "Wed Dec 2 \u00b7 1:00 AM PT",
+   "kalshi": "BUY YES Astralis @ 14\u00a2",
+   "kprice": 0.14,
+   "last_seen": 1796195862,
+   "first_seen": 1796195862,
+   "scans": 1,
+   "first_score": 28,
+   "result": null
+  },
+  "0x7f7437c743f979c148990e49589fa6702365f0f201f1ecf4969aa95c7a560059:yes": {
+   "tier": "top",
+   "q": "Map Handicap: TS (-1.5) vs Astralis (+1.5)",
+   "label": "TS (-1.5)",
+   "slug": "cs2-ts7-ast10-2026-12-02-map-handicap-away-1pt5",
+   "market_id": "7499715",
+   "side": "yes",
+   "score": 28,
+   "whales": 3,
+   "invested": 22946,
+   "start": "Wed Dec 2 \u00b7 1:00 AM PT",
+   "kalshi": "No Kalshi match",
+   "kprice": null,
+   "last_seen": 1796195862,
+   "first_seen": 1796195862,
+   "scans": 1,
+   "first_score": 28,
+   "result": null
+  },
+  "0x5aadf43217a9ab0ace72c613892464919ff8631c02436776c65fe5380a5c2747:no": {
+   "tier": "top",
+   "q": "Will Manchester United FC win on 2026-12-02?",
+   "label": "Manchester United FC NOT TO WIN",
+   "slug": "epl-new-mun-2026-12-02-mun",
+   "market_id": "7325478",
+   "side": "no",
+   "score": 8,
+   "whales": 1,
+   "invested": 2838,
+   "start": "Wed Dec 2 \u00b7 12:15 PM PT",
+   "kalshi": "BUY NO Manchester United @ 65\u00a2",
+   "kprice": 0.65,
+   "last_seen": 1796195862,
+   "first_seen": 1796195862,
+   "scans": 1,
+   "first_score": 8,
+   "result": null
+  },
+  "0x1b94462629f84c7f7d5856b2be87bf94d295bd1716fc19419c704facfda180a2:no": {
+   "tier": "fun",
+   "q": "Magic vs. Mavericks: O/U 218.5",
+   "label": "UNDER",
+   "slug": "nba-orl-dal-2026-12-02-total-218pt5",
+   "market_id": "7520330",
+   "side": "no",
+   "score": 23,
+   "whales": 1,
+   "invested": 2495,
+   "start": "Wed Dec 2 \u00b7 5:00 PM PT",
+   "kalshi": "BUY NO Over 218.5 points @ 51\u00a2",
+   "kprice": 0.51,
+   "last_seen": 1796195862,
+   "first_seen": 1796195862,
+   "scans": 1,
+   "first_score": 23,
+   "result": null
+  },
+  "0x2bb571d601f6ef8c0e0c1e30fd746827fe79ef08652bffbe76cf94512c193a6e:no": {
+   "tier": "fun",
+   "q": "Counter-Strike: Spirit vs Astralis - Map 1 Winner",
+   "label": "Astralis",
+   "slug": "cs2-ts7-ast10-2026-12-02-game1",
+   "market_id": "7499711",
+   "side": "no",
+   "score": 21,
+   "whales": 1,
+   "invested": 1324,
+   "start": "Wed Dec 2 \u00b7 1:00 AM PT",
+   "kalshi": "BUY YES Astralis @ 17\u00a2",
+   "kprice": 0.17,
+   "last_seen": 1796195862,
+   "first_seen": 1796195862,
+   "scans": 1,
+   "first_score": 21,
+   "result": null
+  },
+  "0xa22e3096d06d37da21eaca1f991cdc2e9e2f9d3fda9c17d819baf09e226d299d:yes": {
+   "tier": "fun",
+   "q": "Will Chelsea FC win on 2026-12-02?",
+   "label": "Chelsea FC WIN",
+   "slug": "epl-che-cry-2026-12-02-che",
+   "market_id": "7323753",
+   "side": "yes",
+   "score": 46,
+   "whales": 1,
+   "invested": 1367,
+   "start": "Wed Dec 2 \u00b7 11:30 AM PT",
+   "kalshi": "BUY YES Chelsea @ 61\u00a2",
+   "kprice": 0.61,
+   "last_seen": 1796195862,
+   "first_seen": 1796195862,
+   "scans": 1,
+   "first_score": 46,
    "result": null
   }
  }
