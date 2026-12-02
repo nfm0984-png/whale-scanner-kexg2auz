@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796246041,
-  "updatedAt": "Wed Dec 2 \u00b7 1:14 PM PT",
+  "ts": 1796246354,
+  "updatedAt": "Wed Dec 2 \u00b7 1:19 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
@@ -94,12 +94,12 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLSPREAD-26DEC02BREARS-ARS2",
-      "yesNo": "No",
-      "side": "Brentford +1.5",
+      "ticker": "KXEPLGAME-26DEC02BREARS-ARS",
+      "yesNo": "Yes",
+      "side": "Arsenal FC to win",
       "game": "Brentford vs Arsenal",
       "startTs": 1796242500,
-      "bt": "spread",
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -118,60 +118,6 @@
       "game": "Boston Celtics vs Charlotte Hornets",
       "startTs": 1796257800,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC02BOUBRI-BRI",
-      "yesNo": "Yes",
-      "side": "Brighton & Hove Albion FC not to win",
-      "game": "AFC Bournemouth vs Brighton & Hove Albion FC",
-      "startTs": 1796242500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26DEC02BOUBRI-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "AFC Bournemouth vs Brighton & Hove Albion FC",
-      "startTs": 1796242500,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26DEC02AVLEVE-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "Aston Villa FC vs Everton FC - More Markets",
-      "startTs": 1796242500,
-      "bt": "total",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02INDATL-ATL",
-      "yesNo": "Yes",
-      "side": "Hawks",
-      "game": "Atlanta Hawks vs Indiana Pacers",
-      "startTs": 1796259600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLSPREAD-26DEC02LFCSUN-LFC2",
-      "yesNo": "Yes",
-      "side": "Liverpool wins by over 1.5",
-      "game": "Liverpool vs Sunderland",
-      "startTs": 1796239800,
-      "bt": "spread",
-      "n": 2
-    },
-    {
-      "ticker": "KXEPLTOTAL-26DEC02LFCSUN-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "Liverpool vs Sunderland",
-      "startTs": 1796239800,
-      "bt": "total",
       "n": 1
     },
     {
@@ -208,6 +154,33 @@
       "game": "Barcelona vs Atl\u00e9tico Madrid",
       "startTs": 1796243400,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC02AVLEVE-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Aston Villa FC vs Everton FC - More Markets",
+      "startTs": 1796242500,
+      "bt": "total",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02INDATL-ATL",
+      "yesNo": "Yes",
+      "side": "Hawks",
+      "game": "Atlanta Hawks vs Indiana Pacers",
+      "startTs": 1796259600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC02BOUBRI-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "AFC Bournemouth vs Brighton & Hove Albion FC - More Markets",
+      "startTs": 1796242500,
+      "bt": "total",
       "n": 1
     },
     {
@@ -292,6 +265,15 @@
       "n": 1
     },
     {
+      "ticker": "KXEPLTOTAL-26DEC02CFCCRY-2",
+      "yesNo": "Yes",
+      "side": "Over 1.5",
+      "game": "Chelsea vs Crystal Palace",
+      "startTs": 1796239800,
+      "bt": "total",
+      "n": 2
+    },
+    {
       "ticker": "KXCS2GAME-26DEC030630NIPAUR-AUR",
       "yesNo": "Yes",
       "side": "Aurora Gaming",
@@ -364,11 +346,38 @@
       "n": 1
     },
     {
-      "ticker": "KXBRASILEIROGAME-26DEC02CRUINT-CRU",
+      "ticker": "KXEPLTOTAL-26DEC02LFCSUN-3",
       "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Liverpool vs Sunderland",
+      "startTs": 1796239800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXBRASILEIROGAME-26DEC02CRUINT-CRU",
+      "yesNo": "No",
       "side": "Cruzeiro EC not to win",
       "game": "Cruzeiro vs Internacional",
       "startTs": 1796257800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLSPREAD-26DEC02BREARS-ARS2",
+      "yesNo": "No",
+      "side": "Brentford +1.5",
+      "game": "Brentford vs Arsenal",
+      "startTs": 1796242500,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC02BOUBRI-BRI",
+      "yesNo": "Yes",
+      "side": "Brighton & Hove Albion FC not to win",
+      "game": "AFC Bournemouth vs Brighton & Hove Albion FC",
+      "startTs": 1796242500,
       "bt": "moneyline",
       "n": 1
     },
