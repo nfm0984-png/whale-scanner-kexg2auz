@@ -1,8 +1,17 @@
 {
   "source": "whale",
-  "ts": 1796260129,
-  "updatedAt": "Wed Dec 2 \u00b7 5:08 PM PT",
+  "ts": 1796260324,
+  "updatedAt": "Wed Dec 2 \u00b7 5:12 PM PT",
   "picks": [
+    {
+      "ticker": "KXNBAGAME-26DEC02NYKMIL-MIL",
+      "yesNo": "Yes",
+      "side": "Bucks",
+      "game": "Milwaukee Bucks vs New York Knicks",
+      "startTs": 1796259600,
+      "bt": "moneyline",
+      "n": 1
+    },
     {
       "ticker": "KXNBASPREAD-26DEC02MEMDET-DET7",
       "yesNo": "Yes",
@@ -37,15 +46,6 @@
       "game": "LA Clippers vs Minnesota Timberwolves",
       "startTs": 1796268600,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02NYKMIL-MIL",
-      "yesNo": "Yes",
-      "side": "Bucks",
-      "game": "Milwaukee Bucks vs New York Knicks",
-      "startTs": 1796259600,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -94,20 +94,29 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC02ORLDAL-DAL",
-      "yesNo": "Yes",
-      "side": "Mavericks",
-      "game": "Dallas Mavericks vs Orlando Magic",
-      "startTs": 1796259600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
       "yesNo": "Yes",
       "side": "Celtics",
       "game": "Boston Celtics vs Charlotte Hornets",
       "startTs": 1796257800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02CHABOS-CHA",
+      "yesNo": "Yes",
+      "side": "Hornets",
+      "game": "Boston Celtics vs Charlotte Hornets",
+      "startTs": 1796257800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02ORLDAL-DAL",
+      "yesNo": "Yes",
+      "side": "Mavericks",
+      "game": "Dallas Mavericks vs Orlando Magic",
+      "startTs": 1796259600,
       "bt": "moneyline",
       "n": 1
     },
@@ -166,6 +175,24 @@
       "n": 2
     },
     {
+      "ticker": "KXNBAGAME-26DEC02SACPHX-SAC",
+      "yesNo": "Yes",
+      "side": "Kings",
+      "game": "Phoenix Suns vs Sacramento Kings",
+      "startTs": 1796263200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC02SACPHX-220",
+      "yesNo": "Yes",
+      "side": "Over 219.5",
+      "game": "Phoenix Suns vs Sacramento Kings",
+      "startTs": 1796263200,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC022300100TMOUZ-100T",
       "yesNo": "Yes",
       "side": "100 Thieves",
@@ -202,12 +229,21 @@
       "n": 1
     },
     {
-      "ticker": "KXBRASILEIROGAME-26DEC02CRCOR-COR",
+      "ticker": "KXNBAGAME-26DEC02BKNOKC-BKN",
       "yesNo": "Yes",
-      "side": "SC Corinthians Paulista to win",
-      "game": "Clube do Remo vs SC Corinthians Paulista",
-      "startTs": 1796257800,
+      "side": "Nets",
+      "game": "Oklahoma City Thunder vs Brooklyn Nets",
+      "startTs": 1796259600,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC02BKNOKC-OKC13",
+      "yesNo": "No",
+      "side": "Nets +12.5",
+      "game": "Oklahoma City Thunder vs Brooklyn Nets",
+      "startTs": 1796259600,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -235,15 +271,6 @@
       "game": "Counter-Strike: FUT Esports vs G2",
       "startTs": 1796279400,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC02BKNOKC-OKC13",
-      "yesNo": "No",
-      "side": "Nets +12.5",
-      "game": "Oklahoma City Thunder vs Brooklyn Nets",
-      "startTs": 1796259600,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -301,15 +328,6 @@
       "n": 2
     },
     {
-      "ticker": "KXNBATOTAL-26DEC02SACPHX-220",
-      "yesNo": "Yes",
-      "side": "Over 219.5",
-      "game": "Phoenix Suns vs Sacramento Kings",
-      "startTs": 1796263200,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
       "yesNo": "Yes",
       "side": "Nuggets",
@@ -346,12 +364,12 @@
       "n": 1
     },
     {
-      "ticker": "KXBRASILEIROTOTAL-26DEC02VDGVIT-4",
+      "ticker": "KXBRASILEIROGAME-26DEC02CRCOR-COR",
       "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Vasco da Gama vs Vit\u00f3ria",
+      "side": "SC Corinthians Paulista to win",
+      "game": "Clube do Remo vs SC Corinthians Paulista",
       "startTs": 1796257800,
-      "bt": "total",
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -415,6 +433,15 @@
       "game": "San Jose Earthquakes vs Houston Dynamo FC",
       "startTs": 1796266800,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXBRASILEIROGAME-26DEC02CRUINT-CRU",
+      "yesNo": "Yes",
+      "side": "Cruzeiro EC not to win",
+      "game": "Cruzeiro vs Internacional",
+      "startTs": 1796257800,
+      "bt": "moneyline",
       "n": 1
     },
     {
