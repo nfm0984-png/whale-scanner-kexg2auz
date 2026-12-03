@@ -1629,6 +1629,9 @@ try:
         emb.setdefault("alerts", {"updatedAt": "", "count": 0, "alerts": []})
 except Exception as _e:
     print('bet size labels failed:', _e)
+# Dec 3 display-only notes (Smart Money score, capper rings, screener finds, price check). Badges only.
+import pw_notes as _pwn
+_pwn.safe_annotate(emb, full_scan=True)
 json.dump(emb, open(os.path.join(HERE, 'page_embed.json'), 'w'), separators=(',', ':'))
 open(os.path.join(HERE, 'page_data_line.txt'), 'w').write('const DATA: ScanData = ' + json.dumps(emb, separators=(',', ':')) + ';')
 print('embed bytes', len(json.dumps(emb, separators=(',', ':'))))

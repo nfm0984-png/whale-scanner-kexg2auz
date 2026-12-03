@@ -81,10 +81,23 @@ jobs:
             backfill-raw-90d-
             backfill-raw-
 
+      - name: Restore Polywhaler + trade-watch cache
+        if: github.event_name != 'schedule' || steps.quiet.outputs.skip != '1'
+        uses: actions/cache@v4
+        with:
+          path: scanner/.cache/pw
+          key: pw-${{ github.run_id }}
+          restore-keys: pw-
+
       - name: Light-refresh loop
         if: github.event_name != 'schedule' || steps.quiet.outputs.skip != '1'
         id: loop
         env:
+          # Display-only Polywhaler notes (daily guard in scanner/polywhaler.py) and the trade-watch trigger.
+          # WATCH_ORCA_KEY is read only by scanner/trade_watch.py, so the light refresh itself is unchanged.
+          POLYWHALER_API_KEY: ${{ secrets.POLYWHALER_API_KEY }}
+          WATCH_ORCA_KEY: ${{ secrets.ORCA_API_KEY }}
+          GH_TOKEN: ${{ secrets.SCAN_DISPATCH_TOKEN || secrets.KALSHI_DISPATCH_TOKEN }}
           FOLLOW_LOOP_SECS: ${{ (github.event_name == 'workflow_dispatch' && github.event.inputs.once == 'true') && '1' || '2880' }}
         run: |
           set -euo pipefail

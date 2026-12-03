@@ -50,7 +50,7 @@ interface AlertKalshi { ok?: boolean; action?: string | null; price?: number | n
 interface AlertRow { id: string; ts: number; at?: string; fresh?: string; name: string; wallet?: string; lens?: string; usd: number; side?: string; label?: string; question?: string; league?: string; kind?: string; entry?: number | null; polyNow?: number | null; game?: string; startTs?: number | null; kalshi?: AlertKalshi; fills?: number }
 interface AlertsData { updatedAt?: string; updatedTs?: number; fetchedTs?: number; rule?: string; count?: number; alerts?: AlertRow[] }
 interface ScanData { scannedAt: string; ts: number; secs: number; settings: { cappers: number; min: number; wallets: number; markets: number; windowH: number }; coverage: { cappers: number; qualified: number; golden: number; marketsFound: number; marketsInWindow: number; marketsScanned: number; hedgedExcluded: number; twoSidedExcluded: number; walletsLoaded: number; positionsLoaded: number; bets: number; buysRaw: number; buys: number; orcaCalls: number; orcaErrors: string[]; kalshiSeries: number; kalshiMatched: number; espnLeagues: number; lb30?: { asOf: string | null; start: string | null; end: string | null; scanned: number; deepestRank: number; skippedNonSports: number; skippedNoPositions: number; endpoint?: string; params?: string }; lbAll?: { asOf: string | null; start: string | null; end: string | null; scanned: number; deepestRank: number; skippedNonSports: number; skippedNoPositions: number; endpoint?: string; params?: string }; notOnKalshi?: number }; signals: Pick[]; totalSignals: number; fun: Pick[]; totalFun: number; poly?: Pick[]; totalPoly?: number; glue?: Pick[]; totalGlue?: number; props?: Pick[]; totalProps?: number; longshots?: Pick[]; totalLongshots?: number; biggest?: Pick[]; totalBiggest?: number; upcoming?: Pick[]; totalUpcoming?: number; history: Hist[]; scans: Scan[]; buysC: Cols; betsC: Cols; tradersC: Cols; partNames: string[]; refreshedAt?: string; refreshTs?: number; capperHistory?: CapperHistory; capperSportRecords?: CapperSportRecords; provenPicks?: ProvenData; comingUp?: ComingGame[]; hotWeek?: HotWeekData;
-  missing_picks?: { wallet?: string; name?: string; q?: string; label?: string; cost?: number; reason?: string }[]; totalComingUp?: number; comingUpCappers?: number; kalshiCappers?: KalshiCappersData; orcaLenses?: OrcaLenses; alerts?: AlertsData }
+  missing_picks?: { wallet?: string; name?: string; q?: string; label?: string; cost?: number; reason?: string }[]; totalComingUp?: number; comingUpCappers?: number; kalshiCappers?: KalshiCappersData; orcaLenses?: OrcaLenses; alerts?: AlertsData; pwNotes?: PwNotes }
 interface BuyRaw { ts: number; firstTs: number; fills: number; wallet: string; name: string; wr: number | null; wpnl: number; top100: boolean; rank: number | null; golden: boolean; q: string; side: string; label: string; kind: string; league: string; price: number | null; now: number | null; usd: number; shares: number | null; posCost: number; hedged: boolean; agree60: number; agreeAll: number; score: number; parts: number[]; kAct: string | null; kPrice: number | null; kContract: string | null; kEdge: number | null; kWhy: string | null; start: string; src: string; startTs: number | null; phase: string; gDetail: string; gScore: string; rank30?: number | null; rankAll?: number | null; gName?: string }
 interface BetRaw { firstTs: number | null; lastBuyTs: number | null; wallet: string; name: string; wr: number | null; resolved: number | null; cpnl: number; rank: number | null; golden: boolean; skill: boolean; top100: boolean; src: string; q: string; side: string; label: string; outcome: string; kind: string; league: string; shares: number | null; avg: number | null; now: number | null; cost: number; value: number | null; upnl: number | null; upct: number | null; consYes: number | null; consNo: number | null; agree60: number; agreeAll: number; score: number; parts: number[]; kAct: string | null; kPrice: number | null; kContract: string | null; kEdge: number | null; kWhy: string | null; start: string; src2: string; startTs: number | null; phase: string; gDetail: string; gScore: string; rank30?: number | null; rankAll?: number | null; gName?: string }
 interface Trader { wallet: string; name: string; rank: number; pnl: number; wr: number | null; resolved: number | null; wins: number | null; losses: number | null; pf: number | null; skill: boolean; golden: boolean; qualified: boolean; bets: number; value: number; lastTs: number | null; skillEdge: number | null; rank30?: number | null; sportsPct?: number | null; rankAll?: number | null; pnl30?: number | null }
@@ -1593,6 +1593,50 @@ function Icon(props: { name: string; color: string; size?: number }) {
   );
 }
 
+// ---------- Dec 3 display-only notes (Polywhaler Smart Money, capper rings, OrcaLayer screener finds, Kalshi vs Polymarket price) ----------
+// Badges only. Nothing here changes which picks show or their order.
+interface PwNotes { v?: number; ts?: number; sm?: Record<string, [number, string | null]>; cl?: Record<string, number[]>; finds?: Record<string, [number, number, number, number]>; px?: Record<string, number> }
+function pwN(): PwNotes { return ((DATA as unknown as { pwNotes?: PwNotes }).pwNotes || {}) as PwNotes; }
+function PwChips(props: { wallet?: string | null }): React.ReactElement | null {
+  const w = (props.wallet || "").toLowerCase();
+  const n = pwN();
+  const sm = (n.sm || {})[w];
+  const fd = (n.finds || {})[w];
+  if (!sm && !fd) return null;
+  const smC = sm ? (sm[0] >= 80 ? ["#DCFCE7", "#15803D"] : sm[0] >= 60 ? ["#EDE9FE", "#6D28D9"] : sm[0] >= 40 ? ["#F3F4F6", "#4B5563"] : ["#FEF3C7", "#92400E"]) : null;
+  const pill = (bg: string, fg: string, text: string, title: string, attr: string) => <span data-pw={attr} title={title} style={{ display: "inline-block", padding: "1px 8px", borderRadius: 999, background: bg, color: fg, fontSize: 12, fontWeight: 800, border: "1px solid " + fg, marginRight: 6 }}>{text}</span>;
+  return (
+    <span data-pw-chips="1" style={{ display: "inline-flex", flexWrap: "wrap", gap: 0, marginLeft: 6, verticalAlign: "1px" }}>
+      {sm && smC ? pill(smC[0], smC[1], "SM " + sm[0] + (sm[1] ? " · " + sm[1] : ""), "Polywhaler Smart Money score (v4, sports board): 50 = no edge, 60+ smart, 80+ genius. Note only.", "sm") : null}
+      {fd ? pill("#E0F2FE", "#0369A1", "🔎 Screener find", "OrcaLayer screener: " + fd[0] + " resolved, " + fd[1] + "% win rate, " + fd[2] + "% ROI. Not tracked yet. Note only, not in the pick pool.", "find") : null}
+    </span>
+  );
+}
+function ringOf(backers: { wallet?: string | null; name?: string | null }[] | undefined): string[] {
+  const cl = pwN().cl || {};
+  const by: Record<number, string[]> = {};
+  (backers || []).forEach((b) => { ((cl[(b.wallet || "").toLowerCase()] || []) as number[]).forEach((i: number) => { (by[i] = by[i] || []).push(b.name || (b.wallet || "").slice(0, 6)); }); });
+  let best: string[] = [];
+  Object.keys(by).forEach((k: string) => { const v = Array.from(new Set(by[Number(k)])); if (v.length >= 2 && v.length > best.length) best = v; });
+  return best;
+}
+function RingBadge(props: { p: UPick }): React.ReactElement | null {
+  const r = ringOf(props.p.backers);
+  if (r.length < 2) return null;
+  return <span data-ring="1" title={"Polywhaler sees " + r.join(", ") + " trading as one coordinated group, so their agreement may count one trader twice. Warning only; the pick and its rank are unchanged."} style={{ display: "inline-block", padding: "1px 8px", borderRadius: 999, background: "#FEE2E2", color: "#B91C1C", fontSize: 12, fontWeight: 850, border: "1px solid #B91C1C" }}>{"⚠ Capper ring · " + r.length}</span>;
+}
+function XvBadge(props: { p: UPick }): React.ReactElement | null {
+  const v = props.p.view;
+  if (!v || !v.ticker || v.price == null) return null;
+  const px = pwN().px || {};
+  const yn = (v.yesNo || "").toUpperCase();
+  const poly = px[v.ticker + "|BUY " + yn];
+  if (poly == null || !(poly > 0 && poly < 1)) return null;
+  const d = Math.round((poly - v.price) * 100);
+  const txt = d === 0 ? "Same price as Polymarket" : d > 0 ? "Kalshi " + d + "¢ cheaper" : "Polymarket " + -d + "¢ cheaper";
+  const c = d > 0 ? ["#DCFCE7", "#15803D"] : d < 0 ? ["#FEF3C7", "#92400E"] : ["#F3F4F6", "#4B5563"];
+  return <span data-xv={d > 0 ? "kalshi" : d < 0 ? "poly" : "same"} title={"Kalshi " + Math.round(v.price * 100) + "¢ vs Polymarket " + Math.round(poly * 100) + "¢ on the same side. Note only."} style={{ display: "inline-block", padding: "1px 8px", borderRadius: 999, background: c[0], color: c[1], fontSize: 12, fontWeight: 800, border: "1px solid " + c[1] }}>{txt}</span>;
+}
 function Chip(props: { children: ReactNode; bg: string; color: string; border?: string }) {
   return (
     <span style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "4px 9px", borderRadius: 999, background: props.bg, color: props.color, border: props.border ? `1px solid ${props.border}` : "none", fontSize: 12, lineHeight: "16px", fontWeight: 650, letterSpacing: "0.02em" }}>{props.children}</span>
@@ -6698,6 +6742,8 @@ function UCard(props: { p: UPick; now: number; stake: string; moreRow?: ReactNod
           {nInfo ? <NetPill net={nInfo} /> : null}
           {nInfo ? <ContestedBadge net={nInfo} /> : null}
           <PickFlags p={p} />
+          <XvBadge p={p} />
+          <RingBadge p={p} />
         </div>
         <div data-ucard-big="1" style={{ fontSize: 22, lineHeight: "27px", fontWeight: 850, letterSpacing: "-0.01em", overflowWrap: "anywhere" }}>{p.big}</div>
         {p.sub ? <div style={{ fontSize: 14, lineHeight: "19px", fontWeight: 600, color: t.text.secondary, marginTop: 2, overflowWrap: "anywhere" }}>{p.sub}</div> : null}
@@ -6715,7 +6761,7 @@ function UCard(props: { p: UPick; now: number; stake: string; moreRow?: ReactNod
         {props.stakeLine ? <div data-stake-line="1" style={{ marginTop: 6, fontSize: 14, fontWeight: 850, color: GREEN, fontVariantNumeric: "tabular-nums" }}>{props.stakeLine}</div> : null}
         {top.map((b: UBacker) => (
           <div key={b.wallet} data-ucard-rec={b.wallet} style={{ marginTop: 8 }}>
-            <div style={{ fontSize: 14, lineHeight: "20px", fontWeight: 650, color: t.text.secondary, overflowWrap: "anywhere" }}>{backerCompactLine(b.wallet, b.name, p.kind === "sports" ? p.league : null)}</div>
+            <div style={{ fontSize: 14, lineHeight: "20px", fontWeight: 650, color: t.text.secondary, overflowWrap: "anywhere" }}>{backerCompactLine(b.wallet, b.name, p.kind === "sports" ? p.league : null)}<PwChips wallet={b.wallet} /></div>
             <SizeLine size={b.size} wallet={b.wallet} cost={b.cost} avg={b.avg} pid={p.key} />
             <Last20Dots wallet={b.wallet} />
             {p.kind === "sports" ? <div style={{ marginTop: 4 }}><BestAtThisSport wallet={b.wallet} league={p.league} /></div> : null}
@@ -6732,7 +6778,7 @@ function UCard(props: { p: UPick; now: number; stake: string; moreRow?: ReactNod
           {p.backers.map((b: UBacker, i: number) => (
             <div key={b.wallet} style={{ borderTop: "1px solid " + t.border.default, marginTop: 8, paddingTop: 8 }}>
               <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: 8, flexWrap: "wrap" }}>
-                <span style={{ fontSize: 15, fontWeight: 850, overflowWrap: "anywhere" }}>{b.name}</span>
+                <span style={{ fontSize: 15, fontWeight: 850, overflowWrap: "anywhere" }}>{b.name}<PwChips wallet={b.wallet} /></span>
                 <span><span style={{ fontSize: 16, fontWeight: 850, fontVariantNumeric: "tabular-nums" }}>{money(b.cost)}</span><span style={{ fontSize: 13, fontWeight: 700, color: t.text.secondary }}>{b.avg != null ? " @ " + cents(b.avg) : ""}</span></span>
               </div>
               <div style={{ fontSize: 13, fontWeight: 650, color: t.text.secondary }}>{b.line}</div>
@@ -6796,13 +6842,15 @@ function AltBet(props: { p: UPick; all?: UPick[]; now: number; hidePricePills?: 
         {strongestTag(p.tags) ? <span style={{ display: "inline-block", padding: "1px 8px", borderRadius: 999, background: "#F3F4F6", color: "#4B5563", fontSize: 12, fontWeight: 800, border: "1px solid #9CA3AF" }}>{strongestTag(p.tags)}</span> : null}
         {props.all ? <NetPill net={netOf(p, props.all)} /> : null}
         <PickFlags p={p} />
+        <XvBadge p={p} />
+        <RingBadge p={p} />
         {props.all ? <ContestedBadge net={netOf(p, props.all)} /> : null}
       </div>
       {boughtLineOf(p, props.now) ? <div style={{ fontSize: 12, fontWeight: 650, color: t.text.tertiary, marginTop: 4 }}>{boughtLineOf(p, props.now)}</div> : null}
       <div style={{ marginTop: 8 }}><KalshiBuyButton view={p.view} size={16} openLink hint /></div>
       {p.backers.map((b: UBacker) => (
         <div key={b.wallet} data-alt-capper={b.wallet} style={{ marginTop: 4 }}>
-          <div style={{ fontSize: 13, lineHeight: "19px", fontWeight: 650, color: t.text.secondary, overflowWrap: "anywhere" }}>{backerCompactLine(b.wallet, b.name, p.kind === "sports" ? p.league : null)}</div>
+          <div style={{ fontSize: 13, lineHeight: "19px", fontWeight: 650, color: t.text.secondary, overflowWrap: "anywhere" }}>{backerCompactLine(b.wallet, b.name, p.kind === "sports" ? p.league : null)}<PwChips wallet={b.wallet} /></div>
           <SizeLine size={b.size} wallet={b.wallet} cost={b.cost} avg={b.avg} pid={p.key} />
           <Last20Dots wallet={b.wallet} />
           {p.kind === "sports" ? <BestAtThisSport wallet={b.wallet} league={p.league} /> : null}

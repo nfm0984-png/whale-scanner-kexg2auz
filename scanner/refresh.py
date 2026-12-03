@@ -561,6 +561,9 @@ try:
 except Exception as _e:
     print("alerts failed:", _e, flush=True)
     emb.setdefault("alerts", {"updatedAt": "", "count": 0, "alerts": []})
+# Dec 3 display-only notes: cached Polywhaler board/clusters only (no single-wallet lookups on refreshes).
+import pw_notes as _pwn
+_pwn.safe_annotate(emb, full_scan=False)
 json.dump(emb, open(os.path.join(HERE, 'page_embed.json'), 'w'), separators=(',', ':'))
 subprocess.run([sys.executable, os.path.join(HERE, 'compact.py')])
 print(f"{('light refreshed' if LIGHT else 'refreshed')} {pt(NOW)}: {len(emb['signals'])} top + {len(emb['fun'])} fun + {len(emb['poly'])} poly + {len(emb.get('glue') or [])} glue + {len(emb.get('props') or [])} props + {len(emb.get('longshots') or [])} longshots + {len(emb.get('biggest') or [])} biggest + {len(emb.get('upcoming') or [])} upcoming + {len(emb.get('comingUp') or [])} coming-up, ESPN games matched {n_espn}, times/opponents filled {n_filled}, Kalshi checks {n_k}, started/ended removed (top/fun/poly/glue/props/longshots/biggest/upcoming/bets/buys) {removed}, OrcaLayer calls 0")

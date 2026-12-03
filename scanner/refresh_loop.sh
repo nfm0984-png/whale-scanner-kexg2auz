@@ -48,6 +48,8 @@ PY
 }
 
 run_once() {
+  # Fast refresh trigger: new tracked-capper trades start a Precision scan right away (never fails the loop).
+  timeout 90 python3 scanner/trade_watch.py || echo "trade-watch failed; continuing"
   python3 scanner/gate_crypto.py decrypt
   python3 -u scanner/refresh.py --light
   python3 scanner/validate_json.py "light-refresh" "${outs[@]}" || {
