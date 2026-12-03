@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796267215,
-  "updatedAt": "Wed Dec 2 \u00b7 7:06 PM PT",
+  "ts": 1796267510,
+  "updatedAt": "Wed Dec 2 \u00b7 7:11 PM PT",
   "picks": [
     {
       "ticker": "KXNBASPREAD-26DEC02MINLAC-MIN5",
@@ -67,13 +67,13 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC02ORLDAL-DAL",
+      "ticker": "KXNBASPREAD-26DEC02NYKMIL-NYK3",
       "yesNo": "Yes",
-      "side": "Mavericks",
-      "game": "Dallas Mavericks vs Orlando Magic",
+      "side": "New York wins by over 2.5 points",
+      "game": "Milwaukee Bucks vs New York Knicks",
       "startTs": 1796259600,
-      "bt": "moneyline",
-      "n": 2
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXNHLGAME-26DEC02TBMTL-MTL",
@@ -109,15 +109,6 @@
       "game": "Oklahoma City Thunder vs Brooklyn Nets",
       "startTs": 1796259600,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC02NYKMIL-NYK3",
-      "yesNo": "Yes",
-      "side": "New York wins by over 2.5 points",
-      "game": "Milwaukee Bucks vs New York Knicks",
-      "startTs": 1796259600,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -162,15 +153,6 @@
       "side": "MOUZ",
       "game": "Counter-Strike: MOUZ vs 100 Thieves",
       "startTs": 1796270400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02INDATL-ATL",
-      "yesNo": "Yes",
-      "side": "Hawks",
-      "game": "Atlanta Hawks vs Indiana Pacers",
-      "startTs": 1796259600,
       "bt": "moneyline",
       "n": 1
     },
@@ -373,15 +355,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBATOTAL-26DEC02LALNOP-231",
-      "yesNo": "No",
-      "side": "Under 230.5",
-      "game": "New Orleans Pelicans vs Los Angeles Lakers",
-      "startTs": 1796259600,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXVALORANTGAME-26DEC031330CGNMIR-CGN",
       "yesNo": "Yes",
       "side": "CGN Esports",
@@ -414,6 +387,15 @@
       "side": "Cowboys +6.5",
       "game": "Seattle Seahawks vs Dallas Cowboys",
       "startTs": 1796692500,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC02BKNOKC-OKC13",
+      "yesNo": "No",
+      "side": "Nets +12.5",
+      "game": "Oklahoma City Thunder vs Brooklyn Nets",
+      "startTs": 1796259600,
       "bt": "spread",
       "n": 1
     },
