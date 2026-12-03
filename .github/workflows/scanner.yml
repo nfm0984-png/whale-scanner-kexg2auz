@@ -1,20 +1,26 @@
 name: Scanner
-run-name: "${{ github.event_name == 'schedule' && 'scheduled scan top 200' || github.event_name == 'workflow_dispatch' && (inputs.mode == 'scan' && format('scan top {0}', inputs.cappers) || 'refresh') || 'deploy site' }}"
+run-name: "${{ github.event_name == 'schedule' && (github.event.schedule == '20 * * * *' && 'scheduled tiered scan' || 'scheduled capper sweep + discovery walk') || github.event_name == 'workflow_dispatch' && (inputs.mode == 'scan' && format('tiered scan top {0}', inputs.cappers) || inputs.mode == 'sweep' && 'capper sweep + discovery walk' || 'refresh') || 'deploy site' }}"
 # Hourly full top-200 scan at :20 UTC (same minute in PT while the offset is whole hours).
 # 5-minute light refreshes live in follow-check.yml (hourly :30 start, loop every 5 min).
 # Scheduled runs no-op from midnight–6 AM America/Los_Angeles (DST-safe).
 # workflow_dispatch: leave mode blank (or "scan") for a full scan; "refresh" for ESPN + Kalshi only.
 # Manual dispatch is always allowed, including overnight.
 # Data pushes deploy through pages.yml so they do not queue behind a running scan.
+# Dec 3 rotating tiers (scanner/capper_tiers.py, Noel 9:29 AM PT):
+#   hourly :20 = tiered scan (Tier 1 + Tier 2 roster + recent $5k+ sports bettors; no leaderboard walk)
+#   15:00 and 22:00 UTC (~7 AM / ~2 PM PT) = Tier 3 sweep: OrcaLayer screener 250 sports wallets graded with the
+#   scanner's own record floor, promote/demote, then the full discovery walk that rebuilds the Tier 2 roster.
 on:
   schedule:
     - cron: "20 * * * *"
+    - cron: "0 15 * * *"
+    - cron: "0 22 * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: scan (full OrcaLayer scan) or refresh (ESPN + Kalshi only)
+        description: scan (tiered OrcaLayer scan), sweep (screener sweep + full discovery walk) or refresh (ESPN + Kalshi only)
         type: choice
-        options: [refresh, scan]
+        options: [refresh, scan, sweep]
         default: refresh
       cappers:
         description: number of top all-time sports whales to scan
@@ -101,18 +107,30 @@ jobs:
           INPUT_CAPPERS: ${{ inputs.cappers }}
         run: |
           set -euo pipefail
+          SLOT=""
           if [ "$EVENT_NAME" = "schedule" ]; then
             MODE=scan
             CAPPERS=200
+            case "${SCHEDULE:-}" in
+              "0 15 * * *") MODE=sweep; SLOT=am ;;
+              "0 22 * * *") MODE=sweep; SLOT=pm ;;
+            esac
           else
             MODE="${INPUT_MODE:-refresh}"
             CAPPERS="${INPUT_CAPPERS:-200}"
           fi
           echo "MODE=$MODE" >> "$GITHUB_ENV"
-          if [ "$MODE" = "scan" ]; then
+          if [ "$MODE" = "scan" ] || [ "$MODE" = "sweep" ]; then
             N=$(printf '%s' "$CAPPERS" | tr -cd '0-9'); N=${N:-200}; [ "$N" -lt 1 ] && N=1; [ "$N" -gt 2000 ] && N=2000
-            echo "Running scan top $N (event=$EVENT_NAME schedule=${SCHEDULE:-n/a})"
-            python3 -u scan.py --cappers "$N"
+            if [ "$MODE" = "sweep" ]; then
+              # Tier 3: screener sweep (best effort), then the full discovery walk rebuilds the Tier 2 roster.
+              echo "Running capper sweep ${SLOT:-auto} + discovery walk top $N (event=$EVENT_NAME schedule=${SCHEDULE:-n/a})"
+              timeout 1200 python3 -u capper_tiers.py sweep ${SLOT} || echo "capper sweep failed; keeping the last tiers"
+              python3 -u scan.py --cappers "$N"
+            else
+              echo "Running tiered scan top $N (event=$EVENT_NAME schedule=${SCHEDULE:-n/a})"
+              python3 -u scan.py --cappers "$N" --tiered
+            fi
           else
             echo "Running refresh (event=$EVENT_NAME schedule=${SCHEDULE:-n/a})"
             python3 -u refresh.py
@@ -140,7 +158,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           # Data/site outputs only. Never add .trigger_token or scanner/.orca_api_key.
-          outs=(data.json public_slate.json proven_picks.json data/top_cappers.json scanner/history.json scanner/page_embed.json scanner/capper_history.json scanner/whale_windows.json scanner/tracked_cappers.json scanner/backfill.json scanner/proven_picks.json scanner/wallet_stats.json kalshi_display.json)
+          outs=(data.json public_slate.json proven_picks.json data/top_cappers.json scanner/history.json scanner/page_embed.json scanner/capper_history.json scanner/whale_windows.json scanner/tracked_cappers.json scanner/backfill.json scanner/proven_picks.json scanner/wallet_stats.json kalshi_display.json scanner/capper_tiers.json)
 
           validate_outs() {
             python3 scanner/validate_json.py "$1" "${outs[@]}"
@@ -163,6 +181,7 @@ jobs:
             [ -f /tmp/scanner-out/proven_picks.json ] && cp -f /tmp/scanner-out/proven_picks.json scanner/proven_picks.json && cp -f /tmp/scanner-out/proven_picks.json proven_picks.json
             [ -f /tmp/scanner-out/wallet_stats.json ] && cp -f /tmp/scanner-out/wallet_stats.json scanner/wallet_stats.json
             [ -f /tmp/scanner-out/kalshi_display.json ] && cp -f /tmp/scanner-out/kalshi_display.json kalshi_display.json
+            [ -f /tmp/scanner-out/capper_tiers.json ] && cp -f /tmp/scanner-out/capper_tiers.json scanner/capper_tiers.json
             [ -f /tmp/scanner-out/top_cappers.json ] && mkdir -p data && cp -f /tmp/scanner-out/top_cappers.json data/top_cappers.json
           }
           commit_outs() {
