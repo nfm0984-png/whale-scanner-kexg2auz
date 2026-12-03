@@ -1,35 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796259551,
-  "updatedAt": "Wed Dec 2 \u00b7 4:59 PM PT",
+  "ts": 1796259853,
+  "updatedAt": "Wed Dec 2 \u00b7 5:04 PM PT",
   "picks": [
-    {
-      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
-      "yesNo": "Yes",
-      "side": "Nuggets",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02DENPHI-PHI",
-      "yesNo": "Yes",
-      "side": "76ers",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC02DENPHI-229",
-      "yesNo": "No",
-      "side": "Under 228.5",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
-      "bt": "total",
-      "n": 1
-    },
     {
       "ticker": "KXNBASPREAD-26DEC02MEMDET-DET7",
       "yesNo": "Yes",
@@ -40,11 +13,20 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC02NYKMIL-MIL",
+      "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
       "yesNo": "Yes",
-      "side": "Bucks",
-      "game": "Milwaukee Bucks vs New York Knicks",
-      "startTs": 1796259600,
+      "side": "Celtics",
+      "game": "Boston Celtics vs Charlotte Hornets",
+      "startTs": 1796257800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02CHABOS-CHA",
+      "yesNo": "Yes",
+      "side": "Hornets",
+      "game": "Boston Celtics vs Charlotte Hornets",
+      "startTs": 1796257800,
       "bt": "moneyline",
       "n": 1
     },
@@ -76,6 +58,33 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
+      "yesNo": "Yes",
+      "side": "Nuggets",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC02DENPHI-229",
+      "yesNo": "No",
+      "side": "Under 228.5",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02NYKMIL-MIL",
+      "yesNo": "Yes",
+      "side": "Bucks",
+      "game": "Milwaukee Bucks vs New York Knicks",
+      "startTs": 1796259600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNHLGAME-26DEC02TBMTL-MTL",
       "yesNo": "Yes",
       "side": "Canadiens",
@@ -103,21 +112,21 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
-      "yesNo": "Yes",
-      "side": "Celtics",
-      "game": "Boston Celtics vs Charlotte Hornets",
-      "startTs": 1796257800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26DEC02ORLDAL-DAL",
       "yesNo": "Yes",
       "side": "Mavericks",
       "game": "Dallas Mavericks vs Orlando Magic",
       "startTs": 1796259600,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC02LALNOP-LAL9",
+      "yesNo": "Yes",
+      "side": "Los Angeles L wins by over 8.5 points",
+      "game": "New Orleans Pelicans vs Los Angeles Lakers",
+      "startTs": 1796259600,
+      "bt": "spread",
       "n": 1
     },
     {
