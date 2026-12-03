@@ -1,5 +1,6 @@
 import { Page, Section, Rows, Properties, Segmented, Select, Input, Toggle, Grid, NumberedList, Floating, Text, Button, CardGrid, Fragment, useState, useEffect, useGrokTheme } from "./kit";
 import type { ReactNode } from "./kit";
+import { resolvePickArrays, resolveMarketSides, buildSideIndex, pickLosesSplit, buildRowIndex, rowsOpposing } from "./splits";
 
 interface SizeInfo { tag: "high" | "normal" | "fun" | "thin"; mult: number | null; usual: number | null; n: number; pct: number | null; via: "similar" | "all" | null; label: string }
 interface Backer { name: string; cost: number; avg: number | null; wr: number | null; resolved: number | null; pnl: number; rank: number | null; golden: boolean; skill: boolean; flow: string | null; buy24: number | null; sell24: number | null; sport: { n: number; wr: number; pnl: number } | null; wallet: string; top100?: boolean | null; rank30?: number | null; rankAll?: number | null; firstTs: number | null; lastTs: number | null; trades: number | null; size?: SizeInfo }
@@ -792,6 +793,31 @@ const SPLIT_GAMES: Record<string, boolean> = (() => {
   return m;
 })();
 function isEliteSplitGame(slug: string | null | undefined): boolean { return !!SPLIT_GAMES[evKey(slug || "")]; }
+// Market-level split resolution on EVERY pick list (Noel, Dec 3 2026). Keyed by market id (+ side label), so both
+// sides of one market can no longer show on Fun / Poly / Glue / Longshots / Upcoming / Biggest. The side with a clear
+// quality lead (8+ points) stays, the weaker side is hidden; on a coin flip both are hidden. Only tightens: nothing is added.
+// Quality for the market-level split rule: the elite model's walletQ for elite cappers, otherwise the capper's own
+// quality score (QMAP.quality, never below 0, Cold = 0). Only 7 cappers are elite, so elite-only scoring would call
+// almost every contested market a coin flip and hide good picks (e.g. Rams: quality 48/46 vs 4).
+function splitQ(wallet: string | null | undefined): number {
+  const eq = walletQ(wallet);
+  if (eq > 0) return eq;
+  const r = QMAP[(wallet || "").toLowerCase()];
+  if (!r || r.badge === "Cold") return 0;
+  return Math.max(0, r.quality || 0);
+}
+const SPLIT_PICK_KEYS = ["signals", "fun", "poly", "glue", "props", "longshots", "biggest", "upcoming"];
+const SPLIT_RAW: Pick[] = [];
+let SPLIT_ROWS: ReturnType<typeof buildRowIndex> = {};
+const SPLIT_HIDDEN: Pick[] = (() => {
+  const arrs = SPLIT_PICK_KEYS.map((k: string) => (((DATA as any)[k] || []) as Pick[]));
+  arrs.forEach((a: Pick[]) => a.forEach((p: Pick) => SPLIT_RAW.push(p)));
+  SPLIT_ROWS = buildRowIndex(SPLIT_RAW);
+  const r = resolvePickArrays(arrs, splitQ);
+  SPLIT_PICK_KEYS.forEach((k: string, i: number) => { if ((DATA as any)[k]) (DATA as any)[k] = r.arrays[i]; });
+  try { (window as any).__SPLIT_HIDDEN = r.hidden.map((p: Pick) => ({ id: p.id, label: p.label, q: p.q })); } catch (e) { /* debug only */ }
+  return r.hidden;
+})();
 function pickHasCapperHedge(p: Pick): boolean {
   const set: Record<string, boolean> = {};
   (p.backers || []).forEach((b: Backer) => { const w = (b.wallet || "").toLowerCase(); if (w) set[w] = true; });
@@ -876,14 +902,27 @@ function last20Of(wallet?: string | null): { dots: string; w: number; l: number;
 function Last20Dots(props: { wallet?: string | null; rec?: { dots: string; w: number; l: number; n: number; pnl: number } | null }): React.ReactElement | null {
   const r = props.rec !== undefined ? props.rec : last20Of(props.wallet);
   if (!r || !r.n || !r.dots) return null;
+  // Kalshi-style strip (Noel, Dec 3): 20 slots, bigger dots, oldest left, newest ringed, "N of 20", W-L and P&L.
+  const dots = r.dots.split("").slice(-20);
+  const empty = Math.max(0, 20 - dots.length);
+  const label = (dots.length >= 20 ? "Last 20 settled" : "Last " + dots.length + " of 20 settled") + ": " + r.w + "W-" + r.l + "L · " + lastPnl(r.pnl);
   return (
-    <div data-last20="1" title="Oldest left, newest right" style={{ marginTop: 4, maxWidth: "100%" }}>
-      <div style={{ display: "flex", flexWrap: "wrap", gap: 3, alignItems: "center" }}>
-        {r.dots.split("").map((d, i) => (
-          <span key={i} title={d === "W" ? "Hit" : "Miss"} style={{ width: 7, height: 7, borderRadius: 999, background: d === "W" ? GREEN : RED, flex: "none", display: "inline-block" }} />
+    <div data-last20="1" data-last20-n={dots.length} title="Oldest left, newest right (ringed)" style={{ marginTop: 6, maxWidth: 300 }}>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(20, 1fr)", gap: 2, alignItems: "center" }}>
+        {Array.from({ length: empty }).map((_, i) => (
+          <span key={"e" + i} title="No settled bet yet" style={{ width: "100%", maxWidth: 14, aspectRatio: "1 / 1", borderRadius: 999, border: "1.5px dashed #CBD5E1", boxSizing: "border-box", display: "inline-block" }} />
         ))}
+        {dots.map((d, i) => {
+          const newest = i === dots.length - 1;
+          return (
+            <span key={i} data-dot={d} title={(d === "W" ? "Hit" : "Miss") + (newest ? " (newest)" : "")} style={{ width: "100%", maxWidth: 14, aspectRatio: "1 / 1", borderRadius: 999, background: d === "W" ? GREEN : RED, boxSizing: "border-box", display: "inline-block", outline: newest ? "2px solid #1B1233" : "none", outlineOffset: newest ? 1 : 0 }} />
+          );
+        })}
       </div>
-      <div style={{ fontSize: 11, lineHeight: "15px", fontWeight: 750, color: r.pnl >= 0 ? GREEN : RED, marginTop: 3, fontVariantNumeric: "tabular-nums" }}>{"Last " + r.n + " settled: " + r.w + "W-" + r.l + "L · " + lastPnl(r.pnl)}</div>
+      <div style={{ display: "flex", justifyContent: "space-between", fontSize: 9, lineHeight: "12px", fontWeight: 800, letterSpacing: "0.06em", color: "#64748B", marginTop: 2, textTransform: "uppercase" }}>
+        <span>{"◂ oldest"}</span><span>{"newest ▸"}</span>
+      </div>
+      <div style={{ fontSize: 11, lineHeight: "15px", fontWeight: 800, color: r.pnl >= 0 ? GREEN : RED, marginTop: 2, fontVariantNumeric: "tabular-nums" }}>{label}</div>
     </div>
   );
 }
@@ -1913,6 +1952,80 @@ function ShellSide() {
     </aside>
   );
 }
+// Freshness (Noel, Dec 3 2026): "Updated X min ago", a stale warning past 45 minutes, and a refetch on tab focus and every
+// 3 minutes. It reads the tiny public_slate.json (a few KB) instead of the 16 MB data.json; when a newer publish exists the
+// page reloads itself if you were away 2+ minutes, otherwise it shows a "New picks ready" button. Display only.
+const STALE_MIN = 45;
+function dataStampSecs(): number {
+  const d: any = DATA;
+  return Math.max((d.ts || 0) + (d.secs || 0), d.refreshTs || 0);
+}
+function ageText(mins: number): string {
+  if (mins < 1) return "just now";
+  if (mins < 60) return mins + " min ago";
+  const h = Math.floor(mins / 60), m = mins % 60;
+  return h + " h" + (m ? " " + m + " min" : "") + " ago";
+}
+async function fetchSlateTs(): Promise<number> {
+  const r = await fetch("public_slate.json?t=" + Date.now(), { cache: "no-store" });
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  const j = await r.json();
+  return Number(j && j.ts) || 0;
+}
+function Freshness(): React.ReactElement {
+  const base = dataStampSecs();
+  const [nowMs, setNowMs] = useState<number>(Date.now());
+  const [latest, setLatest] = useState<number>(0);
+  useEffect(() => {
+    let hiddenAt = 0;
+    let alive = true;
+    const check = async (autoReload: boolean) => {
+      try {
+        const ts = await fetchSlateTs();
+        if (!alive || !ts) return;
+        setLatest(ts);
+        if (autoReload && ts > base + 120) {
+          // Guard against a reload loop: at most one automatic reload per 10 minutes.
+          let last = 0;
+          try { last = Number(sessionStorage.getItem("ws-auto-reload") || "0") || 0; sessionStorage.setItem("ws-auto-reload", String(Date.now())); } catch (e) { /* ignore */ }
+          if (Date.now() - last > 600000) window.location.reload();
+        }
+      } catch (e) { /* offline or blocked: keep what we have */ }
+    };
+    const onVis = () => {
+      if (document.visibilityState === "hidden") { hiddenAt = Date.now(); return; }
+      const away = hiddenAt ? Date.now() - hiddenAt : 0;
+      hiddenAt = 0;
+      check(away >= 120000);
+    };
+    const onFocus = () => { check(false); };
+    document.addEventListener("visibilitychange", onVis);
+    window.addEventListener("focus", onFocus);
+    check(false);
+    const poll = setInterval(() => { if (document.visibilityState !== "hidden") check(false); }, 180000);
+    const tick = setInterval(() => setNowMs(Date.now()), 30000);
+    return () => { alive = false; document.removeEventListener("visibilitychange", onVis); window.removeEventListener("focus", onFocus); clearInterval(poll); clearInterval(tick); };
+  }, []);
+  const stamp = base;
+  const mins = stamp ? Math.max(0, Math.floor((nowMs / 1000 - stamp) / 60)) : 0;
+  const stale = !!stamp && mins >= STALE_MIN;
+  const newer = latest > stamp + 120;
+  const when = stamp ? new Date(stamp * 1000).toLocaleTimeString("en-US", { timeZone: "America/Los_Angeles", hour: "numeric", minute: "2-digit" }) + " PT" : "";
+  const serverAge = latest ? Math.max(0, Math.floor((nowMs / 1000 - latest) / 60)) : null;
+  return (
+    <div data-freshness="1" style={{ marginTop: 6 }}>
+      <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 8, fontSize: 13, fontWeight: 750, color: stale ? "#FCD34D" : "#86EFAC" }}>
+        <span data-updated-ago="1">{(stale ? "⚠ " : "● ") + "Updated " + ageText(mins) + (when ? " · " + when : "")}</span>
+        {newer ? <button type="button" data-new-data="1" onClick={() => window.location.reload()} style={{ border: "none", borderRadius: 999, padding: "4px 12px", fontSize: 12, fontWeight: 800, background: "#FFFFFF", color: "#0F172A", cursor: "pointer", minHeight: 28 }}>{"New picks ready · reload"}</button> : null}
+      </div>
+      {stale ? (
+        <div data-stale-warning="1" style={{ marginTop: 4, fontSize: 12, lineHeight: "17px", fontWeight: 650, color: "#FDE68A" }}>
+          {"Data is " + ageText(mins).replace(" ago", "") + " old (over " + STALE_MIN + " min). " + (newer ? "A newer scan is ready, tap reload." : serverAge != null && serverAge >= STALE_MIN ? "The scanner has not published since " + ageText(serverAge).replace(" ago", "") + " ago; a scan may be running or delayed." : "Checking for a newer scan…")}
+        </div>
+      ) : null}
+    </div>
+  );
+}
 function Hero(props: { top: number; fun: number; buys: number; bets: number; active: number; value: number }) {
   const chip = (s: string) => <span style={{ fontSize: 11, fontWeight: 600, padding: "4px 9px", borderRadius: 999, background: "rgba(255,255,255,0.12)" }}>{s}</span>;
   return (
@@ -1928,6 +2041,7 @@ function Hero(props: { top: number; fun: number; buys: number; bets: number; act
             <div style={{ fontSize: 15, fontWeight: 600, color: "#94A3B8", marginTop: 6 }}>Kalshi whale picks, best first — public books and trade tape.</div>
             <div style={{ fontSize: 12, fontWeight: 650, color: "#94A3B8", marginTop: 6 }}>{"Top " + DATA.coverage.cappers + " all-time sports whales · next " + DATA.settings.windowH + " hours"}</div>
             <div style={{ fontSize: 12, fontWeight: 650, color: "#94A3B8", marginTop: 2 }}>{"Scanned " + DATA.scannedAt + " · Refreshed " + (DATA.refreshedAt || DATA.scannedAt || "not yet")}</div>
+            <Freshness />
           </div>
           <div className="ws-hero-actions">
             <ActionBar />
@@ -4902,7 +5016,8 @@ function cleanGames(games: ComingGame[], now: number, requireKalshi: boolean): {
       if (keep.length === (s.backers || []).length) return s;
       return { ...s, backers: keep, cappers: keep.length, usd: keep.reduce((a: number, b: ComingBacker) => a + (b.cost || 0), 0), names: keep.map((b: ComingBacker) => b.name) };
     }) }));
-    const ng = fillGameStats({ ...g, markets });
+    const marketsR = markets.map((m: ComingMarket) => ({ ...m, sides: resolveMarketSides(m.sides || [], splitQ, (sd: ComingSide) => rowsOpposing(SPLIT_ROWS, m.q, sd.label)) })).filter((m: ComingMarket) => (m.sides || []).length > 0);
+    const ng = fillGameStats({ ...g, markets: marketsR });
     if ((ng.capperCount || 0) > 0) out.push(ng);
   });
   return { games: out, log };
@@ -6826,7 +6941,7 @@ function AlertsTab(props: { now: number }) {
   const rows = (pack.alerts || []).slice().sort((a: AlertRow, b: AlertRow) => (b.ts || 0) - (a.ts || 0));
   const stamp = pack.updatedAt || (pack.updatedTs ? new Date((pack.updatedTs as number) * 1000).toLocaleString("en-US", { timeZone: "America/Los_Angeles" }) : "");
   return (
-    <Section heading={"Alerts · " + rows.length} caption={"New $1,000+ buys by Proven or Smart whales in the last 12 hours. Display only — this does not change Golden or Ranked. " + (stamp ? ("Updated " + stamp + " PT. ") : "") + (pack.rule || "")}>
+    <Section heading={"Alerts · " + rows.length} caption={"New $1,000+ buys by Proven or Smart whales in the last 12 hours. Display only — this does not change Golden or Ranked. " + (stamp ? ("Updated " + String(stamp).replace(/\s*PT\s*$/, "") + " PT. ") : "") + (pack.rule || "")}>
       {rows.length === 0 ? <EmptyState title="No new proven or smart whale bets yet" body="This tab fills when a light refresh or full scan sees a $1,000+ sports buy from an Orca Proven or Smart whale in the last 12 hours." /> : null}
       {rows.map((r: AlertRow) => {
         const k = r.kalshi || {};
@@ -6840,7 +6955,7 @@ function AlertsTab(props: { now: number }) {
             <div style={{ fontSize: 15, fontWeight: 750, color: "#27272A", marginTop: 4, overflowWrap: "anywhere" }}>{(r.side ? r.side + " · " : "") + (r.label || r.question || r.game || "")}</div>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginTop: 8, fontSize: 13, fontWeight: 750, color: "#52525B" }}>
               {r.fresh ? <span>{"Bought " + r.fresh}</span> : null}
-              {r.at ? <span>{"· " + r.at + " PT"}</span> : null}
+              {r.at ? <span>{"· " + String(r.at).replace(/\s*PT\s*$/, "") + " PT"}</span> : null}
               {r.league ? <span>{"· " + r.league}</span> : null}
               {k.ok && kPrice ? <span style={{ color: "#1D4ED8" }}>{"· Kalshi " + (k.action ? k.action + " " : "") + kPrice}</span> : <span>{"· Kalshi " + (k.why || "no matched book")}</span>}
               {k.ticker ? <span>{"· " + k.ticker}</span> : null}
@@ -7304,7 +7419,11 @@ export default function App() {
   const polyBase = polyAll.slice(0, 20);
   const poly = bySport(polyBase);
   const uniqueByKey = (arr: Pick[]): Pick[] => uniqueMergedPicks(arr);
-  const catalogPicks = uniqueByKey((DATA.props || []).concat(DATA.longshots || []).concat(DATA.biggest || []).concat(DATA.upcoming || []).concat(DATA.signals || []).concat(DATA.fun || []).concat(DATA.poly || []).concat(DATA.glue || []).concat(linesToPicks(BET_LINES))).filter(notHedged);
+  // Line-built picks (BET_LINES) never pass through DATA, so the same market-level split rule is applied here too.
+  const splitLinePicks = linesToPicks(BET_LINES);
+  const splitIdx = buildSideIndex(SPLIT_RAW.concat(splitLinePicks));
+  const splitLoses = (p: Pick): boolean => pickLosesSplit(p, splitIdx, splitQ);
+  const catalogPicks = uniqueByKey((DATA.props || []).concat(DATA.longshots || []).concat(DATA.biggest || []).concat(DATA.upcoming || []).concat(DATA.signals || []).concat(DATA.fun || []).concat(DATA.poly || []).concat(DATA.glue || []).concat(splitLinePicks)).filter(notHedged).filter((p: Pick) => !splitLoses(p));
   const propsPool = catalogPicks.filter((p: Pick) => isPlayerProp(p) && visibleBackers(p).length >= 1 && followOk(p) && !gone(p) && notHedged(p) && !isEliteSplitGame(p.slug) && p.kalshi.status === "ok" && pickHasHighRoiBacker(p, visibleBackers(p)) && propSizeOk(p, visibleBackers(p)));
   const propsBase = takeSortedPicks(propsPool, sortOf("props"), 20, vb, now);
   const propsPicks = bySport(propsBase);
