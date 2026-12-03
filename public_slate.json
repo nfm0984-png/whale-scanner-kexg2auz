@@ -1,8 +1,17 @@
 {
   "source": "whale",
-  "ts": 1796277173,
-  "updatedAt": "Wed Dec 2 \u00b7 9:52 PM PT",
+  "ts": 1796277269,
+  "updatedAt": "Wed Dec 2 \u00b7 9:54 PM PT",
   "picks": [
+    {
+      "ticker": "KXNBAGAME-26DEC02MINLAC-LAC",
+      "yesNo": "Yes",
+      "side": "Clippers",
+      "game": "LA Clippers vs Minnesota Timberwolves",
+      "startTs": 1796268600,
+      "bt": "moneyline",
+      "n": 4
+    },
     {
       "ticker": "KXNBASPREAD-26DEC02MINLAC-MIN5",
       "yesNo": "Yes",
@@ -40,42 +49,6 @@
       "n": 3
     },
     {
-      "ticker": "KXNBATOTAL-26DEC02MINLAC-221",
-      "yesNo": "No",
-      "side": "Under 220.5",
-      "game": "LA Clippers vs Minnesota Timberwolves",
-      "startTs": 1796268600,
-      "bt": "total",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC02MINLAC-217",
-      "yesNo": "No",
-      "side": "Under 216.5",
-      "game": "LA Clippers vs Minnesota Timberwolves",
-      "startTs": 1796268600,
-      "bt": "total",
-      "n": 2
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC022300NEMITS-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: Spirit vs Nemiga",
-      "startTs": 1796270400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2MAP-26DEC022300NEMITS-2-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: Spirit vs Nemiga",
-      "startTs": 1796270400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26DEC030630NAVIFURIA-FURIA",
       "yesNo": "Yes",
       "side": "FURIA",
@@ -91,6 +64,24 @@
       "game": "Counter-Strike: FURIA vs Natus Vincere",
       "startTs": 1796297400,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC02MINLAC-217",
+      "yesNo": "No",
+      "side": "Under 216.5",
+      "game": "LA Clippers vs Minnesota Timberwolves",
+      "startTs": 1796268600,
+      "bt": "total",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC02MINLAC-221",
+      "yesNo": "No",
+      "side": "Under 220.5",
+      "game": "LA Clippers vs Minnesota Timberwolves",
+      "startTs": 1796268600,
+      "bt": "total",
       "n": 1
     },
     {
