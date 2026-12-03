@@ -5230,9 +5230,7 @@ function useOtherSlate(): PublicSlatePick[] {
     OTHER_SLATE_LISTENERS.push(bump);
     if (!OTHER_SLATE_STARTED) {
       OTHER_SLATE_STARTED = true;
-      fetch("https://nfm0984-png.github.io/kalshi-scanner/public_slate.json?t=" + Date.now()).then((r) => r.ok ? r.json() : null).then((d: { picks?: PublicSlatePick[] }) => {
-        if (d && Array.isArray(d.picks)) { OTHER_SLATE = d.picks; OTHER_SLATE_LISTENERS.forEach((fn) => fn()); }
-      }).catch(() => {});
+      // Kalshi Scanner retired; no cross-scanner slate to load.
     }
     return () => { const i = OTHER_SLATE_LISTENERS.indexOf(bump); if (i >= 0) OTHER_SLATE_LISTENERS.splice(i, 1); };
   }, []);
