@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796333519,
-  "updatedAt": "Thu Dec 3 \u00b7 1:31 PM PT",
+  "ts": 1796338627,
+  "updatedAt": "Thu Dec 3 \u00b7 2:57 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
@@ -10,7 +10,16 @@
       "game": "Los Angeles Rams vs Kansas City Chiefs",
       "startTs": 1796346900,
       "bt": "moneyline",
-      "n": 5
+      "n": 6
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2",
+      "yesNo": "Yes",
+      "side": "Kansas City wins by over 1.5 points",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2",
@@ -49,33 +58,6 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC03TOTFUL-TIE",
-      "yesNo": "No",
-      "side": "NO DRAW",
-      "game": "Tottenham Hotspur vs Fulham",
-      "startTs": 1796328000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26DEC03TOTFUL-3",
-      "yesNo": "No",
-      "side": "Under 2.5",
-      "game": "Tottenham Hotspur vs Fulham",
-      "startTs": 1796328000,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26DEC03TOTFUL-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "Tottenham Hotspur vs Fulham",
-      "startTs": 1796328000,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
       "side": "Wake Forest",
@@ -83,6 +65,15 @@
       "startTs": 1796490000,
       "bt": "moneyline",
       "n": 3
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC03UTAPOR-POR",
+      "yesNo": "Yes",
+      "side": "Trail Blazers",
+      "game": "Portland Trail Blazers vs Utah Jazz",
+      "startTs": 1796353200,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXNBAGAME-26DEC03CLECHI-CLE",
@@ -103,20 +94,11 @@
       "n": 1
     },
     {
-      "ticker": "KXCOPPAITALIAGAME-26DEC03JUVSAS-JUV",
-      "yesNo": "No",
-      "side": "Juventus FC not to win",
-      "game": "Juventus vs Sassuolo",
-      "startTs": 1796328000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC03UTAPOR-POR",
+      "ticker": "KXNHLGAME-26DEC03NYIPHI-PHI",
       "yesNo": "Yes",
-      "side": "Trail Blazers",
-      "game": "Portland Trail Blazers vs Utah Jazz",
-      "startTs": 1796353200,
+      "side": "Flyers",
+      "game": "Philadelphia Flyers vs New York Islanders",
+      "startTs": 1796344200,
       "bt": "moneyline",
       "n": 1
     },
@@ -130,6 +112,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26DEC03WASMIA-MIA",
+      "yesNo": "Yes",
+      "side": "Heat",
+      "game": "Miami Heat vs Washington Wizards",
+      "startTs": 1796344200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNBASPREAD-26DEC03WASMIA-MIA11",
       "yesNo": "Yes",
       "side": "Miami wins by over 10.5 points",
@@ -137,6 +128,15 @@
       "startTs": 1796344200,
       "bt": "spread",
       "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC031700REDAPAIN-PAIN",
+      "yesNo": "Yes",
+      "side": "paiN",
+      "game": "Counter-Strike: paiN vs RED Canids Academy",
+      "startTs": 1796335200,
+      "bt": "moneyline",
+      "n": 3
     },
     {
       "ticker": "KXNFLSPREAD-26DEC06GBNO-GB6",
@@ -175,21 +175,12 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC031700REDAPAIN-PAIN",
-      "yesNo": "Yes",
-      "side": "paiN",
-      "game": "Counter-Strike: paiN vs RED Canids Academy",
-      "startTs": 1796335200,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXCS2MAP-26DEC031700REDAPAIN-1-PAIN",
-      "yesNo": "Yes",
-      "side": "paiN",
-      "game": "Counter-Strike: paiN vs RED Canids Academy",
-      "startTs": 1796335200,
-      "bt": "moneyline",
+      "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
+      "yesNo": "No",
+      "side": "Buffalo Bulls +7.5",
+      "game": "Buffalo Bulls vs Toledo Rockets",
+      "startTs": 1796490000,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -199,6 +190,15 @@
       "game": "Paris FC vs Le Mans",
       "startTs": 1796499900,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGUE1GAME-26DEC05ASMANG-ANG",
+      "yesNo": "Yes",
+      "side": "Angers SCO not to win",
+      "game": "AS Monaco FC vs Angers SCO",
+      "startTs": 1796499900,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -220,15 +220,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
-      "yesNo": "No",
-      "side": "Buffalo Bulls +7.5",
-      "game": "Buffalo Bulls vs Toledo Rockets",
-      "startTs": 1796490000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26DEC040630BBAST-AST",
       "yesNo": "Yes",
       "side": "Astralis",
@@ -247,11 +238,20 @@
       "n": 1
     },
     {
-      "ticker": "KXITFMATCH-26DEC03CHAFAB-CHA",
+      "ticker": "KXCS2GAME-26DEC040130VITNAVI-VIT",
       "yesNo": "Yes",
-      "side": "Aleksander Chayka",
-      "game": "M25 Punta Cana: Aleksander Chayka vs Antoni Fabre",
-      "startTs": 1796325786,
+      "side": "Vitality",
+      "game": "Counter-Strike: Natus Vincere vs Vitality",
+      "startTs": 1796365800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAMBGAME-26DEC03PRINUVM-UVM",
+      "yesNo": "Yes",
+      "side": "Vermont Catamounts",
+      "game": "Vermont Catamounts vs Princeton Tigers",
+      "startTs": 1796338800,
       "bt": "moneyline",
       "n": 1
     },
