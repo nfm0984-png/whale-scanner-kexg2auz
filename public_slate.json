@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796338627,
-  "updatedAt": "Thu Dec 3 \u00b7 2:57 PM PT",
+  "ts": 1796339449,
+  "updatedAt": "Thu Dec 3 \u00b7 3:10 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
@@ -139,6 +139,15 @@
       "n": 3
     },
     {
+      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
+      "yesNo": "Yes",
+      "side": "Jaguars",
+      "game": "Chicago Bears vs Jacksonville Jaguars",
+      "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLSPREAD-26DEC06GBNO-GB6",
       "yesNo": "No",
       "side": "Saints +5.5",
@@ -172,15 +181,6 @@
       "game": "Toronto Maple Leafs vs Florida Panthers",
       "startTs": 1796342400,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
-      "yesNo": "No",
-      "side": "Buffalo Bulls +7.5",
-      "game": "Buffalo Bulls vs Toledo Rockets",
-      "startTs": 1796490000,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -220,6 +220,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
+      "yesNo": "No",
+      "side": "Buffalo Bulls +7.5",
+      "game": "Buffalo Bulls vs Toledo Rockets",
+      "startTs": 1796490000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC040630BBAST-AST",
       "yesNo": "Yes",
       "side": "Astralis",
@@ -243,24 +252,6 @@
       "side": "Vitality",
       "game": "Counter-Strike: Natus Vincere vs Vitality",
       "startTs": 1796365800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAMBGAME-26DEC03PRINUVM-UVM",
-      "yesNo": "Yes",
-      "side": "Vermont Catamounts",
-      "game": "Vermont Catamounts vs Princeton Tigers",
-      "startTs": 1796338800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
-      "yesNo": "Yes",
-      "side": "Jaguars",
-      "game": "Chicago Bears vs Jacksonville Jaguars",
-      "startTs": 1796580000,
       "bt": "moneyline",
       "n": 1
     },
