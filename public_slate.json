@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796328191,
-  "updatedAt": "Thu Dec 3 \u00b7 12:03 PM PT",
+  "ts": 1796328482,
+  "updatedAt": "Thu Dec 3 \u00b7 12:08 PM PT",
   "picks": [
     {
       "ticker": "KXEPLGAME-26DEC03TOTFUL-TOT",
@@ -11,6 +11,15 @@
       "startTs": 1796328000,
       "bt": "moneyline",
       "n": 3
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC03TOTFUL-FUL",
+      "yesNo": "Yes",
+      "side": "Fulham FC not to win",
+      "game": "Tottenham Hotspur vs Fulham",
+      "startTs": 1796328000,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXEPLGAME-26DEC03TOTFUL-TIE",
@@ -25,15 +34,6 @@
       "ticker": "KXEPLTOTAL-26DEC03TOTFUL-3",
       "yesNo": "Yes",
       "side": "Over 2.5",
-      "game": "Tottenham Hotspur vs Fulham",
-      "startTs": 1796328000,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26DEC03TOTFUL-5",
-      "yesNo": "No",
-      "side": "Under 4.5",
       "game": "Tottenham Hotspur vs Fulham",
       "startTs": 1796328000,
       "bt": "total",
@@ -85,6 +85,24 @@
       "n": 1
     },
     {
+      "ticker": "KXDOTA2MAP-26DEC031300PLATTY-2-TY",
+      "yesNo": "Yes",
+      "side": "Team Yandex",
+      "game": "Team Yandex vs PlayTime",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC031300PLATTY-2-PLAT",
+      "yesNo": "Yes",
+      "side": "PlayTime",
+      "game": "Team Yandex vs PlayTime",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
       "side": "Wake Forest",
@@ -112,24 +130,6 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC031300PLATTY-2-TY",
-      "yesNo": "Yes",
-      "side": "Team Yandex",
-      "game": "Team Yandex vs PlayTime",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC031300PLATTY-2-PLAT",
-      "yesNo": "Yes",
-      "side": "PlayTime",
-      "game": "Team Yandex vs PlayTime",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXCS2GAME-26DEC040130LGCG2-G2",
       "yesNo": "Yes",
       "side": "G2",
@@ -139,6 +139,15 @@
       "n": 1
     },
     {
+      "ticker": "KXDOTA2MAP-26DEC031300CHRES-2-RES",
+      "yesNo": "Yes",
+      "side": "Team Resilience",
+      "game": "Team Resilience vs CyberHero",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
       "ticker": "KXNBASPREAD-26DEC03WASMIA-MIA11",
       "yesNo": "Yes",
       "side": "Miami wins by over 10.5 points",
@@ -146,15 +155,6 @@
       "startTs": 1796344200,
       "bt": "spread",
       "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC031300CHRES-2-RES",
-      "yesNo": "Yes",
-      "side": "Team Resilience",
-      "game": "Team Resilience vs CyberHero",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 3
     },
     {
       "ticker": "KXNBAGAME-26DEC03UTAPOR-POR",
@@ -238,20 +238,20 @@
       "n": 1
     },
     {
-      "ticker": "KXVALORANTGAME-26DEC031330CGNMIR-CGN",
-      "yesNo": "Yes",
-      "side": "CGN Esports",
-      "game": "MIR vs CGN Esports",
-      "startTs": 1796322600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26DEC031300JSMGC-MGC",
       "yesNo": "Yes",
       "side": "magic",
       "game": "Counter-Strike: magic vs Johnny Speeds",
       "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2MAP-26DEC031700REDAPAIN-1-PAIN",
+      "yesNo": "Yes",
+      "side": "paiN",
+      "game": "Counter-Strike: paiN vs RED Canids Academy",
+      "startTs": 1796335200,
       "bt": "moneyline",
       "n": 1
     },
