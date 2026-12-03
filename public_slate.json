@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796321786,
-  "updatedAt": "Thu Dec 3 \u00b7 10:16 AM PT",
+  "ts": 1796321742,
+  "updatedAt": "Thu Dec 3 \u00b7 10:15 AM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
@@ -58,19 +58,19 @@
       "n": 3
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC031300YESFRO-1-FRO",
+      "ticker": "KXDOTA2MAP-26DEC031300TTLEG-1-TT",
       "yesNo": "Yes",
-      "side": "Froglings",
-      "game": "Froglings vs Yellow Submarine",
+      "side": "Team Tidebound",
+      "game": "LEGION vs Team Tidebound",
       "startTs": 1796320800,
       "bt": "moneyline",
       "n": 2
     },
     {
-      "ticker": "KXDOTA2GAME-26DEC031300YESFRO-YES",
+      "ticker": "KXDOTA2MAP-26DEC031300TTLEG-1-LEG",
       "yesNo": "Yes",
-      "side": "Yellow Submarine",
-      "game": "Froglings vs Yellow Submarine",
+      "side": "LEGION",
+      "game": "LEGION vs Team Tidebound",
       "startTs": 1796320800,
       "bt": "moneyline",
       "n": 1
@@ -94,12 +94,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNBASPREAD-26DEC03WASMIA-MIA11",
+      "ticker": "KXDOTA2MAP-26DEC031300YESFRO-1-FRO",
       "yesNo": "Yes",
-      "side": "Miami wins by over 10.5 points",
-      "game": "Miami Heat vs Washington Wizards",
-      "startTs": 1796344200,
-      "bt": "spread",
+      "side": "Froglings",
+      "game": "Froglings vs Yellow Submarine",
+      "startTs": 1796320800,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -110,6 +110,15 @@
       "startTs": 1796320800,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC03WASMIA-MIA11",
+      "yesNo": "Yes",
+      "side": "Miami wins by over 10.5 points",
+      "game": "Miami Heat vs Washington Wizards",
+      "startTs": 1796344200,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXLIGUE1TOTAL-26DEC04TFCPSG-4",
