@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796322631,
-  "updatedAt": "Thu Dec 3 \u00b7 10:30 AM PT",
+  "ts": 1796325810,
+  "updatedAt": "Thu Dec 3 \u00b7 11:23 AM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
@@ -10,7 +10,34 @@
       "game": "Los Angeles Rams vs Kansas City Chiefs",
       "startTs": 1796346900,
       "bt": "moneyline",
-      "n": 3
+      "n": 6
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2",
+      "yesNo": "No",
+      "side": "Rams +1.5",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC3",
+      "yesNo": "No",
+      "side": "Rams +2.5",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC03KCLAR-LAR3",
+      "yesNo": "Yes",
+      "side": "Los Angeles R wins by over 2.5 points",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXNFLTOTAL-26DEC03KCLAR-45",
@@ -28,7 +55,7 @@
       "game": "Tottenham Hotspur vs Fulham",
       "startTs": 1796328000,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXEPLGAME-26DEC03TOTFUL-TIE",
@@ -43,6 +70,15 @@
       "ticker": "KXEPLTOTAL-26DEC03TOTFUL-3",
       "yesNo": "Yes",
       "side": "Over 2.5",
+      "game": "Tottenham Hotspur vs Fulham",
+      "startTs": 1796328000,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC03TOTFUL-5",
+      "yesNo": "No",
+      "side": "Under 4.5",
       "game": "Tottenham Hotspur vs Fulham",
       "startTs": 1796328000,
       "bt": "total",
@@ -64,14 +100,32 @@
       "game": "Froglings vs Yellow Submarine",
       "startTs": 1796320800,
       "bt": "moneyline",
-      "n": 3
+      "n": 2
     },
     {
-      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
+      "ticker": "KXDOTA2MAP-26DEC031300YESFRO-1-YES",
       "yesNo": "Yes",
-      "side": "Jaguars",
-      "game": "Chicago Bears vs Jacksonville Jaguars",
-      "startTs": 1796580000,
+      "side": "Yellow Submarine",
+      "game": "Froglings vs Yellow Submarine",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2GAME-26DEC031300YESFRO-YES",
+      "yesNo": "Yes",
+      "side": "Yellow Submarine",
+      "game": "Froglings vs Yellow Submarine",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC03CLECHI-CLE",
+      "yesNo": "Yes",
+      "side": "Cavaliers",
+      "game": "Chicago Bulls vs Cleveland Cavaliers",
+      "startTs": 1796346000,
       "bt": "moneyline",
       "n": 1
     },
@@ -85,6 +139,33 @@
       "n": 1
     },
     {
+      "ticker": "KXDOTA2MAP-26DEC031300PLATTY-1-TY",
+      "yesNo": "Yes",
+      "side": "Team Yandex",
+      "game": "Team Yandex vs PlayTime",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC031300PLATTY-1-PLAT",
+      "yesNo": "Yes",
+      "side": "PlayTime",
+      "game": "Team Yandex vs PlayTime",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC031300PLATTY-2-TY",
+      "yesNo": "Yes",
+      "side": "Team Yandex",
+      "game": "Team Yandex vs PlayTime",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNBASPREAD-26DEC03WASMIA-MIA11",
       "yesNo": "Yes",
       "side": "Miami wins by over 10.5 points",
@@ -94,11 +175,20 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC031300CHRES-1-CH",
+      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
       "yesNo": "Yes",
-      "side": "CyberHero",
-      "game": "Team Resilience vs CyberHero",
-      "startTs": 1796320800,
+      "side": "Jaguars",
+      "game": "Chicago Bears vs Jacksonville Jaguars",
+      "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26DEC03FLATOR-TOR",
+      "yesNo": "Yes",
+      "side": "Maple Leafs",
+      "game": "Toronto Maple Leafs vs Florida Panthers",
+      "startTs": 1796342400,
       "bt": "moneyline",
       "n": 1
     },
@@ -109,15 +199,6 @@
       "game": "Paris FC vs Le Mans",
       "startTs": 1796499900,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC031300PLATTY-2-TY",
-      "yesNo": "Yes",
-      "side": "Team Yandex",
-      "game": "Team Yandex vs PlayTime",
-      "startTs": 1796320800,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -148,11 +229,11 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAWBGAME-26DEC03MRSHTNTC-MRSH",
+      "ticker": "KXCS2GAME-26DEC032300TSFUT-FUT",
       "yesNo": "Yes",
-      "side": "Marshall Thundering Herd",
-      "game": "Tennessee Tech Golden Eagles vs Marshall Thundering Herd",
-      "startTs": 1796317200,
+      "side": "FUT Esports",
+      "game": "Counter-Strike: FUT Esports vs Spirit",
+      "startTs": 1796356800,
       "bt": "moneyline",
       "n": 1
     },
@@ -175,10 +256,10 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC031300TTLEG-1-LEG",
+      "ticker": "KXCS2GAME-26DEC031300WRASAWY-WRA",
       "yesNo": "Yes",
-      "side": "LEGION",
-      "game": "LEGION vs Team Tidebound",
+      "side": "WRAITH PCIFIC",
+      "game": "Counter-Strike: SAW Youngsters vs WRAITH PCIFIC",
       "startTs": 1796320800,
       "bt": "moneyline",
       "n": 1
@@ -193,10 +274,10 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2MAP-26DEC031300JSMGC-1-MGC",
+      "ticker": "KXCS2MAP-26DEC031300LAVMOUZN-2-MOUZN",
       "yesNo": "Yes",
-      "side": "magic",
-      "game": "Counter-Strike: magic vs Johnny Speeds",
+      "side": "MOUZ NXT",
+      "game": "Counter-Strike: MOUZ NXT vs Lavked",
       "startTs": 1796320800,
       "bt": "moneyline",
       "n": 1
@@ -220,11 +301,11 @@
       "n": 1
     },
     {
-      "ticker": "KXVALORANTGAME-26DEC031330F9NAVIJ-NAVIJ",
+      "ticker": "KXCS2MAP-26DEC031300INNPRIV-2-PRIV",
       "yesNo": "Yes",
-      "side": "NAVI Junior",
-      "game": "NAVI Junior vs F9 EICAR",
-      "startTs": 1796322600,
+      "side": "PRIVATE",
+      "game": "Counter-Strike: PRIVATE vs Inner Circle Academy",
+      "startTs": 1796320800,
       "bt": "moneyline",
       "n": 1
     },
