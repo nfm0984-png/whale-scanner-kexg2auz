@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796311652,
-  "updatedAt": "Thu Dec 3 \u00b7 7:27 AM PT",
+  "ts": 1796311962,
+  "updatedAt": "Thu Dec 3 \u00b7 7:32 AM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
@@ -23,7 +23,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC03TOTFUL-TOT",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Tottenham Hotspur FC not to win",
       "game": "Tottenham Hotspur vs Fulham",
       "startTs": 1796328000,
@@ -54,6 +54,15 @@
       "side": "NO DRAW",
       "game": "Al Shabab vs Al Ettifaq",
       "startTs": 1796308800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
+      "yesNo": "Yes",
+      "side": "Jaguars",
+      "game": "Chicago Bears vs Jacksonville Jaguars",
+      "startTs": 1796580000,
       "bt": "moneyline",
       "n": 1
     },
@@ -139,29 +148,11 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC030930HULAUR-1-HUL",
+      "ticker": "KXCS2MAP-26DEC030900SAWYMGC-2-MGC",
       "yesNo": "Yes",
-      "side": "HULIGANI",
-      "game": "Aurora vs HULIGANI",
-      "startTs": 1796308200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2MAP-26DEC030900G2AUNK-2-UNK",
-      "yesNo": "Yes",
-      "side": "33",
-      "game": "Counter-Strike: 33 vs G2 Ares",
+      "side": "magic",
+      "game": "Counter-Strike: magic vs SAW Youngsters",
       "startTs": 1796306400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
-      "yesNo": "Yes",
-      "side": "Jaguars",
-      "game": "Chicago Bears vs Jacksonville Jaguars",
-      "startTs": 1796580000,
       "bt": "moneyline",
       "n": 1
     },
