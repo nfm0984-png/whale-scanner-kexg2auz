@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796257734,
-  "updatedAt": "Wed Dec 2 \u00b7 4:28 PM PT",
+  "ts": 1796258044,
+  "updatedAt": "Wed Dec 2 \u00b7 4:34 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
@@ -10,7 +10,16 @@
       "game": "Detroit Pistons vs Memphis Grizzlies",
       "startTs": 1796256000,
       "bt": "moneyline",
-      "n": 3
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC02MEMDET-DET7",
+      "yesNo": "Yes",
+      "side": "Detroit wins by over 6.5 points",
+      "game": "Detroit Pistons vs Memphis Grizzlies",
+      "startTs": 1796256000,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXNBASPREAD-26DEC02MEMDET-DET5",
@@ -19,25 +28,7 @@
       "game": "Detroit Pistons vs Memphis Grizzlies",
       "startTs": 1796256000,
       "bt": "spread",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC02MEMDET-DET4",
-      "yesNo": "No",
-      "side": "Grizzlies +3.5",
-      "game": "Detroit Pistons vs Memphis Grizzlies",
-      "startTs": 1796256000,
-      "bt": "spread",
       "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02DENPHI-PHI",
-      "yesNo": "Yes",
-      "side": "76ers",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
-      "bt": "moneyline",
-      "n": 4
     },
     {
       "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
@@ -46,16 +37,7 @@
       "game": "Philadelphia 76ers vs Denver Nuggets",
       "startTs": 1796256000,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC02DENPHI-DEN9",
-      "yesNo": "No",
-      "side": "76ers +8.5",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
-      "bt": "spread",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXNBATOTAL-26DEC02DENPHI-229",
@@ -94,6 +76,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26DEC02NYKMIL-MIL",
+      "yesNo": "Yes",
+      "side": "Bucks",
+      "game": "Milwaukee Bucks vs New York Knicks",
+      "startTs": 1796259600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
       "yesNo": "Yes",
       "side": "Celtics",
@@ -112,13 +103,13 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC02NYKMIL-MIL",
+      "ticker": "KXNHLGAME-26DEC02TBMTL-MTL",
       "yesNo": "Yes",
-      "side": "Bucks",
-      "game": "Milwaukee Bucks vs New York Knicks",
-      "startTs": 1796259600,
+      "side": "Canadiens",
+      "game": "Montreal Canadiens vs Tampa Bay Lightning",
+      "startTs": 1796257800,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXNBAGAME-26DEC02ORLDAL-DAL",
@@ -139,15 +130,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAREB-26DEC02ORLDAL-ORLABLACK0-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Dallas Mavericks vs Orlando Magic",
-      "startTs": 1796259600,
-      "bt": "prop",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26DEC02INDATL-ATL",
       "yesNo": "Yes",
       "side": "Hawks",
@@ -155,15 +137,6 @@
       "startTs": 1796259600,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXNHLGAME-26DEC02TBMTL-MTL",
-      "yesNo": "Yes",
-      "side": "Canadiens",
-      "game": "Montreal Canadiens vs Tampa Bay Lightning",
-      "startTs": 1796257800,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXBRASILEIROGAME-26DEC02GPAMIR-GPA",
@@ -190,15 +163,6 @@
       "game": "Gr\u00eamio vs Mirassol",
       "startTs": 1796257800,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
-      "yesNo": "Yes",
-      "side": "Spurs",
-      "game": "San Antonio Spurs vs Toronto Raptors",
-      "startTs": 1796259600,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -271,6 +235,15 @@
       "game": "Clube do Remo vs SC Corinthians Paulista",
       "startTs": 1796257800,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXMLSTOTAL-26DEC02NEPHI-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "New England Revolution vs Philadelphia Union",
+      "startTs": 1796256000,
+      "bt": "total",
       "n": 1
     },
     {
@@ -445,15 +418,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAWBGAME-26DEC02TULNUCF-TULN",
-      "yesNo": "Yes",
-      "side": "Tulane Green Wave",
-      "game": "UCF Knights vs Tulane Green Wave",
-      "startTs": 1796254200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXVALORANTGAME-26DEC031330CGNMIR-CGN",
       "yesNo": "Yes",
       "side": "CGN Esports",
@@ -523,6 +487,15 @@
       "game": "Philadelphia 76ers vs Denver Nuggets",
       "startTs": 1796256000,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
+      "yesNo": "Yes",
+      "side": "Spurs",
+      "game": "San Antonio Spurs vs Toronto Raptors",
+      "startTs": 1796259600,
+      "bt": "moneyline",
       "n": 1
     },
     {
