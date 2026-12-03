@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796258044,
-  "updatedAt": "Wed Dec 2 \u00b7 4:34 PM PT",
+  "ts": 1796258326,
+  "updatedAt": "Wed Dec 2 \u00b7 4:38 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
@@ -10,7 +10,7 @@
       "game": "Detroit Pistons vs Memphis Grizzlies",
       "startTs": 1796256000,
       "bt": "moneyline",
-      "n": 1
+      "n": 3
     },
     {
       "ticker": "KXNBASPREAD-26DEC02MEMDET-DET7",
@@ -28,24 +28,15 @@
       "game": "Detroit Pistons vs Memphis Grizzlies",
       "startTs": 1796256000,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
-      "yesNo": "Yes",
-      "side": "Nuggets",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
-      "bt": "moneyline",
       "n": 2
     },
     {
-      "ticker": "KXNBATOTAL-26DEC02DENPHI-229",
+      "ticker": "KXNBASPREAD-26DEC02MEMDET-DET4",
       "yesNo": "No",
-      "side": "Under 228.5",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "side": "Grizzlies +3.5",
+      "game": "Detroit Pistons vs Memphis Grizzlies",
       "startTs": 1796256000,
-      "bt": "total",
+      "bt": "spread",
       "n": 1
     },
     {
@@ -103,6 +94,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
+      "yesNo": "Yes",
+      "side": "Nuggets",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC02DENPHI-229",
+      "yesNo": "No",
+      "side": "Under 228.5",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNHLGAME-26DEC02TBMTL-MTL",
       "yesNo": "Yes",
       "side": "Canadiens",
@@ -110,6 +119,15 @@
       "startTs": 1796257800,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXNHLGAME-26DEC02TBMTL-TB",
+      "yesNo": "Yes",
+      "side": "Lightning",
+      "game": "Montreal Canadiens vs Tampa Bay Lightning",
+      "startTs": 1796257800,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXNBAGAME-26DEC02ORLDAL-DAL",
@@ -127,6 +145,15 @@
       "game": "Dallas Mavericks vs Orlando Magic",
       "startTs": 1796259600,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAREB-26DEC02ORLDAL-ORLABLACK0-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Dallas Mavericks vs Orlando Magic",
+      "startTs": 1796259600,
+      "bt": "prop",
       "n": 1
     },
     {
@@ -161,6 +188,24 @@
       "yesNo": "Yes",
       "side": "Over 1.5",
       "game": "Gr\u00eamio vs Mirassol",
+      "startTs": 1796257800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXBRASILEIROTOTAL-26DEC02CAPSPA-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Athletico-PR vs S\u00e3o Paulo",
+      "startTs": 1796257800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXBRASILEIROTOTAL-26DEC02CAPSPA-3",
+      "yesNo": "No",
+      "side": "Under 2.5",
+      "game": "Athletico-PR vs S\u00e3o Paulo",
       "startTs": 1796257800,
       "bt": "total",
       "n": 1
@@ -211,19 +256,19 @@
       "n": 1
     },
     {
-      "ticker": "KXBRASILEIROTOTAL-26DEC02CAPSPA-3",
+      "ticker": "KXBRASILEIROTOTAL-26DEC02VDGVIT-3",
       "yesNo": "Yes",
       "side": "Over 2.5",
-      "game": "Athletico-PR vs S\u00e3o Paulo",
+      "game": "Vasco da Gama vs Vit\u00f3ria",
       "startTs": 1796257800,
       "bt": "total",
-      "n": 1
+      "n": 2
     },
     {
-      "ticker": "KXBRASILEIROTOTAL-26DEC02CAPSPA-3",
-      "yesNo": "No",
-      "side": "Under 2.5",
-      "game": "Athletico-PR vs S\u00e3o Paulo",
+      "ticker": "KXBRASILEIROTOTAL-26DEC02VDGVIT-4",
+      "yesNo": "Yes",
+      "side": "Over 3.5",
+      "game": "Vasco da Gama vs Vit\u00f3ria",
       "startTs": 1796257800,
       "bt": "total",
       "n": 1
@@ -262,24 +307,6 @@
       "game": "Oklahoma City Thunder vs Brooklyn Nets",
       "startTs": 1796259600,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXBRASILEIROTOTAL-26DEC02VDGVIT-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "Vasco da Gama vs Vit\u00f3ria",
-      "startTs": 1796257800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXBRASILEIROTOTAL-26DEC02VDGVIT-4",
-      "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Vasco da Gama vs Vit\u00f3ria",
-      "startTs": 1796257800,
-      "bt": "total",
       "n": 1
     },
     {
@@ -441,24 +468,6 @@
       "side": "Leo Raquillet",
       "game": "Hersonissos 5: Leo Raquillet vs Yshai Oliel",
       "startTs": 1796284800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXBRASILEIROGAME-26DEC02SANBOT-SAN",
-      "yesNo": "Yes",
-      "side": "Santos FC to win",
-      "game": "Santos vs Botafogo",
-      "startTs": 1796257800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXBRASILEIROGAME-26DEC02SANBOT-BOT",
-      "yesNo": "Yes",
-      "side": "Botafogo FR not to win",
-      "game": "Santos vs Botafogo",
-      "startTs": 1796257800,
       "bt": "moneyline",
       "n": 1
     },
