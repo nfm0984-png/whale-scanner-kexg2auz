@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796327592,
-  "updatedAt": "Thu Dec 3 \u00b7 11:53 AM PT",
+  "ts": 1796327881,
+  "updatedAt": "Thu Dec 3 \u00b7 11:58 AM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
@@ -121,13 +121,22 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC031300CHRES-2-RES",
+      "ticker": "KXDOTA2MAP-26DEC031300PLATTY-2-TY",
       "yesNo": "Yes",
-      "side": "Team Resilience",
-      "game": "Team Resilience vs CyberHero",
+      "side": "Team Yandex",
+      "game": "Team Yandex vs PlayTime",
       "startTs": 1796320800,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC031300PLATTY-2-PLAT",
+      "yesNo": "Yes",
+      "side": "PlayTime",
+      "game": "Team Yandex vs PlayTime",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXNBASPREAD-26DEC03WASMIA-MIA11",
@@ -139,13 +148,22 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC031300YESFRO-1-FRO",
+      "ticker": "KXDOTA2MAP-26DEC031300CHRES-2-RES",
       "yesNo": "Yes",
-      "side": "Froglings",
-      "game": "Froglings vs Yellow Submarine",
+      "side": "Team Resilience",
+      "game": "Team Resilience vs CyberHero",
       "startTs": 1796320800,
       "bt": "moneyline",
-      "n": 2
+      "n": 3
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC03UTAPOR-POR",
+      "yesNo": "Yes",
+      "side": "Trail Blazers",
+      "game": "Portland Trail Blazers vs Utah Jazz",
+      "startTs": 1796353200,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
@@ -157,30 +175,12 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC031300PLATTY-2-TY",
-      "yesNo": "Yes",
-      "side": "Team Yandex",
-      "game": "Team Yandex vs PlayTime",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXNHLGAME-26DEC03FLATOR-TOR",
       "yesNo": "Yes",
       "side": "Maple Leafs",
       "game": "Toronto Maple Leafs vs Florida Panthers",
       "startTs": 1796342400,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCOPADELREYTOTAL-26DEC03PASSEV-9",
-      "yesNo": "No",
-      "side": "Under 8.5",
-      "game": "CD Atl\u00e9tico Paso vs Sevilla FC - More Markets",
-      "startTs": 1796320800,
-      "bt": "total",
       "n": 1
     },
     {
@@ -238,24 +238,6 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC031300TTLEG-2-TT",
-      "yesNo": "Yes",
-      "side": "Team Tidebound",
-      "game": "LEGION vs Team Tidebound",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC031300UNKINF-INF",
-      "yesNo": "Yes",
-      "side": "Infinite",
-      "game": "Counter-Strike: 33 vs Infinite",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26DEC031300JSMGC-MGC",
       "yesNo": "Yes",
       "side": "magic",
@@ -287,6 +269,24 @@
       "yesNo": "Yes",
       "side": "CyberHero",
       "game": "Team Resilience vs CyberHero",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCOPADELREYTOTAL-26DEC03PASSEV-9",
+      "yesNo": "No",
+      "side": "Under 8.5",
+      "game": "CD Atl\u00e9tico Paso vs Sevilla FC - More Markets",
+      "startTs": 1796320800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC031300TTLEG-2-TT",
+      "yesNo": "Yes",
+      "side": "Team Tidebound",
+      "game": "LEGION vs Team Tidebound",
       "startTs": 1796320800,
       "bt": "moneyline",
       "n": 1
