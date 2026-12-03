@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796310752,
-  "updatedAt": "Thu Dec 3 \u00b7 7:12 AM PT",
+  "ts": 1796311058,
+  "updatedAt": "Thu Dec 3 \u00b7 7:17 AM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
@@ -20,24 +20,6 @@
       "startTs": 1796490000,
       "bt": "moneyline",
       "n": 3
-    },
-    {
-      "ticker": "KXSAUDIPLGAME-26DEC03SHAITT-SHA",
-      "yesNo": "Yes",
-      "side": "Al Shabab Saudi Club not to win",
-      "game": "Al Shabab vs Al Ettifaq",
-      "startTs": 1796308800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXSAUDIPLGAME-26DEC03SHAITT-TIE",
-      "yesNo": "No",
-      "side": "NO DRAW",
-      "game": "Al Shabab vs Al Ettifaq",
-      "startTs": 1796308800,
-      "bt": "moneyline",
-      "n": 1
     },
     {
       "ticker": "KXEPLGAME-26DEC03TOTFUL-TOT",
@@ -67,9 +49,36 @@
       "n": 1
     },
     {
+      "ticker": "KXSAUDIPLGAME-26DEC03SHAITT-SHA",
+      "yesNo": "Yes",
+      "side": "Al Shabab Saudi Club not to win",
+      "game": "Al Shabab vs Al Ettifaq",
+      "startTs": 1796308800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXSAUDIPLGAME-26DEC03SHAITT-TIE",
+      "yesNo": "No",
+      "side": "NO DRAW",
+      "game": "Al Shabab vs Al Ettifaq",
+      "startTs": 1796308800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXDOTA2MAP-26DEC0309301WINNAVI-1-1WIN",
       "yesNo": "Yes",
       "side": "1win",
+      "game": "Natus Vincere vs 1win",
+      "startTs": 1796308200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC0309301WINNAVI-1-NAVI",
+      "yesNo": "Yes",
+      "side": "Natus Vincere",
       "game": "Natus Vincere vs 1win",
       "startTs": 1796308200,
       "bt": "moneyline",
@@ -175,30 +184,12 @@
       "n": 1
     },
     {
-      "ticker": "KXSAUDIPLTOTAL-26DEC03ALTABH-1",
-      "yesNo": "Yes",
-      "side": "Over 0.5",
-      "game": "Al Taawoun vs Abha",
-      "startTs": 1796309100,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO2",
       "yesNo": "Yes",
       "side": "Georgia Southern wins by over 1.5 points",
       "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
       "startTs": 1796428800,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC030930LYNXGL-1-GL",
-      "yesNo": "Yes",
-      "side": "GamerLegion",
-      "game": "GamerLegion vs Team Lynx",
-      "startTs": 1796308200,
-      "bt": "moneyline",
       "n": 1
     },
     {
