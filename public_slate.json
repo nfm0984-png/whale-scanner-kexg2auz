@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796326692,
-  "updatedAt": "Thu Dec 3 \u00b7 11:38 AM PT",
+  "ts": 1796326981,
+  "updatedAt": "Thu Dec 3 \u00b7 11:43 AM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
@@ -55,7 +55,7 @@
       "game": "Tottenham Hotspur vs Fulham",
       "startTs": 1796328000,
       "bt": "moneyline",
-      "n": 2
+      "n": 3
     },
     {
       "ticker": "KXEPLGAME-26DEC03TOTFUL-TIE",
@@ -92,33 +92,6 @@
       "startTs": 1796490000,
       "bt": "moneyline",
       "n": 3
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC031300YESFRO-1-FRO",
-      "yesNo": "Yes",
-      "side": "Froglings",
-      "game": "Froglings vs Yellow Submarine",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC031300YESFRO-1-YES",
-      "yesNo": "Yes",
-      "side": "Yellow Submarine",
-      "game": "Froglings vs Yellow Submarine",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2GAME-26DEC031300YESFRO-YES",
-      "yesNo": "Yes",
-      "side": "Yellow Submarine",
-      "game": "Froglings vs Yellow Submarine",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 1
     },
     {
       "ticker": "KXNBAGAME-26DEC03CLECHI-CLE",
@@ -166,11 +139,47 @@
       "n": 1
     },
     {
+      "ticker": "KXDOTA2MAP-26DEC031300YESFRO-1-YES",
+      "yesNo": "Yes",
+      "side": "Yellow Submarine",
+      "game": "Froglings vs Yellow Submarine",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2GAME-26DEC031300YESFRO-YES",
+      "yesNo": "Yes",
+      "side": "Yellow Submarine",
+      "game": "Froglings vs Yellow Submarine",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC031300PLATTY-2-TY",
+      "yesNo": "Yes",
+      "side": "Team Yandex",
+      "game": "Team Yandex vs PlayTime",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
       "ticker": "KXNHLGAME-26DEC03FLATOR-TOR",
       "yesNo": "Yes",
       "side": "Maple Leafs",
       "game": "Toronto Maple Leafs vs Florida Panthers",
       "startTs": 1796342400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC031300CHRES-2-RES",
+      "yesNo": "Yes",
+      "side": "Team Resilience",
+      "game": "Team Resilience vs CyberHero",
+      "startTs": 1796320800,
       "bt": "moneyline",
       "n": 1
     },
@@ -181,15 +190,6 @@
       "game": "Paris FC vs Le Mans",
       "startTs": 1796499900,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC031300PLATTY-2-TY",
-      "yesNo": "Yes",
-      "side": "Team Yandex",
-      "game": "Team Yandex vs PlayTime",
-      "startTs": 1796320800,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -238,6 +238,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC031300JSMGC-MGC",
+      "yesNo": "Yes",
+      "side": "magic",
+      "game": "Counter-Strike: magic vs Johnny Speeds",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC031300WRASAWY-WRA",
       "yesNo": "Yes",
       "side": "WRAITH PCIFIC",
@@ -247,10 +256,10 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC031300JSMGC-MGC",
+      "ticker": "KXCS2GAME-26DEC031300NICBAL-NIC",
       "yesNo": "Yes",
-      "side": "magic",
-      "game": "Counter-Strike: magic vs Johnny Speeds",
+      "side": "Nice Try",
+      "game": "Counter-Strike: Balkan Outlaws vs Nice Try",
       "startTs": 1796320800,
       "bt": "moneyline",
       "n": 1
