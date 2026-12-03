@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796258647,
-  "updatedAt": "Wed Dec 2 \u00b7 4:44 PM PT",
+  "ts": 1796258945,
+  "updatedAt": "Wed Dec 2 \u00b7 4:49 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
@@ -11,15 +11,6 @@
       "startTs": 1796256000,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC02MEMDET-DET7",
-      "yesNo": "Yes",
-      "side": "Detroit wins by over 6.5 points",
-      "game": "Detroit Pistons vs Memphis Grizzlies",
-      "startTs": 1796256000,
-      "bt": "spread",
-      "n": 1
     },
     {
       "ticker": "KXNBASPREAD-26DEC02MEMDET-DET5",
@@ -37,24 +28,6 @@
       "game": "Detroit Pistons vs Memphis Grizzlies",
       "startTs": 1796256000,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
-      "yesNo": "Yes",
-      "side": "Nuggets",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC02DENPHI-229",
-      "yesNo": "No",
-      "side": "Under 228.5",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
-      "bt": "total",
       "n": 1
     },
     {
@@ -94,6 +67,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
+      "yesNo": "Yes",
+      "side": "Nuggets",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC02DENPHI-229",
+      "yesNo": "No",
+      "side": "Under 228.5",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNHLGAME-26DEC02TBMTL-MTL",
       "yesNo": "Yes",
       "side": "Canadiens",
@@ -107,6 +98,24 @@
       "yesNo": "Yes",
       "side": "Lightning",
       "game": "Montreal Canadiens vs Tampa Bay Lightning",
+      "startTs": 1796257800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
+      "yesNo": "Yes",
+      "side": "Celtics",
+      "game": "Boston Celtics vs Charlotte Hornets",
+      "startTs": 1796257800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02CHABOS-CHA",
+      "yesNo": "Yes",
+      "side": "Hornets",
+      "game": "Boston Celtics vs Charlotte Hornets",
       "startTs": 1796257800,
       "bt": "moneyline",
       "n": 1
@@ -130,15 +139,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBATOTAL-26DEC02LALNOP-231",
-      "yesNo": "No",
-      "side": "Under 230.5",
-      "game": "New Orleans Pelicans vs Los Angeles Lakers",
-      "startTs": 1796259600,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26DEC02INDATL-ATL",
       "yesNo": "Yes",
       "side": "Hawks",
@@ -148,39 +148,12 @@
       "n": 1
     },
     {
-      "ticker": "KXBRASILEIROGAME-26DEC02GPAMIR-GPA",
-      "yesNo": "Yes",
-      "side": "Gr\u00eamio FBPA not to win",
-      "game": "Gr\u00eamio vs Mirassol",
-      "startTs": 1796257800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXBRASILEIROGAME-26DEC02GPAMIR-GPA",
-      "yesNo": "Yes",
-      "side": "Gr\u00eamio FBPA to win",
-      "game": "Gr\u00eamio vs Mirassol",
-      "startTs": 1796257800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXBRASILEIROTOTAL-26DEC02GPAMIR-2",
-      "yesNo": "Yes",
-      "side": "Over 1.5",
-      "game": "Gr\u00eamio vs Mirassol",
-      "startTs": 1796257800,
+      "ticker": "KXNBATOTAL-26DEC02LALNOP-231",
+      "yesNo": "No",
+      "side": "Under 230.5",
+      "game": "New Orleans Pelicans vs Los Angeles Lakers",
+      "startTs": 1796259600,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
-      "yesNo": "Yes",
-      "side": "Celtics",
-      "game": "Boston Celtics vs Charlotte Hornets",
-      "startTs": 1796257800,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -244,6 +217,24 @@
       "game": "Clube do Remo vs SC Corinthians Paulista",
       "startTs": 1796257800,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXBRASILEIROGAME-26DEC02GPAMIR-GPA",
+      "yesNo": "Yes",
+      "side": "Gr\u00eamio FBPA not to win",
+      "game": "Gr\u00eamio vs Mirassol",
+      "startTs": 1796257800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXBRASILEIROTOTAL-26DEC02GPAMIR-2",
+      "yesNo": "Yes",
+      "side": "Over 1.5",
+      "game": "Gr\u00eamio vs Mirassol",
+      "startTs": 1796257800,
+      "bt": "total",
       "n": 1
     },
     {
