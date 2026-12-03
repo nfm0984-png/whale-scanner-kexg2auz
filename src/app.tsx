@@ -1679,12 +1679,12 @@ function Pct(props: { v: number | null | undefined }) {
 
 const BTN = (bg: string, color: string, border?: string): Record<string, string | number> => ({ display: "flex", alignItems: "center", justifyContent: "center", gap: 8, boxSizing: "border-box", height: 48, padding: "0 16px", borderRadius: 14, border: border ? "1.5px solid " + border : "none", background: bg, color: color, fontSize: 16, fontWeight: 800, lineHeight: 1, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis", textDecoration: "none", cursor: "pointer", minWidth: 0 });
 
-function PillTabs(props: { options: { value: string; label: string; count?: number }[]; value: string; onChange: (v: string) => void; bare?: boolean }) {
+function PillTabs(props: { options: { value: string; label: string; count?: number }[]; value: string; onChange: (v: string) => void; bare?: boolean; wrap?: boolean }) {
   const t = useGrokTheme();
   const H = props.bare ? 34 : 40;
   return (
     <div style={props.bare ? { width: "100%" } : { position: "sticky", top: 0, zIndex: 20, width: "100%", background: "rgba(244,240,255,0.94)", boxShadow: "0 4px 14px rgba(124,58,237,0.12)", padding: "8px 0", borderBottom: "1px solid #DDD6FE" }}>
-      <div style={{ display: "flex", flexWrap: "nowrap", gap: 8, overflowX: "auto", padding: props.bare ? "0 12px 0 0" : "0 12px", WebkitOverflowScrolling: "touch", scrollbarWidth: "none" }}>
+      <div style={{ display: "flex", flexWrap: props.wrap ? "wrap" : "nowrap", gap: 8, overflowX: props.wrap ? "visible" : "auto", overflowY: "hidden", padding: props.bare ? "0 12px 0 0" : "0 12px", WebkitOverflowScrolling: "touch", scrollbarWidth: "none" }}>
         {props.options.map((o: { value: string; label: string; count?: number }) => {
           const on = o.value === props.value;
           return (
@@ -5842,12 +5842,42 @@ function BestDoublePanel(props: { now: number; variant: "banner" | "page" }) {
 function DoubleTab(props: { now: number }) { return <BestDoublePanel now={props.now} variant="page" />; }
 
 
+// Visual cut only: first existing quality break in the already-sorted Ranked list. Does not change order or gates.
+function rankTopCut(cards: RankedCard[], all: UPick[]): number {
+  const tests: ((c: RankedCard) => boolean)[] = [
+    (c: RankedCard) => dgPass(c.main, all),
+    (c: RankedCard) => sideOrcaStats(c.main.backers).proven > 0,
+    (c: RankedCard) => c.hasElite && cardProven(c),
+  ];
+  for (let i = 0; i < tests.length; i++) {
+    let n = 0;
+    while (n < cards.length && tests[i](cards[n])) n++;
+    if (n > 0 && n < cards.length) return n;
+  }
+  return 0;
+}
+function rankBreakLabel(cards: RankedCard[], all: UPick[], cut: number): string {
+  if (!cut) return "Top group";
+  if (dgPass(cards[0].main, all)) return "Top group · Double-grade";
+  if (sideOrcaStats(cards[0].main.backers).proven > 0) return "Top group · Proven cappers";
+  return "Top group · Elite";
+}
+function RankBreak(props: { label: string }): React.ReactElement {
+  return (
+    <div data-rank-break="1" style={{ display: "flex", alignItems: "center", gap: 10, margin: "4px 2px 14px" }}>
+      <div style={{ flex: 1, height: 1, background: "linear-gradient(90deg, transparent, #C4B5FD, #A78BFA, transparent)" }} />
+      <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: "0.08em", textTransform: "uppercase", color: "#7C3AED", whiteSpace: "nowrap" }}>{props.label}</div>
+      <div style={{ flex: 1, height: 1, background: "linear-gradient(90deg, transparent, #A78BFA, #C4B5FD, transparent)" }} />
+    </div>
+  );
+}
 function EliteTab(props: { now: number }) {
   const hid = hideBoardPicks(allTabPicks(props.now), props.now);
   const all = hid.picks;
   const L = rankedLists(all);
   const hideNote = boardHiddenNotes(hid);
-  const unitOf = (c: RankedCard) => ({ id: c.id, picks: c.picks });
+  const cut = rankTopCut(L.list, all);
+  const breakLabel = rankBreakLabel(L.list, all, cut);
   const render = (c: RankedCard, i: number) => {
     const picks = (c.picks || []).map((p: UPick) => ({ ...p, backers: sortBackersByLast20(p.backers || []) }));
     return <GameBlock key={c.id} u={{ id: c.id, picks }} now={props.now} stake="" noun="game" all={all} rankNo={i + 1} rec={c.rec} cappers={c.cappers} net={c.net} hideStake={true} />;
@@ -5855,13 +5885,40 @@ function EliteTab(props: { now: number }) {
   return (
     <>
       <BestDoublePanel now={props.now} variant="banner" />
-      <Section heading={"Ranked · " + L.total + " · " + L.list.filter((c: RankedCard) => dgPass(c.main, all)).length + " 🎯 Double-grade"} caption={"🎯 Double-grade first · Best picks first · Orca Proven first · today in PT · after 7pm, + tomorrow" + (hideNote ? " · " + hideNote : "")}>
+      <Section heading={"Ranked · " + L.total + " · " + L.list.filter((c: RankedCard) => dgPass(c.main, all)).length + " 🎯 Double-grade"} caption={"🎯 Double-grade first · Best picks first · Orca Proven first · today in PT · after 7pm, + tomorrow · no cap" + (hideNote ? " · " + hideNote : "")}>
       {hideNote ? <div data-splits-hidden="1" style={{ fontSize: 13, fontWeight: 700, color: "#B45309", margin: "0 2px 8px" }}>{hideNote}</div> : null}
       {L.total === 0 ? <EmptyState title="No ranked games right now" body={"No tracked capper has a $1,000+ pick with a Kalshi line right now. " + nextScanLabel(props.now) + "."} /> : null}
-      {L.list.map((c: RankedCard, i: number) => render(c, i))}
+      {L.list.map((c: RankedCard, i: number) => (
+        <Fragment key={c.id}>
+          {render(c, i)}
+          {cut && i === cut - 1 ? <RankBreak label={breakLabel} /> : null}
+        </Fragment>
+      ))}
       </Section>
     </>
   );
+}
+function BigMoneyTab(props: { now: number }) {
+  const hid = hideBoardPicks(allTabPicks(props.now), props.now);
+  const all = hid.picks;
+  const L = rankedLists(all);
+  const hideNote = boardHiddenNotes(hid);
+  const rankOf: Record<string, number> = {};
+  L.list.forEach((c: RankedCard, i: number) => { rankOf[c.id] = i + 1; });
+  const cards = L.list.slice().sort((a: RankedCard, b: RankedCard) => backersUsd(b.main.backers) - backersUsd(a.main.backers) || ((rankOf[a.id] || 0) - (rankOf[b.id] || 0)));
+  const render = (c: RankedCard) => {
+    const picks = (c.picks || []).map((p: UPick) => ({ ...p, backers: sortBackersByLast20(p.backers || []) }));
+    return <GameBlock key={"m-" + c.id} u={{ id: c.id, picks }} now={props.now} stake="" noun="game" all={all} rankNo={rankOf[c.id]} rec={c.rec} cappers={c.cappers} net={c.net} hideStake={true} />;
+  };
+  return (
+    <Section heading={"Big Money · " + cards.length} caption={"The same Ranked slate, biggest capper dollars first. Rank badges stay the quality rank. Display only." + (hideNote ? " · " + hideNote : "")}>
+      {hideNote ? <div data-splits-hidden="1" style={{ fontSize: 13, fontWeight: 700, color: "#B45309", margin: "0 2px 8px" }}>{hideNote}</div> : null}
+      {cards.length === 0 ? <EmptyState title="No big-money games right now" body={"No tracked capper has a $1,000+ pick with a Kalshi line right now. " + nextScanLabel(props.now) + "."} /> : cards.map((c: RankedCard) => render(c))}
+    </Section>
+  );
+}
+function bigMoneyTabCount(now: number): number {
+  return eliteTabCount(now);
 }
 
 // ---------- Compiled picks (Coming Up) and ranked cappers (Cappers tab), Noel Nov 17 ----------
@@ -6929,7 +6986,7 @@ function ComingUpTab(props: { now: number }) {
   return (
     <>
       <BestDoublePanel now={props.now} variant="banner" />
-      <Section heading={"Coming Up · " + n} caption="Live first, then soonest · full 36-hour slate (not limited to today)">
+      <Section heading={"Starting Soon · " + n} caption="Live first, then soonest · full 36-hour slate (not limited to today)">
         <CombinedList now={props.now} mode="start" />
       </Section>
     </>
@@ -7276,11 +7333,18 @@ export default function App() {
     try {
       const q = new URLSearchParams(window.location.search).get("tab") || "";
       if (q === "elite" || q === "ranked") return "elite";
+      if (q === "coming" || q === "starting" || q === "soon") return "coming";
+      if (q === "money" || q === "big" || q === "biggest" || q === "bigmoney") return "money";
       if (q === "golden" || q === "hot") return "hot";
-      if (q === "double") return "double";
-      if (q === "coming" || q === "cappers" || q === "scorecard" || q === "soccer" || q === "alerts") return q;
+      if (q === "double" || q === "cappers" || q === "scorecard" || q === "soccer" || q === "alerts" || q === "pe" || q === "picks") return q;
     } catch (e) { /* ignore */ }
     return "elite";
+  });
+  const [moreOpen, setMoreOpen] = useState<boolean>(() => {
+    try {
+      const q = new URLSearchParams(window.location.search).get("tab") || "";
+      return ["hot", "golden", "double", "soccer", "alerts", "cappers", "pe", "picks"].indexOf(q) >= 0;
+    } catch (e) { return false; }
   });
   const [bigOnly, setBigOnly] = useState<boolean>(false);
   const [provenLimit, setProvenLimit] = useState<number>(5);
@@ -7510,7 +7574,7 @@ export default function App() {
     return !!(b && b.sport === sportFilter);
   }) : hotCapAll;
   const hotCapRows = sortHotCappers(hotCapVisible, sortOf("hot"));
-  const tabRecord = tab === "top" ? "Top 20: " + wlTop.text : tab === "longfun" ? "Longshots: " + wlLong.text + " · Fun: " + wlFun.text : tab === "fun" ? "Fun: " + wlFun.text : tab === "poly" ? "Polymarket: " + wlPoly.text : tab === "props" ? "Player Props: " + wlProps.text : tab === "longshots" ? "Longshots: " + wlLong.text : tab === "biggest" ? "Biggest Bets: " + wlBig.text : tab === "upcoming" ? "Upcoming: " + wlUp.text : tab === "cappers" ? "Cappers: " + capWlW + "-" + capWlL + " (per capper; a shared pick can count more than once)" : tab === "picks" || tab === "coming" || tab === "elite" || tab === "kalshi" || tab === "hot" || tab === "pe" || tab === "double" || tab === "soccer" || tab === "alerts" ? "Journal: " + wins + "–" + (graded.length - wins) + (graded.length ? "  ·  " + Math.round((100 * wins) / graded.length) + "%  ·  " : "  ·  ") + nextScanLabel(now) : tab === "more" ? "Top 20 " + wlTop.text + " · Fun " + wlFun.text + " · Polymarket " + wlPoly.text + (wlGlue.w + wlGlue.l ? " · Glue " + wlGlue.text : "") + (wlProps.w + wlProps.l ? " · Props " + wlProps.text : "") + (wlLong.w + wlLong.l ? " · Longshots " + wlLong.text : "") + (wlBig.w + wlBig.l ? " · Biggest " + wlBig.text : "") + (wlUp.w + wlUp.l ? " · Upcoming " + wlUp.text : "") : "";
+  const tabRecord = tab === "top" ? "Top 20: " + wlTop.text : tab === "longfun" ? "Longshots: " + wlLong.text + " · Fun: " + wlFun.text : tab === "fun" ? "Fun: " + wlFun.text : tab === "poly" ? "Polymarket: " + wlPoly.text : tab === "props" ? "Player Props: " + wlProps.text : tab === "longshots" ? "Longshots: " + wlLong.text : tab === "biggest" ? "Biggest Bets: " + wlBig.text : tab === "upcoming" ? "Upcoming: " + wlUp.text : tab === "cappers" ? "Cappers: " + capWlW + "-" + capWlL + " (per capper; a shared pick can count more than once)" : tab === "picks" || tab === "coming" || tab === "elite" || tab === "money" || tab === "kalshi" || tab === "hot" || tab === "pe" || tab === "double" || tab === "soccer" || tab === "alerts" ? "Journal: " + wins + "–" + (graded.length - wins) + (graded.length ? "  ·  " + Math.round((100 * wins) / graded.length) + "%  ·  " : "  ·  ") + nextScanLabel(now) : tab === "more" ? "Top 20 " + wlTop.text + " · Fun " + wlFun.text + " · Polymarket " + wlPoly.text + (wlGlue.w + wlGlue.l ? " · Glue " + wlGlue.text : "") + (wlProps.w + wlProps.l ? " · Props " + wlProps.text : "") + (wlLong.w + wlLong.l ? " · Longshots " + wlLong.text : "") + (wlBig.w + wlBig.l ? " · Biggest " + wlBig.text : "") + (wlUp.w + wlUp.l ? " · Upcoming " + wlUp.text : "") : "";
   const tabCaution = tab === "poly" && wlPoly.l > wlPoly.w ? "Caution: the Polymarket tab is losing so far (" + wlPoly.text + "). Bet smaller or skip until the record turns around." : "";
 
   const journalRows = DATA.history.filter((h: Hist) => journal === "all" || (journal === "won" && h.result === "W") || (journal === "lost" && h.result === "L") || (journal === "pending" && !h.result) || (journal === "top" && (h.tier === "top" || !h.tier)) || (journal === "fun" && h.tier === "fun") || (journal === "poly" && h.tier === "poly") || (journal === "glue" && h.tier === "glue") || (journal === "props" && h.tier === "props") || (journal === "longshots" && h.tier === "longshots") || (journal === "biggest" && h.tier === "biggest") || (journal === "upcoming" && h.tier === "upcoming"));
@@ -7619,28 +7683,32 @@ export default function App() {
 
       <div className="ws-tabs-flow" data-tab-bar="desktop">
         <div className="ws-tabs">
-          <span className="ws-tabs-label">Today</span>
-          {[{ value: "hot", label: "Golden Picks", count: hotTabCount(now) }, { value: "double", label: "Double", count: bestDoubleCount(now) || undefined }, { value: "elite", label: "Ranked", count: eliteTabCount(now) }, { value: "coming", label: "Coming Up", count: comingUpTabCount(now) }, { value: "soccer", label: "Soccer", count: soccerTabCount(now) || undefined }, { value: "alerts", label: "Alerts", count: ((((DATA as any).alerts || {}).alerts || []).length) || undefined }, { value: "cappers", label: "Cappers", count: ((DATA as any).topCappers && (DATA as any).topCappers.cappers ? (DATA as any).topCappers.cappers.length : capRows.length) }, { value: "scorecard", label: "Scorecard" }].map((t) => {
-            const on = tab === t.value;
+          {[{ value: "elite", label: "Ranked", count: eliteTabCount(now) }, { value: "coming", label: "Starting Soon", count: comingUpTabCount(now) }, { value: "money", label: "Big Money", count: bigMoneyTabCount(now) }, { value: "scorecard", label: "Scorecard" }].map((tb) => {
+            const on = tab === tb.value;
             return (
-              <button key={t.value} type="button" onClick={() => { setTab(t.value); setSportFilter(""); }} style={{ flex: "0 0 auto", display: "inline-flex", alignItems: "center", gap: 7, padding: "8px 14px", borderRadius: 999, border: "0", background: on ? "#1D4ED8" : "transparent", color: on ? "#FFFFFF" : "#BFDBFE", fontWeight: 800, fontSize: 14, cursor: "pointer", fontFamily: "inherit", whiteSpace: "nowrap", touchAction: "manipulation" }}>
-                {t.label}
-                {t.count != null ? <span style={{ display: "inline-block", marginLeft: 2, padding: "1px 7px", borderRadius: 999, background: on ? "rgba(255,255,255,0.2)" : "rgba(255,255,255,0.08)", color: on ? "#FFFFFF" : "#93C5FD", fontSize: 12 }}>{t.count}</span> : null}
+              <button key={tb.value} type="button" data-tab={tb.value} onClick={() => { setTab(tb.value); setSportFilter(""); }} style={{ flex: "0 0 auto", display: "inline-flex", alignItems: "center", gap: 7, padding: "8px 14px", borderRadius: 999, border: "0", background: on ? "#1D4ED8" : "transparent", color: on ? "#FFFFFF" : "#BFDBFE", fontWeight: 800, fontSize: 14, cursor: "pointer", fontFamily: "inherit", whiteSpace: "nowrap", touchAction: "manipulation" }}>
+                {tb.label}
+                {tb.count != null ? <span style={{ display: "inline-block", marginLeft: 2, padding: "1px 7px", borderRadius: 999, background: on ? "rgba(255,255,255,0.2)" : "rgba(255,255,255,0.08)", color: on ? "#FFFFFF" : "#93C5FD", fontSize: 12 }}>{tb.count}</span> : null}
               </button>
             );
           })}
-          <span className="ws-tabs-label">Long game</span>
-          {(() => {
-            const on = tab === "pe";
-            const count = peTabCount(now);
-            return (
-              <button type="button" onClick={() => { setTab("pe"); setSportFilter(""); }} style={{ flex: "0 0 auto", display: "inline-flex", alignItems: "center", gap: 7, padding: "8px 14px", borderRadius: 999, border: "0", background: on ? "#1D4ED8" : "transparent", color: on ? "#FFFFFF" : "#BFDBFE", fontWeight: 800, fontSize: 14, cursor: "pointer", fontFamily: "inherit", whiteSpace: "nowrap", touchAction: "manipulation" }}>
-                Politics & Econ
-                <span style={{ display: "inline-block", marginLeft: 2, padding: "1px 7px", borderRadius: 999, background: on ? "rgba(255,255,255,0.2)" : "rgba(255,255,255,0.08)", color: on ? "#FFFFFF" : "#93C5FD", fontSize: 12 }}>{count}</span>
-              </button>
-            );
-          })()}
+          <button type="button" className="ws-more-toggle" data-more-toggle="1" aria-expanded={moreOpen} onClick={() => setMoreOpen(!moreOpen)} style={{ flex: "0 0 auto", display: "inline-flex", alignItems: "center", gap: 7, padding: "8px 14px", borderRadius: 999, border: "0", background: (moreOpen) ? "rgba(255,255,255,0.16)" : "rgba(255,255,255,0.08)", color: "#93C5FD", fontWeight: 800, fontSize: 14, cursor: "pointer", fontFamily: "inherit", whiteSpace: "nowrap", touchAction: "manipulation" }}>
+            {"More " + ((moreOpen) ? "▴" : "▾")}
+          </button>
         </div>
+        {(moreOpen) ? (
+          <div className="ws-tabs ws-tabs-more" data-more-tabs="1">
+            {[{ value: "hot", label: "Golden Picks", count: hotTabCount(now) }, { value: "double", label: "Double", count: bestDoubleCount(now) || undefined }, { value: "soccer", label: "Soccer", count: soccerTabCount(now) || undefined }, { value: "alerts", label: "Alerts", count: ((((DATA as any).alerts || {}).alerts || []).length) || undefined }, { value: "cappers", label: "Cappers", count: ((DATA as any).topCappers && (DATA as any).topCappers.cappers ? (DATA as any).topCappers.cappers.length : capRows.length) }, { value: "pe", label: "Politics & Econ", count: peTabCount(now) }, { value: "picks", label: "All Picks", count: combinedPicks(now).length }].map((tb) => {
+              const on = tab === tb.value;
+              return (
+                <button key={tb.value} type="button" data-tab={tb.value} onClick={() => { setTab(tb.value); setSportFilter(""); setMoreOpen(true); }} style={{ flex: "0 0 auto", display: "inline-flex", alignItems: "center", gap: 7, padding: "8px 14px", borderRadius: 999, border: "0", background: on ? "#1D4ED8" : "transparent", color: on ? "#FFFFFF" : "#BFDBFE", fontWeight: 800, fontSize: 14, cursor: "pointer", fontFamily: "inherit", whiteSpace: "nowrap", touchAction: "manipulation" }}>
+                  {tb.label}
+                  {tb.count != null ? <span style={{ display: "inline-block", marginLeft: 2, padding: "1px 7px", borderRadius: 999, background: on ? "rgba(255,255,255,0.2)" : "rgba(255,255,255,0.08)", color: on ? "#FFFFFF" : "#93C5FD", fontSize: 12 }}>{tb.count}</span> : null}
+                </button>
+              );
+            })}
+          </div>
+        ) : null}
       </div>
 
       <div className="ws-body">
@@ -7732,6 +7800,7 @@ export default function App() {
 
       {tab === "elite" ? <EliteTab now={now} /> : null}
       {tab === "coming" ? <ComingUpTab now={now} /> : null}
+      {tab === "money" ? <BigMoneyTab now={now} /> : null}
       {tab === "hot" ? <HotWeekTab now={now} /> : null}
       {tab === "double" ? <DoubleTab now={now} /> : null}
       {tab === "pe" ? <PoliticsEconTab now={now} /> : null}
@@ -7832,27 +7901,30 @@ export default function App() {
       </div>
 
       <Floating edge="top" align="center" bar>
-        <div data-tab-bar="1" style={{ padding: "6px 0 6px 10px" }}>
-        <div data-tab-group="today" style={{ display: "flex", alignItems: "center", gap: 6 }}>
-          <span style={{ fontSize: 11, fontWeight: 850, letterSpacing: "0.08em", textTransform: "uppercase", color: "#7C3AED", width: 38, flex: "none", lineHeight: "12px" }}>Today</span>
-          <div style={{ flex: 1, minWidth: 0 }}>
-            <PillTabs bare
-              options={[{ value: "hot", label: "Golden Picks", count: hotTabCount(now) }, { value: "double", label: "Double", count: bestDoubleCount(now) || undefined }, { value: "elite", label: "Ranked", count: eliteTabCount(now) }, { value: "coming", label: "Coming Up", count: comingUpTabCount(now) }, { value: "soccer", label: "Soccer", count: soccerTabCount(now) || undefined }, { value: "alerts", label: "Alerts", count: ((((DATA as any).alerts || {}).alerts || []).length) || undefined }, { value: "cappers", label: "Cappers", count: ((DATA as any).topCappers && (DATA as any).topCappers.cappers ? (DATA as any).topCappers.cappers.length : capRows.length) }, { value: "scorecard", label: "Scorecard" }]}
-              value={tab === "pe" ? "" : tab}
-              onChange={(v: string) => { setTab(v); setSportFilter(""); }}
-            />
+        <div data-tab-bar="1" style={{ padding: "6px 10px 8px" }}>
+          <div data-tab-group="main" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 8 }}>
+            {[{ value: "elite", label: "Ranked", count: eliteTabCount(now) as number | undefined }, { value: "coming", label: "Starting Soon", count: comingUpTabCount(now) }, { value: "money", label: "Big Money", count: bigMoneyTabCount(now) }, { value: "scorecard", label: "Scorecard", count: undefined as number | undefined }].map((tb) => {
+              const on = tab === tb.value;
+              return (
+                <button key={tb.value} type="button" data-tab={tb.value} onClick={() => { setTab(tb.value); setSportFilter(""); }} style={{ flex: "0 0 auto", display: "inline-flex", alignItems: "center", gap: 6, height: 34, padding: "0 13px", borderRadius: 999, border: on ? "1.5px solid #7C3AED" : "1.5px solid #D8D0F0", background: on ? "#7C3AED" : "#EDE9FE", color: on ? "#FFFFFF" : "#4B4B57", fontWeight: on ? 800 : 600, fontSize: 14, cursor: "pointer", fontFamily: "inherit", whiteSpace: "nowrap", touchAction: "manipulation" }}>
+                  {tb.label}
+                  {tb.count != null ? <span style={{ fontSize: 12, fontWeight: 800, minWidth: 20, height: 20, padding: "0 6px", boxSizing: "border-box", borderRadius: 999, display: "inline-flex", alignItems: "center", justifyContent: "center", background: on ? "rgba(255,255,255,0.25)" : "#FFFFFF", color: on ? "#FFFFFF" : "#4B4B57" }}>{tb.count}</span> : null}
+                </button>
+              );
+            })}
+            <button type="button" className="ws-more-toggle" data-more-toggle="1" aria-expanded={moreOpen} onClick={() => setMoreOpen(!moreOpen)} style={{ flex: "0 0 auto", display: "inline-flex", alignItems: "center", height: 34, padding: "0 12px", borderRadius: 999, border: "1.5px solid #DDD6FE", background: moreOpen ? "#EDE9FE" : "#FFFFFF", color: "#7C3AED", fontWeight: 800, fontSize: 13, cursor: "pointer", fontFamily: "inherit", whiteSpace: "nowrap", touchAction: "manipulation" }}>
+              {"More " + (moreOpen ? "▴" : "▾")}
+            </button>
           </div>
-        </div>
-        <div data-tab-group="long" style={{ display: "flex", alignItems: "center", gap: 6, marginTop: 6 }}>
-          <span style={{ fontSize: 11, fontWeight: 850, letterSpacing: "0.08em", textTransform: "uppercase", color: "#1D4ED8", width: 38, flex: "none", lineHeight: "12px" }}>Long game</span>
-          <div style={{ flex: 1, minWidth: 0 }}>
-            <PillTabs bare
-              options={[{ value: "pe", label: "Politics & Econ", count: peTabCount(now) }]}
-              value={tab === "pe" ? "pe" : ""}
-              onChange={(v: string) => { setTab(v); setSportFilter(""); }}
-            />
-          </div>
-        </div>
+          {(moreOpen) ? (
+            <div data-more-tabs="1" data-tab-group="more" style={{ marginTop: 6 }}>
+              <PillTabs bare
+                options={[{ value: "hot", label: "Golden Picks", count: hotTabCount(now) }, { value: "double", label: "Double", count: bestDoubleCount(now) || undefined }, { value: "soccer", label: "Soccer", count: soccerTabCount(now) || undefined }, { value: "alerts", label: "Alerts", count: ((((DATA as any).alerts || {}).alerts || []).length) || undefined }, { value: "cappers", label: "Cappers", count: ((DATA as any).topCappers && (DATA as any).topCappers.cappers ? (DATA as any).topCappers.cappers.length : capRows.length) }, { value: "pe", label: "Politics & Econ", count: peTabCount(now) }, { value: "picks", label: "All Picks", count: combinedPicks(now).length }]}
+                value={tab}
+                onChange={(v: string) => { setTab(v); setSportFilter(""); setMoreOpen(true); }}
+              />
+            </div>
+          ) : null}
         </div>
       </Floating>
     </Page>

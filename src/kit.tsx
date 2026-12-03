@@ -31,6 +31,8 @@ export function Page(p: { title?: string; summary?: string; record?: string; cau
         .ws-tabs{display:flex;flex-wrap:nowrap;align-items:center;gap:6px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;background:#0B1F33;border-radius:16px;padding:6px;margin:16px 0 0}
         .ws-tabs::-webkit-scrollbar{display:none}
         .ws-tabs-label{font-size:10px;font-weight:850;letter-spacing:0.08em;text-transform:uppercase;color:#93C5FD;padding:0 8px;flex:none;line-height:1.15}
+        .ws-tabs-more{margin-top:6px;flex-wrap:wrap;overflow:visible}
+        .ws-more-toggle{letter-spacing:0.01em}
         .ws-body{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;align-items:start;margin-top:18px}
         .ws-side{display:flex;flex-direction:column;gap:12px;position:sticky;top:16px}
         .ws-side-card{background:#0B1F33;color:#fff;border-radius:16px;padding:14px 16px;box-shadow:0 10px 24px rgba(7,20,34,0.12)}
