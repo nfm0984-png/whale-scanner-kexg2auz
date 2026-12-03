@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796257451,
-  "updatedAt": "Wed Dec 2 \u00b7 4:24 PM PT",
+  "ts": 1796257734,
+  "updatedAt": "Wed Dec 2 \u00b7 4:28 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
@@ -31,6 +31,42 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26DEC02DENPHI-PHI",
+      "yesNo": "Yes",
+      "side": "76ers",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "moneyline",
+      "n": 4
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
+      "yesNo": "Yes",
+      "side": "Nuggets",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC02DENPHI-DEN9",
+      "yesNo": "No",
+      "side": "76ers +8.5",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC02DENPHI-229",
+      "yesNo": "No",
+      "side": "Under 228.5",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNBASPREAD-26DEC02MINLAC-MIN5",
       "yesNo": "Yes",
       "side": "Minnesota wins by over 4.5 points",
@@ -54,33 +90,6 @@
       "side": "Under 216.5",
       "game": "LA Clippers vs Minnesota Timberwolves",
       "startTs": 1796268600,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02DENPHI-PHI",
-      "yesNo": "Yes",
-      "side": "76ers",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
-      "bt": "moneyline",
-      "n": 4
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC02DENPHI-DEN9",
-      "yesNo": "No",
-      "side": "76ers +8.5",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC02DENPHI-229",
-      "yesNo": "No",
-      "side": "Under 228.5",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
       "bt": "total",
       "n": 1
     },
@@ -202,6 +211,42 @@
       "n": 2
     },
     {
+      "ticker": "KXCS2GAME-26DEC022300100TMOUZ-100T",
+      "yesNo": "Yes",
+      "side": "100 Thieves",
+      "game": "Counter-Strike: MOUZ vs 100 Thieves",
+      "startTs": 1796270400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC022300100TMOUZ-MOUZ",
+      "yesNo": "Yes",
+      "side": "MOUZ",
+      "game": "Counter-Strike: MOUZ vs 100 Thieves",
+      "startTs": 1796270400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2MAP-26DEC022300100TMOUZ-1-MOUZ",
+      "yesNo": "Yes",
+      "side": "MOUZ",
+      "game": "Counter-Strike: MOUZ vs 100 Thieves",
+      "startTs": 1796270400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2MAP-26DEC022300100TMOUZ-2-MOUZ",
+      "yesNo": "Yes",
+      "side": "MOUZ",
+      "game": "Counter-Strike: MOUZ vs 100 Thieves",
+      "startTs": 1796270400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXBRASILEIROTOTAL-26DEC02CAPSPA-3",
       "yesNo": "Yes",
       "side": "Over 2.5",
@@ -238,39 +283,21 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC022300100TMOUZ-100T",
-      "yesNo": "Yes",
-      "side": "100 Thieves",
-      "game": "Counter-Strike: MOUZ vs 100 Thieves",
-      "startTs": 1796270400,
-      "bt": "moneyline",
+      "ticker": "KXNBASPREAD-26DEC02BKNOKC-OKC13",
+      "yesNo": "No",
+      "side": "Nets +12.5",
+      "game": "Oklahoma City Thunder vs Brooklyn Nets",
+      "startTs": 1796259600,
+      "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC022300100TMOUZ-MOUZ",
+      "ticker": "KXBRASILEIROTOTAL-26DEC02VDGVIT-3",
       "yesNo": "Yes",
-      "side": "MOUZ",
-      "game": "Counter-Strike: MOUZ vs 100 Thieves",
-      "startTs": 1796270400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2MAP-26DEC022300100TMOUZ-1-MOUZ",
-      "yesNo": "Yes",
-      "side": "MOUZ",
-      "game": "Counter-Strike: MOUZ vs 100 Thieves",
-      "startTs": 1796270400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2MAP-26DEC022300100TMOUZ-2-MOUZ",
-      "yesNo": "Yes",
-      "side": "MOUZ",
-      "game": "Counter-Strike: MOUZ vs 100 Thieves",
-      "startTs": 1796270400,
-      "bt": "moneyline",
+      "side": "Over 2.5",
+      "game": "Vasco da Gama vs Vit\u00f3ria",
+      "startTs": 1796257800,
+      "bt": "total",
       "n": 1
     },
     {
