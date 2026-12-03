@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796321742,
-  "updatedAt": "Thu Dec 3 \u00b7 10:15 AM PT",
+  "ts": 1796322277,
+  "updatedAt": "Thu Dec 3 \u00b7 10:24 AM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
@@ -23,7 +23,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC03TOTFUL-TOT",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Tottenham Hotspur FC not to win",
       "game": "Tottenham Hotspur vs Fulham",
       "startTs": 1796328000,
@@ -58,13 +58,31 @@
       "n": 3
     },
     {
+      "ticker": "KXDOTA2MAP-26DEC031300YESFRO-1-FRO",
+      "yesNo": "Yes",
+      "side": "Froglings",
+      "game": "Froglings vs Yellow Submarine",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXDOTA2GAME-26DEC031300YESFRO-YES",
+      "yesNo": "Yes",
+      "side": "Yellow Submarine",
+      "game": "Froglings vs Yellow Submarine",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXDOTA2MAP-26DEC031300TTLEG-1-TT",
       "yesNo": "Yes",
       "side": "Team Tidebound",
       "game": "LEGION vs Team Tidebound",
       "startTs": 1796320800,
       "bt": "moneyline",
-      "n": 2
+      "n": 3
     },
     {
       "ticker": "KXDOTA2MAP-26DEC031300TTLEG-1-LEG",
@@ -94,30 +112,21 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC031300YESFRO-1-FRO",
-      "yesNo": "Yes",
-      "side": "Froglings",
-      "game": "Froglings vs Yellow Submarine",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC031300TTLEG-1-TT",
-      "yesNo": "Yes",
-      "side": "Team Tidebound",
-      "game": "LEGION vs Team Tidebound",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXNBASPREAD-26DEC03WASMIA-MIA11",
       "yesNo": "Yes",
       "side": "Miami wins by over 10.5 points",
       "game": "Miami Heat vs Washington Wizards",
       "startTs": 1796344200,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC031300CHRES-1-CH",
+      "yesNo": "Yes",
+      "side": "CyberHero",
+      "game": "Team Resilience vs CyberHero",
+      "startTs": 1796320800,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -175,6 +184,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAWBGAME-26DEC03MRSHTNTC-MRSH",
+      "yesNo": "Yes",
+      "side": "Marshall Thundering Herd",
+      "game": "Tennessee Tech Golden Eagles vs Marshall Thundering Herd",
+      "startTs": 1796317200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXVALORANTGAME-26DEC031330CGNMIR-CGN",
       "yesNo": "Yes",
       "side": "CGN Esports",
@@ -184,11 +202,11 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC031300WRASAWY-WRA",
+      "ticker": "KXWTACHALLENGERMATCH-26DEC03ZAVBUR-BUR",
       "yesNo": "Yes",
-      "side": "WRAITH PCIFIC",
-      "game": "Counter-Strike: SAW Youngsters vs WRAITH PCIFIC",
-      "startTs": 1796320800,
+      "side": "Clara Burel",
+      "game": "Clara Burel vs Katarina Zavatska",
+      "startTs": 1796321100,
       "bt": "moneyline",
       "n": 1
     },
