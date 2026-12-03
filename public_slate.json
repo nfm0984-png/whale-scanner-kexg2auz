@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796328482,
-  "updatedAt": "Thu Dec 3 \u00b7 12:08 PM PT",
+  "ts": 1796328667,
+  "updatedAt": "Thu Dec 3 \u00b7 12:11 PM PT",
   "picks": [
     {
       "ticker": "KXEPLGAME-26DEC03TOTFUL-TOT",
@@ -10,7 +10,7 @@
       "game": "Tottenham Hotspur vs Fulham",
       "startTs": 1796328000,
       "bt": "moneyline",
-      "n": 3
+      "n": 2
     },
     {
       "ticker": "KXEPLGAME-26DEC03TOTFUL-FUL",
@@ -112,6 +112,15 @@
       "n": 3
     },
     {
+      "ticker": "KXDOTA2MAP-26DEC031300CHRES-2-RES",
+      "yesNo": "Yes",
+      "side": "Team Resilience",
+      "game": "Team Resilience vs CyberHero",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 4
+    },
+    {
       "ticker": "KXNBAGAME-26DEC03CLECHI-CLE",
       "yesNo": "Yes",
       "side": "Cavaliers",
@@ -137,15 +146,6 @@
       "startTs": 1796365800,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC031300CHRES-2-RES",
-      "yesNo": "Yes",
-      "side": "Team Resilience",
-      "game": "Team Resilience vs CyberHero",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXNBASPREAD-26DEC03WASMIA-MIA11",
@@ -243,6 +243,15 @@
       "side": "magic",
       "game": "Counter-Strike: magic vs Johnny Speeds",
       "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC031700REDAPAIN-PAIN",
+      "yesNo": "Yes",
+      "side": "paiN",
+      "game": "Counter-Strike: paiN vs RED Canids Academy",
+      "startTs": 1796335200,
       "bt": "moneyline",
       "n": 1
     },
