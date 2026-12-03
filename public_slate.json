@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796267510,
-  "updatedAt": "Wed Dec 2 \u00b7 7:11 PM PT",
+  "ts": 1796267408,
+  "updatedAt": "Wed Dec 2 \u00b7 7:10 PM PT",
   "picks": [
     {
       "ticker": "KXNBASPREAD-26DEC02MINLAC-MIN5",
@@ -67,10 +67,10 @@
       "n": 1
     },
     {
-      "ticker": "KXNBASPREAD-26DEC02NYKMIL-NYK3",
+      "ticker": "KXNBAGAME-26DEC02ORLDAL-DAL",
       "yesNo": "Yes",
-      "side": "New York wins by over 2.5 points",
-      "game": "Milwaukee Bucks vs New York Knicks",
+      "side": "Mavericks",
+      "game": "Dallas Mavericks vs Orlando Magic",
       "startTs": 1796259600,
       "bt": "spread",
       "n": 1
@@ -101,6 +101,15 @@
       "startTs": 1796490000,
       "bt": "moneyline",
       "n": 3
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC02NYKMIL-NYK3",
+      "yesNo": "Yes",
+      "side": "New York wins by over 2.5 points",
+      "game": "Milwaukee Bucks vs New York Knicks",
+      "startTs": 1796259600,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXNBAGAME-26DEC02BKNOKC-OKC",
@@ -157,13 +166,13 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
-      "yesNo": "Yes",
-      "side": "Spurs",
-      "game": "San Antonio Spurs vs Toronto Raptors",
-      "startTs": 1796259600,
-      "bt": "moneyline",
-      "n": 2
+      "ticker": "KXMLSTOTAL-26DEC02SJHOU-3",
+      "yesNo": "No",
+      "side": "Under 2.5",
+      "game": "San Jose Earthquakes vs Houston Dynamo FC",
+      "startTs": 1796266800,
+      "bt": "total",
+      "n": 1
     },
     {
       "ticker": "KXCS2GAME-26DEC030630NAVIFURIA-FURIA",
@@ -184,13 +193,13 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC02NYKMIL-MIL",
+      "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
       "yesNo": "Yes",
-      "side": "Bucks",
-      "game": "Milwaukee Bucks vs New York Knicks",
+      "side": "Spurs",
+      "game": "San Antonio Spurs vs Toronto Raptors",
       "startTs": 1796259600,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXCS2GAME-26DEC030630NIPAUR-AUR",
@@ -200,24 +209,6 @@
       "startTs": 1796297400,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
-      "yesNo": "Yes",
-      "side": "Jaguars",
-      "game": "Chicago Bears vs Jacksonville Jaguars",
-      "startTs": 1796580000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC06JACCHI-CHI4",
-      "yesNo": "Yes",
-      "side": "Chicago wins by over 3.5 points",
-      "game": "Chicago Bears vs Jacksonville Jaguars",
-      "startTs": 1796580000,
-      "bt": "spread",
-      "n": 1
     },
     {
       "ticker": "KXNFLGAME-26DEC06WASTEN-TEN",
@@ -319,15 +310,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26DEC06HOUPIT-PIT",
-      "yesNo": "Yes",
-      "side": "Steelers",
-      "game": "Pittsburgh Steelers vs Houston Texans",
-      "startTs": 1796606400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
       "yesNo": "Yes",
       "side": "Texas Tech",
@@ -369,6 +351,15 @@
       "side": "Leo Raquillet",
       "game": "Hersonissos 5: Leo Raquillet vs Yshai Oliel",
       "startTs": 1796284800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
+      "yesNo": "Yes",
+      "side": "Jaguars",
+      "game": "Chicago Bears vs Jacksonville Jaguars",
+      "startTs": 1796580000,
       "bt": "moneyline",
       "n": 1
     },
