@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796321189,
-  "updatedAt": "Thu Dec 3 \u00b7 10:06 AM PT",
+  "ts": 1796321492,
+  "updatedAt": "Thu Dec 3 \u00b7 10:11 AM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
@@ -76,6 +76,24 @@
       "n": 1
     },
     {
+      "ticker": "KXDOTA2MAP-26DEC031300YESFRO-1-FRO",
+      "yesNo": "Yes",
+      "side": "Froglings",
+      "game": "Froglings vs Yellow Submarine",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2GAME-26DEC031300YESFRO-YES",
+      "yesNo": "Yes",
+      "side": "Yellow Submarine",
+      "game": "Froglings vs Yellow Submarine",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNBASPREAD-26DEC03WASMIA-MIA11",
       "yesNo": "Yes",
       "side": "Miami wins by over 10.5 points",
@@ -85,10 +103,19 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2GAME-26DEC031300YESFRO-YES",
+      "ticker": "KXDOTA2MAP-26DEC031300TTLEG-1-TT",
       "yesNo": "Yes",
-      "side": "Yellow Submarine",
-      "game": "Froglings vs Yellow Submarine",
+      "side": "Team Tidebound",
+      "game": "LEGION vs Team Tidebound",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC031300TTLEG-1-LEG",
+      "yesNo": "Yes",
+      "side": "LEGION",
+      "game": "LEGION vs Team Tidebound",
       "startTs": 1796320800,
       "bt": "moneyline",
       "n": 1
@@ -166,6 +193,24 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC031300JSMGC-MGC",
+      "yesNo": "Yes",
+      "side": "magic",
+      "game": "Counter-Strike: magic vs Johnny Speeds",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2MAP-26DEC031300JSMGC-1-MGC",
+      "yesNo": "Yes",
+      "side": "magic",
+      "game": "Counter-Strike: magic vs Johnny Speeds",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
       "yesNo": "No",
       "side": "Patriots +9.5",
@@ -190,24 +235,6 @@
       "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
       "startTs": 1796428800,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC031300TTLEG-1-TT",
-      "yesNo": "Yes",
-      "side": "Team Tidebound",
-      "game": "LEGION vs Team Tidebound",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC030900SAWEYE-SAW",
-      "yesNo": "Yes",
-      "side": "SAW",
-      "game": "Counter-Strike: EYEBALLERS vs SAW",
-      "startTs": 1796306400,
-      "bt": "moneyline",
       "n": 1
     }
   ]
