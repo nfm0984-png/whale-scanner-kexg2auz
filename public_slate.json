@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796309688,
-  "updatedAt": "Thu Dec 3 \u00b7 6:54 AM PT",
+  "ts": 1796309851,
+  "updatedAt": "Thu Dec 3 \u00b7 6:57 AM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
@@ -9,6 +9,24 @@
       "side": "Rams",
       "game": "Los Angeles Rams vs Kansas City Chiefs",
       "startTs": 1796346900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXSAUDIPLGAME-26DEC03SHAITT-SHA",
+      "yesNo": "Yes",
+      "side": "Al Shabab Saudi Club not to win",
+      "game": "Al Shabab vs Al Ettifaq",
+      "startTs": 1796308800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXSAUDIPLGAME-26DEC03SHAITT-TIE",
+      "yesNo": "No",
+      "side": "NO DRAW",
+      "game": "Al Shabab vs Al Ettifaq",
+      "startTs": 1796308800,
       "bt": "moneyline",
       "n": 1
     },
@@ -23,7 +41,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC03TOTFUL-TOT",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Tottenham Hotspur FC not to win",
       "game": "Tottenham Hotspur vs Fulham",
       "startTs": 1796328000,
@@ -49,24 +67,6 @@
       "n": 1
     },
     {
-      "ticker": "KXSAUDIPLGAME-26DEC03SHAITT-SHA",
-      "yesNo": "Yes",
-      "side": "Al Shabab Saudi Club not to win",
-      "game": "Al Shabab vs Al Ettifaq",
-      "startTs": 1796308800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXSAUDIPLGAME-26DEC03SHAITT-TIE",
-      "yesNo": "No",
-      "side": "NO DRAW",
-      "game": "Al Shabab vs Al Ettifaq",
-      "startTs": 1796308800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26DEC030630NIPAUR-AUR",
       "yesNo": "Yes",
       "side": "Aurora Gaming",
@@ -74,24 +74,6 @@
       "startTs": 1796297400,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC030930HULAUR-1-AUR",
-      "yesNo": "Yes",
-      "side": "Aurora",
-      "game": "Aurora vs HULIGANI",
-      "startTs": 1796308200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC030930HULAUR-1-HUL",
-      "yesNo": "Yes",
-      "side": "HULIGANI",
-      "game": "Aurora vs HULIGANI",
-      "startTs": 1796308200,
-      "bt": "moneyline",
-      "n": 1
     },
     {
       "ticker": "KXDOTA2MAP-26DEC0309301WINNAVI-1-1WIN",
@@ -110,6 +92,15 @@
       "startTs": 1796308200,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXSAUDIPLTOTAL-26DEC03ALTABH-1",
+      "yesNo": "Yes",
+      "side": "Over 0.5",
+      "game": "Al Taawoun vs Abha",
+      "startTs": 1796309100,
+      "bt": "total",
+      "n": 1
     },
     {
       "ticker": "KXDOTA2GAME-26DEC030930LGDLIQUID-LIQUID",
@@ -171,6 +162,15 @@
       "side": "CGN Esports",
       "game": "MIR vs CGN Esports",
       "startTs": 1796322600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC030930HULAUR-1-HUL",
+      "yesNo": "Yes",
+      "side": "HULIGANI",
+      "game": "Aurora vs HULIGANI",
+      "startTs": 1796308200,
       "bt": "moneyline",
       "n": 1
     },
