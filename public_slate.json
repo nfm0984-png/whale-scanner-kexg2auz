@@ -1,44 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796328667,
-  "updatedAt": "Thu Dec 3 \u00b7 12:11 PM PT",
+  "ts": 1796329347,
+  "updatedAt": "Thu Dec 3 \u00b7 12:22 PM PT",
   "picks": [
-    {
-      "ticker": "KXEPLGAME-26DEC03TOTFUL-TOT",
-      "yesNo": "Yes",
-      "side": "Tottenham Hotspur FC not to win",
-      "game": "Tottenham Hotspur vs Fulham",
-      "startTs": 1796328000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC03TOTFUL-FUL",
-      "yesNo": "Yes",
-      "side": "Fulham FC not to win",
-      "game": "Tottenham Hotspur vs Fulham",
-      "startTs": 1796328000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC03TOTFUL-TIE",
-      "yesNo": "No",
-      "side": "NO DRAW",
-      "game": "Tottenham Hotspur vs Fulham",
-      "startTs": 1796328000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLTOTAL-26DEC03TOTFUL-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "Tottenham Hotspur vs Fulham",
-      "startTs": 1796328000,
-      "bt": "total",
-      "n": 1
-    },
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
       "yesNo": "Yes",
@@ -85,18 +49,54 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC031300PLATTY-2-TY",
-      "yesNo": "Yes",
-      "side": "Team Yandex",
-      "game": "Team Yandex vs PlayTime",
-      "startTs": 1796320800,
+      "ticker": "KXEPLGAME-26DEC03TOTFUL-FUL",
+      "yesNo": "No",
+      "side": "Fulham FC not to win",
+      "game": "Tottenham Hotspur vs Fulham",
+      "startTs": 1796328000,
       "bt": "moneyline",
-      "n": 2
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC03TOTFUL-TIE",
+      "yesNo": "No",
+      "side": "NO DRAW",
+      "game": "Tottenham Hotspur vs Fulham",
+      "startTs": 1796328000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC03TOTFUL-3",
+      "yesNo": "No",
+      "side": "Under 2.5",
+      "game": "Tottenham Hotspur vs Fulham",
+      "startTs": 1796328000,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC03TOTFUL-5",
+      "yesNo": "No",
+      "side": "Under 4.5",
+      "game": "Tottenham Hotspur vs Fulham",
+      "startTs": 1796328000,
+      "bt": "total",
+      "n": 1
     },
     {
       "ticker": "KXDOTA2MAP-26DEC031300PLATTY-2-PLAT",
       "yesNo": "Yes",
       "side": "PlayTime",
+      "game": "Team Yandex vs PlayTime",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 4
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC031300PLATTY-2-TY",
+      "yesNo": "Yes",
+      "side": "Team Yandex",
       "game": "Team Yandex vs PlayTime",
       "startTs": 1796320800,
       "bt": "moneyline",
@@ -110,15 +110,6 @@
       "startTs": 1796490000,
       "bt": "moneyline",
       "n": 3
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC031300CHRES-2-RES",
-      "yesNo": "Yes",
-      "side": "Team Resilience",
-      "game": "Team Resilience vs CyberHero",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 4
     },
     {
       "ticker": "KXNBAGAME-26DEC03CLECHI-CLE",
@@ -166,15 +157,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
-      "yesNo": "Yes",
-      "side": "Jaguars",
-      "game": "Chicago Bears vs Jacksonville Jaguars",
-      "startTs": 1796580000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26DEC032300TSFUT-FUT",
       "yesNo": "Yes",
       "side": "FUT Esports",
@@ -193,21 +175,30 @@
       "n": 1
     },
     {
+      "ticker": "KXDOTA2MAP-26DEC031300CHRES-2-CH",
+      "yesNo": "Yes",
+      "side": "CyberHero",
+      "game": "Team Resilience vs CyberHero",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAMBGAME-26DEC03JMUELON-JMU",
+      "yesNo": "Yes",
+      "side": "James Madison Dukes",
+      "game": "Elon Phoenix vs James Madison Dukes",
+      "startTs": 1796342400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXLIGUE1TOTAL-26DEC04TFCPSG-4",
       "yesNo": "Yes",
       "side": "Over 3.5",
       "game": "Paris FC vs Le Mans",
       "startTs": 1796499900,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC040630BBAST-AST",
-      "yesNo": "Yes",
-      "side": "Astralis",
-      "game": "Counter-Strike: Astralis vs BB Team",
-      "startTs": 1796383800,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -238,6 +229,33 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC040630BBAST-AST",
+      "yesNo": "Yes",
+      "side": "Astralis",
+      "game": "Counter-Strike: Astralis vs BB Team",
+      "startTs": 1796383800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCOPADELREYGAME-26DEC03CORMCF-COR",
+      "yesNo": "Yes",
+      "side": "CD Coria to win",
+      "game": "Coria vs M\u00e1laga",
+      "startTs": 1796328000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC031300UNKINF-INF",
+      "yesNo": "Yes",
+      "side": "Infinite",
+      "game": "Counter-Strike: 33 vs Infinite",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC031300JSMGC-MGC",
       "yesNo": "Yes",
       "side": "magic",
@@ -265,6 +283,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
+      "yesNo": "Yes",
+      "side": "Jaguars",
+      "game": "Chicago Bears vs Jacksonville Jaguars",
+      "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
       "yesNo": "No",
       "side": "Patriots +9.5",
@@ -283,12 +310,30 @@
       "n": 1
     },
     {
+      "ticker": "KXCOPADELREYTOTAL-26DEC03ZARBUR-1",
+      "yesNo": "Yes",
+      "side": "Over 0.5",
+      "game": "Real Zaragoza vs Burgos",
+      "startTs": 1796328000,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO2",
       "yesNo": "Yes",
       "side": "Georgia Southern wins by over 1.5 points",
       "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
       "startTs": 1796428800,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC031300OLDHKR-2-OLD",
+      "yesNo": "Yes",
+      "side": "old blood",
+      "game": "Hokori vs old blood",
+      "startTs": 1796320800,
+      "bt": "moneyline",
       "n": 1
     }
   ]
