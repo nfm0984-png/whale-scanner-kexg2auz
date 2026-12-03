@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796326981,
-  "updatedAt": "Thu Dec 3 \u00b7 11:43 AM PT",
+  "ts": 1796327287,
+  "updatedAt": "Thu Dec 3 \u00b7 11:48 AM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
@@ -112,11 +112,47 @@
       "n": 1
     },
     {
+      "ticker": "KXDOTA2MAP-26DEC031300YESFRO-1-FRO",
+      "yesNo": "Yes",
+      "side": "Froglings",
+      "game": "Froglings vs Yellow Submarine",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC031300YESFRO-1-YES",
+      "yesNo": "Yes",
+      "side": "Yellow Submarine",
+      "game": "Froglings vs Yellow Submarine",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC040130LGCG2-G2",
       "yesNo": "Yes",
       "side": "G2",
       "game": "Counter-Strike: G2 vs Legacy",
       "startTs": 1796365800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC031300CHRES-2-CH",
+      "yesNo": "Yes",
+      "side": "CyberHero",
+      "game": "Team Resilience vs CyberHero",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC031300CHRES-2-RES",
+      "yesNo": "Yes",
+      "side": "Team Resilience",
+      "game": "Team Resilience vs CyberHero",
+      "startTs": 1796320800,
       "bt": "moneyline",
       "n": 1
     },
@@ -139,24 +175,6 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC031300YESFRO-1-YES",
-      "yesNo": "Yes",
-      "side": "Yellow Submarine",
-      "game": "Froglings vs Yellow Submarine",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2GAME-26DEC031300YESFRO-YES",
-      "yesNo": "Yes",
-      "side": "Yellow Submarine",
-      "game": "Froglings vs Yellow Submarine",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXDOTA2MAP-26DEC031300PLATTY-2-TY",
       "yesNo": "Yes",
       "side": "Team Yandex",
@@ -171,15 +189,6 @@
       "side": "Maple Leafs",
       "game": "Toronto Maple Leafs vs Florida Panthers",
       "startTs": 1796342400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC031300CHRES-2-RES",
-      "yesNo": "Yes",
-      "side": "Team Resilience",
-      "game": "Team Resilience vs CyberHero",
-      "startTs": 1796320800,
       "bt": "moneyline",
       "n": 1
     },
@@ -247,15 +256,6 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC031300WRASAWY-WRA",
-      "yesNo": "Yes",
-      "side": "WRAITH PCIFIC",
-      "game": "Counter-Strike: SAW Youngsters vs WRAITH PCIFIC",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26DEC031300NICBAL-NIC",
       "yesNo": "Yes",
       "side": "Nice Try",
@@ -280,15 +280,6 @@
       "game": "Seattle Seahawks vs Dallas Cowboys",
       "startTs": 1796692500,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2MAP-26DEC031300INNPRIV-2-PRIV",
-      "yesNo": "Yes",
-      "side": "PRIVATE",
-      "game": "Counter-Strike: PRIVATE vs Inner Circle Academy",
-      "startTs": 1796320800,
-      "bt": "moneyline",
       "n": 1
     },
     {
