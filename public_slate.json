@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796258326,
-  "updatedAt": "Wed Dec 2 \u00b7 4:38 PM PT",
+  "ts": 1796258647,
+  "updatedAt": "Wed Dec 2 \u00b7 4:44 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
@@ -10,7 +10,7 @@
       "game": "Detroit Pistons vs Memphis Grizzlies",
       "startTs": 1796256000,
       "bt": "moneyline",
-      "n": 3
+      "n": 2
     },
     {
       "ticker": "KXNBASPREAD-26DEC02MEMDET-DET7",
@@ -37,6 +37,24 @@
       "game": "Detroit Pistons vs Memphis Grizzlies",
       "startTs": 1796256000,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
+      "yesNo": "Yes",
+      "side": "Nuggets",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC02DENPHI-229",
+      "yesNo": "No",
+      "side": "Under 228.5",
+      "game": "Philadelphia 76ers vs Denver Nuggets",
+      "startTs": 1796256000,
+      "bt": "total",
       "n": 1
     },
     {
@@ -76,42 +94,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
-      "yesNo": "Yes",
-      "side": "Celtics",
-      "game": "Boston Celtics vs Charlotte Hornets",
-      "startTs": 1796257800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02CHABOS-CHA",
-      "yesNo": "Yes",
-      "side": "Hornets",
-      "game": "Boston Celtics vs Charlotte Hornets",
-      "startTs": 1796257800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02DENPHI-DEN",
-      "yesNo": "Yes",
-      "side": "Nuggets",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC02DENPHI-229",
-      "yesNo": "No",
-      "side": "Under 228.5",
-      "game": "Philadelphia 76ers vs Denver Nuggets",
-      "startTs": 1796256000,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNHLGAME-26DEC02TBMTL-MTL",
       "yesNo": "Yes",
       "side": "Canadiens",
@@ -139,21 +121,21 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC02ORLDAL-ORL",
-      "yesNo": "Yes",
-      "side": "Magic",
-      "game": "Dallas Mavericks vs Orlando Magic",
-      "startTs": 1796259600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAREB-26DEC02ORLDAL-ORLABLACK0-4",
       "yesNo": "No",
       "side": "Under 3.5",
       "game": "Dallas Mavericks vs Orlando Magic",
       "startTs": 1796259600,
       "bt": "prop",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC02LALNOP-231",
+      "yesNo": "No",
+      "side": "Under 230.5",
+      "game": "New Orleans Pelicans vs Los Angeles Lakers",
+      "startTs": 1796259600,
+      "bt": "total",
       "n": 1
     },
     {
@@ -193,21 +175,12 @@
       "n": 1
     },
     {
-      "ticker": "KXBRASILEIROTOTAL-26DEC02CAPSPA-3",
+      "ticker": "KXNBAGAME-26DEC02CHABOS-BOS",
       "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "Athletico-PR vs S\u00e3o Paulo",
+      "side": "Celtics",
+      "game": "Boston Celtics vs Charlotte Hornets",
       "startTs": 1796257800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXBRASILEIROTOTAL-26DEC02CAPSPA-3",
-      "yesNo": "No",
-      "side": "Under 2.5",
-      "game": "Athletico-PR vs S\u00e3o Paulo",
-      "startTs": 1796257800,
-      "bt": "total",
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -256,19 +229,10 @@
       "n": 1
     },
     {
-      "ticker": "KXBRASILEIROTOTAL-26DEC02VDGVIT-3",
+      "ticker": "KXBRASILEIROTOTAL-26DEC02CAPSPA-3",
       "yesNo": "Yes",
       "side": "Over 2.5",
-      "game": "Vasco da Gama vs Vit\u00f3ria",
-      "startTs": 1796257800,
-      "bt": "total",
-      "n": 2
-    },
-    {
-      "ticker": "KXBRASILEIROTOTAL-26DEC02VDGVIT-4",
-      "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Vasco da Gama vs Vit\u00f3ria",
+      "game": "Athletico-PR vs S\u00e3o Paulo",
       "startTs": 1796257800,
       "bt": "total",
       "n": 1
@@ -379,6 +343,24 @@
       "game": "Phoenix Suns vs Sacramento Kings",
       "startTs": 1796263200,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02MEMDET-MEM",
+      "yesNo": "Yes",
+      "side": "Grizzlies",
+      "game": "Detroit Pistons vs Memphis Grizzlies",
+      "startTs": 1796256000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02MEMDET-DET",
+      "yesNo": "Yes",
+      "side": "Pistons",
+      "game": "Detroit Pistons vs Memphis Grizzlies",
+      "startTs": 1796256000,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -508,6 +490,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26DEC02ORLDAL-ORL",
+      "yesNo": "Yes",
+      "side": "Magic",
+      "game": "Dallas Mavericks vs Orlando Magic",
+      "startTs": 1796259600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO2",
       "yesNo": "Yes",
       "side": "Georgia Southern wins by over 1.5 points",
@@ -540,15 +531,6 @@
       "side": "BIG",
       "game": "Counter-Strike: BIG vs EYEBALLERS",
       "startTs": 1796295600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02MEMDET-DET",
-      "yesNo": "Yes",
-      "side": "Pistons",
-      "game": "Detroit Pistons vs Memphis Grizzlies",
-      "startTs": 1796256000,
       "bt": "moneyline",
       "n": 1
     },
