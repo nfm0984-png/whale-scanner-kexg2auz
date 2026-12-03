@@ -7,7 +7,9 @@ from concurrent.futures import ThreadPoolExecutor
 from orca import orca, CALLS
 HERE = os.path.dirname(os.path.abspath(__file__))
 ap = argparse.ArgumentParser(); ap.add_argument('--cappers', type=int, default=200); ap.add_argument('--min', type=float, default=1000)
-ap.add_argument('--markets', type=int, default=60); ap.add_argument('--wallets', type=int, default=2); A = ap.parse_args()
+ap.add_argument('--markets', type=int, default=60); ap.add_argument('--wallets', type=int, default=2)
+ap.add_argument('--tiered', action='store_true', help='hourly tiered scan: reuse the last discovery roster instead of walking the leaderboards (capper_tiers.py)')
+A = ap.parse_args()
 if A.cappers < 1: sys.exit('--cappers must be a positive integer')  # presets 20/40/60/80/100/200/400 or any custom number; default 200
 T0 = time.time(); NOW = int(T0)
 PT = dt.timezone(dt.timedelta(hours=-8))
@@ -61,6 +63,20 @@ def classify(r, ps):
         LB['skippedNonSports'] += 1
         return
     CAND.append((r, ps, round(100 * sp / tot, 1)))
+# Dec 3: position batches run 8 at a time (OrcaLayer Premium allows 600 calls/min). Same chunks, same order of
+# classification, same stop rule (stop once N sports whales are found); only the waiting is overlapped.
+WAVE = 8
+def _walk_chunks(chunks, label):
+    for k in range(0, len(chunks), WAVE):
+        if len(CAND) >= A.cappers: return
+        wave = chunks[k:k + WAVE]; _t = time.time()
+        with ThreadPoolExecutor(max_workers=WAVE) as _ex:
+            res = list(_ex.map(lambda ch: fetch_pos([r['wallet'] for r in ch], False), wave))
+        for chunk, got in zip(wave, res):
+            if len(CAND) >= A.cappers: return
+            if got is None: PENDING.append(chunk); print(f"  {label(chunk)}: OrcaLayer still computing, will retry", flush=True); continue
+            for r in chunk: classify(r, got.get(r['wallet'].lower(), []))
+        print(f"  {label(wave[0])} .. {label(wave[-1])}: {len(wave)} batches in {time.time()-_t:.0f}s, sports whales so far {len(CAND)}", flush=True)
 # ---- Capper pool (Noel, Nov 15 9 PM): all-time + monthly + weekly leaderboards, deduped; cappers already known to fail
 # pick eligibility (14d/30d not green, all-time ROI < +5% or year down, market maker/bot, mostly non-Kalshi, 90c+ favorites) are skipped,
 # known-eligible cappers are scanned first, then unknown (new) ones. Same positions calls as before; a few leaderboard calls more.
@@ -102,52 +118,107 @@ try:
         POOL_STATS['sources'].get('orca-copyable', 0), POOL_STATS['sources'].get('orca-niche', 0)), flush=True)
 except Exception as _e:
     print('orca lens pool failed (falling back to leaderboard order):', _e, flush=True)
-_rows_all = []
-for _o in range(0, 1000, 100):
-    d = orca('/api/v2/whales/leaderboard', {'sort': 'pnl', 'filter': 'all', 'limit': 100, 'offset': _o, 'min_markets': 0})
-    raw = (d or {}).get('whales') or []
-    if not raw: break
-    _rows_all += lb_rows(raw, _o)
-    if len(raw) < 100: break
-_pool_add(_rows_all, 'all-time')
-for _win, _src in ((30, 'month'), (7, 'week')):
-    _rw = []
-    for _o in range(0, 1000, 500):
-        dw = orca('/api/v2/business/pnl-leaderboard', {'window': _win, 'order': 'desc', 'limit': 500, 'offset': _o})
-        rows_w = (dw or {}).get('rows') or []
-        for r in rows_w:
-            _rw.append(dict(rank=r.get('rank'), wallet=r.get('wallet'), name=r.get('name') or r.get('display_name'), pnl_usd=None, volume_usd=None,
-                            trades=None, resolved_markets=r.get('resolved_markets') or 0, resolved_won=r.get('resolved_won') or 0, win_rate=None))
-        if len(rows_w) < 500: break
-    _pool_add(_rw, _src)
-# Polymarket sports-category boards (week / month / all-time PNL). Public Data API v2, deduped into the same pool.
-def _poly_sports_board(period, limit=400):
-    rows, cursor = [], None
-    while len(rows) < limit:
-        if cursor:
-            url = 'https://data-api.polymarket.com/v2/leaderboard?cursor=' + urllib.parse.quote(cursor)
-        else:
-            url = 'https://data-api.polymarket.com/v2/leaderboard?category=sports&time_period=' + period + '&sort_by=PNL&limit=' + str(min(200, limit - len(rows)))
-        d = pub(url) or {}
-        batch = d.get('data') or []
-        if not batch:
-            break
-        for r in batch:
-            w = (r.get('user_id') or '').lower()
-            if not w:
-                continue
-            rows.append(dict(rank=r.get('rank'), wallet=w, name=r.get('user_name'), pnl_usd=r.get('pnl'), volume_usd=r.get('volume'),
-                             trades=None, resolved_markets=0, resolved_won=0, win_rate=None))
-        pag = d.get('pagination') or {}
-        cursor = pag.get('next_cursor')
-        if not pag.get('has_more') or not cursor:
-            break
-    return rows
-for _period, _src in (('all', 'sports-all'), ('month', 'sports-month'), ('week', 'sports-week')):
+# ---- Dec 3 rotating tiers (capper_tiers.py). --tiered reuses the last discovery roster (Tier 1 + Tier 2 rows exactly
+# as the leaderboard walk built them, so rank/record fields and pool order are unchanged) plus recent $5k+ sports
+# bettors already in the pool; it skips the ~200-call leaderboard walk. A missing or >36h roster falls back to the walk.
+TIERS, _ct, TIER_STATS = None, None, {}
+# Tier 1 core: Orca Proven lens + every capper already clearing the record floor + screener promotions (+ hot, below).
+_T1 = {w for w, why in ELIG.items() if why == []}
+try:
+    _T1 |= {(w or '').lower() for w in (_ol_pool.state().get('proven') or []) if w and not _ol_pool.skip(w)}
+except Exception:
+    pass
+try:
+    import capper_tiers as _ct
+    if A.tiered:
+        TIERS = _ct.load()
+        _T1 |= set(TIERS.get('promoted') or {})
+        if not _ct.roster_fresh(TIERS):
+            print('tiers: roster missing or older than 36h, running the full discovery walk', flush=True)
+            TIERS = None
+except Exception as _e:
+    print('tiers: unavailable, running the full discovery walk:', _e, flush=True)
+    TIERS = None
+if TIERS is not None:
+    _troster = [dict(r) for r in TIERS.get('roster') or []]
+    _tset = {r['wallet'] for r in _troster}
+    for r in _troster:
+        if r['wallet'] not in _seen:
+            _seen.add(r['wallet']); r.setdefault('src', 'all-time'); r['ord'] = len(POOL); POOL.append(r)
+    POOL_STATS['sources']['roster'] = len(_troster)
+    _hot = {}
     try:
-        _pool_add(_poly_sports_board(_period), _src)
+        _hot = _ct.hot_wallets(orca)
     except Exception as _e:
-        print('sports leaderboard', _src, 'failed:', _e, flush=True)
+        print('tiers: hot wallets failed:', _e, flush=True)
+    _known = {p[0] for p in (TIERS.get('pool') or [])} | _tset | set(TIERS.get('promoted') or {})
+    _hot_rows, _hot_q = [], 0
+    for w, usd in sorted(_hot.items(), key=lambda kv: -kv[1]):
+        if w in _seen: continue
+        if w in _known:
+            _hot_rows.append(dict(rank=None, wallet=w, name=None, pnl_usd=None, volume_usd=None, trades=None, resolved_markets=0, resolved_won=0, win_rate=None))
+        elif not ELIG.get(w):
+            TIERS['hotQueue'][w] = dict(ts=NOW, usd=round(usd)); _hot_q += 1
+    _pool_add(_hot_rows, 'hot')
+    _rot = [r for r in _ct.rotation_slice(TIERS, _seen) if not ELIG.get(r['wallet'])]
+    for r in _rot:
+        _seen.add(r['wallet']); r['ord'] = len(POOL); r['rot'] = True; POOL.append(r)
+    POOL_STATS['sources']['rotation'] = len(_rot)
+    TIERS['t1'] = sorted(_T1 | {r['wallet'] for r in _hot_rows})
+    TIER_STATS = dict(roster=len(_troster), hot=len(_hot), hotKnown=len(_hot_rows), hotQueued=_hot_q, rotation=len(_rot), rotationInfo=TIERS.get('lastRotation'))
+    print('tiers: roster %d, %d wallets with $5k+ sports buys in 4h (%d known added, %d queued for the next sweep), rotation %d pool wallets %s' % (
+        len(_troster), len(_hot), len(_hot_rows), _hot_q, len(_rot), TIERS.get('lastRotation')), flush=True)
+    try:
+        _ct.save(TIERS)
+    except Exception as _e:
+        print('tiers: save failed:', _e, flush=True)
+else:
+    _rows_all = []
+    for _o in range(0, 1000, 100):
+        d = orca('/api/v2/whales/leaderboard', {'sort': 'pnl', 'filter': 'all', 'limit': 100, 'offset': _o, 'min_markets': 0})
+        raw = (d or {}).get('whales') or []
+        if not raw: break
+        _rows_all += lb_rows(raw, _o)
+        if len(raw) < 100: break
+    _pool_add(_rows_all, 'all-time')
+    for _win, _src in ((30, 'month'), (7, 'week')):
+        _rw = []
+        for _o in range(0, 1000, 500):
+            dw = orca('/api/v2/business/pnl-leaderboard', {'window': _win, 'order': 'desc', 'limit': 500, 'offset': _o})
+            rows_w = (dw or {}).get('rows') or []
+            for r in rows_w:
+                _rw.append(dict(rank=r.get('rank'), wallet=r.get('wallet'), name=r.get('name') or r.get('display_name'), pnl_usd=None, volume_usd=None,
+                                trades=None, resolved_markets=r.get('resolved_markets') or 0, resolved_won=r.get('resolved_won') or 0, win_rate=None))
+            if len(rows_w) < 500: break
+        _pool_add(_rw, _src)
+    # Polymarket sports-category boards (week / month / all-time PNL). Public Data API v2, deduped into the same pool.
+    def _poly_sports_board(period, limit=400):
+        rows, cursor = [], None
+        while len(rows) < limit:
+            if cursor:
+                url = 'https://data-api.polymarket.com/v2/leaderboard?cursor=' + urllib.parse.quote(cursor)
+            else:
+                url = 'https://data-api.polymarket.com/v2/leaderboard?category=sports&time_period=' + period + '&sort_by=PNL&limit=' + str(min(200, limit - len(rows)))
+            d = pub(url) or {}
+            batch = d.get('data') or []
+            if not batch:
+                break
+            for r in batch:
+                w = (r.get('user_id') or '').lower()
+                if not w:
+                    continue
+                rows.append(dict(rank=r.get('rank'), wallet=w, name=r.get('user_name'), pnl_usd=r.get('pnl'), volume_usd=r.get('volume'),
+                                 trades=None, resolved_markets=0, resolved_won=0, win_rate=None))
+            pag = d.get('pagination') or {}
+            cursor = pag.get('next_cursor')
+            if not pag.get('has_more') or not cursor:
+                break
+        return rows
+    for _period, _src in (('all', 'sports-all'), ('month', 'sports-month'), ('week', 'sports-week')):
+        try:
+            _pool_add(_poly_sports_board(_period), _src)
+        except Exception as _e:
+            print('sports leaderboard', _src, 'failed:', _e, flush=True)
 _LENS_PRIO = {'orca-proven': -4, 'orca-smart': -3, 'orca-copyable': -2, 'orca-niche': -1}
 _ordered = []
 for r in POOL:
@@ -169,31 +240,32 @@ for r in POOL:
         r['prio'] = 0
         POOL_STATS['eligibleKnown'] += 1
     _ordered.append(r)
-_ordered.sort(key=lambda r: (r['prio'], r['ord']))
+_ordered.sort(key=lambda r: (bool(r.get('rot')), r['prio'], r['ord']))  # rotation rows (tiered only) fill after the roster
 print(f"capper pool: {len(POOL)} leaderboard wallets {POOL_STATS['sources']}; {POOL_STATS['eligibleKnown']} known-eligible first, {POOL_STATS['unknown']} new/unknown, skipped {POOL_STATS['skippedIneligible']} known-ineligible {POOL_STATS['skipReasons']}", flush=True)
-for i in range(0, len(_ordered), 20):
-    if len(CAND) >= A.cappers: break
-    chunk = _ordered[i:i + 20]; LB['deepestRank'] = max(LB['deepestRank'], max((r.get('rank') or 0) for r in chunk if r.get('src') == 'all-time') if any(r.get('src') == 'all-time' for r in chunk) else 0)
-    _t = time.time(); got = fetch_pos([r['wallet'] for r in chunk], False)
-    if got is None: PENDING.append(chunk); print(f"  pool {i + 1}-{i + len(chunk)}: OrcaLayer still computing, will retry", flush=True); continue
-    for r in chunk: classify(r, got.get(r['wallet'].lower(), []))
-    print(f"  pool {i + 1}-{i + len(chunk)}: positions in {time.time()-_t:.0f}s, sports whales so far {len(CAND)}", flush=True)
+_pchunks = [_ordered[i:i + 20] for i in range(0, len(_ordered), 20)]
+for chunk in _pchunks:
+    if any(r.get('src') == 'all-time' for r in chunk): LB['deepestRank'] = max(LB['deepestRank'], max((r.get('rank') or 0) for r in chunk if r.get('src') == 'all-time'))
+_pidx = {id(c): i * 20 for i, c in enumerate(_pchunks)}
+_walk_chunks(_pchunks, lambda ch: f"pool {_pidx[id(ch)] + 1}-{_pidx[id(ch)] + len(ch)}")
 # Fallback: keep walking the all-time leaderboard past rank 1000 if the pool did not fill N.
-_off = 1000
-while len(CAND) < A.cappers and _off < 5000:
-    d = orca('/api/v2/whales/leaderboard', {'sort': 'pnl', 'filter': 'all', 'limit': 100, 'offset': _off, 'min_markets': 0})
+_off = 1000; _FB_ROWS = []
+_lb_pages = {}  # Dec 3: leaderboard pages are prefetched 4 at a time; processed in the same order as before
+def _lb_page(o): return orca('/api/v2/whales/leaderboard', {'sort': 'pnl', 'filter': 'all', 'limit': 100, 'offset': o, 'min_markets': 0})
+while TIERS is None and len(CAND) < A.cappers and _off < 5000:
+    if _off not in _lb_pages:
+        _offs = [o for o in range(_off, min(_off + 400, 5000), 100)]
+        with ThreadPoolExecutor(max_workers=4) as _ex:
+            _lb_pages = dict(zip(_offs, _ex.map(_lb_page, _offs)))
+    d = _lb_pages.pop(_off, None)
     raw = (d or {}).get('whales') or []
     if not raw: break
     rows = [r for r in lb_rows(raw, _off) if r['wallet'].lower() not in _seen]
     for r in rows: _seen.add(r['wallet'].lower()); r['src'] = 'all-time'; r['prio'] = 2; r['ord'] = 10 ** 6 + r['rank']
+    _FB_ROWS += rows
     _off += len(raw)
-    for i in range(0, len(rows), 20):
-        if len(CAND) >= A.cappers: break
-        chunk = rows[i:i + 20]; LB['deepestRank'] = chunk[-1]['rank']
-        _t = time.time(); got = fetch_pos([r['wallet'] for r in chunk], False)
-        if got is None: PENDING.append(chunk); print(f"  all-time ranks {chunk[0]['rank']}-{chunk[-1]['rank']}: OrcaLayer still computing, will retry", flush=True); continue
-        for r in chunk: classify(r, got.get(r['wallet'].lower(), []))
-        print(f"  all-time ranks {chunk[0]['rank']}-{chunk[-1]['rank']}: positions in {time.time()-_t:.0f}s, sports whales so far {len(CAND)}", flush=True)
+    _fch = [rows[i:i + 20] for i in range(0, len(rows), 20)]
+    if _fch and len(CAND) < A.cappers: LB['deepestRank'] = _fch[-1][-1]['rank']
+    _walk_chunks(_fch, lambda ch: f"all-time ranks {ch[0]['rank']}-{ch[-1]['rank']}")
     if len(raw) < 100: break
 for chunk in PENDING:  # higher-ranked wallets that were still being computed: retry (waiting this time), split if needed
     LB['pendingRetried'] += len(chunk)
@@ -207,12 +279,18 @@ for chunk in PENDING:  # higher-ranked wallets that were still being computed: r
     for r in chunk:
         if r['wallet'].lower() in got: classify(r, got[r['wallet'].lower()])
     print(f"  retried all-time ranks {chunk[0]['rank']}-{chunk[-1]['rank']}: sports whales so far {len(CAND)}", flush=True)
-CAND.sort(key=lambda c_: (c_[0].get('prio', 2), c_[0].get('ord', 10 ** 7)))
+CAND.sort(key=lambda c_: (bool(c_[0].get('rot')), c_[0].get('prio', 2), c_[0].get('ord', 10 ** 7)))
 # Keep every Orca Proven sports wallet that classified, then fill remaining slots up to --cappers.
 _proven_c = [c for c in CAND if (c[0].get('src') == 'orca-proven')]
 _rest_c = [c for c in CAND if c[0].get('src') != 'orca-proven']
 _chosen = _proven_c + _rest_c[:max(0, A.cappers - len(_proven_c))]
 print('scan pool selected: %d Orca Proven + %d others (cap %d)' % (len(_proven_c), len(_chosen) - len(_proven_c), A.cappers), flush=True)
+if TIERS is None and _ct is not None:  # full discovery walk: save the roster the hourly --tiered scans reuse
+    try:
+        _T1 |= set(_ct.promoted_wallets())
+        _ct.update_from_walk([r for r, ps, spct in _chosen], [r for r in POOL + _FB_ROWS if not ELIG.get(r['wallet'].lower())], _T1)
+    except Exception as _e:
+        print('tiers: roster save failed:', _e, flush=True)
 for r, ps, spct in _chosen:  # Proven first, then Smart/Copyable/Niche, then leaderboard whales
     w = r['wallet'].lower(); res = r.get('resolved_markets') or 0; won = r.get('resolved_won') or 0
     cappers[w] = dict(wallet=w, name=r.get('name'), rank=len(cappers) + 1, rankAll=r['rank'] if r.get('src', 'all-time') == 'all-time' else None, rank30=None, poolSrc=r.get('src'), pnl30=None,
@@ -229,11 +307,13 @@ try:
 except Exception:
     _trk = {}
 # Every known proven-floor (eligible) capper is always scanned too, even outside the top-N.
-_tw = [w for w in list(_trk) + sorted(w for w, why in ELIG.items() if why == []) if w not in cappers]
+_tw = [w for w in list(_trk) + sorted(w for w, why in ELIG.items() if why == []) + (_ct.promoted_wallets() if _ct else []) if w not in cappers]
 _tw = list(dict.fromkeys(_tw))
-for i in range(0, len(_tw), 20):
-    _chunk = _tw[i:i + 20]
-    _got = fetch_pos(_chunk, True) or {}
+_twc = [_tw[i:i + 20] for i in range(0, len(_tw), 20)]
+with ThreadPoolExecutor(max_workers=WAVE) as _ex:  # Dec 3: batches fetched in parallel, applied in the same order
+    _twg = list(_ex.map(lambda ch: fetch_pos(ch, True), _twc))
+for _chunk, _got in zip(_twc, _twg):
+    _got = _got or {}
     for w in _chunk:
         ps = [p for p in (_got.get(w) or []) if not p.get('closed')]
         if not ps: continue
@@ -304,6 +384,13 @@ for w, c in cappers.items():
     if x:
         c['rank30'] = x.get('rank'); c['pnl30'] = x.get('pnl')
 print(f"whales: {len(cappers)} sports whales from all-time ranks 1-{LB['deepestRank']} (skipped {LB['skippedNonSports']} non-sports, {LB['skippedNoPositions']} with no open positions); 30d PnL attached for {sum(1 for c in cappers.values() if c.get('pnl30') is not None)}")
+try:
+    _t2n = len([w for w in cappers if w not in _T1 and cappers[w].get('poolSrc') not in (None, 'hot', 'pinned-top100') and not cappers[w].get('tracked')])
+    TIER_STATS.update(mode='tiered' if TIERS is not None else 'walk', tier1Core=len(_T1), tier1InScan=sum(1 for w in cappers if w in _T1),
+                      tier2InScan=_t2n, cappersTotal=len(cappers), promoted=len(_ct.promoted_wallets()) if _ct else 0)
+    print('tiers: %s' % TIER_STATS, flush=True)
+except Exception as _e:
+    print('tiers: stats failed:', _e, flush=True)
 def qualifies(c): return bool(c)  # only the top-N all-time sports whales count
 def golden(c): return bool(c) and ((c.get('rank') or 999) <= 10 or ((c.get('win_rate') or 0) >= 60 and (c.get('resolved_markets') or 0) >= 20))
 def qual_h(wallet, wr=None, pnl=None, known=True): return (wallet or '').lower() in cappers
@@ -1266,7 +1353,7 @@ try:
         print('whale_windows failed (using cached windows):', _e)
     try:
         import backfill as _bf
-        _bf.refresh(list(_ww.load_tracked().get('wallets', {}).keys()) + sorted(_ww_known))
+        _bf.refresh(list(_ww.load_tracked().get('wallets', {}).keys()) + sorted(_ww_known) + (_ct.promoted_wallets() if _ct else []))
     except Exception as _e:
         print('backfill failed (using cached records):', _e)
     try:
@@ -1465,7 +1552,7 @@ def risks(s_):
     return r
 for s_ in CONS + FUN + POLY + GLUE + PROPS + LONGSHOTS + BIGGEST + UPCOMING: s_['risks'] = risks(s_)
 out = dict(scannedAt=pt(NOW), ts=NOW, secs=round(time.time() - T0), settings=dict(cappers=A.cappers, min=A.min, wallets=A.wallets, markets=A.markets, windowH=WIN_H),
-    coverage=dict(cappers=len(cappers), qualified=sum(qualifies(c) for c in cappers.values()), golden=sum(golden(c) for c in cappers.values()),
+    coverage=dict(tiers=TIER_STATS, cappers=len(cappers), qualified=sum(qualifies(c) for c in cappers.values()), golden=sum(golden(c) for c in cappers.values()),
                   marketsFound=found_markets, marketsInWindow=in_window, marketsScanned=min(30, len(ONK)), hedgedExcluded=two_sided, twoSidedExcluded=two_sided, lbAll=LB, lb30=LB, pool=POOL_STATS, notOnKalshi=len(NOT_ON_KALSHI), picksOnKalshi=len(ONK), sideGroups=len(signals),
                   walletsLoaded=len(POS), positionsLoaded=sum(len(v) for v in POS.values()), bets=len(BETS), buysRaw=len(RAW_BUYS), buys=len(BUYS),
                   orcaCalls=CALLS['n'], orcaErrors=CALLS['errors'][:10], kalshiSeries=len(KM), kalshiMatched=len(ONK),
