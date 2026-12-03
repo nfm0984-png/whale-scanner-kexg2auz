@@ -1,8 +1,17 @@
 {
   "source": "whale",
-  "ts": 1796312440,
-  "updatedAt": "Thu Dec 3 \u00b7 7:40 AM PT",
+  "ts": 1796314704,
+  "updatedAt": "Thu Dec 3 \u00b7 8:18 AM PT",
   "picks": [
+    {
+      "ticker": "KXDOTA2MAP-26DEC0309301WINNAVI-2-1WIN",
+      "yesNo": "Yes",
+      "side": "1win",
+      "game": "Natus Vincere vs 1win",
+      "startTs": 1796308200,
+      "bt": "moneyline",
+      "n": 6
+    },
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
       "yesNo": "Yes",
@@ -23,7 +32,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC03TOTFUL-TOT",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Tottenham Hotspur FC not to win",
       "game": "Tottenham Hotspur vs Fulham",
       "startTs": 1796328000,
@@ -49,6 +58,15 @@
       "n": 1
     },
     {
+      "ticker": "KXDOTA2MAP-26DEC030930LGDLIQUID-1-LGD",
+      "yesNo": "Yes",
+      "side": "LGD Gaming",
+      "game": "Team Liquid vs LGD Gaming",
+      "startTs": 1796308200,
+      "bt": "moneyline",
+      "n": 4
+    },
+    {
       "ticker": "KXSAUDIPLGAME-26DEC03SHAITT-TIE",
       "yesNo": "No",
       "side": "NO DRAW",
@@ -67,21 +85,12 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC0309301WINNAVI-2-1WIN",
+      "ticker": "KXNBASPREAD-26DEC03WASMIA-MIA11",
       "yesNo": "Yes",
-      "side": "1win",
-      "game": "Natus Vincere vs 1win",
-      "startTs": 1796308200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2GAME-26DEC030930LGDLIQUID-LIQUID",
-      "yesNo": "Yes",
-      "side": "Team Liquid",
-      "game": "Team Liquid vs LGD Gaming",
-      "startTs": 1796308200,
-      "bt": "moneyline",
+      "side": "Miami wins by over 10.5 points",
+      "game": "Miami Heat vs Washington Wizards",
+      "startTs": 1796344200,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -91,15 +100,6 @@
       "game": "Froglings vs Yellow Submarine",
       "startTs": 1796320800,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCOPADELREYTOTAL-26DEC03PASSEV-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "CD Atl\u00e9tico Paso vs Sevilla FC - More Markets",
-      "startTs": 1796320800,
-      "bt": "total",
       "n": 1
     },
     {
@@ -130,11 +130,29 @@
       "n": 1
     },
     {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC03TOBTUR-TUR",
+      "yesNo": "Yes",
+      "side": "Radu David Turcanu",
+      "game": "Bogota 2: Miguel Tobon vs Radu David Turcanu",
+      "startTs": 1796310600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXVALORANTGAME-26DEC031330CGNMIR-CGN",
       "yesNo": "Yes",
       "side": "CGN Esports",
       "game": "MIR vs CGN Esports",
       "startTs": 1796322600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC030930LYNXGL-2-LYNX",
+      "yesNo": "Yes",
+      "side": "Team Lynx",
+      "game": "GamerLegion vs Team Lynx",
+      "startTs": 1796308200,
       "bt": "moneyline",
       "n": 1
     },
