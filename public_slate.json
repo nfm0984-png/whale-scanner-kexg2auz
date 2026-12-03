@@ -1,17 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796314704,
-  "updatedAt": "Thu Dec 3 \u00b7 8:18 AM PT",
+  "ts": 1796319091,
+  "updatedAt": "Thu Dec 3 \u00b7 9:31 AM PT",
   "picks": [
-    {
-      "ticker": "KXDOTA2MAP-26DEC0309301WINNAVI-2-1WIN",
-      "yesNo": "Yes",
-      "side": "1win",
-      "game": "Natus Vincere vs 1win",
-      "startTs": 1796308200,
-      "bt": "moneyline",
-      "n": 6
-    },
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
       "yesNo": "Yes",
@@ -19,16 +10,16 @@
       "game": "Los Angeles Rams vs Kansas City Chiefs",
       "startTs": 1796346900,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
-      "yesNo": "Yes",
-      "side": "Wake Forest",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
-      "bt": "moneyline",
-      "n": 3
+      "ticker": "KXNFLTOTAL-26DEC03KCLAR-45",
+      "yesNo": "No",
+      "side": "Under 44.5",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "total",
+      "n": 1
     },
     {
       "ticker": "KXEPLGAME-26DEC03TOTFUL-TOT",
@@ -58,22 +49,13 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC030930LGDLIQUID-1-LGD",
+      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
-      "side": "LGD Gaming",
-      "game": "Team Liquid vs LGD Gaming",
-      "startTs": 1796308200,
+      "side": "Wake Forest",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
       "bt": "moneyline",
-      "n": 4
-    },
-    {
-      "ticker": "KXSAUDIPLGAME-26DEC03SHAITT-TIE",
-      "yesNo": "No",
-      "side": "NO DRAW",
-      "game": "Al Shabab vs Al Ettifaq",
-      "startTs": 1796308800,
-      "bt": "moneyline",
-      "n": 1
+      "n": 3
     },
     {
       "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
@@ -94,6 +76,15 @@
       "n": 1
     },
     {
+      "ticker": "KXWTACHALLENGERMATCH-26DEC03VOGTON-TON",
+      "yesNo": "Yes",
+      "side": "Miriana Tona",
+      "game": "Miriana Tona vs Marie Vogt",
+      "startTs": 1796310300,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXDOTA2GAME-26DEC031300YESFRO-YES",
       "yesNo": "Yes",
       "side": "Yellow Submarine",
@@ -103,12 +94,30 @@
       "n": 1
     },
     {
+      "ticker": "KXCOPADELREYTOTAL-26DEC03PASSEV-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "CD Atl\u00e9tico Paso vs Sevilla FC - More Markets",
+      "startTs": 1796320800,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXCOPADELREYTOTAL-26DEC03PASSEV-4",
       "yesNo": "Yes",
       "side": "Over 3.5",
       "game": "CD Atl\u00e9tico Paso vs Sevilla FC - More Markets",
       "startTs": 1796320800,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC031300PLATTY-1-TY",
+      "yesNo": "Yes",
+      "side": "Team Yandex",
+      "game": "Team Yandex vs PlayTime",
+      "startTs": 1796320800,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -130,29 +139,11 @@
       "n": 1
     },
     {
-      "ticker": "KXATPCHALLENGERMATCH-26DEC03TOBTUR-TUR",
-      "yesNo": "Yes",
-      "side": "Radu David Turcanu",
-      "game": "Bogota 2: Miguel Tobon vs Radu David Turcanu",
-      "startTs": 1796310600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXVALORANTGAME-26DEC031330CGNMIR-CGN",
       "yesNo": "Yes",
       "side": "CGN Esports",
       "game": "MIR vs CGN Esports",
       "startTs": 1796322600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC030930LYNXGL-2-LYNX",
-      "yesNo": "Yes",
-      "side": "Team Lynx",
-      "game": "GamerLegion vs Team Lynx",
-      "startTs": 1796308200,
       "bt": "moneyline",
       "n": 1
     },
@@ -175,11 +166,20 @@
       "n": 1
     },
     {
-      "ticker": "KXWTACHALLENGERMATCH-26DEC03VOGTON-TON",
+      "ticker": "KXWTACHALLENGERMATCH-26DEC03STRREA-REA",
       "yesNo": "Yes",
-      "side": "Miriana Tona",
-      "game": "Miriana Tona vs Marie Vogt",
+      "side": "Mell Elizabeth Reasco",
+      "game": "Mell Reasco Gonzalez vs Valeriya Strakhova",
       "startTs": 1796310300,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXVALORANTGAME-26DEC031330F9NAVIJ-NAVIJ",
+      "yesNo": "Yes",
+      "side": "NAVI Junior",
+      "game": "NAVI Junior vs F9 EICAR",
+      "startTs": 1796322600,
       "bt": "moneyline",
       "n": 1
     },
