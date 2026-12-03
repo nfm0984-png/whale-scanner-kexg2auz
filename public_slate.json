@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796329347,
-  "updatedAt": "Thu Dec 3 \u00b7 12:22 PM PT",
+  "ts": 1796333519,
+  "updatedAt": "Thu Dec 3 \u00b7 1:31 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
@@ -10,7 +10,7 @@
       "game": "Los Angeles Rams vs Kansas City Chiefs",
       "startTs": 1796346900,
       "bt": "moneyline",
-      "n": 6
+      "n": 5
     },
     {
       "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2",
@@ -49,15 +49,6 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC03TOTFUL-FUL",
-      "yesNo": "No",
-      "side": "Fulham FC not to win",
-      "game": "Tottenham Hotspur vs Fulham",
-      "startTs": 1796328000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXEPLGAME-26DEC03TOTFUL-TIE",
       "yesNo": "No",
       "side": "NO DRAW",
@@ -76,31 +67,13 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLTOTAL-26DEC03TOTFUL-5",
-      "yesNo": "No",
-      "side": "Under 4.5",
+      "ticker": "KXEPLTOTAL-26DEC03TOTFUL-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
       "game": "Tottenham Hotspur vs Fulham",
       "startTs": 1796328000,
       "bt": "total",
       "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC031300PLATTY-2-PLAT",
-      "yesNo": "Yes",
-      "side": "PlayTime",
-      "game": "Team Yandex vs PlayTime",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 4
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC031300PLATTY-2-TY",
-      "yesNo": "Yes",
-      "side": "Team Yandex",
-      "game": "Team Yandex vs PlayTime",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 3
     },
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -130,6 +103,24 @@
       "n": 1
     },
     {
+      "ticker": "KXCOPPAITALIAGAME-26DEC03JUVSAS-JUV",
+      "yesNo": "No",
+      "side": "Juventus FC not to win",
+      "game": "Juventus vs Sassuolo",
+      "startTs": 1796328000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC03UTAPOR-POR",
+      "yesNo": "Yes",
+      "side": "Trail Blazers",
+      "game": "Portland Trail Blazers vs Utah Jazz",
+      "startTs": 1796353200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC040130LGCG2-G2",
       "yesNo": "Yes",
       "side": "G2",
@@ -148,12 +139,21 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC03UTAPOR-POR",
-      "yesNo": "Yes",
-      "side": "Trail Blazers",
-      "game": "Portland Trail Blazers vs Utah Jazz",
-      "startTs": 1796353200,
-      "bt": "moneyline",
+      "ticker": "KXNFLSPREAD-26DEC06GBNO-GB6",
+      "yesNo": "No",
+      "side": "Saints +5.5",
+      "game": "New Orleans Saints vs Green Bay Packers",
+      "startTs": 1796580000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB14",
+      "yesNo": "No",
+      "side": "Jacksonville State Gamecocks +13.5",
+      "game": "Liberty Flames vs Jacksonville State Gamecocks",
+      "startTs": 1796425200,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -175,20 +175,20 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC031300CHRES-2-CH",
+      "ticker": "KXCS2GAME-26DEC031700REDAPAIN-PAIN",
       "yesNo": "Yes",
-      "side": "CyberHero",
-      "game": "Team Resilience vs CyberHero",
-      "startTs": 1796320800,
+      "side": "paiN",
+      "game": "Counter-Strike: paiN vs RED Canids Academy",
+      "startTs": 1796335200,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
-      "ticker": "KXNCAAMBGAME-26DEC03JMUELON-JMU",
+      "ticker": "KXCS2MAP-26DEC031700REDAPAIN-1-PAIN",
       "yesNo": "Yes",
-      "side": "James Madison Dukes",
-      "game": "Elon Phoenix vs James Madison Dukes",
-      "startTs": 1796342400,
+      "side": "paiN",
+      "game": "Counter-Strike: paiN vs RED Canids Academy",
+      "startTs": 1796335200,
       "bt": "moneyline",
       "n": 1
     },
@@ -238,47 +238,20 @@
       "n": 1
     },
     {
-      "ticker": "KXCOPADELREYGAME-26DEC03CORMCF-COR",
+      "ticker": "KXNCAAMBGAME-26DEC03JMUELON-JMU",
       "yesNo": "Yes",
-      "side": "CD Coria to win",
-      "game": "Coria vs M\u00e1laga",
-      "startTs": 1796328000,
+      "side": "James Madison Dukes",
+      "game": "Elon Phoenix vs James Madison Dukes",
+      "startTs": 1796342400,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC031300UNKINF-INF",
+      "ticker": "KXITFMATCH-26DEC03CHAFAB-CHA",
       "yesNo": "Yes",
-      "side": "Infinite",
-      "game": "Counter-Strike: 33 vs Infinite",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC031300JSMGC-MGC",
-      "yesNo": "Yes",
-      "side": "magic",
-      "game": "Counter-Strike: magic vs Johnny Speeds",
-      "startTs": 1796320800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC031700REDAPAIN-PAIN",
-      "yesNo": "Yes",
-      "side": "paiN",
-      "game": "Counter-Strike: paiN vs RED Canids Academy",
-      "startTs": 1796335200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2MAP-26DEC031700REDAPAIN-1-PAIN",
-      "yesNo": "Yes",
-      "side": "paiN",
-      "game": "Counter-Strike: paiN vs RED Canids Academy",
-      "startTs": 1796335200,
+      "side": "Aleksander Chayka",
+      "game": "M25 Punta Cana: Aleksander Chayka vs Antoni Fabre",
+      "startTs": 1796325786,
       "bt": "moneyline",
       "n": 1
     },
@@ -310,30 +283,12 @@
       "n": 1
     },
     {
-      "ticker": "KXCOPADELREYTOTAL-26DEC03ZARBUR-1",
-      "yesNo": "Yes",
-      "side": "Over 0.5",
-      "game": "Real Zaragoza vs Burgos",
-      "startTs": 1796328000,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO2",
       "yesNo": "Yes",
       "side": "Georgia Southern wins by over 1.5 points",
       "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
       "startTs": 1796428800,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC031300OLDHKR-2-OLD",
-      "yesNo": "Yes",
-      "side": "old blood",
-      "game": "Hokori vs old blood",
-      "startTs": 1796320800,
-      "bt": "moneyline",
       "n": 1
     }
   ]
