@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796267408,
-  "updatedAt": "Wed Dec 2 \u00b7 7:10 PM PT",
+  "ts": 1796267828,
+  "updatedAt": "Wed Dec 2 \u00b7 7:17 PM PT",
   "picks": [
     {
       "ticker": "KXNBASPREAD-26DEC02MINLAC-MIN5",
@@ -58,6 +58,15 @@
       "n": 3
     },
     {
+      "ticker": "KXNBAGAME-26DEC02LALNOP-LAL",
+      "yesNo": "Yes",
+      "side": "Lakers",
+      "game": "New Orleans Pelicans vs Los Angeles Lakers",
+      "startTs": 1796259600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNBASPREAD-26DEC02LALNOP-LAL9",
       "yesNo": "Yes",
       "side": "Los Angeles L wins by over 8.5 points",
@@ -68,6 +77,15 @@
     },
     {
       "ticker": "KXNBAGAME-26DEC02ORLDAL-DAL",
+      "yesNo": "Yes",
+      "side": "Mavericks",
+      "game": "Dallas Mavericks vs Orlando Magic",
+      "startTs": 1796259600,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC02NYKMIL-NYK3",
       "yesNo": "Yes",
       "side": "Mavericks",
       "game": "Dallas Mavericks vs Orlando Magic",
@@ -166,15 +184,6 @@
       "n": 1
     },
     {
-      "ticker": "KXMLSTOTAL-26DEC02SJHOU-3",
-      "yesNo": "No",
-      "side": "Under 2.5",
-      "game": "San Jose Earthquakes vs Houston Dynamo FC",
-      "startTs": 1796266800,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26DEC030630NAVIFURIA-FURIA",
       "yesNo": "Yes",
       "side": "FURIA",
@@ -191,15 +200,6 @@
       "startTs": 1796297400,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
-      "yesNo": "Yes",
-      "side": "Spurs",
-      "game": "San Antonio Spurs vs Toronto Raptors",
-      "startTs": 1796259600,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXCS2GAME-26DEC030630NIPAUR-AUR",
