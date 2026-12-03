@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796320884,
-  "updatedAt": "Thu Dec 3 \u00b7 10:01 AM PT",
+  "ts": 1796321189,
+  "updatedAt": "Thu Dec 3 \u00b7 10:06 AM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
@@ -103,15 +103,6 @@
       "n": 1
     },
     {
-      "ticker": "KXCOPADELREYTOTAL-26DEC03PASSEV-4",
-      "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "CD Atl\u00e9tico Paso vs Sevilla FC - More Markets",
-      "startTs": 1796320800,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXDOTA2MAP-26DEC031300PLATTY-1-TY",
       "yesNo": "Yes",
       "side": "Team Yandex",
@@ -166,6 +157,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC031300WRASAWY-WRA",
+      "yesNo": "Yes",
+      "side": "WRAITH PCIFIC",
+      "game": "Counter-Strike: SAW Youngsters vs WRAITH PCIFIC",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
       "yesNo": "No",
       "side": "Patriots +9.5",
@@ -190,6 +190,24 @@
       "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
       "startTs": 1796428800,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC031300TTLEG-1-TT",
+      "yesNo": "Yes",
+      "side": "Team Tidebound",
+      "game": "LEGION vs Team Tidebound",
+      "startTs": 1796320800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC030900SAWEYE-SAW",
+      "yesNo": "Yes",
+      "side": "SAW",
+      "game": "Counter-Strike: EYEBALLERS vs SAW",
+      "startTs": 1796306400,
+      "bt": "moneyline",
       "n": 1
     }
   ]
