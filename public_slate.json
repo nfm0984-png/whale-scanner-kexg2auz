@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796266940,
-  "updatedAt": "Wed Dec 2 \u00b7 7:02 PM PT",
+  "ts": 1796267215,
+  "updatedAt": "Wed Dec 2 \u00b7 7:06 PM PT",
   "picks": [
     {
       "ticker": "KXNBASPREAD-26DEC02MINLAC-MIN5",
@@ -22,6 +22,15 @@
       "n": 2
     },
     {
+      "ticker": "KXNBATOTAL-26DEC02MINLAC-221",
+      "yesNo": "No",
+      "side": "Under 220.5",
+      "game": "LA Clippers vs Minnesota Timberwolves",
+      "startTs": 1796268600,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAPTS-26DEC02MINLAC-LACBLOPEZ11-20",
       "yesNo": "No",
       "side": "Under 19.5",
@@ -40,22 +49,13 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC02LALNOP-LAL",
-      "yesNo": "Yes",
-      "side": "Lakers",
-      "game": "New Orleans Pelicans vs Los Angeles Lakers",
-      "startTs": 1796259600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26DEC02LALNOP-NOP",
       "yesNo": "Yes",
       "side": "Pelicans",
       "game": "New Orleans Pelicans vs Los Angeles Lakers",
       "startTs": 1796259600,
       "bt": "moneyline",
-      "n": 1
+      "n": 3
     },
     {
       "ticker": "KXNBASPREAD-26DEC02LALNOP-LAL9",
@@ -67,13 +67,13 @@
       "n": 1
     },
     {
-      "ticker": "KXNBATOTAL-26DEC02LALNOP-231",
-      "yesNo": "No",
-      "side": "Under 230.5",
-      "game": "New Orleans Pelicans vs Los Angeles Lakers",
+      "ticker": "KXNBAGAME-26DEC02ORLDAL-DAL",
+      "yesNo": "Yes",
+      "side": "Mavericks",
+      "game": "Dallas Mavericks vs Orlando Magic",
       "startTs": 1796259600,
-      "bt": "total",
-      "n": 1
+      "bt": "moneyline",
+      "n": 2
     },
     {
       "ticker": "KXNHLGAME-26DEC02TBMTL-MTL",
@@ -94,10 +94,19 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC02ORLDAL-DAL",
+      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
-      "side": "Mavericks",
-      "game": "Dallas Mavericks vs Orlando Magic",
+      "side": "Wake Forest",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02BKNOKC-OKC",
+      "yesNo": "Yes",
+      "side": "Thunder",
+      "game": "Oklahoma City Thunder vs Brooklyn Nets",
       "startTs": 1796259600,
       "bt": "moneyline",
       "n": 1
@@ -110,24 +119,6 @@
       "startTs": 1796259600,
       "bt": "spread",
       "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02INDATL-ATL",
-      "yesNo": "Yes",
-      "side": "Hawks",
-      "game": "Atlanta Hawks vs Indiana Pacers",
-      "startTs": 1796259600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
-      "yesNo": "Yes",
-      "side": "Wake Forest",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
-      "bt": "moneyline",
-      "n": 3
     },
     {
       "ticker": "KXCS2GAME-26DEC030130G2FUT-G2",
@@ -173,6 +164,24 @@
       "startTs": 1796270400,
       "bt": "moneyline",
       "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02INDATL-ATL",
+      "yesNo": "Yes",
+      "side": "Hawks",
+      "game": "Atlanta Hawks vs Indiana Pacers",
+      "startTs": 1796259600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
+      "yesNo": "Yes",
+      "side": "Spurs",
+      "game": "San Antonio Spurs vs Toronto Raptors",
+      "startTs": 1796259600,
+      "bt": "moneyline",
+      "n": 2
     },
     {
       "ticker": "KXCS2GAME-26DEC030630NAVIFURIA-FURIA",
@@ -292,6 +301,15 @@
       "n": 1
     },
     {
+      "ticker": "KXMLSTOTAL-26DEC02STLLAFC-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "St. Louis CITY SC vs LAFC",
+      "startTs": 1796261400,
+      "bt": "total",
+      "n": 2
+    },
+    {
       "ticker": "KXCS2GAME-26DEC030600SAWGL-GL",
       "yesNo": "Yes",
       "side": "GamerLegion",
@@ -306,15 +324,6 @@
       "side": "SAW",
       "game": "Counter-Strike: GamerLegion vs SAW",
       "startTs": 1796295600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
-      "yesNo": "Yes",
-      "side": "Spurs",
-      "game": "San Antonio Spurs vs Toronto Raptors",
-      "startTs": 1796259600,
       "bt": "moneyline",
       "n": 1
     },
@@ -364,6 +373,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNBATOTAL-26DEC02LALNOP-231",
+      "yesNo": "No",
+      "side": "Under 230.5",
+      "game": "New Orleans Pelicans vs Los Angeles Lakers",
+      "startTs": 1796259600,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXVALORANTGAME-26DEC031330CGNMIR-CGN",
       "yesNo": "Yes",
       "side": "CGN Esports",
@@ -379,15 +397,6 @@
       "game": "Hersonissos 5: Leo Raquillet vs Yshai Oliel",
       "startTs": 1796284800,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXMLSTOTAL-26DEC02STLLAFC-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "St. Louis CITY SC vs LAFC",
-      "startTs": 1796261400,
-      "bt": "total",
       "n": 1
     },
     {
