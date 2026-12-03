@@ -122,6 +122,13 @@ def annotate(emb, full_scan=False):
         out["finds"][w] = [x.get("resolved_markets"), x.get("win_rate_pct"), x.get("roi_pct"), round(float(x.get("pnl_usd") or 0))]
         out["findList"].append({"wallet": w, "name": x.get("display_name"), "resolved": x.get("resolved_markets"), "wr": x.get("win_rate_pct"),
                                 "roi": x.get("roi_pct"), "pnl": x.get("pnl_usd"), "backingNow": w in ws})
+    # carry forward the last notes when this run had no key/budget (e.g. an older job without the secret)
+    prev = emb.get("pwNotes") or {}
+    for k in ("sm", "cl"):
+        if not out[k] and prev.get(k) and not pw.available():
+            out[k] = prev[k]
+    if not out["finds"] and prev.get("finds"):
+        out["finds"], out["findList"] = prev["finds"], prev.get("findList") or []
     pw.save()
     out["stats"] = pw.stats()
     out["secs"] = round(time.time() - t0, 1)
