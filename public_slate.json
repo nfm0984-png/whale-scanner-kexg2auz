@@ -1,17 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796349648,
-  "updatedAt": "Thu Dec 3 \u00b7 6:00 PM PT",
+  "ts": 1796349953,
+  "updatedAt": "Thu Dec 3 \u00b7 6:05 PM PT",
   "picks": [
-    {
-      "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
-      "yesNo": "Yes",
-      "side": "Rams",
-      "game": "Los Angeles Rams vs Kansas City Chiefs",
-      "startTs": 1796346900,
-      "bt": "moneyline",
-      "n": 6
-    },
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-KC",
       "yesNo": "Yes",
@@ -19,16 +10,7 @@
       "game": "Los Angeles Rams vs Kansas City Chiefs",
       "startTs": 1796346900,
       "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2",
-      "yesNo": "No",
-      "side": "Rams +1.5",
-      "game": "Los Angeles Rams vs Kansas City Chiefs",
-      "startTs": 1796346900,
-      "bt": "spread",
-      "n": 1
+      "n": 3
     },
     {
       "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2",
@@ -37,42 +19,6 @@
       "game": "Los Angeles Rams vs Kansas City Chiefs",
       "startTs": 1796346900,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC3",
-      "yesNo": "No",
-      "side": "Rams +2.5",
-      "game": "Los Angeles Rams vs Kansas City Chiefs",
-      "startTs": 1796346900,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC03KCLAR-LAR2",
-      "yesNo": "Yes",
-      "side": "Los Angeles R wins by over 1.5 points",
-      "game": "Los Angeles Rams vs Kansas City Chiefs",
-      "startTs": 1796346900,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC03KCLAR-LAR3",
-      "yesNo": "Yes",
-      "side": "Los Angeles R wins by over 2.5 points",
-      "game": "Los Angeles Rams vs Kansas City Chiefs",
-      "startTs": 1796346900,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26DEC03KCLAR-39",
-      "yesNo": "No",
-      "side": "Under 38.5",
-      "game": "Los Angeles Rams vs Kansas City Chiefs",
-      "startTs": 1796346900,
-      "bt": "total",
       "n": 1
     },
     {
@@ -85,9 +31,9 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLTOTAL-26DEC03KCLAR-27",
+      "ticker": "KXNFLTOTAL-26DEC03KCLAR-39",
       "yesNo": "No",
-      "side": "Under 26.5",
+      "side": "Under 38.5",
       "game": "Los Angeles Rams vs Kansas City Chiefs",
       "startTs": 1796346900,
       "bt": "total",
@@ -97,6 +43,15 @@
       "ticker": "KXNFLTOTAL-26DEC03KCLAR-47",
       "yesNo": "Yes",
       "side": "Over 46.5",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26DEC03KCLAR-27",
+      "yesNo": "No",
+      "side": "Under 26.5",
       "game": "Los Angeles Rams vs Kansas City Chiefs",
       "startTs": 1796346900,
       "bt": "total",
@@ -119,6 +74,24 @@
       "startTs": 1796346000,
       "bt": "moneyline",
       "n": 3
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC03CLECHI-CHI",
+      "yesNo": "Yes",
+      "side": "Bulls",
+      "game": "Chicago Bulls vs Cleveland Cavaliers",
+      "startTs": 1796346000,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC03CLECHI-CLE5",
+      "yesNo": "No",
+      "side": "Bulls +4.5",
+      "game": "Chicago Bulls vs Cleveland Cavaliers",
+      "startTs": 1796346000,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -274,24 +247,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAMBGAME-26DEC03JMUELON-JMU",
-      "yesNo": "Yes",
-      "side": "James Madison Dukes",
-      "game": "James Madison Dukes vs Elon Phoenix",
-      "startTs": 1796342400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAMBSPREAD-26DEC03JMUELON-ELON6",
-      "yesNo": "Yes",
-      "side": "Elon wins by over 5.5 points",
-      "game": "James Madison Dukes vs Elon Phoenix",
-      "startTs": 1796342400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNHLGAME-26DEC03FLATOR-TOR",
       "yesNo": "Yes",
       "side": "Maple Leafs",
@@ -396,6 +351,15 @@
       "side": "Astralis",
       "game": "Counter-Strike: Astralis vs BB Team",
       "startTs": 1796383800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAMBGAME-26DEC03JMUELON-JMU",
+      "yesNo": "Yes",
+      "side": "James Madison Dukes",
+      "game": "Elon Phoenix vs James Madison Dukes",
+      "startTs": 1796342400,
       "bt": "moneyline",
       "n": 1
     },
