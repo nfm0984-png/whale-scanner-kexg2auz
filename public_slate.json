@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796426657,
-  "updatedAt": "Fri Dec 4 \u00b7 3:24 PM PT",
+  "ts": 1796426958,
+  "updatedAt": "Fri Dec 4 \u00b7 3:29 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
@@ -19,6 +19,15 @@
       "game": "Atlanta Hawks vs Philadelphia 76ers",
       "startTs": 1796428800,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC04PHIATL-225",
+      "yesNo": "Yes",
+      "side": "Over 224.5",
+      "game": "Atlanta Hawks vs Philadelphia 76ers",
+      "startTs": 1796428800,
+      "bt": "total",
       "n": 1
     },
     {
@@ -172,15 +181,6 @@
       "game": "Gabriel Santos vs Luke Riley",
       "startTs": 1796493600,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB14",
-      "yesNo": "No",
-      "side": "Jacksonville State Gamecocks +13.5",
-      "game": "Liberty Flames vs Jacksonville State Gamecocks",
-      "startTs": 1796425200,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -680,7 +680,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
