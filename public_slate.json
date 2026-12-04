@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796402290,
-  "updatedAt": "Fri Dec 4 \u00b7 8:38 AM PT",
+  "ts": 1796402688,
+  "updatedAt": "Fri Dec 4 \u00b7 8:44 AM PT",
   "picks": [
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -11,6 +11,24 @@
       "startTs": 1796490000,
       "bt": "moneyline",
       "n": 3
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC041000SAWENVY-ENVY",
+      "yesNo": "Yes",
+      "side": "Envy",
+      "game": "Counter-Strike: Envy vs SAW",
+      "startTs": 1796396400,
+      "bt": "moneyline",
+      "n": 4
+    },
+    {
+      "ticker": "KXCS2MAP-26DEC041000SAWENVY-2-ENVY",
+      "yesNo": "Yes",
+      "side": "Envy",
+      "game": "Counter-Strike: Envy vs SAW",
+      "startTs": 1796396400,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXDOTA2MAP-26DEC040930OGLIQUID-2-LIQUID",
@@ -47,24 +65,6 @@
       "startTs": 1796499900,
       "bt": "total",
       "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC041000SAWENVY-ENVY",
-      "yesNo": "Yes",
-      "side": "Envy",
-      "game": "Counter-Strike: Envy vs SAW",
-      "startTs": 1796396400,
-      "bt": "moneyline",
-      "n": 4
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC040930GLPLAT-2-GL",
-      "yesNo": "Yes",
-      "side": "GamerLegion",
-      "game": "PlayTime vs GamerLegion",
-      "startTs": 1796394600,
-      "bt": "moneyline",
-      "n": 3
     },
     {
       "ticker": "KXCS2GAME-26DEC041300APOGEEB8-APOGEE",
@@ -329,7 +329,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05BOUHUL-BOU",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "AFC Bournemouth not to win",
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
@@ -427,7 +427,16 @@
       "n": 1
     },
     {
-      "ticker": "KXITFMATCH-26DEC04BILMAL-BIL",
+      "ticker": "KXCS2GAME-26DEC040900G2AINF-G2A",
+      "yesNo": "Yes",
+      "side": "G2 Ares",
+      "game": "Counter-Strike: Infinite vs G2 Ares",
+      "startTs": 1796392800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC041300JSHT-HT",
       "yesNo": "Yes",
       "side": "Ivan Biletic",
       "game": "M15 Santa Cruz: Ivan Biletic vs Bastian Malla",
@@ -464,7 +473,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
