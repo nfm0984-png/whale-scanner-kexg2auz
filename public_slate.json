@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796403300,
-  "updatedAt": "Fri Dec 4 \u00b7 8:55 AM PT",
+  "ts": 1796403589,
+  "updatedAt": "Fri Dec 4 \u00b7 8:59 AM PT",
   "picks": [
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -274,6 +274,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLGAME-26DEC06LACTB-TB",
+      "yesNo": "Yes",
+      "side": "Buccaneers",
+      "game": "Tampa Bay Buccaneers vs Los Angeles Chargers",
+      "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26DEC06LACTB-43",
+      "yesNo": "Yes",
+      "side": "Over 42.5",
+      "game": "Tampa Bay Buccaneers vs Los Angeles Chargers",
+      "startTs": 1796580000,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXDOTA2GAME-26DEC040930OGLIQUID-LIQUID",
       "yesNo": "Yes",
       "side": "Team Liquid",
@@ -311,7 +329,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05BOUHUL-BOU",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "AFC Bournemouth not to win",
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
@@ -364,15 +382,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26DEC06LACTB-TB",
-      "yesNo": "Yes",
-      "side": "Buccaneers",
-      "game": "Tampa Bay Buccaneers vs Los Angeles Chargers",
-      "startTs": 1796580000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXSERIEAGAME-26DEC05NAPLEC-NAP",
       "yesNo": "Yes",
       "side": "SSC Napoli to win",
@@ -388,15 +397,6 @@
       "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
       "startTs": 1796428800,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXITFMATCH-26DEC04PLUZEI-PLU",
-      "yesNo": "Yes",
-      "side": "Manuel Plunger",
-      "game": "M15 Lima: Manuel Plunger vs Gonzalo Zeitune",
-      "startTs": 1796396843,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -418,24 +418,6 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2MAP-26DEC041000SAWENVY-2-ENVY",
-      "yesNo": "Yes",
-      "side": "Envy",
-      "game": "Counter-Strike: Envy vs SAW",
-      "startTs": 1796396400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC041300JSHT-HT",
-      "yesNo": "Yes",
-      "side": "Hype Tech",
-      "game": "Counter-Strike: Hype Tech vs Johnny Speeds",
-      "startTs": 1796407200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26DEC041700SHINBAR-SHIN",
       "yesNo": "Yes",
       "side": "ShindeN",
@@ -446,7 +428,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
