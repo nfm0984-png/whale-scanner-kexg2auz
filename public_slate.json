@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796405789,
-  "updatedAt": "Fri Dec 4 \u00b7 9:36 AM PT",
+  "ts": 1796406094,
+  "updatedAt": "Fri Dec 4 \u00b7 9:41 AM PT",
   "picks": [
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -175,6 +175,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM7",
+      "yesNo": "No",
+      "side": "North Dakota State Bison +6.5",
+      "game": "New Mexico Lobos vs North Dakota State Bison",
+      "startTs": 1796436000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM10",
       "yesNo": "No",
       "side": "North Dakota State Bison +9.5",
@@ -230,7 +239,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -365,19 +374,10 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05BOUHUL-BOU",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "AFC Bournemouth not to win",
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGUE1GAME-26DEC05ASMANG-ANG",
-      "yesNo": "Yes",
-      "side": "Angers SCO not to win",
-      "game": "AS Monaco FC vs Angers SCO",
-      "startTs": 1796499900,
       "bt": "moneyline",
       "n": 1
     },
@@ -454,15 +454,6 @@
       "n": 1
     },
     {
-      "ticker": "KXITFMATCH-26DEC04DEDBIN-DED",
-      "yesNo": "Yes",
-      "side": "Felipe De Dios",
-      "game": "M15 Santa Cruz: Felipe De Dios vs Victor Bini",
-      "startTs": 1796396968,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26DEC05UNTUTSA-UNT",
       "yesNo": "Yes",
       "side": "North Texas",
@@ -500,7 +491,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
