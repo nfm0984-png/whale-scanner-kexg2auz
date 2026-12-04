@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796428158,
-  "updatedAt": "Fri Dec 4 \u00b7 3:49 PM PT",
+  "ts": 1796428456,
+  "updatedAt": "Fri Dec 4 \u00b7 3:54 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
@@ -83,24 +83,6 @@
       "startTs": 1796490000,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-LIB",
-      "yesNo": "Yes",
-      "side": "Liberty",
-      "game": "Liberty Flames vs Jacksonville State Gamecocks",
-      "startTs": 1796425200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB14",
-      "yesNo": "No",
-      "side": "Jacksonville State Gamecocks +13.5",
-      "game": "Liberty Flames vs Jacksonville State Gamecocks",
-      "startTs": 1796425200,
-      "bt": "spread",
-      "n": 1
     },
     {
       "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
@@ -202,8 +184,26 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
+      "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-LIB",
       "yesNo": "Yes",
+      "side": "Liberty",
+      "game": "Liberty Flames vs Jacksonville State Gamecocks",
+      "startTs": 1796425200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB14",
+      "yesNo": "No",
+      "side": "Jacksonville State Gamecocks +13.5",
+      "game": "Liberty Flames vs Jacksonville State Gamecocks",
+      "startTs": 1796425200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
+      "yesNo": "No",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -670,6 +670,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC041700CHAMAALKAA-ALKAA",
+      "yesNo": "Yes",
+      "side": "ALKA",
+      "game": "Counter-Strike: BORRACHEIROS vs ALKA",
+      "startTs": 1796421600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC042100IOWWG-IOW",
       "yesNo": "Yes",
       "side": "Iowa Stormboar",
@@ -698,7 +707,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
