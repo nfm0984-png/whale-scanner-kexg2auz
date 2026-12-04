@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796425075,
-  "updatedAt": "Fri Dec 4 \u00b7 2:57 PM PT",
+  "ts": 1796425538,
+  "updatedAt": "Fri Dec 4 \u00b7 3:05 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
@@ -167,7 +167,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -490,6 +490,24 @@
       "n": 1
     },
     {
+      "ticker": "KXLIGUE1GAME-26DEC05ASMANG-ANG",
+      "yesNo": "Yes",
+      "side": "Angers SCO not to win",
+      "game": "AS Monaco FC vs Angers SCO",
+      "startTs": 1796499900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-62",
+      "yesNo": "No",
+      "side": "Under 61.5",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
       "yesNo": "No",
       "side": "Buffalo Bulls +7.5",
@@ -599,7 +617,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
