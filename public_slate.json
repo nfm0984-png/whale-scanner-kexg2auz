@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796421201,
-  "updatedAt": "Fri Dec 4 \u00b7 1:53 PM PT",
+  "ts": 1796421485,
+  "updatedAt": "Fri Dec 4 \u00b7 1:58 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
@@ -19,6 +19,24 @@
       "game": "Atlanta Hawks vs Philadelphia 76ers",
       "startTs": 1796428800,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26DEC04ALAESP-ALA",
+      "yesNo": "Yes",
+      "side": "Deportivo Alav\u00e9s to win",
+      "game": "Alav\u00e9s vs Espanyol",
+      "startTs": 1796414400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26DEC04ALAESP-TIE",
+      "yesNo": "No",
+      "side": "NO DRAW",
+      "game": "Alav\u00e9s vs Espanyol",
+      "startTs": 1796414400,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -373,15 +391,6 @@
       "n": 1
     },
     {
-      "ticker": "KXATPCHALLENGERMATCH-26DEC04KICSOT-SOT",
-      "yesNo": "Yes",
-      "side": "Matias Soto",
-      "game": "Temuco: Nicolas Kicker vs Matias Soto",
-      "startTs": 1796413500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
       "yesNo": "Yes",
       "side": "Texas Tech",
@@ -432,24 +441,6 @@
       "side": "Over 42.5",
       "game": "Tampa Bay Buccaneers vs Los Angeles Chargers",
       "startTs": 1796580000,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC04SHUWHU-WHU",
-      "yesNo": "Yes",
-      "side": "West Ham United FC to win",
-      "game": "Sheffield United FC vs West Ham United FC - More Markets",
-      "startTs": 1796414400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEFLCHAMPIONSHIPTOTAL-26DEC04SHUWHU-3",
-      "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "Sheffield United FC vs West Ham United FC - More Markets",
-      "startTs": 1796414400,
       "bt": "total",
       "n": 1
     },
@@ -589,6 +580,15 @@
       "n": 1
     },
     {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC04KICSOT-SOT",
+      "yesNo": "Yes",
+      "side": "Matias Soto",
+      "game": "Temuco: Nicolas Kicker vs Matias Soto",
+      "startTs": 1796413500,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO2",
       "yesNo": "Yes",
       "side": "Georgia Southern wins by over 1.5 points",
@@ -643,6 +643,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26DEC05WEBSDST-SDST17",
+      "yesNo": "No",
+      "side": "State +16.5",
+      "game": "San Diego State vs Boise State",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFGAME-26DEC05UNTUTSA-UNT",
       "yesNo": "Yes",
       "side": "North Texas",
@@ -653,7 +662,7 @@
     },
     {
       "ticker": "KXUCLGAME-26DEC08MUNRBL-RBL",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "RB Leipzig not to win",
       "game": "Manchester United vs RB Leipzig",
       "startTs": 1796760000,
@@ -680,7 +689,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
