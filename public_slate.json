@@ -1,6 +1,6 @@
 {
   "source": "whale",
-  "ts": 1796400547,
+  "ts": 1796400572,
   "updatedAt": "Fri Dec 4 \u00b7 8:09 AM PT",
   "picks": [
     {
@@ -176,6 +176,33 @@
     },
     {
       "ticker": "KXSERIEAGAME-26DEC05MONCOM-COM",
+      "yesNo": "No",
+      "side": "Como 1907 not to win",
+      "game": "Monza vs Como",
+      "startTs": 1796479200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEAGAME-26DEC05MONCOM-COM",
+      "yesNo": "Yes",
+      "side": "Como 1907 to win",
+      "game": "Monza vs Como",
+      "startTs": 1796479200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEASPREAD-26DEC05MONCOM-COM2",
+      "yesNo": "No",
+      "side": "Monza +1.5",
+      "game": "Monza vs Como",
+      "startTs": 1796479200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
       "yesNo": "Yes",
       "side": "Como 1907 not to win",
       "game": "Monza vs Como",
@@ -319,6 +346,15 @@
       "n": 1
     },
     {
+      "ticker": "KXLALIGAGAME-26DEC05VILRSO-VIL",
+      "yesNo": "No",
+      "side": "Villarreal CF not to win",
+      "game": "Villarreal vs Real Sociedad",
+      "startTs": 1796491800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
       "yesNo": "Yes",
       "side": "Texas Tech",
@@ -373,15 +409,6 @@
       "n": 1
     },
     {
-      "ticker": "KXITFMATCH-26DEC04BILMAL-BIL",
-      "yesNo": "Yes",
-      "side": "Ivan Biletic",
-      "game": "M15 Santa Cruz: Ivan Biletic vs Bastian Malla",
-      "startTs": 1796397004,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO2",
       "yesNo": "Yes",
       "side": "Georgia Southern wins by over 1.5 points",
@@ -391,20 +418,29 @@
       "n": 1
     },
     {
+      "ticker": "KXITFMATCH-26DEC04BILMAL-BIL",
+      "yesNo": "Yes",
+      "side": "Ivan Biletic",
+      "game": "M15 Santa Cruz: Ivan Biletic vs Bastian Malla",
+      "startTs": 1796397004,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXITFMATCH-26DEC04DEDBIN-DED",
+      "yesNo": "Yes",
+      "side": "Felipe De Dios",
+      "game": "M15 Santa Cruz: Felipe De Dios vs Victor Bini",
+      "startTs": 1796396968,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXDOTA2MAP-26DEC040930LEGNEM-2-LEG",
       "yesNo": "Yes",
       "side": "LEGION",
       "game": "Team Nemesis vs LEGION",
       "startTs": 1796394600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2MAP-26DEC041000SAWENVY-2-ENVY",
-      "yesNo": "Yes",
-      "side": "Envy",
-      "game": "Counter-Strike: Envy vs SAW",
-      "startTs": 1796396400,
       "bt": "moneyline",
       "n": 1
     },
@@ -422,6 +458,15 @@
       "yesNo": "Yes",
       "side": "Lunacy Team",
       "game": "Counter-Strike: Butterfly vs Lunacy Team",
+      "startTs": 1796396400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2MAP-26DEC041000SAWENVY-2-ENVY",
+      "yesNo": "Yes",
+      "side": "Envy",
+      "game": "Counter-Strike: Envy vs SAW",
       "startTs": 1796396400,
       "bt": "moneyline",
       "n": 1
