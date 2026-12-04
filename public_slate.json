@@ -1,8 +1,26 @@
 {
   "source": "whale",
-  "ts": 1796406996,
-  "updatedAt": "Fri Dec 4 \u00b7 9:56 AM PT",
+  "ts": 1796407302,
+  "updatedAt": "Fri Dec 4 \u00b7 10:01 AM PT",
   "picks": [
+    {
+      "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
+      "yesNo": "Yes",
+      "side": "Hawks",
+      "game": "Atlanta Hawks vs Philadelphia 76ers",
+      "startTs": 1796428800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC04PHIATL-227",
+      "yesNo": "No",
+      "side": "Under 226.5",
+      "game": "Atlanta Hawks vs Philadelphia 76ers",
+      "startTs": 1796428800,
+      "bt": "total",
+      "n": 1
+    },
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
@@ -29,24 +47,6 @@
       "startTs": 1796407200,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
-      "yesNo": "Yes",
-      "side": "Hawks",
-      "game": "Atlanta Hawks vs Philadelphia 76ers",
-      "startTs": 1796428800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC04PHIATL-227",
-      "yesNo": "No",
-      "side": "Under 226.5",
-      "game": "Atlanta Hawks vs Philadelphia 76ers",
-      "startTs": 1796428800,
-      "bt": "total",
-      "n": 1
     },
     {
       "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
@@ -353,15 +353,6 @@
       "startTs": 1796500800,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXDOTA2GAME-26DEC040930OGLIQUID-LIQUID",
-      "yesNo": "Yes",
-      "side": "Team Liquid",
-      "game": "Team Liquid vs OG",
-      "startTs": 1796394600,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXNHLTOTAL-26DEC04BUFVAN-7",
