@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796414479,
-  "updatedAt": "Fri Dec 4 \u00b7 12:01 PM PT",
+  "ts": 1796414763,
+  "updatedAt": "Fri Dec 4 \u00b7 12:06 PM PT",
   "picks": [
     {
       "ticker": "KXSERIEAGAME-26DEC04BFCROM-ROM",
@@ -28,6 +28,33 @@
       "game": "Atlanta Hawks vs Philadelphia 76ers",
       "startTs": 1796428800,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
+      "yesNo": "Yes",
+      "side": "Paris Saint-Germain FC to win",
+      "game": "Paris FC vs Le Mans",
+      "startTs": 1796413500,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
+      "yesNo": "Yes",
+      "side": "Paris Saint-Germain FC not to win",
+      "game": "Paris FC vs Le Mans",
+      "startTs": 1796413500,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGUE1GAME-26DEC04TFCPSG-TFC",
+      "yesNo": "Yes",
+      "side": "Toulouse FC not to win",
+      "game": "Paris FC vs Le Mans",
+      "startTs": 1796413500,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -109,33 +136,6 @@
       "game": "New Orleans Saints vs Green Bay Packers",
       "startTs": 1796580000,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
-      "yesNo": "Yes",
-      "side": "Paris Saint-Germain FC to win",
-      "game": "Paris FC vs Le Mans",
-      "startTs": 1796413500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
-      "yesNo": "Yes",
-      "side": "Paris Saint-Germain FC not to win",
-      "game": "Paris FC vs Le Mans",
-      "startTs": 1796413500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGUE1GAME-26DEC04TFCPSG-TFC",
-      "yesNo": "Yes",
-      "side": "Toulouse FC not to win",
-      "game": "Paris FC vs Le Mans",
-      "startTs": 1796413500,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -409,15 +409,6 @@
       "n": 1
     },
     {
-      "ticker": "KXWTACHALLENGERMATCH-26DEC04KARBUR-KAR",
-      "yesNo": "Yes",
-      "side": "Sonay Kartal",
-      "game": "Clara Burel vs Sonay Kartal",
-      "startTs": 1796406000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXNFLGAME-26DEC06LACTB-TB",
       "yesNo": "Yes",
       "side": "Buccaneers",
@@ -443,6 +434,15 @@
       "startTs": 1796500800,
       "bt": "moneyline",
       "n": 1
+    },
+    {
+      "ticker": "KXDOTA2GAME-26DEC041300FROTT-TT",
+      "yesNo": "Yes",
+      "side": "Team Tidebound",
+      "game": "Team Tidebound vs Froglings",
+      "startTs": 1796407200,
+      "bt": "moneyline",
+      "n": 2
     },
     {
       "ticker": "KXNHLTOTAL-26DEC04BUFVAN-7",
@@ -577,15 +577,6 @@
       "game": "Pittsburgh Steelers vs Houston Texans",
       "startTs": 1796606400,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2GAME-26DEC041300FROTT-TT",
-      "yesNo": "Yes",
-      "side": "Team Tidebound",
-      "game": "Team Tidebound vs Froglings",
-      "startTs": 1796407200,
-      "bt": "moneyline",
       "n": 1
     },
     {
