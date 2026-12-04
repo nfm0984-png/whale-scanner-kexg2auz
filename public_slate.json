@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796428456,
-  "updatedAt": "Fri Dec 4 \u00b7 3:54 PM PT",
+  "ts": 1796428768,
+  "updatedAt": "Fri Dec 4 \u00b7 3:59 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
@@ -11,6 +11,15 @@
       "startTs": 1796428800,
       "bt": "moneyline",
       "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC04PHIATL-PHI2",
+      "yesNo": "No",
+      "side": "Hawks +1.5",
+      "game": "Atlanta Hawks vs Philadelphia 76ers",
+      "startTs": 1796428800,
+      "bt": "spread",
+      "n": 2
     },
     {
       "ticker": "KXNBASPREAD-26DEC04PHIATL-ATL2",
@@ -55,6 +64,24 @@
       "game": "Dallas Mavericks vs San Antonio Spurs",
       "startTs": 1796437800,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06CINCLE-CIN",
+      "yesNo": "Yes",
+      "side": "Bengals",
+      "game": "Cleveland Browns vs Cincinnati Bengals",
+      "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26DEC06CINCLE-43",
+      "yesNo": "No",
+      "side": "Under 42.5",
+      "game": "Cleveland Browns vs Cincinnati Bengals",
+      "startTs": 1796580000,
+      "bt": "total",
       "n": 1
     },
     {
@@ -148,24 +175,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26DEC06CINCLE-CIN",
-      "yesNo": "Yes",
-      "side": "Bengals",
-      "game": "Cleveland Browns vs Cincinnati Bengals",
-      "startTs": 1796580000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26DEC06CINCLE-43",
-      "yesNo": "No",
-      "side": "Under 42.5",
-      "game": "Cleveland Browns vs Cincinnati Bengals",
-      "startTs": 1796580000,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXUFCFIGHT-26DEC05RILSAN-SAN",
       "yesNo": "Yes",
       "side": "Gabriel Santos",
@@ -184,26 +193,8 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-LIB",
-      "yesNo": "Yes",
-      "side": "Liberty",
-      "game": "Liberty Flames vs Jacksonville State Gamecocks",
-      "startTs": 1796425200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB14",
-      "yesNo": "No",
-      "side": "Jacksonville State Gamecocks +13.5",
-      "game": "Liberty Flames vs Jacksonville State Gamecocks",
-      "startTs": 1796425200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -337,8 +328,17 @@
       "n": 1
     },
     {
-      "ticker": "KXSERIEAGAME-26DEC06ACMPAR-ACM",
+      "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-LIB",
       "yesNo": "Yes",
+      "side": "Liberty",
+      "game": "Liberty Flames vs Jacksonville State Gamecocks",
+      "startTs": 1796425200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEAGAME-26DEC06ACMPAR-ACM",
+      "yesNo": "No",
       "side": "AC Milan not to win",
       "game": "AC Milan vs Parma",
       "startTs": 1796586300,
@@ -568,15 +568,6 @@
       "game": "FC Andorra vs Real Oviedo",
       "startTs": 1796491800,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGUE1GAME-26DEC05ASMANG-ANG",
-      "yesNo": "Yes",
-      "side": "Angers SCO not to win",
-      "game": "AS Monaco FC vs Angers SCO",
-      "startTs": 1796499900,
-      "bt": "moneyline",
       "n": 1
     },
     {
