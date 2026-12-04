@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796411693,
-  "updatedAt": "Fri Dec 4 \u00b7 11:14 AM PT",
+  "ts": 1796411878,
+  "updatedAt": "Fri Dec 4 \u00b7 11:17 AM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
@@ -256,15 +256,6 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC041300APOGEEB8-APOGEE",
-      "yesNo": "Yes",
-      "side": "Betclic Apogee Esports",
-      "game": "Counter-Strike: B8 vs Betclic Apogee Esports",
-      "startTs": 1796407200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXSERIEAGAME-26DEC06ACMPAR-ACM",
       "yesNo": "Yes",
       "side": "AC Milan not to win",
@@ -319,42 +310,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
-      "yesNo": "Yes",
-      "side": "Texas Tech",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
-      "yesNo": "Yes",
-      "side": "Utah",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
-      "yesNo": "Yes",
-      "side": "Utah wins by over 2.5 points",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-62",
-      "yesNo": "No",
-      "side": "Under 61.5",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLGAME-26DEC06BUFNE-BUF",
       "yesNo": "Yes",
       "side": "Bills",
@@ -400,6 +355,33 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
+      "yesNo": "Yes",
+      "side": "Texas Tech",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
+      "yesNo": "Yes",
+      "side": "Utah",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
+      "yesNo": "Yes",
+      "side": "Utah wins by over 2.5 points",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLGAME-26DEC06LACTB-TB",
       "yesNo": "Yes",
       "side": "Buccaneers",
@@ -425,6 +407,15 @@
       "startTs": 1796500800,
       "bt": "moneyline",
       "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC041300FROTT-2-TT",
+      "yesNo": "Yes",
+      "side": "Team Tidebound",
+      "game": "Team Tidebound vs Froglings",
+      "startTs": 1796407200,
+      "bt": "moneyline",
+      "n": 2
     },
     {
       "ticker": "KXNHLTOTAL-26DEC04BUFVAN-7",
@@ -472,6 +463,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-62",
+      "yesNo": "No",
+      "side": "Under 61.5",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
       "yesNo": "No",
       "side": "Buffalo Bulls +7.5",
@@ -504,15 +504,6 @@
       "side": "Franco Agamenone",
       "game": "Bogota 2: Valerio Aboian vs Franco Agamenone",
       "startTs": 1796406900,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXBUNDESLIGA2GAME-26DEC04ARMSGD-TIE",
-      "yesNo": "Yes",
-      "side": "DRAW",
-      "game": "DSC Arminia Bielefeld vs SG Dynamo Dresden",
-      "startTs": 1796405400,
       "bt": "moneyline",
       "n": 1
     },
@@ -567,15 +558,6 @@
       "side": "West Ham United FC to win",
       "game": "Sheffield United FC vs West Ham United FC",
       "startTs": 1796414400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC041300FROTT-2-TT",
-      "yesNo": "Yes",
-      "side": "Team Tidebound",
-      "game": "Team Tidebound vs Froglings",
-      "startTs": 1796407200,
       "bt": "moneyline",
       "n": 1
     },
