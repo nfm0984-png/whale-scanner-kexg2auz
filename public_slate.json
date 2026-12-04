@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796398448,
-  "updatedAt": "Fri Dec 4 \u00b7 7:34 AM PT",
+  "ts": 1796398742,
+  "updatedAt": "Fri Dec 4 \u00b7 7:39 AM PT",
   "picks": [
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -94,24 +94,6 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC040930OGLIQUID-1-OG",
-      "yesNo": "Yes",
-      "side": "OG",
-      "game": "Team Liquid vs OG",
-      "startTs": 1796394600,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXDOTA2GAME-26DEC040930OGLIQUID-LIQUID",
-      "yesNo": "Yes",
-      "side": "Team Liquid",
-      "game": "Team Liquid vs OG",
-      "startTs": 1796394600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLGAME-26DEC06GBNO-GB",
       "yesNo": "Yes",
       "side": "Packers",
@@ -193,8 +175,17 @@
       "n": 1
     },
     {
+      "ticker": "KXDOTA2MAP-26DEC040930OGLIQUID-1-OG",
+      "yesNo": "Yes",
+      "side": "OG",
+      "game": "Team Liquid vs OG",
+      "startTs": 1796394600,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -253,15 +244,6 @@
       "game": "New England Patriots vs Buffalo Bills",
       "startTs": 1796592300,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC040930GLPLAT-1-GL",
-      "yesNo": "Yes",
-      "side": "GamerLegion",
-      "game": "PlayTime vs GamerLegion",
-      "startTs": 1796394600,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -369,6 +351,15 @@
       "side": "Ivan Biletic",
       "game": "M15 Santa Cruz: Ivan Biletic vs Bastian Malla",
       "startTs": 1796397004,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXITFMATCH-26DEC04DLIFIG-FIG",
+      "yesNo": "Yes",
+      "side": "Maximilian Figl",
+      "game": "M25 Punta Cana: Yassine Dlimi vs Maximilian Figl",
+      "startTs": 1796397221,
       "bt": "moneyline",
       "n": 1
     },
