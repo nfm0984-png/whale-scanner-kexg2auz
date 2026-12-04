@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796350260,
-  "updatedAt": "Thu Dec 3 \u00b7 6:11 PM PT",
+  "ts": 1796350562,
+  "updatedAt": "Thu Dec 3 \u00b7 6:16 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-KC",
@@ -58,24 +58,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC03CLECHI-CHI",
-      "yesNo": "Yes",
-      "side": "Bulls",
-      "game": "Chicago Bulls vs Cleveland Cavaliers",
-      "startTs": 1796346000,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC03CLECHI-CLE5",
-      "yesNo": "No",
-      "side": "Bulls +4.5",
-      "game": "Chicago Bulls vs Cleveland Cavaliers",
-      "startTs": 1796346000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNBAGAME-26DEC03WASMIA-WAS",
       "yesNo": "Yes",
       "side": "Wizards",
@@ -90,6 +72,24 @@
       "side": "Miami wins by over 10.5 points",
       "game": "Miami Heat vs Washington Wizards",
       "startTs": 1796344200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC03CLECHI-CHI",
+      "yesNo": "Yes",
+      "side": "Bulls",
+      "game": "Chicago Bulls vs Cleveland Cavaliers",
+      "startTs": 1796346000,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC03CLECHI-CLE5",
+      "yesNo": "No",
+      "side": "Bulls +4.5",
+      "game": "Chicago Bulls vs Cleveland Cavaliers",
+      "startTs": 1796346000,
       "bt": "spread",
       "n": 1
     },
@@ -139,12 +139,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNHLTOTAL-26DEC03NJOTT-6",
-      "yesNo": "No",
-      "side": "Under 5.5",
-      "game": "Ottawa Senators vs New Jersey Devils",
+      "ticker": "KXNHLGAME-26DEC03CBJCAR-CAR",
+      "yesNo": "Yes",
+      "side": "Hurricanes",
+      "game": "Carolina Hurricanes vs Columbus Blue Jackets",
       "startTs": 1796342400,
-      "bt": "total",
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -247,6 +247,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNHLTOTAL-26DEC03NJOTT-6",
+      "yesNo": "No",
+      "side": "Under 5.5",
+      "game": "Ottawa Senators vs New Jersey Devils",
+      "startTs": 1796342400,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXUFCFIGHT-26DEC05MGIAMO-MGI",
       "yesNo": "Yes",
       "side": "Ian Machado Garry (Welterweight, Main Card)",
@@ -284,7 +293,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05BOUHUL-BOU",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "AFC Bournemouth not to win",
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
