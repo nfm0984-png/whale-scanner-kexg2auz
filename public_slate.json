@@ -1,12 +1,39 @@
 {
   "source": "whale",
-  "ts": 1796364863,
-  "updatedAt": "Thu Dec 3 \u00b7 10:14 PM PT",
+  "ts": 1796366076,
+  "updatedAt": "Thu Dec 3 \u00b7 10:34 PM PT",
   "picks": [
+    {
+      "ticker": "KXCS2GAME-26DEC040400NEMIMOUZ-MOUZ",
+      "yesNo": "Yes",
+      "side": "MOUZ",
+      "game": "Counter-Strike: MOUZ vs Nemiga",
+      "startTs": 1796374800,
+      "bt": "moneyline",
+      "n": 4
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC040400NEMIMOUZ-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: MOUZ vs Nemiga",
+      "startTs": 1796374800,
+      "bt": "moneyline",
+      "n": 1
+    },
     {
       "ticker": "KXCS2GAME-26DEC040130LGCG2-G2",
       "yesNo": "Yes",
       "side": "G2",
+      "game": "Counter-Strike: G2 vs Legacy",
+      "startTs": 1796365800,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC040130LGCG2-LGC",
+      "yesNo": "Yes",
+      "side": "Legacy",
       "game": "Counter-Strike: G2 vs Legacy",
       "startTs": 1796365800,
       "bt": "moneyline",
@@ -22,30 +49,12 @@
       "n": 3
     },
     {
-      "ticker": "KXCS2GAME-26DEC040400NEMIMOUZ-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: MOUZ vs Nemiga",
-      "startTs": 1796374800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26DEC040130NIPFAL-NIP",
       "yesNo": "Yes",
       "side": "NIP",
       "game": "Counter-Strike: Team Falcons vs NIP",
       "startTs": 1796365800,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC06GBNO-GB6",
-      "yesNo": "No",
-      "side": "Saints +5.5",
-      "game": "New Orleans Saints vs Green Bay Packers",
-      "startTs": 1796580000,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -112,6 +121,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLSPREAD-26DEC06GBNO-GB6",
+      "yesNo": "No",
+      "side": "Saints +5.5",
+      "game": "New Orleans Saints vs Green Bay Packers",
+      "startTs": 1796580000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC040130VITNAVI-VIT",
       "yesNo": "Yes",
       "side": "Vitality",
@@ -121,12 +139,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
-      "yesNo": "No",
-      "side": "Buffalo Bulls +7.5",
-      "game": "Buffalo Bulls vs Toledo Rockets",
-      "startTs": 1796490000,
-      "bt": "spread",
+      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-MGI",
+      "yesNo": "Yes",
+      "side": "Ian Machado Garry (Welterweight, Main Card)",
+      "game": "Yaroslav Amosov vs Ian Machado Garry",
+      "startTs": 1796493600,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -172,6 +190,15 @@
       "game": "Utah Utes vs Texas Tech Red Raiders",
       "startTs": 1796432400,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
+      "yesNo": "No",
+      "side": "Buffalo Bulls +7.5",
+      "game": "Buffalo Bulls vs Toledo Rockets",
+      "startTs": 1796490000,
+      "bt": "spread",
       "n": 1
     },
     {
