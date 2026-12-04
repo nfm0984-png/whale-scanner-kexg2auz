@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796399949,
-  "updatedAt": "Fri Dec 4 \u00b7 7:59 AM PT",
+  "ts": 1796400243,
+  "updatedAt": "Fri Dec 4 \u00b7 8:04 AM PT",
   "picks": [
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -11,24 +11,6 @@
       "startTs": 1796490000,
       "bt": "moneyline",
       "n": 3
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC040930LEGNEM-2-NEM",
-      "yesNo": "Yes",
-      "side": "Team Nemesis",
-      "game": "Team Nemesis vs LEGION",
-      "startTs": 1796394600,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC040930LEGNEM-2-LEG",
-      "yesNo": "Yes",
-      "side": "LEGION",
-      "game": "Team Nemesis vs LEGION",
-      "startTs": 1796394600,
-      "bt": "moneyline",
-      "n": 1
     },
     {
       "ticker": "KXCS2GAME-26DEC041300APOGEEB8-APOGEE",
@@ -319,6 +301,15 @@
       "n": 1
     },
     {
+      "ticker": "KXLIGUE1GAME-26DEC05ASMANG-ANG",
+      "yesNo": "Yes",
+      "side": "Angers SCO not to win",
+      "game": "AS Monaco FC vs Angers SCO",
+      "startTs": 1796499900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXLALIGAGAME-26DEC05VILRSO-VIL",
       "yesNo": "Yes",
       "side": "Villarreal CF not to win",
@@ -400,11 +391,20 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2MAP-26DEC040900SAWYJS-2-JS",
+      "ticker": "KXDOTA2MAP-26DEC040930LEGNEM-2-LEG",
       "yesNo": "Yes",
-      "side": "Johnny Speeds",
-      "game": "Counter-Strike: Johnny Speeds vs SAW Youngsters",
-      "startTs": 1796392800,
+      "side": "LEGION",
+      "game": "Team Nemesis vs LEGION",
+      "startTs": 1796394600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2MAP-26DEC041000SAWENVY-2-ENVY",
+      "yesNo": "Yes",
+      "side": "Envy",
+      "game": "Counter-Strike: Envy vs SAW",
+      "startTs": 1796396400,
       "bt": "moneyline",
       "n": 1
     },
