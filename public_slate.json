@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796404481,
-  "updatedAt": "Fri Dec 4 \u00b7 9:14 AM PT",
+  "ts": 1796404786,
+  "updatedAt": "Fri Dec 4 \u00b7 9:19 AM PT",
   "picks": [
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -56,6 +56,33 @@
       "startTs": 1796499900,
       "bt": "total",
       "n": 1
+    },
+    {
+      "ticker": "KXDOTA2GAME-26DEC040930OGLIQUID-OG",
+      "yesNo": "Yes",
+      "side": "OG",
+      "game": "Team Liquid vs OG",
+      "startTs": 1796394600,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXDOTA2GAME-26DEC040930OGLIQUID-LIQUID",
+      "yesNo": "Yes",
+      "side": "Team Liquid",
+      "game": "Team Liquid vs OG",
+      "startTs": 1796394600,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC041000SAWENVY-ENVY",
+      "yesNo": "Yes",
+      "side": "Envy",
+      "game": "Counter-Strike: Envy vs SAW",
+      "startTs": 1796396400,
+      "bt": "moneyline",
+      "n": 4
     },
     {
       "ticker": "KXNFLGAME-26DEC06GBNO-GB",
@@ -128,15 +155,6 @@
       "startTs": 1796592300,
       "bt": "total",
       "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC041000SAWENVY-ENVY",
-      "yesNo": "Yes",
-      "side": "Envy",
-      "game": "Counter-Strike: Envy vs SAW",
-      "startTs": 1796396400,
-      "bt": "moneyline",
-      "n": 3
     },
     {
       "ticker": "KXNHLGAME-26DEC04SEAANA-SEA",
@@ -319,15 +337,6 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2GAME-26DEC040930OGLIQUID-LIQUID",
-      "yesNo": "Yes",
-      "side": "Team Liquid",
-      "game": "Team Liquid vs OG",
-      "startTs": 1796394600,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXLALIGAGAME-26DEC05BARRCC-BAR",
       "yesNo": "Yes",
       "side": "FC Barcelona to win",
@@ -463,6 +472,24 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2MAP-26DEC041000SAWENVY-2-ENVY",
+      "yesNo": "Yes",
+      "side": "Envy",
+      "game": "Counter-Strike: Envy vs SAW",
+      "startTs": 1796396400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC041300JSHT-HT",
+      "yesNo": "Yes",
+      "side": "Hype Tech",
+      "game": "Counter-Strike: Hype Tech vs Johnny Speeds",
+      "startTs": 1796407200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC041700SHINBAR-SHIN",
       "yesNo": "Yes",
       "side": "ShindeN",
@@ -472,8 +499,17 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLSPREAD-26DEC06HOUPIT-HOU4",
+      "yesNo": "Yes",
+      "side": "Houston wins by over 3.5 points",
+      "game": "Pittsburgh Steelers vs Houston Texans",
+      "startTs": 1796606400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
