@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796359887,
-  "updatedAt": "Thu Dec 3 \u00b7 8:51 PM PT",
+  "ts": 1796362787,
+  "updatedAt": "Thu Dec 3 \u00b7 9:39 PM PT",
   "picks": [
     {
       "ticker": "KXCS2GAME-26DEC040130LGCG2-G2",
@@ -13,30 +13,30 @@
       "n": 2
     },
     {
-      "ticker": "KXCS2MAP-26DEC040130LGCG2-1-G2",
+      "ticker": "KXCS2MAP-26DEC040130LGCG2-2-LGC",
       "yesNo": "Yes",
-      "side": "G2",
+      "side": "Legacy",
       "game": "Counter-Strike: G2 vs Legacy",
       "startTs": 1796365800,
       "bt": "moneyline",
       "n": 2
     },
     {
-      "ticker": "KXNBASPREAD-26DEC03UTAPOR-POR11",
-      "yesNo": "No",
-      "side": "Jazz +10.5",
-      "game": "Portland Trail Blazers vs Utah Jazz",
-      "startTs": 1796353200,
-      "bt": "spread",
-      "n": 1
+      "ticker": "KXCS2MAP-26DEC040400NEMIMOUZ-2-MOUZ",
+      "yesNo": "Yes",
+      "side": "MOUZ",
+      "game": "Counter-Strike: MOUZ vs Nemiga",
+      "startTs": 1796374800,
+      "bt": "moneyline",
+      "n": 2
     },
     {
-      "ticker": "KXNBATOTAL-26DEC03UTAPOR-221",
-      "yesNo": "No",
-      "side": "Under 220.5",
-      "game": "Portland Trail Blazers vs Utah Jazz",
-      "startTs": 1796353200,
-      "bt": "total",
+      "ticker": "KXCS2GAME-26DEC040400NEMIMOUZ-MOUZ",
+      "yesNo": "Yes",
+      "side": "MOUZ",
+      "game": "Counter-Strike: MOUZ vs Nemiga",
+      "startTs": 1796374800,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -49,21 +49,21 @@
       "n": 3
     },
     {
+      "ticker": "KXCS2GAME-26DEC040130NIPFAL-NIP",
+      "yesNo": "Yes",
+      "side": "NIP",
+      "game": "Counter-Strike: Team Falcons vs NIP",
+      "startTs": 1796365800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLSPREAD-26DEC06GBNO-GB6",
       "yesNo": "No",
       "side": "Saints +5.5",
       "game": "New Orleans Saints vs Green Bay Packers",
       "startTs": 1796580000,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
-      "yesNo": "Yes",
-      "side": "Jaguars",
-      "game": "Chicago Bears vs Jacksonville Jaguars",
-      "startTs": 1796580000,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -85,6 +85,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2MAP-26DEC040130LGCG2-1-G2",
+      "yesNo": "Yes",
+      "side": "G2",
+      "game": "Counter-Strike: G2 vs Legacy",
+      "startTs": 1796365800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
       "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB14",
       "yesNo": "No",
       "side": "Jacksonville State Gamecocks +13.5",
@@ -95,7 +104,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -149,7 +158,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05BOUHUL-BOU",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "AFC Bournemouth not to win",
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
@@ -193,11 +202,29 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC040400SNGFNC-SNG",
+      "yesNo": "Yes",
+      "side": "Sangal",
+      "game": "Counter-Strike: fnatic vs Sangal",
+      "startTs": 1796374800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC040630BBAST-AST",
       "yesNo": "Yes",
       "side": "Astralis",
       "game": "Counter-Strike: Astralis vs BB Team",
       "startTs": 1796383800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
+      "yesNo": "Yes",
+      "side": "Jaguars",
+      "game": "Chicago Bears vs Jacksonville Jaguars",
+      "startTs": 1796580000,
       "bt": "moneyline",
       "n": 1
     },
@@ -208,15 +235,6 @@
       "game": "New England Patriots vs Buffalo Bills",
       "startTs": 1796592300,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGAMXGAME-26DEC03MONCDG-TIE",
-      "yesNo": "No",
-      "side": "NO DRAW",
-      "game": "CF Monterrey vs CD Guadalajara",
-      "startTs": 1796353200,
-      "bt": "moneyline",
       "n": 1
     },
     {
