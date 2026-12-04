@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796414763,
-  "updatedAt": "Fri Dec 4 \u00b7 12:06 PM PT",
+  "ts": 1796415071,
+  "updatedAt": "Fri Dec 4 \u00b7 12:11 PM PT",
   "picks": [
     {
       "ticker": "KXSERIEAGAME-26DEC04BFCROM-ROM",
@@ -11,6 +11,24 @@
       "startTs": 1796413500,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXDOTA2GAME-26DEC041300RESIC-IC",
+      "yesNo": "Yes",
+      "side": "Inner Circle",
+      "game": "Inner Circle vs Team Resilience",
+      "startTs": 1796407200,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXDOTA2GAME-26DEC041300RESIC-RES",
+      "yesNo": "Yes",
+      "side": "Team Resilience",
+      "game": "Inner Circle vs Team Resilience",
+      "startTs": 1796407200,
+      "bt": "moneyline",
+      "n": 3
     },
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
@@ -28,33 +46,6 @@
       "game": "Atlanta Hawks vs Philadelphia 76ers",
       "startTs": 1796428800,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
-      "yesNo": "Yes",
-      "side": "Paris Saint-Germain FC to win",
-      "game": "Paris FC vs Le Mans",
-      "startTs": 1796413500,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
-      "yesNo": "Yes",
-      "side": "Paris Saint-Germain FC not to win",
-      "game": "Paris FC vs Le Mans",
-      "startTs": 1796413500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGUE1GAME-26DEC04TFCPSG-TFC",
-      "yesNo": "Yes",
-      "side": "Toulouse FC not to win",
-      "game": "Paris FC vs Le Mans",
-      "startTs": 1796413500,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -82,24 +73,6 @@
       "game": "Dallas Mavericks vs San Antonio Spurs",
       "startTs": 1796437800,
       "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC04SHUWHU-WHU",
-      "yesNo": "Yes",
-      "side": "West Ham United FC to win",
-      "game": "Sheffield United FC vs West Ham United FC - More Markets",
-      "startTs": 1796414400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEFLCHAMPIONSHIPTOTAL-26DEC04SHUWHU-3",
-      "yesNo": "No",
-      "side": "Under 2.5",
-      "game": "Sheffield United FC vs West Ham United FC - More Markets",
-      "startTs": 1796414400,
-      "bt": "total",
       "n": 2
     },
     {
@@ -302,7 +275,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -571,6 +544,15 @@
       "n": 1
     },
     {
+      "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC04SHUWHU-WHU",
+      "yesNo": "Yes",
+      "side": "West Ham United FC to win",
+      "game": "Sheffield United FC vs West Ham United FC",
+      "startTs": 1796414400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLSPREAD-26DEC06HOUPIT-HOU4",
       "yesNo": "Yes",
       "side": "Houston wins by over 3.5 points",
@@ -581,7 +563,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
