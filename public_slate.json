@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796410192,
-  "updatedAt": "Fri Dec 4 \u00b7 10:49 AM PT",
+  "ts": 1796410502,
+  "updatedAt": "Fri Dec 4 \u00b7 10:55 AM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
@@ -20,6 +20,15 @@
       "startTs": 1796428800,
       "bt": "total",
       "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC041300PARITY-1-PARI",
+      "yesNo": "Yes",
+      "side": "PARIVISION",
+      "game": "Team Yandex vs PARIVISION",
+      "startTs": 1796407200,
+      "bt": "moneyline",
+      "n": 4
     },
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -148,6 +157,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLSPREAD-26DEC06DETATL-DET3",
+      "yesNo": "No",
+      "side": "Falcons +2.5",
+      "game": "Atlanta Falcons vs Detroit Lions",
+      "startTs": 1796580000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLTOTAL-26DEC06CARMIN-47",
       "yesNo": "Yes",
       "side": "Over 46.5",
@@ -162,33 +180,6 @@
       "side": "Islanders",
       "game": "New York Islanders vs San Jose Sharks",
       "startTs": 1796428800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXSUPERLIGGAME-26DEC04GALRIZ-GAL",
-      "yesNo": "Yes",
-      "side": "Galatasaray SK to win",
-      "game": "Galatasaray SK vs \u00c7aykur Rizespor",
-      "startTs": 1796403600,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC06DETATL-DET3",
-      "yesNo": "No",
-      "side": "Falcons +2.5",
-      "game": "Atlanta Falcons vs Detroit Lions",
-      "startTs": 1796580000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC041300PARITY-1-TY",
-      "yesNo": "Yes",
-      "side": "Team Yandex",
-      "game": "Team Yandex vs PARIVISION",
-      "startTs": 1796407200,
       "bt": "moneyline",
       "n": 1
     },
@@ -409,15 +400,6 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC041300LGDYES-1-YES",
-      "yesNo": "Yes",
-      "side": "Yellow Submarine",
-      "game": "Yellow Submarine vs LGD Gaming",
-      "startTs": 1796407200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLGAME-26DEC06LACTB-TB",
       "yesNo": "Yes",
       "side": "Buccaneers",
@@ -505,15 +487,6 @@
       "game": "Buffalo Bulls vs Toledo Rockets",
       "startTs": 1796490000,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXSAUDIPLGAME-26DEC04ALNQAD-ALN",
-      "yesNo": "Yes",
-      "side": "Al Nassr Saudi Club to win",
-      "game": "Al Nassr vs Al Qadsiah",
-      "startTs": 1796405400,
-      "bt": "moneyline",
       "n": 1
     },
     {
