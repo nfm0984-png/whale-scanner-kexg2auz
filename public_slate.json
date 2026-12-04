@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796349953,
-  "updatedAt": "Thu Dec 3 \u00b7 6:05 PM PT",
+  "ts": 1796350260,
+  "updatedAt": "Thu Dec 3 \u00b7 6:11 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-KC",
@@ -22,18 +22,18 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLTOTAL-26DEC03KCLAR-33",
+      "ticker": "KXNFLTOTAL-26DEC03KCLAR-39",
       "yesNo": "No",
-      "side": "Under 32.5",
+      "side": "Under 38.5",
       "game": "Los Angeles Rams vs Kansas City Chiefs",
       "startTs": 1796346900,
       "bt": "total",
       "n": 1
     },
     {
-      "ticker": "KXNFLTOTAL-26DEC03KCLAR-39",
+      "ticker": "KXNFLTOTAL-26DEC03KCLAR-33",
       "yesNo": "No",
-      "side": "Under 38.5",
+      "side": "Under 32.5",
       "game": "Los Angeles Rams vs Kansas City Chiefs",
       "startTs": 1796346900,
       "bt": "total",
@@ -58,24 +58,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLTD-26DEC03KCLAR-LARBCORUM24-2",
-      "yesNo": "No",
-      "side": "Blake Corum under 2 touchdowns",
-      "game": "Los Angeles Rams vs Kansas City Chiefs",
-      "startTs": 1796346900,
-      "bt": "prop",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC03CLECHI-CLE",
-      "yesNo": "Yes",
-      "side": "Cavaliers",
-      "game": "Chicago Bulls vs Cleveland Cavaliers",
-      "startTs": 1796346000,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
       "ticker": "KXNBAGAME-26DEC03CLECHI-CHI",
       "yesNo": "Yes",
       "side": "Bulls",
@@ -94,13 +76,13 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
+      "ticker": "KXNBAGAME-26DEC03WASMIA-WAS",
       "yesNo": "Yes",
-      "side": "Wake Forest",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
+      "side": "Wizards",
+      "game": "Miami Heat vs Washington Wizards",
+      "startTs": 1796344200,
       "bt": "moneyline",
-      "n": 3
+      "n": 1
     },
     {
       "ticker": "KXNBASPREAD-26DEC03WASMIA-MIA11",
@@ -110,6 +92,15 @@
       "startTs": 1796344200,
       "bt": "spread",
       "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
+      "yesNo": "Yes",
+      "side": "Wake Forest",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
+      "bt": "moneyline",
+      "n": 3
     },
     {
       "ticker": "KXNBAGAME-26DEC03UTAPOR-UTA",
@@ -148,12 +139,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNHLGAME-26DEC03CBJCAR-CAR",
-      "yesNo": "Yes",
-      "side": "Hurricanes",
-      "game": "Carolina Hurricanes vs Columbus Blue Jackets",
+      "ticker": "KXNHLTOTAL-26DEC03NJOTT-6",
+      "yesNo": "No",
+      "side": "Under 5.5",
+      "game": "Ottawa Senators vs New Jersey Devils",
       "startTs": 1796342400,
-      "bt": "moneyline",
+      "bt": "total",
       "n": 1
     },
     {
@@ -293,7 +284,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05BOUHUL-BOU",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "AFC Bournemouth not to win",
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
@@ -351,15 +342,6 @@
       "side": "Astralis",
       "game": "Counter-Strike: Astralis vs BB Team",
       "startTs": 1796383800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAMBGAME-26DEC03JMUELON-JMU",
-      "yesNo": "Yes",
-      "side": "James Madison Dukes",
-      "game": "Elon Phoenix vs James Madison Dukes",
-      "startTs": 1796342400,
       "bt": "moneyline",
       "n": 1
     },
