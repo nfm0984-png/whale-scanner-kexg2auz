@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796341512,
-  "updatedAt": "Thu Dec 3 \u00b7 3:45 PM PT",
+  "ts": 1796343394,
+  "updatedAt": "Thu Dec 3 \u00b7 4:16 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
@@ -23,8 +23,8 @@
     },
     {
       "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2",
-      "yesNo": "Yes",
-      "side": "Kansas City wins by over 1.5 points",
+      "yesNo": "No",
+      "side": "Rams +1.5",
       "game": "Los Angeles Rams vs Kansas City Chiefs",
       "startTs": 1796346900,
       "bt": "spread",
@@ -32,8 +32,8 @@
     },
     {
       "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2",
-      "yesNo": "No",
-      "side": "Rams +1.5",
+      "yesNo": "Yes",
+      "side": "Kansas City wins by over 1.5 points",
       "game": "Los Angeles Rams vs Kansas City Chiefs",
       "startTs": 1796346900,
       "bt": "spread",
@@ -73,7 +73,7 @@
       "game": "Chicago Bulls vs Cleveland Cavaliers",
       "startTs": 1796346000,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXNBAGAME-26DEC03CLECHI-CHI",
@@ -137,15 +137,6 @@
       "startTs": 1796344200,
       "bt": "spread",
       "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC031700REDAPAIN-PAIN",
-      "yesNo": "Yes",
-      "side": "paiN",
-      "game": "Counter-Strike: paiN vs RED Canids Academy",
-      "startTs": 1796335200,
-      "bt": "moneyline",
-      "n": 3
     },
     {
       "ticker": "KXCS2GAME-26DEC040400NEMIMOUZ-MOUZ",
@@ -229,6 +220,15 @@
       "n": 1
     },
     {
+      "ticker": "KXLIGUE1GAME-26DEC05ASMANG-ANG",
+      "yesNo": "Yes",
+      "side": "Angers SCO not to win",
+      "game": "AS Monaco FC vs Angers SCO",
+      "startTs": 1796499900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
       "yesNo": "Yes",
       "side": "Texas Tech",
@@ -252,6 +252,15 @@
       "side": "Astralis",
       "game": "Counter-Strike: Astralis vs BB Team",
       "startTs": 1796383800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAMBGAME-26DEC03JMUELON-JMU",
+      "yesNo": "Yes",
+      "side": "James Madison Dukes",
+      "game": "Elon Phoenix vs James Madison Dukes",
+      "startTs": 1796342400,
       "bt": "moneyline",
       "n": 1
     },
@@ -289,6 +298,15 @@
       "game": "Seattle Seahawks vs Dallas Cowboys",
       "startTs": 1796692500,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC031700REDAPAIN-PAIN",
+      "yesNo": "Yes",
+      "side": "paiN",
+      "game": "Counter-Strike: paiN vs RED Canids Academy",
+      "startTs": 1796335200,
+      "bt": "moneyline",
       "n": 1
     },
     {
