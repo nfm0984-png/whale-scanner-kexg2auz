@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796402990,
-  "updatedAt": "Fri Dec 4 \u00b7 8:49 AM PT",
+  "ts": 1796403300,
+  "updatedAt": "Fri Dec 4 \u00b7 8:55 AM PT",
   "picks": [
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -11,24 +11,6 @@
       "startTs": 1796490000,
       "bt": "moneyline",
       "n": 3
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC040930OGLIQUID-2-LIQUID",
-      "yesNo": "Yes",
-      "side": "Team Liquid",
-      "game": "Team Liquid vs OG",
-      "startTs": 1796394600,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXDOTA2GAME-26DEC040930OGLIQUID-LIQUID",
-      "yesNo": "Yes",
-      "side": "Team Liquid",
-      "game": "Team Liquid vs OG",
-      "startTs": 1796394600,
-      "bt": "moneyline",
-      "n": 1
     },
     {
       "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
@@ -292,6 +274,15 @@
       "n": 1
     },
     {
+      "ticker": "KXDOTA2GAME-26DEC040930OGLIQUID-LIQUID",
+      "yesNo": "Yes",
+      "side": "Team Liquid",
+      "game": "Team Liquid vs OG",
+      "startTs": 1796394600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXLALIGAGAME-26DEC05BARRCC-BAR",
       "yesNo": "Yes",
       "side": "FC Barcelona to win",
@@ -320,7 +311,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05BOUHUL-BOU",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "AFC Bournemouth not to win",
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
@@ -414,6 +405,24 @@
       "side": "Felipe De Dios",
       "game": "M15 Santa Cruz: Felipe De Dios vs Victor Bini",
       "startTs": 1796396968,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC05UNTUTSA-UNT",
+      "yesNo": "Yes",
+      "side": "North Texas",
+      "game": "UTSA Roadrunners vs North Texas Mean Green",
+      "startTs": 1796518800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2MAP-26DEC041000SAWENVY-2-ENVY",
+      "yesNo": "Yes",
+      "side": "Envy",
+      "game": "Counter-Strike: Envy vs SAW",
+      "startTs": 1796396400,
       "bt": "moneyline",
       "n": 1
     },
