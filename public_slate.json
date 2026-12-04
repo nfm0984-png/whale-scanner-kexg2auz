@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796414173,
-  "updatedAt": "Fri Dec 4 \u00b7 11:56 AM PT",
+  "ts": 1796414479,
+  "updatedAt": "Fri Dec 4 \u00b7 12:01 PM PT",
   "picks": [
     {
       "ticker": "KXSERIEAGAME-26DEC04BFCROM-ROM",
@@ -11,33 +11,6 @@
       "startTs": 1796413500,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXSERIEAGAME-26DEC04BFCROM-ROM",
-      "yesNo": "Yes",
-      "side": "AS Roma not to win",
-      "game": "Bologna vs AS Roma",
-      "startTs": 1796413500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC041300PARITY-2-PARI",
-      "yesNo": "Yes",
-      "side": "PARIVISION",
-      "game": "Team Yandex vs PARIVISION",
-      "startTs": 1796407200,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC041300PARITY-2-TY",
-      "yesNo": "Yes",
-      "side": "Team Yandex",
-      "game": "Team Yandex vs PARIVISION",
-      "startTs": 1796407200,
-      "bt": "moneyline",
-      "n": 3
     },
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
@@ -58,47 +31,20 @@
       "n": 1
     },
     {
-      "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
-      "yesNo": "Yes",
-      "side": "Paris Saint-Germain FC to win",
-      "game": "Paris FC vs Le Mans",
-      "startTs": 1796499900,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
-      "yesNo": "Yes",
-      "side": "Paris Saint-Germain FC not to win",
-      "game": "Paris FC vs Le Mans",
-      "startTs": 1796499900,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGUE1GAME-26DEC04TFCPSG-TFC",
-      "yesNo": "Yes",
-      "side": "Toulouse FC not to win",
-      "game": "Paris FC vs Le Mans",
-      "startTs": 1796499900,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGUE1TOTAL-26DEC04TFCPSG-4",
-      "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Paris FC vs Le Mans",
-      "startTs": 1796499900,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
       "side": "Wake Forest",
       "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
       "startTs": 1796490000,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC041300PARITY-2-PARI",
+      "yesNo": "Yes",
+      "side": "PARIVISION",
+      "game": "Team Yandex vs PARIVISION",
+      "startTs": 1796407200,
       "bt": "moneyline",
       "n": 3
     },
@@ -109,6 +55,24 @@
       "game": "Dallas Mavericks vs San Antonio Spurs",
       "startTs": 1796437800,
       "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC04SHUWHU-WHU",
+      "yesNo": "Yes",
+      "side": "West Ham United FC to win",
+      "game": "Sheffield United FC vs West Ham United FC - More Markets",
+      "startTs": 1796414400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEFLCHAMPIONSHIPTOTAL-26DEC04SHUWHU-3",
+      "yesNo": "No",
+      "side": "Under 2.5",
+      "game": "Sheffield United FC vs West Ham United FC - More Markets",
+      "startTs": 1796414400,
+      "bt": "total",
       "n": 2
     },
     {
@@ -148,13 +112,31 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC041300FROTT-2-TT",
+      "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
       "yesNo": "Yes",
-      "side": "Team Tidebound",
-      "game": "Team Tidebound vs Froglings",
-      "startTs": 1796407200,
+      "side": "Paris Saint-Germain FC to win",
+      "game": "Paris FC vs Le Mans",
+      "startTs": 1796413500,
       "bt": "moneyline",
-      "n": 4
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
+      "yesNo": "Yes",
+      "side": "Paris Saint-Germain FC not to win",
+      "game": "Paris FC vs Le Mans",
+      "startTs": 1796413500,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGUE1GAME-26DEC04TFCPSG-TFC",
+      "yesNo": "Yes",
+      "side": "Toulouse FC not to win",
+      "game": "Paris FC vs Le Mans",
+      "startTs": 1796413500,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXNHLGAME-26DEC04SEAANA-SEA",
@@ -454,15 +436,6 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC041300LGDYES-2-LGD",
-      "yesNo": "Yes",
-      "side": "LGD Gaming",
-      "game": "Yellow Submarine vs LGD Gaming",
-      "startTs": 1796407200,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXLALIGAGAME-26DEC05BARRCC-BAR",
       "yesNo": "Yes",
       "side": "FC Barcelona to win",
@@ -598,21 +571,21 @@
       "n": 1
     },
     {
-      "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC04SHUWHU-WHU",
-      "yesNo": "Yes",
-      "side": "West Ham United FC to win",
-      "game": "Sheffield United FC vs West Ham United FC",
-      "startTs": 1796414400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLSPREAD-26DEC06HOUPIT-HOU4",
       "yesNo": "Yes",
       "side": "Houston wins by over 3.5 points",
       "game": "Pittsburgh Steelers vs Houston Texans",
       "startTs": 1796606400,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2GAME-26DEC041300FROTT-TT",
+      "yesNo": "Yes",
+      "side": "Team Tidebound",
+      "game": "Team Tidebound vs Froglings",
+      "startTs": 1796407200,
+      "bt": "moneyline",
       "n": 1
     },
     {
