@@ -1,8 +1,35 @@
 {
   "source": "whale",
-  "ts": 1796410792,
-  "updatedAt": "Fri Dec 4 \u00b7 10:59 AM PT",
+  "ts": 1796411104,
+  "updatedAt": "Fri Dec 4 \u00b7 11:05 AM PT",
   "picks": [
+    {
+      "ticker": "KXDOTA2MAP-26DEC041300PARITY-1-PARI",
+      "yesNo": "Yes",
+      "side": "PARIVISION",
+      "game": "Team Yandex vs PARIVISION",
+      "startTs": 1796407200,
+      "bt": "moneyline",
+      "n": 4
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC041300PARITY-1-TY",
+      "yesNo": "Yes",
+      "side": "Team Yandex",
+      "game": "Team Yandex vs PARIVISION",
+      "startTs": 1796407200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
+      "yesNo": "Yes",
+      "side": "76ers",
+      "game": "Atlanta Hawks vs Philadelphia 76ers",
+      "startTs": 1796428800,
+      "bt": "moneyline",
+      "n": 1
+    },
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
       "yesNo": "Yes",
@@ -38,15 +65,6 @@
       "startTs": 1796413500,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC041300PARITY-1-PARI",
-      "yesNo": "Yes",
-      "side": "PARIVISION",
-      "game": "Team Yandex vs PARIVISION",
-      "startTs": 1796407200,
-      "bt": "moneyline",
-      "n": 4
     },
     {
       "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
@@ -142,6 +160,15 @@
       "ticker": "KXCS2GAME-26DEC041300APOGEEB8-APOGEE",
       "yesNo": "Yes",
       "side": "Betclic Apogee Esports",
+      "game": "Counter-Strike: B8 vs Betclic Apogee Esports",
+      "startTs": 1796407200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC041300APOGEEB8-B8",
+      "yesNo": "Yes",
+      "side": "B8",
       "game": "Counter-Strike: B8 vs Betclic Apogee Esports",
       "startTs": 1796407200,
       "bt": "moneyline",
@@ -418,15 +445,6 @@
       "n": 1
     },
     {
-      "ticker": "KXSAUDIPLTOTAL-26DEC04ALNQAD-3",
-      "yesNo": "No",
-      "side": "Under 2.5",
-      "game": "Al Nassr vs Al Qadsiah",
-      "startTs": 1796405400,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXATPCHALLENGERMATCH-26DEC04ABOAGA-AGA",
       "yesNo": "Yes",
       "side": "Franco Agamenone",
@@ -549,6 +567,15 @@
       "side": "North Texas",
       "game": "UTSA Roadrunners vs North Texas Mean Green",
       "startTs": 1796518800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXBUNDESLIGA2GAME-26DEC04COTOSN-COT",
+      "yesNo": "Yes",
+      "side": "FC Energie Cottbus not to win",
+      "game": "Energie Cottbus vs VfL Osnabruck",
+      "startTs": 1796405400,
       "bt": "moneyline",
       "n": 1
     },
