@@ -1,26 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796357927,
-  "updatedAt": "Thu Dec 3 \u00b7 8:18 PM PT",
+  "ts": 1796359887,
+  "updatedAt": "Thu Dec 3 \u00b7 8:51 PM PT",
   "picks": [
-    {
-      "ticker": "KXNBAGAME-26DEC03UTAPOR-UTA",
-      "yesNo": "Yes",
-      "side": "Jazz",
-      "game": "Portland Trail Blazers vs Utah Jazz",
-      "startTs": 1796353200,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC03UTAPOR-221",
-      "yesNo": "No",
-      "side": "Under 220.5",
-      "game": "Portland Trail Blazers vs Utah Jazz",
-      "startTs": 1796353200,
-      "bt": "total",
-      "n": 1
-    },
     {
       "ticker": "KXCS2GAME-26DEC040130LGCG2-G2",
       "yesNo": "Yes",
@@ -40,6 +22,24 @@
       "n": 2
     },
     {
+      "ticker": "KXNBASPREAD-26DEC03UTAPOR-POR11",
+      "yesNo": "No",
+      "side": "Jazz +10.5",
+      "game": "Portland Trail Blazers vs Utah Jazz",
+      "startTs": 1796353200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC03UTAPOR-221",
+      "yesNo": "No",
+      "side": "Under 220.5",
+      "game": "Portland Trail Blazers vs Utah Jazz",
+      "startTs": 1796353200,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
       "side": "Wake Forest",
@@ -47,33 +47,6 @@
       "startTs": 1796490000,
       "bt": "moneyline",
       "n": 3
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC040400NEMIMOUZ-MOUZ",
-      "yesNo": "Yes",
-      "side": "MOUZ",
-      "game": "Counter-Strike: MOUZ vs Nemiga",
-      "startTs": 1796374800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2MAP-26DEC040400NEMIMOUZ-1-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: MOUZ vs Nemiga",
-      "startTs": 1796374800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLGAME-26DEC03DALSEA-SEA",
-      "yesNo": "Yes",
-      "side": "Kraken",
-      "game": "Seattle Kraken vs Dallas Stars",
-      "startTs": 1796353200,
-      "bt": "moneyline",
-      "n": 1
     },
     {
       "ticker": "KXNFLSPREAD-26DEC06GBNO-GB6",
@@ -122,28 +95,10 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGAMXGAME-26DEC03MONCDG-TIE",
-      "yesNo": "No",
-      "side": "NO DRAW",
-      "game": "CF Monterrey vs CD Guadalajara",
-      "startTs": 1796353200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGAMXGAME-26DEC03MONCDG-MON",
-      "yesNo": "Yes",
-      "side": "CF Monterrey to win",
-      "game": "CF Monterrey vs CD Guadalajara",
-      "startTs": 1796353200,
       "bt": "moneyline",
       "n": 1
     },
@@ -184,15 +139,6 @@
       "n": 1
     },
     {
-      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-MGI",
-      "yesNo": "Yes",
-      "side": "Ian Machado Garry (Welterweight, Main Card)",
-      "game": "Yaroslav Amosov vs Ian Machado Garry",
-      "startTs": 1796493600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
       "yesNo": "No",
       "side": "Buffalo Bulls +7.5",
@@ -203,7 +149,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05BOUHUL-BOU",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "AFC Bournemouth not to win",
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
@@ -256,21 +202,21 @@
       "n": 1
     },
     {
-      "ticker": "KXNBASPREAD-26DEC03UTAPOR-POR11",
-      "yesNo": "No",
-      "side": "Jazz +10.5",
-      "game": "Portland Trail Blazers vs Utah Jazz",
-      "startTs": 1796353200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
       "yesNo": "No",
       "side": "Patriots +9.5",
       "game": "New England Patriots vs Buffalo Bills",
       "startTs": 1796592300,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGAMXGAME-26DEC03MONCDG-TIE",
+      "yesNo": "No",
+      "side": "NO DRAW",
+      "game": "CF Monterrey vs CD Guadalajara",
+      "startTs": 1796353200,
+      "bt": "moneyline",
       "n": 1
     },
     {
