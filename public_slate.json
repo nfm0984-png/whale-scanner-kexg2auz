@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796399646,
-  "updatedAt": "Fri Dec 4 \u00b7 7:54 AM PT",
+  "ts": 1796399949,
+  "updatedAt": "Fri Dec 4 \u00b7 7:59 AM PT",
   "picks": [
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -11,6 +11,24 @@
       "startTs": 1796490000,
       "bt": "moneyline",
       "n": 3
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC040930LEGNEM-2-NEM",
+      "yesNo": "Yes",
+      "side": "Team Nemesis",
+      "game": "Team Nemesis vs LEGION",
+      "startTs": 1796394600,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC040930LEGNEM-2-LEG",
+      "yesNo": "Yes",
+      "side": "LEGION",
+      "game": "Team Nemesis vs LEGION",
+      "startTs": 1796394600,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXCS2GAME-26DEC041300APOGEEB8-APOGEE",
@@ -175,8 +193,35 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
+      "ticker": "KXSERIEAGAME-26DEC05MONCOM-COM",
       "yesNo": "Yes",
+      "side": "Como 1907 not to win",
+      "game": "Monza vs Como",
+      "startTs": 1796479200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEAGAME-26DEC05MONCOM-COM",
+      "yesNo": "Yes",
+      "side": "Como 1907 to win",
+      "game": "Monza vs Como",
+      "startTs": 1796479200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEASPREAD-26DEC05MONCOM-COM2",
+      "yesNo": "No",
+      "side": "Monza +1.5",
+      "game": "Monza vs Como",
+      "startTs": 1796479200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
+      "yesNo": "No",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -274,11 +319,11 @@
       "n": 1
     },
     {
-      "ticker": "KXLIGUE1GAME-26DEC05ASMANG-ANG",
+      "ticker": "KXLALIGAGAME-26DEC05VILRSO-VIL",
       "yesNo": "Yes",
-      "side": "Angers SCO not to win",
-      "game": "AS Monaco FC vs Angers SCO",
-      "startTs": 1796499900,
+      "side": "Villarreal CF not to win",
+      "game": "Villarreal vs Real Sociedad",
+      "startTs": 1796491800,
       "bt": "moneyline",
       "n": 1
     },
@@ -328,10 +373,10 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC040930LEGNEM-2-NEM",
+      "ticker": "KXDOTA2MAP-26DEC040930CH1WIN-2-CH",
       "yesNo": "Yes",
-      "side": "Team Nemesis",
-      "game": "Team Nemesis vs LEGION",
+      "side": "CyberHero",
+      "game": "1win vs CyberHero",
       "startTs": 1796394600,
       "bt": "moneyline",
       "n": 1
@@ -392,7 +437,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
