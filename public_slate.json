@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796348335,
-  "updatedAt": "Thu Dec 3 \u00b7 5:38 PM PT",
+  "ts": 1796348454,
+  "updatedAt": "Thu Dec 3 \u00b7 5:40 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-KC",
@@ -19,16 +19,7 @@
       "game": "Los Angeles Rams vs Kansas City Chiefs",
       "startTs": 1796346900,
       "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC03KCLAR-LAR2",
-      "yesNo": "Yes",
-      "side": "Los Angeles R wins by over 1.5 points",
-      "game": "Los Angeles Rams vs Kansas City Chiefs",
-      "startTs": 1796346900,
-      "bt": "spread",
-      "n": 1
+      "n": 4
     },
     {
       "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2",
@@ -40,9 +31,45 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC3",
+      "yesNo": "No",
+      "side": "Rams +2.5",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC03KCLAR-LAR2",
+      "yesNo": "Yes",
+      "side": "Los Angeles R wins by over 1.5 points",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC03KCLAR-LAR3",
+      "yesNo": "Yes",
+      "side": "Los Angeles R wins by over 2.5 points",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLTOTAL-26DEC03KCLAR-47",
       "yesNo": "Yes",
       "side": "Over 46.5",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26DEC03KCLAR-33",
+      "yesNo": "No",
+      "side": "Under 32.5",
       "game": "Los Angeles Rams vs Kansas City Chiefs",
       "startTs": 1796346900,
       "bt": "total",
@@ -203,7 +230,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -284,7 +311,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05BOUHUL-BOU",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "AFC Bournemouth not to win",
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
