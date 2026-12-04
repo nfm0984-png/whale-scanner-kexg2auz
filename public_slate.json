@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796413561,
-  "updatedAt": "Fri Dec 4 \u00b7 11:46 AM PT",
+  "ts": 1796413870,
+  "updatedAt": "Fri Dec 4 \u00b7 11:51 AM PT",
   "picks": [
     {
       "ticker": "KXSERIEAGAME-26DEC04BFCROM-ROM",
@@ -19,7 +19,7 @@
       "game": "Bologna vs AS Roma",
       "startTs": 1796413500,
       "bt": "moneyline",
-      "n": 2
+      "n": 1
     },
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
@@ -103,24 +103,6 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC041300FROTT-2-FRO",
-      "yesNo": "Yes",
-      "side": "Froglings",
-      "game": "Team Tidebound vs Froglings",
-      "startTs": 1796407200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC041300FROTT-2-TT",
-      "yesNo": "Yes",
-      "side": "Team Tidebound",
-      "game": "Team Tidebound vs Froglings",
-      "startTs": 1796407200,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXNHLGAME-26DEC04SEAANA-SEA",
       "yesNo": "Yes",
       "side": "Kraken",
@@ -163,6 +145,24 @@
       "game": "Minnesota Vikings vs Carolina Panthers",
       "startTs": 1796592300,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC041300FROTT-2-FRO",
+      "yesNo": "Yes",
+      "side": "Froglings",
+      "game": "Team Tidebound vs Froglings",
+      "startTs": 1796407200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC041300FROTT-2-TT",
+      "yesNo": "Yes",
+      "side": "Team Tidebound",
+      "game": "Team Tidebound vs Froglings",
+      "startTs": 1796407200,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -554,7 +554,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
