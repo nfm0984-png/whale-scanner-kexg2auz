@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796424040,
-  "updatedAt": "Fri Dec 4 \u00b7 2:40 PM PT",
+  "ts": 1796424329,
+  "updatedAt": "Fri Dec 4 \u00b7 2:45 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
@@ -157,8 +157,17 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB14",
+      "yesNo": "No",
+      "side": "Jacksonville State Gamecocks +13.5",
+      "game": "Liberty Flames vs Jacksonville State Gamecocks",
+      "startTs": 1796425200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -262,15 +271,6 @@
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB14",
-      "yesNo": "No",
-      "side": "Jacksonville State Gamecocks +13.5",
-      "game": "Liberty Flames vs Jacksonville State Gamecocks",
-      "startTs": 1796425200,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -499,15 +499,6 @@
       "n": 1
     },
     {
-      "ticker": "KXLIGUE1GAME-26DEC05ASMANG-ANG",
-      "yesNo": "Yes",
-      "side": "Angers SCO not to win",
-      "game": "AS Monaco FC vs Angers SCO",
-      "startTs": 1796499900,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-62",
       "yesNo": "No",
       "side": "Under 61.5",
@@ -523,15 +514,6 @@
       "game": "Buffalo Bulls vs Toledo Rockets",
       "startTs": 1796490000,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC041700LOWMEI-MEI",
-      "yesNo": "Yes",
-      "side": "MEIA NOITE",
-      "game": "Counter-Strike: MEIA NOITE vs Low Cortisol",
-      "startTs": 1796421600,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -589,6 +571,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC050600BIGFNC-BIG",
+      "yesNo": "Yes",
+      "side": "BIG",
+      "game": "Counter-Strike: fnatic vs BIG",
+      "startTs": 1796468400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
       "yesNo": "Yes",
       "side": "Hawks",
@@ -625,11 +616,11 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC041000LTBTF-LT",
+      "ticker": "KXCS2GAME-26DEC041700SHINBAR-SHIN",
       "yesNo": "Yes",
-      "side": "Lunacy Team",
-      "game": "Counter-Strike: Butterfly vs Lunacy Team",
-      "startTs": 1796396400,
+      "side": "ShindeN",
+      "game": "Counter-Strike: ShindeN vs BARCA",
+      "startTs": 1796421600,
       "bt": "moneyline",
       "n": 1
     },
@@ -638,15 +629,6 @@
       "yesNo": "Yes",
       "side": "DENDELE CS",
       "game": "Counter-Strike: DENDELE CS vs Procyon Gaming",
-      "startTs": 1796421600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC041700SHINBAR-SHIN",
-      "yesNo": "Yes",
-      "side": "ShindeN",
-      "game": "Counter-Strike: ShindeN vs BARCA",
       "startTs": 1796421600,
       "bt": "moneyline",
       "n": 1
