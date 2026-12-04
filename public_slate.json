@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796419686,
-  "updatedAt": "Fri Dec 4 \u00b7 1:28 PM PT",
+  "ts": 1796419634,
+  "updatedAt": "Fri Dec 4 \u00b7 1:27 PM PT",
   "picks": [
     {
       "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
@@ -19,6 +19,33 @@
       "game": "Paris FC vs Le Mans",
       "startTs": 1796499900,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGUE1TOTAL-26DEC04TFCPSG-4",
+      "yesNo": "Yes",
+      "side": "Over 3.5",
+      "game": "Paris FC vs Le Mans",
+      "startTs": 1796499900,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEAGAME-26DEC04BFCROM-ROM",
+      "yesNo": "Yes",
+      "side": "AS Roma to win",
+      "game": "Bologna vs AS Roma",
+      "startTs": 1796413500,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXSERIEATOTAL-26DEC04BFCROM-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Bologna vs AS Roma",
+      "startTs": 1796413500,
+      "bt": "total",
       "n": 1
     },
     {
@@ -49,11 +76,11 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
+      "ticker": "KXLALIGAGAME-26DEC04ALAESP-ALA",
       "yesNo": "Yes",
-      "side": "Spurs",
-      "game": "Dallas Mavericks vs San Antonio Spurs",
-      "startTs": 1796437800,
+      "side": "Deportivo Alav\u00e9s to win",
+      "game": "Alav\u00e9s vs Espanyol",
+      "startTs": 1796414400,
       "bt": "moneyline",
       "n": 1
     },
@@ -73,7 +100,16 @@
       "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
       "startTs": 1796490000,
       "bt": "moneyline",
-      "n": 2
+      "n": 3
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
+      "yesNo": "Yes",
+      "side": "Spurs",
+      "game": "Dallas Mavericks vs San Antonio Spurs",
+      "startTs": 1796437800,
+      "bt": "moneyline",
+      "n": 1
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC04SHUWHU-WHU",
@@ -175,6 +211,42 @@
       "n": 1
     },
     {
+      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-AMO",
+      "yesNo": "Yes",
+      "side": "Yaroslav Amosov",
+      "game": "Yaroslav Amosov vs Ian Machado Garry",
+      "startTs": 1796493600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-MGI",
+      "yesNo": "Yes",
+      "side": "Ian Machado Garry (Welterweight, Main Card)",
+      "game": "Yaroslav Amosov vs Ian Machado Garry",
+      "startTs": 1796493600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
+      "yesNo": "Yes",
+      "side": "Manchester United FC not to win",
+      "game": "Manchester United FC vs Coventry City FC",
+      "startTs": 1796482800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC05MUNCOV-TIE",
+      "yesNo": "No",
+      "side": "NO DRAW",
+      "game": "Manchester United FC vs Coventry City FC",
+      "startTs": 1796482800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLTOTAL-26DEC06CARMIN-47",
       "yesNo": "Yes",
       "side": "Over 46.5",
@@ -247,15 +319,6 @@
       "n": 1
     },
     {
-      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-AMO",
-      "yesNo": "Yes",
-      "side": "Yaroslav Amosov",
-      "game": "Yaroslav Amosov vs Ian Machado Garry",
-      "startTs": 1796493600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXEPLGAME-26DEC05BOUHUL-BOU",
       "yesNo": "Yes",
       "side": "AFC Bournemouth not to win",
@@ -324,15 +387,6 @@
       "side": "AC Milan to win",
       "game": "AC Milan vs Parma",
       "startTs": 1796586300,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "No",
-      "side": "Manchester United FC not to win",
-      "game": "Manchester United FC vs Coventry City FC",
-      "startTs": 1796482800,
       "bt": "moneyline",
       "n": 1
     },
@@ -415,6 +469,15 @@
       "game": "Utah Utes vs Texas Tech Red Raiders",
       "startTs": 1796432400,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-62",
+      "yesNo": "No",
+      "side": "Under 61.5",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "total",
       "n": 1
     },
     {
@@ -508,12 +571,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-62",
-      "yesNo": "No",
-      "side": "Under 61.5",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "total",
+      "ticker": "KXCS2GAME-26DEC050600TSG2-TS",
+      "yesNo": "Yes",
+      "side": "Spirit",
+      "game": "Counter-Strike: G2 vs Spirit",
+      "startTs": 1796468400,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -562,11 +625,11 @@
       "n": 1
     },
     {
-      "ticker": "KXLALIGAGAME-26DEC04ALAESP-ALA",
+      "ticker": "KXATPCHALLENGERMATCH-26DEC04KICSOT-SOT",
       "yesNo": "Yes",
-      "side": "Deportivo Alav\u00e9s to win",
-      "game": "Alav\u00e9s vs Espanyol",
-      "startTs": 1796414400,
+      "side": "Matias Soto",
+      "game": "Temuco: Nicolas Kicker vs Matias Soto",
+      "startTs": 1796413500,
       "bt": "moneyline",
       "n": 1
     },
@@ -577,33 +640,6 @@
       "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
       "startTs": 1796428800,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26DEC04KICSOT-SOT",
-      "yesNo": "Yes",
-      "side": "Matias Soto",
-      "game": "Temuco: Nicolas Kicker vs Matias Soto",
-      "startTs": 1796413500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
-      "yesNo": "Yes",
-      "side": "Hawks",
-      "game": "Atlanta Hawks vs Philadelphia 76ers",
-      "startTs": 1796428800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
-      "yesNo": "Yes",
-      "side": "Spurs",
-      "game": "Dallas Mavericks vs San Antonio Spurs",
-      "startTs": 1796437800,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -648,6 +684,15 @@
       "side": "North Texas",
       "game": "UTSA Roadrunners vs North Texas Mean Green",
       "startTs": 1796518800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXUCLGAME-26DEC08MUNRBL-RBL",
+      "yesNo": "Yes",
+      "side": "RB Leipzig not to win",
+      "game": "Manchester United vs RB Leipzig",
+      "startTs": 1796760000,
       "bt": "moneyline",
       "n": 1
     },
