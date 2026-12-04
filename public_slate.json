@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796406094,
-  "updatedAt": "Fri Dec 4 \u00b7 9:41 AM PT",
+  "ts": 1796406528,
+  "updatedAt": "Fri Dec 4 \u00b7 9:48 AM PT",
   "picks": [
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -148,15 +148,6 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC041000SAWENVY-ENVY",
-      "yesNo": "Yes",
-      "side": "Envy",
-      "game": "Counter-Strike: Envy vs SAW",
-      "startTs": 1796396400,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
       "ticker": "KXNFLGAME-26DEC06CINCLE-CIN",
       "yesNo": "Yes",
       "side": "Bengals",
@@ -238,8 +229,26 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
+      "ticker": "KXSERIEAGAME-26DEC06ACMPAR-ACM",
       "yesNo": "Yes",
+      "side": "AC Milan not to win",
+      "game": "AC Milan vs Parma",
+      "startTs": 1796586300,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEAGAME-26DEC06ACMPAR-ACM",
+      "yesNo": "Yes",
+      "side": "AC Milan to win",
+      "game": "AC Milan vs Parma",
+      "startTs": 1796586300,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
+      "yesNo": "No",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -436,15 +445,6 @@
       "n": 1
     },
     {
-      "ticker": "KXSAUDIPLGAME-26DEC04AASFAI-AAS",
-      "yesNo": "Yes",
-      "side": "Al Ahli Saudi Club to win",
-      "game": "Al Ahli Saudi Club",
-      "startTs": 1796408100,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO2",
       "yesNo": "Yes",
       "side": "Georgia Southern wins by over 1.5 points",
@@ -491,7 +491,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
