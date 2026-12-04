@@ -1,44 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796366076,
-  "updatedAt": "Thu Dec 3 \u00b7 10:34 PM PT",
+  "ts": 1796370386,
+  "updatedAt": "Thu Dec 3 \u00b7 11:46 PM PT",
   "picks": [
-    {
-      "ticker": "KXCS2GAME-26DEC040400NEMIMOUZ-MOUZ",
-      "yesNo": "Yes",
-      "side": "MOUZ",
-      "game": "Counter-Strike: MOUZ vs Nemiga",
-      "startTs": 1796374800,
-      "bt": "moneyline",
-      "n": 4
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC040400NEMIMOUZ-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: MOUZ vs Nemiga",
-      "startTs": 1796374800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC040130LGCG2-G2",
-      "yesNo": "Yes",
-      "side": "G2",
-      "game": "Counter-Strike: G2 vs Legacy",
-      "startTs": 1796365800,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC040130LGCG2-LGC",
-      "yesNo": "Yes",
-      "side": "Legacy",
-      "game": "Counter-Strike: G2 vs Legacy",
-      "startTs": 1796365800,
-      "bt": "moneyline",
-      "n": 2
-    },
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
@@ -54,6 +18,51 @@
       "side": "NIP",
       "game": "Counter-Strike: Team Falcons vs NIP",
       "startTs": 1796365800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC040130NIPFAL-FAL",
+      "yesNo": "Yes",
+      "side": "Team Falcons",
+      "game": "Counter-Strike: Team Falcons vs NIP",
+      "startTs": 1796365800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2MAP-26DEC040130NIPFAL-1-FAL",
+      "yesNo": "Yes",
+      "side": "Team Falcons",
+      "game": "Counter-Strike: Team Falcons vs NIP",
+      "startTs": 1796365800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2MAP-26DEC040130VITNAVI-2-VIT",
+      "yesNo": "Yes",
+      "side": "Vitality",
+      "game": "Counter-Strike: Natus Vincere vs Vitality",
+      "startTs": 1796365800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC040130VITNAVI-NAVI",
+      "yesNo": "Yes",
+      "side": "Natus Vincere",
+      "game": "Counter-Strike: Natus Vincere vs Vitality",
+      "startTs": 1796365800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
+      "yesNo": "Yes",
+      "side": "Jaguars",
+      "game": "Chicago Bears vs Jacksonville Jaguars",
+      "startTs": 1796580000,
       "bt": "moneyline",
       "n": 1
     },
@@ -86,7 +95,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -112,15 +121,6 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC032300TSFUT-FUT",
-      "yesNo": "Yes",
-      "side": "FUT Esports",
-      "game": "Counter-Strike: FUT Esports vs Spirit",
-      "startTs": 1796356800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLSPREAD-26DEC06GBNO-GB6",
       "yesNo": "No",
       "side": "Saints +5.5",
@@ -130,21 +130,30 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC040130VITNAVI-VIT",
-      "yesNo": "Yes",
-      "side": "Vitality",
-      "game": "Counter-Strike: Natus Vincere vs Vitality",
-      "startTs": 1796365800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXUFCFIGHT-26DEC05MGIAMO-MGI",
       "yesNo": "Yes",
       "side": "Ian Machado Garry (Welterweight, Main Card)",
       "game": "Yaroslav Amosov vs Ian Machado Garry",
       "startTs": 1796493600,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
+      "yesNo": "Yes",
+      "side": "Spurs",
+      "game": "Dallas Mavericks vs San Antonio Spurs",
+      "startTs": 1796437800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC04PHIATL-227",
+      "yesNo": "No",
+      "side": "Under 226.5",
+      "game": "Atlanta Hawks vs Philadelphia 76ers",
+      "startTs": 1796428800,
+      "bt": "total",
       "n": 1
     },
     {
@@ -163,15 +172,6 @@
       "game": "Paris FC vs Le Mans",
       "startTs": 1796499900,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGUE1GAME-26DEC05ASMANG-ANG",
-      "yesNo": "Yes",
-      "side": "Angers SCO not to win",
-      "game": "AS Monaco FC vs Angers SCO",
-      "startTs": 1796499900,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -216,15 +216,6 @@
       "side": "Astralis",
       "game": "Counter-Strike: Astralis vs BB Team",
       "startTs": 1796383800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC06JACCHI-JAC",
-      "yesNo": "Yes",
-      "side": "Jaguars",
-      "game": "Chicago Bears vs Jacksonville Jaguars",
-      "startTs": 1796580000,
       "bt": "moneyline",
       "n": 1
     },
