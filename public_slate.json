@@ -1,26 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796411104,
-  "updatedAt": "Fri Dec 4 \u00b7 11:05 AM PT",
+  "ts": 1796411408,
+  "updatedAt": "Fri Dec 4 \u00b7 11:10 AM PT",
   "picks": [
-    {
-      "ticker": "KXDOTA2MAP-26DEC041300PARITY-1-PARI",
-      "yesNo": "Yes",
-      "side": "PARIVISION",
-      "game": "Team Yandex vs PARIVISION",
-      "startTs": 1796407200,
-      "bt": "moneyline",
-      "n": 4
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC041300PARITY-1-TY",
-      "yesNo": "Yes",
-      "side": "Team Yandex",
-      "game": "Team Yandex vs PARIVISION",
-      "startTs": 1796407200,
-      "bt": "moneyline",
-      "n": 1
-    },
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
       "yesNo": "Yes",
@@ -67,6 +49,15 @@
       "n": 1
     },
     {
+      "ticker": "KXDOTA2MAP-26DEC041300PARITY-1-PARI",
+      "yesNo": "Yes",
+      "side": "PARIVISION",
+      "game": "Team Yandex vs PARIVISION",
+      "startTs": 1796407200,
+      "bt": "moneyline",
+      "n": 4
+    },
+    {
       "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
       "yesNo": "Yes",
       "side": "Spurs",
@@ -74,24 +65,6 @@
       "startTs": 1796437800,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
-      "yesNo": "Yes",
-      "side": "Paris Saint-Germain FC not to win",
-      "game": "Paris FC vs Le Mans",
-      "startTs": 1796499900,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGUE1TOTAL-26DEC04TFCPSG-4",
-      "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Paris FC vs Le Mans",
-      "startTs": 1796499900,
-      "bt": "total",
-      "n": 1
     },
     {
       "ticker": "KXNFLGAME-26DEC06GBNO-GB",
@@ -157,20 +130,11 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC041300APOGEEB8-APOGEE",
+      "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
       "yesNo": "Yes",
-      "side": "Betclic Apogee Esports",
-      "game": "Counter-Strike: B8 vs Betclic Apogee Esports",
-      "startTs": 1796407200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC041300APOGEEB8-B8",
-      "yesNo": "Yes",
-      "side": "B8",
-      "game": "Counter-Strike: B8 vs Betclic Apogee Esports",
-      "startTs": 1796407200,
+      "side": "Paris Saint-Germain FC not to win",
+      "game": "Paris FC vs Le Mans",
+      "startTs": 1796499900,
       "bt": "moneyline",
       "n": 1
     },
@@ -190,6 +154,15 @@
       "game": "Minnesota Vikings vs Carolina Panthers",
       "startTs": 1796592300,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXSAUDIPLGAME-26DEC04ALNQAD-ALN",
+      "yesNo": "Yes",
+      "side": "Al Nassr Saudi Club not to win",
+      "game": "Al Nassr vs Al Qadsiah",
+      "startTs": 1796405400,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -289,6 +262,15 @@
       "game": "Monza vs Como",
       "startTs": 1796479200,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC041300APOGEEB8-APOGEE",
+      "yesNo": "Yes",
+      "side": "Betclic Apogee Esports",
+      "game": "Counter-Strike: B8 vs Betclic Apogee Esports",
+      "startTs": 1796407200,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -445,13 +427,13 @@
       "n": 1
     },
     {
-      "ticker": "KXATPCHALLENGERMATCH-26DEC04ABOAGA-AGA",
+      "ticker": "KXDOTA2MAP-26DEC041300RESIC-2-RES",
       "yesNo": "Yes",
-      "side": "Franco Agamenone",
-      "game": "Bogota 2: Valerio Aboian vs Franco Agamenone",
-      "startTs": 1796406900,
+      "side": "Team Resilience",
+      "game": "Inner Circle vs Team Resilience",
+      "startTs": 1796407200,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXLALIGAGAME-26DEC05BARRCC-BAR",
@@ -461,6 +443,15 @@
       "startTs": 1796500800,
       "bt": "moneyline",
       "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC041300FROTT-2-TT",
+      "yesNo": "Yes",
+      "side": "Team Tidebound",
+      "game": "Team Tidebound vs Froglings",
+      "startTs": 1796407200,
+      "bt": "moneyline",
+      "n": 2
     },
     {
       "ticker": "KXNHLTOTAL-26DEC04BUFVAN-7",
@@ -526,12 +517,39 @@
       "n": 1
     },
     {
+      "ticker": "KXWTACHALLENGERMATCH-26DEC04KARBUR-KAR",
+      "yesNo": "Yes",
+      "side": "Sonay Kartal",
+      "game": "Clara Burel vs Sonay Kartal",
+      "startTs": 1796406000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC04ABOAGA-AGA",
+      "yesNo": "Yes",
+      "side": "Franco Agamenone",
+      "game": "Bogota 2: Valerio Aboian vs Franco Agamenone",
+      "startTs": 1796406900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO2",
       "yesNo": "Yes",
       "side": "Georgia Southern wins by over 1.5 points",
       "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
       "startTs": 1796428800,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC04ZARMAR-MAR",
+      "yesNo": "Yes",
+      "side": "Igor Ribeiro Marcondes",
+      "game": "Temuco: Carlos Maria Zarate vs Igor Ribeiro Marcondes",
+      "startTs": 1796409900,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -567,15 +585,6 @@
       "side": "North Texas",
       "game": "UTSA Roadrunners vs North Texas Mean Green",
       "startTs": 1796518800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXBUNDESLIGA2GAME-26DEC04COTOSN-COT",
-      "yesNo": "Yes",
-      "side": "FC Energie Cottbus not to win",
-      "game": "Energie Cottbus vs VfL Osnabruck",
-      "startTs": 1796405400,
       "bt": "moneyline",
       "n": 1
     },
