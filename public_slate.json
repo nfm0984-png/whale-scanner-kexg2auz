@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796348761,
-  "updatedAt": "Thu Dec 3 \u00b7 5:46 PM PT",
+  "ts": 1796349063,
+  "updatedAt": "Thu Dec 3 \u00b7 5:51 PM PT",
   "picks": [
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-KC",
@@ -13,6 +13,24 @@
       "n": 2
     },
     {
+      "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
+      "yesNo": "Yes",
+      "side": "Rams",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2",
+      "yesNo": "No",
+      "side": "Rams +1.5",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2",
       "yesNo": "Yes",
       "side": "Kansas City wins by over 1.5 points",
@@ -22,12 +40,30 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLTOTAL-26DEC03KCLAR-33",
+      "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC3",
       "yesNo": "No",
-      "side": "Under 32.5",
+      "side": "Rams +2.5",
       "game": "Los Angeles Rams vs Kansas City Chiefs",
       "startTs": 1796346900,
-      "bt": "total",
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC03KCLAR-LAR2",
+      "yesNo": "Yes",
+      "side": "Los Angeles R wins by over 1.5 points",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC03KCLAR-LAR3",
+      "yesNo": "Yes",
+      "side": "Los Angeles R wins by over 2.5 points",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -40,9 +76,9 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLTOTAL-26DEC03KCLAR-47",
-      "yesNo": "Yes",
-      "side": "Over 46.5",
+      "ticker": "KXNFLTOTAL-26DEC03KCLAR-33",
+      "yesNo": "No",
+      "side": "Under 32.5",
       "game": "Los Angeles Rams vs Kansas City Chiefs",
       "startTs": 1796346900,
       "bt": "total",
@@ -52,6 +88,15 @@
       "ticker": "KXNFLTOTAL-26DEC03KCLAR-27",
       "yesNo": "No",
       "side": "Under 26.5",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26DEC03KCLAR-47",
+      "yesNo": "Yes",
+      "side": "Over 46.5",
       "game": "Los Angeles Rams vs Kansas City Chiefs",
       "startTs": 1796346900,
       "bt": "total",
@@ -74,15 +119,6 @@
       "startTs": 1796346000,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC03CLECHI-CLE5",
-      "yesNo": "No",
-      "side": "Bulls +4.5",
-      "game": "Chicago Bulls vs Cleveland Cavaliers",
-      "startTs": 1796346000,
-      "bt": "spread",
-      "n": 1
     },
     {
       "ticker": "KXNBASPREAD-26DEC03WASMIA-MIA11",
