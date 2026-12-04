@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796423129,
-  "updatedAt": "Fri Dec 4 \u00b7 2:25 PM PT",
+  "ts": 1796423068,
+  "updatedAt": "Fri Dec 4 \u00b7 2:24 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
@@ -31,6 +31,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
+      "yesNo": "Yes",
+      "side": "Wake Forest",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
       "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
       "yesNo": "Yes",
       "side": "Spurs",
@@ -55,33 +64,6 @@
       "game": "Chicago Bears vs Jacksonville Jaguars",
       "startTs": 1796580000,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
-      "yesNo": "Yes",
-      "side": "Wake Forest",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
-      "yesNo": "Yes",
-      "side": "Paris Saint-Germain FC to win",
-      "game": "Paris FC vs Le Mans",
-      "startTs": 1796499900,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXLIGUE1TOTAL-26DEC04TFCPSG-4",
-      "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Paris FC vs Le Mans",
-      "startTs": 1796499900,
-      "bt": "total",
       "n": 1
     },
     {
@@ -157,6 +139,24 @@
       "n": 1
     },
     {
+      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-AMO",
+      "yesNo": "Yes",
+      "side": "Yaroslav Amosov",
+      "game": "Yaroslav Amosov vs Ian Machado Garry",
+      "startTs": 1796493600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-MGI",
+      "yesNo": "Yes",
+      "side": "Ian Machado Garry (Welterweight, Main Card)",
+      "game": "Yaroslav Amosov vs Ian Machado Garry",
+      "startTs": 1796493600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
       "yesNo": "No",
       "side": "Manchester United FC not to win",
@@ -173,15 +173,6 @@
       "startTs": 1796482800,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC050100VITNIP-VIT",
-      "yesNo": "Yes",
-      "side": "Vitality",
-      "game": "Counter-Strike: NIP vs Vitality",
-      "startTs": 1796450400,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXNFLTOTAL-26DEC06CARMIN-47",
@@ -247,17 +238,8 @@
       "n": 1
     },
     {
-      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-AMO",
-      "yesNo": "Yes",
-      "side": "Yaroslav Amosov",
-      "game": "Yaroslav Amosov vs Ian Machado Garry",
-      "startTs": 1796493600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXEPLGAME-26DEC05BOUHUL-BOU",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "AFC Bournemouth not to win",
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
@@ -320,7 +302,7 @@
     },
     {
       "ticker": "KXSERIEAGAME-26DEC06ACMPAR-ACM",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "AC Milan not to win",
       "game": "AC Milan vs Parma",
       "startTs": 1796586300,
@@ -445,12 +427,57 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-62",
+      "yesNo": "No",
+      "side": "Under 61.5",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-64",
       "yesNo": "Yes",
       "side": "Over 63.5",
       "game": "Utah Utes vs Texas Tech Red Raiders",
       "startTs": 1796432400,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06LACTB-TB",
+      "yesNo": "Yes",
+      "side": "Buccaneers",
+      "game": "Tampa Bay Buccaneers vs Los Angeles Chargers",
+      "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC06LACTB-TB7",
+      "yesNo": "Yes",
+      "side": "Tampa Bay wins by over 6.5 points",
+      "game": "Tampa Bay Buccaneers vs Los Angeles Chargers",
+      "startTs": 1796580000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26DEC06LACTB-43",
+      "yesNo": "Yes",
+      "side": "Over 42.5",
+      "game": "Tampa Bay Buccaneers vs Los Angeles Chargers",
+      "startTs": 1796580000,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC050100VITNIP-VIT",
+      "yesNo": "Yes",
+      "side": "Vitality",
+      "game": "Counter-Strike: NIP vs Vitality",
+      "startTs": 1796450400,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -481,11 +508,11 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
-      "yesNo": "Yes",
-      "side": "Wake Forest",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
+      "ticker": "KXLALIGAGAME-26DEC05VILRSO-VIL",
+      "yesNo": "No",
+      "side": "Villarreal CF not to win",
+      "game": "Villarreal vs Real Sociedad",
+      "startTs": 1796491800,
       "bt": "moneyline",
       "n": 1
     },
@@ -499,48 +526,12 @@
       "n": 1
     },
     {
-      "ticker": "KXLIGUE1GAME-26DEC05ASMANG-ANG",
-      "yesNo": "Yes",
-      "side": "Angers SCO not to win",
-      "game": "AS Monaco FC vs Angers SCO",
-      "startTs": 1796499900,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGAGAME-26DEC05VILRSO-VIL",
-      "yesNo": "Yes",
-      "side": "Villarreal CF not to win",
-      "game": "Villarreal vs Real Sociedad",
-      "startTs": 1796491800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-62",
-      "yesNo": "No",
-      "side": "Under 61.5",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
       "yesNo": "No",
       "side": "Buffalo Bulls +7.5",
       "game": "Buffalo Bulls vs Toledo Rockets",
       "startTs": 1796490000,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC041700LOWMEI-MEI",
-      "yesNo": "Yes",
-      "side": "MEIA NOITE",
-      "game": "Counter-Strike: MEIA NOITE vs Low Cortisol",
-      "startTs": 1796421600,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -598,20 +589,20 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
-      "yesNo": "Yes",
-      "side": "Hawks",
-      "game": "Atlanta Hawks vs Philadelphia 76ers",
-      "startTs": 1796428800,
-      "bt": "moneyline",
+      "ticker": "KXNCAAFSPREAD-26DEC05WEBSDST-SDST17",
+      "yesNo": "No",
+      "side": "State +16.5",
+      "game": "San Diego State vs Boise State",
+      "startTs": 1796432400,
+      "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
+      "ticker": "KXNCAAFGAME-26DEC05UNTUTSA-UNT",
       "yesNo": "Yes",
-      "side": "Spurs",
-      "game": "Dallas Mavericks vs San Antonio Spurs",
-      "startTs": 1796437800,
+      "side": "North Texas",
+      "game": "UTSA Roadrunners vs North Texas Mean Green",
+      "startTs": 1796518800,
       "bt": "moneyline",
       "n": 1
     },
@@ -634,48 +625,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26DEC05WEBSDST-SDST17",
-      "yesNo": "No",
-      "side": "State +16.5",
-      "game": "San Diego State vs Boise State",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC05UNTUTSA-UNT",
-      "yesNo": "Yes",
-      "side": "North Texas",
-      "game": "UTSA Roadrunners vs North Texas Mean Green",
-      "startTs": 1796518800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXUCLGAME-26DEC08MUNRBL-RBL",
-      "yesNo": "Yes",
-      "side": "RB Leipzig not to win",
-      "game": "Manchester United vs RB Leipzig",
-      "startTs": 1796760000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLSPREAD-26DEC06HOUPIT-HOU4",
       "yesNo": "Yes",
       "side": "Houston wins by over 3.5 points",
       "game": "Pittsburgh Steelers vs Houston Texans",
       "startTs": 1796606400,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-MGI",
-      "yesNo": "Yes",
-      "side": "Ian Machado Garry (Welterweight, Main Card)",
-      "game": "Yaroslav Amosov vs Ian Machado Garry",
-      "startTs": 1796493600,
-      "bt": "moneyline",
       "n": 1
     },
     {
