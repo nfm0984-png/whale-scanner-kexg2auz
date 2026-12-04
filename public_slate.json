@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796404189,
-  "updatedAt": "Fri Dec 4 \u00b7 9:09 AM PT",
+  "ts": 1796404481,
+  "updatedAt": "Fri Dec 4 \u00b7 9:14 AM PT",
   "picks": [
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -121,6 +121,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLTOTAL-26DEC06CARMIN-47",
+      "yesNo": "Yes",
+      "side": "Over 46.5",
+      "game": "Minnesota Vikings vs Carolina Panthers",
+      "startTs": 1796592300,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC041000SAWENVY-ENVY",
       "yesNo": "Yes",
       "side": "Envy",
@@ -212,7 +221,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -400,11 +409,29 @@
       "n": 1
     },
     {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC04GOMRAT-RAT",
+      "yesNo": "Yes",
+      "side": "Lucio Ratti",
+      "game": "Temuco: Federico Agustin Gomez vs Lucio Ratti",
+      "startTs": 1796404200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXSERIEAGAME-26DEC05NAPLEC-NAP",
       "yesNo": "Yes",
       "side": "SSC Napoli to win",
       "game": "Napoli vs Lecce",
       "startTs": 1796499900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXSAUDIPLGAME-26DEC04AASFAI-AAS",
+      "yesNo": "Yes",
+      "side": "Al Ahli Saudi Club to win",
+      "game": "Al Ahli Saudi Club",
+      "startTs": 1796408100,
       "bt": "moneyline",
       "n": 1
     },
@@ -446,7 +473,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
