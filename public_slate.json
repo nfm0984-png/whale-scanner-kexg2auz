@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796413870,
-  "updatedAt": "Fri Dec 4 \u00b7 11:51 AM PT",
+  "ts": 1796414173,
+  "updatedAt": "Fri Dec 4 \u00b7 11:56 AM PT",
   "picks": [
     {
       "ticker": "KXSERIEAGAME-26DEC04BFCROM-ROM",
@@ -22,6 +22,24 @@
       "n": 1
     },
     {
+      "ticker": "KXDOTA2MAP-26DEC041300PARITY-2-PARI",
+      "yesNo": "Yes",
+      "side": "PARIVISION",
+      "game": "Team Yandex vs PARIVISION",
+      "startTs": 1796407200,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC041300PARITY-2-TY",
+      "yesNo": "Yes",
+      "side": "Team Yandex",
+      "game": "Team Yandex vs PARIVISION",
+      "startTs": 1796407200,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
       "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
       "yesNo": "Yes",
       "side": "76ers",
@@ -36,6 +54,42 @@
       "side": "Under 226.5",
       "game": "Atlanta Hawks vs Philadelphia 76ers",
       "startTs": 1796428800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
+      "yesNo": "Yes",
+      "side": "Paris Saint-Germain FC to win",
+      "game": "Paris FC vs Le Mans",
+      "startTs": 1796499900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
+      "yesNo": "Yes",
+      "side": "Paris Saint-Germain FC not to win",
+      "game": "Paris FC vs Le Mans",
+      "startTs": 1796499900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGUE1GAME-26DEC04TFCPSG-TFC",
+      "yesNo": "Yes",
+      "side": "Toulouse FC not to win",
+      "game": "Paris FC vs Le Mans",
+      "startTs": 1796499900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGUE1TOTAL-26DEC04TFCPSG-4",
+      "yesNo": "Yes",
+      "side": "Over 3.5",
+      "game": "Paris FC vs Le Mans",
+      "startTs": 1796499900,
       "bt": "total",
       "n": 1
     },
@@ -56,15 +110,6 @@
       "startTs": 1796437800,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
-      "yesNo": "Yes",
-      "side": "Paris Saint-Germain FC not to win",
-      "game": "Paris FC vs Le Mans",
-      "startTs": 1796499900,
-      "bt": "moneyline",
-      "n": 1
     },
     {
       "ticker": "KXNFLGAME-26DEC06GBNO-GB",
@@ -101,6 +146,15 @@
       "startTs": 1796580000,
       "bt": "spread",
       "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC041300FROTT-2-TT",
+      "yesNo": "Yes",
+      "side": "Team Tidebound",
+      "game": "Team Tidebound vs Froglings",
+      "startTs": 1796407200,
+      "bt": "moneyline",
+      "n": 4
     },
     {
       "ticker": "KXNHLGAME-26DEC04SEAANA-SEA",
@@ -145,24 +199,6 @@
       "game": "Minnesota Vikings vs Carolina Panthers",
       "startTs": 1796592300,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC041300FROTT-2-FRO",
-      "yesNo": "Yes",
-      "side": "Froglings",
-      "game": "Team Tidebound vs Froglings",
-      "startTs": 1796407200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC041300FROTT-2-TT",
-      "yesNo": "Yes",
-      "side": "Team Tidebound",
-      "game": "Team Tidebound vs Froglings",
-      "startTs": 1796407200,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -212,7 +248,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05BOUHUL-BOU",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "AFC Bournemouth not to win",
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
@@ -266,7 +302,7 @@
     },
     {
       "ticker": "KXSERIEAGAME-26DEC06ACMPAR-ACM",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "AC Milan not to win",
       "game": "AC Milan vs Parma",
       "startTs": 1796586300,
@@ -284,7 +320,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -316,42 +352,6 @@
       "game": "Seattle Seahawks vs Dallas Cowboys",
       "startTs": 1796692500,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
-      "yesNo": "Yes",
-      "side": "Texas Tech",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
-      "yesNo": "Yes",
-      "side": "Utah",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
-      "yesNo": "Yes",
-      "side": "Utah wins by over 2.5 points",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-62",
-      "yesNo": "No",
-      "side": "Under 61.5",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "total",
       "n": 1
     },
     {
@@ -400,6 +400,42 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
+      "yesNo": "Yes",
+      "side": "Texas Tech",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
+      "yesNo": "Yes",
+      "side": "Utah",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
+      "yesNo": "Yes",
+      "side": "Utah wins by over 2.5 points",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXWTACHALLENGERMATCH-26DEC04KARBUR-KAR",
+      "yesNo": "Yes",
+      "side": "Sonay Kartal",
+      "game": "Clara Burel vs Sonay Kartal",
+      "startTs": 1796406000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
       "ticker": "KXNFLGAME-26DEC06LACTB-TB",
       "yesNo": "Yes",
       "side": "Buccaneers",
@@ -415,15 +451,6 @@
       "game": "Tampa Bay Buccaneers vs Los Angeles Chargers",
       "startTs": 1796580000,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXWTACHALLENGERMATCH-26DEC04KARBUR-KAR",
-      "yesNo": "Yes",
-      "side": "Sonay Kartal",
-      "game": "Clara Burel vs Sonay Kartal",
-      "startTs": 1796406000,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -472,12 +499,30 @@
       "n": 1
     },
     {
+      "ticker": "KXLIGUE1GAME-26DEC05ASMANG-ANG",
+      "yesNo": "Yes",
+      "side": "Angers SCO not to win",
+      "game": "AS Monaco FC vs Angers SCO",
+      "startTs": 1796499900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXLALIGAGAME-26DEC05VILRSO-VIL",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Villarreal CF not to win",
       "game": "Villarreal vs Real Sociedad",
       "startTs": 1796491800,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-62",
+      "yesNo": "No",
+      "side": "Under 61.5",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "total",
       "n": 1
     },
     {
@@ -499,12 +544,30 @@
       "n": 1
     },
     {
+      "ticker": "KXITFMATCH-26DEC04DEDBIN-DED",
+      "yesNo": "Yes",
+      "side": "Felipe De Dios",
+      "game": "Felipe De Dios vs Victor Bini",
+      "startTs": 1796418000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO2",
       "yesNo": "Yes",
       "side": "Georgia Southern wins by over 1.5 points",
       "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
       "startTs": 1796428800,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
+      "yesNo": "Yes",
+      "side": "Hawks",
+      "game": "Atlanta Hawks vs Philadelphia 76ers",
+      "startTs": 1796428800,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -554,7 +617,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
