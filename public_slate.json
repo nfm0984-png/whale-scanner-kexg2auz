@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796403589,
-  "updatedAt": "Fri Dec 4 \u00b7 8:59 AM PT",
+  "ts": 1796403886,
+  "updatedAt": "Fri Dec 4 \u00b7 9:04 AM PT",
   "picks": [
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -38,6 +38,42 @@
       "startTs": 1796396400,
       "bt": "moneyline",
       "n": 4
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06GBNO-GB",
+      "yesNo": "Yes",
+      "side": "Packers",
+      "game": "New Orleans Saints vs Green Bay Packers",
+      "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC06GBNO-GB7",
+      "yesNo": "Yes",
+      "side": "Green Bay wins by over 6.5 points",
+      "game": "New Orleans Saints vs Green Bay Packers",
+      "startTs": 1796580000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC06GBNO-GB6",
+      "yesNo": "No",
+      "side": "Saints +5.5",
+      "game": "New Orleans Saints vs Green Bay Packers",
+      "startTs": 1796580000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC06GBNO-GB8",
+      "yesNo": "Yes",
+      "side": "Green Bay wins by over 7.5 points",
+      "game": "New Orleans Saints vs Green Bay Packers",
+      "startTs": 1796580000,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXCS2GAME-26DEC041300APOGEEB8-APOGEE",
@@ -82,24 +118,6 @@
       "game": "Dallas Mavericks vs San Antonio Spurs",
       "startTs": 1796437800,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC06GBNO-GB",
-      "yesNo": "Yes",
-      "side": "Packers",
-      "game": "New Orleans Saints vs Green Bay Packers",
-      "startTs": 1796580000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC06GBNO-GB6",
-      "yesNo": "No",
-      "side": "Saints +5.5",
-      "game": "New Orleans Saints vs Green Bay Packers",
-      "startTs": 1796580000,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -194,7 +212,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -298,7 +316,7 @@
       "game": "Team Liquid vs OG",
       "startTs": 1796394600,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXLALIGAGAME-26DEC05BARRCC-BAR",
@@ -329,7 +347,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05BOUHUL-BOU",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "AFC Bournemouth not to win",
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
@@ -428,7 +446,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
