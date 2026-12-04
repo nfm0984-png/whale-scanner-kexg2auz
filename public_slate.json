@@ -1,8 +1,17 @@
 {
   "source": "whale",
-  "ts": 1796349063,
-  "updatedAt": "Thu Dec 3 \u00b7 5:51 PM PT",
+  "ts": 1796349368,
+  "updatedAt": "Thu Dec 3 \u00b7 5:56 PM PT",
   "picks": [
+    {
+      "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
+      "yesNo": "Yes",
+      "side": "Rams",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "moneyline",
+      "n": 5
+    },
     {
       "ticker": "KXNFLGAME-26DEC03KCLAR-KC",
       "yesNo": "Yes",
@@ -11,15 +20,6 @@
       "startTs": 1796346900,
       "bt": "moneyline",
       "n": 2
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
-      "yesNo": "Yes",
-      "side": "Rams",
-      "game": "Los Angeles Rams vs Kansas City Chiefs",
-      "startTs": 1796346900,
-      "bt": "moneyline",
-      "n": 3
     },
     {
       "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2",
@@ -85,15 +85,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLTOTAL-26DEC03KCLAR-27",
-      "yesNo": "No",
-      "side": "Under 26.5",
-      "game": "Los Angeles Rams vs Kansas City Chiefs",
-      "startTs": 1796346900,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLTOTAL-26DEC03KCLAR-47",
       "yesNo": "Yes",
       "side": "Over 46.5",
@@ -103,13 +94,22 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC03CLECHI-CLE",
-      "yesNo": "Yes",
-      "side": "Cavaliers",
-      "game": "Chicago Bulls vs Cleveland Cavaliers",
-      "startTs": 1796346000,
-      "bt": "moneyline",
-      "n": 3
+      "ticker": "KXNFLTOTAL-26DEC03KCLAR-27",
+      "yesNo": "No",
+      "side": "Under 26.5",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTD-26DEC03KCLAR-LARBCORUM24-2",
+      "yesNo": "No",
+      "side": "Blake Corum under 2 touchdowns",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "prop",
+      "n": 1
     },
     {
       "ticker": "KXNBAGAME-26DEC03CLECHI-CHI",
@@ -121,21 +121,39 @@
       "n": 2
     },
     {
+      "ticker": "KXNBAGAME-26DEC03CLECHI-CLE",
+      "yesNo": "Yes",
+      "side": "Cavaliers",
+      "game": "Chicago Bulls vs Cleveland Cavaliers",
+      "startTs": 1796346000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC03CLECHI-CLE5",
+      "yesNo": "No",
+      "side": "Bulls +4.5",
+      "game": "Chicago Bulls vs Cleveland Cavaliers",
+      "startTs": 1796346000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
+      "yesNo": "Yes",
+      "side": "Wake Forest",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
       "ticker": "KXNBASPREAD-26DEC03WASMIA-MIA11",
       "yesNo": "Yes",
       "side": "Miami wins by over 10.5 points",
       "game": "Miami Heat vs Washington Wizards",
       "startTs": 1796344200,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC03UTAPOR-POR",
-      "yesNo": "Yes",
-      "side": "Trail Blazers",
-      "game": "Portland Trail Blazers vs Utah Jazz",
-      "startTs": 1796353200,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -155,15 +173,6 @@
       "startTs": 1796353200,
       "bt": "spread",
       "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
-      "yesNo": "Yes",
-      "side": "Wake Forest",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
-      "bt": "moneyline",
-      "n": 3
     },
     {
       "ticker": "KXNHLGAME-26DEC03NYIPHI-PHI",
@@ -319,6 +328,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
+      "yesNo": "Yes",
+      "side": "Rams",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26DEC03KCLAR-45",
+      "yesNo": "No",
+      "side": "Under 44.5",
+      "game": "Los Angeles Rams vs Kansas City Chiefs",
+      "startTs": 1796346900,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
       "yesNo": "No",
       "side": "Buffalo Bulls +7.5",
@@ -360,15 +387,6 @@
       "side": "Angers SCO not to win",
       "game": "AS Monaco FC vs Angers SCO",
       "startTs": 1796499900,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC03CLECHI-CHI",
-      "yesNo": "Yes",
-      "side": "Bulls",
-      "game": "Chicago Bulls vs Cleveland Cavaliers",
-      "startTs": 1796346000,
       "bt": "moneyline",
       "n": 1
     },
@@ -427,11 +445,11 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26DEC03KCLAR-LAR",
+      "ticker": "KXNBAGAME-26DEC03UTAPOR-POR",
       "yesNo": "Yes",
-      "side": "Rams",
-      "game": "Los Angeles Rams vs Kansas City Chiefs",
-      "startTs": 1796346900,
+      "side": "Trail Blazers",
+      "game": "Portland Trail Blazers vs Utah Jazz",
+      "startTs": 1796353200,
       "bt": "moneyline",
       "n": 1
     },
