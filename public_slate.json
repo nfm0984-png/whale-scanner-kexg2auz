@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796422111,
-  "updatedAt": "Fri Dec 4 \u00b7 2:08 PM PT",
+  "ts": 1796422873,
+  "updatedAt": "Fri Dec 4 \u00b7 2:21 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
@@ -283,6 +283,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC050600TSG2-TS",
+      "yesNo": "Yes",
+      "side": "Spirit",
+      "game": "Counter-Strike: G2 vs Spirit",
+      "startTs": 1796468400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXSERIEAGAME-26DEC05MONCOM-COM",
       "yesNo": "Yes",
       "side": "Como 1907 not to win",
@@ -382,6 +391,33 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLGAME-26DEC06LACTB-TB",
+      "yesNo": "Yes",
+      "side": "Buccaneers",
+      "game": "Tampa Bay Buccaneers vs Los Angeles Chargers",
+      "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC06LACTB-TB7",
+      "yesNo": "Yes",
+      "side": "Tampa Bay wins by over 6.5 points",
+      "game": "Tampa Bay Buccaneers vs Los Angeles Chargers",
+      "startTs": 1796580000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26DEC06LACTB-43",
+      "yesNo": "Yes",
+      "side": "Over 42.5",
+      "game": "Tampa Bay Buccaneers vs Los Angeles Chargers",
+      "startTs": 1796580000,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
       "yesNo": "Yes",
       "side": "Texas Tech",
@@ -414,24 +450,6 @@
       "side": "Over 63.5",
       "game": "Utah Utes vs Texas Tech Red Raiders",
       "startTs": 1796432400,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLGAME-26DEC06LACTB-TB",
-      "yesNo": "Yes",
-      "side": "Buccaneers",
-      "game": "Tampa Bay Buccaneers vs Los Angeles Chargers",
-      "startTs": 1796580000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26DEC06LACTB-43",
-      "yesNo": "Yes",
-      "side": "Over 42.5",
-      "game": "Tampa Bay Buccaneers vs Los Angeles Chargers",
-      "startTs": 1796580000,
       "bt": "total",
       "n": 1
     },
@@ -495,15 +513,6 @@
       "side": "Villarreal CF not to win",
       "game": "Villarreal vs Real Sociedad",
       "startTs": 1796491800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC050600TSG2-TS",
-      "yesNo": "Yes",
-      "side": "Spirit",
-      "game": "Counter-Strike: G2 vs Spirit",
-      "startTs": 1796468400,
       "bt": "moneyline",
       "n": 1
     },
@@ -576,15 +585,6 @@
       "side": "Magomed Tuchalov (Light Heavyweight, Main Card)",
       "game": "Ion Cutelaba vs Magomed Tuchalov",
       "startTs": 1796493600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXATPCHALLENGERMATCH-26DEC04KICSOT-SOT",
-      "yesNo": "Yes",
-      "side": "Matias Soto",
-      "game": "Temuco: Nicolas Kicker vs Matias Soto",
-      "startTs": 1796413500,
       "bt": "moneyline",
       "n": 1
     },
@@ -662,7 +662,7 @@
     },
     {
       "ticker": "KXUCLGAME-26DEC08MUNRBL-RBL",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "RB Leipzig not to win",
       "game": "Manchester United vs RB Leipzig",
       "startTs": 1796760000,
