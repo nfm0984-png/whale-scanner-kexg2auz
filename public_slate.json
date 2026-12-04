@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796407591,
-  "updatedAt": "Fri Dec 4 \u00b7 10:06 AM PT",
+  "ts": 1796407897,
+  "updatedAt": "Fri Dec 4 \u00b7 10:11 AM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
@@ -31,19 +31,19 @@
       "n": 3
     },
     {
-      "ticker": "KXCS2GAME-26DEC041300APOGEEB8-APOGEE",
+      "ticker": "KXDOTA2MAP-26DEC041300FROTT-1-FRO",
       "yesNo": "Yes",
-      "side": "Betclic Apogee Esports",
-      "game": "Counter-Strike: B8 vs Betclic Apogee Esports",
+      "side": "Froglings",
+      "game": "Team Tidebound vs Froglings",
       "startTs": 1796407200,
       "bt": "moneyline",
       "n": 2
     },
     {
-      "ticker": "KXCS2GAME-26DEC041300APOGEEB8-B8",
+      "ticker": "KXDOTA2MAP-26DEC041300FROTT-1-TT",
       "yesNo": "Yes",
-      "side": "B8",
-      "game": "Counter-Strike: B8 vs Betclic Apogee Esports",
+      "side": "Team Tidebound",
+      "game": "Team Tidebound vs Froglings",
       "startTs": 1796407200,
       "bt": "moneyline",
       "n": 2
@@ -110,6 +110,15 @@
       "startTs": 1796580000,
       "bt": "spread",
       "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC041300LGDYES-1-LGD",
+      "yesNo": "Yes",
+      "side": "LGD Gaming",
+      "game": "Yellow Submarine vs LGD Gaming",
+      "startTs": 1796407200,
+      "bt": "moneyline",
+      "n": 3
     },
     {
       "ticker": "KXSERIEAGAME-26DEC04BFCROM-ROM",
@@ -248,7 +257,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -328,15 +337,6 @@
       "n": 1
     },
     {
-      "ticker": "KXSAUDIPLGAME-26DEC04ALNQAD-ALN",
-      "yesNo": "Yes",
-      "side": "Al Nassr Saudi Club to win",
-      "game": "Al Nassr vs Al Qadsiah",
-      "startTs": 1796405400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLGAME-26DEC06LACTB-TB",
       "yesNo": "Yes",
       "side": "Buccaneers",
@@ -353,6 +353,15 @@
       "startTs": 1796580000,
       "bt": "total",
       "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC041300APOGEEB8-B8",
+      "yesNo": "Yes",
+      "side": "B8",
+      "game": "Counter-Strike: B8 vs Betclic Apogee Esports",
+      "startTs": 1796407200,
+      "bt": "moneyline",
+      "n": 2
     },
     {
       "ticker": "KXLALIGAGAME-26DEC05BARRCC-BAR",
@@ -436,6 +445,15 @@
       "n": 1
     },
     {
+      "ticker": "KXSAUDIPLGAME-26DEC04ALNQAD-ALN",
+      "yesNo": "Yes",
+      "side": "Al Nassr Saudi Club to win",
+      "game": "Al Nassr vs Al Qadsiah",
+      "startTs": 1796405400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXSERIEAGAME-26DEC05NAPLEC-NAP",
       "yesNo": "Yes",
       "side": "SSC Napoli to win",
@@ -472,15 +490,6 @@
       "n": 1
     },
     {
-      "ticker": "KXITFMATCH-26DEC04PLUZEI-PLU",
-      "yesNo": "Yes",
-      "side": "Manuel Plunger",
-      "game": "M15 Lima: Manuel Plunger vs Gonzalo Zeitune",
-      "startTs": 1796396843,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXITFMATCH-26DEC04DEDBIN-DED",
       "yesNo": "Yes",
       "side": "Felipe De Dios",
@@ -490,20 +499,20 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2GAME-26DEC041300FROTT-TT",
-      "yesNo": "Yes",
-      "side": "Team Tidebound",
-      "game": "Team Tidebound vs Froglings",
-      "startTs": 1796407200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26DEC05UNTUTSA-UNT",
       "yesNo": "Yes",
       "side": "North Texas",
       "game": "UTSA Roadrunners vs North Texas Mean Green",
       "startTs": 1796518800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2MAP-26DEC041000SAWENVY-2-ENVY",
+      "yesNo": "Yes",
+      "side": "Envy",
+      "game": "Counter-Strike: Envy vs SAW",
+      "startTs": 1796396400,
       "bt": "moneyline",
       "n": 1
     },
@@ -535,18 +544,18 @@
       "n": 1
     },
     {
-      "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-QPR",
-      "yesNo": "No",
-      "side": "Queens Park Rangers FC not to win",
+      "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-TIE",
+      "yesNo": "Yes",
+      "side": "DRAW",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-TIE",
-      "yesNo": "Yes",
-      "side": "DRAW",
+      "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-QPR",
+      "yesNo": "No",
+      "side": "Queens Park Rangers FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
       "bt": "moneyline",
