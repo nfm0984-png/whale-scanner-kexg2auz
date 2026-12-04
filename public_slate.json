@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796410502,
-  "updatedAt": "Fri Dec 4 \u00b7 10:55 AM PT",
+  "ts": 1796410792,
+  "updatedAt": "Fri Dec 4 \u00b7 10:59 AM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
@@ -22,15 +22,6 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC041300PARITY-1-PARI",
-      "yesNo": "Yes",
-      "side": "PARIVISION",
-      "game": "Team Yandex vs PARIVISION",
-      "startTs": 1796407200,
-      "bt": "moneyline",
-      "n": 4
-    },
-    {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
       "side": "Wake Forest",
@@ -47,6 +38,15 @@
       "startTs": 1796413500,
       "bt": "moneyline",
       "n": 1
+    },
+    {
+      "ticker": "KXDOTA2MAP-26DEC041300PARITY-1-PARI",
+      "yesNo": "Yes",
+      "side": "PARIVISION",
+      "game": "Team Yandex vs PARIVISION",
+      "startTs": 1796407200,
+      "bt": "moneyline",
+      "n": 4
     },
     {
       "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
@@ -142,15 +142,6 @@
       "ticker": "KXCS2GAME-26DEC041300APOGEEB8-APOGEE",
       "yesNo": "Yes",
       "side": "Betclic Apogee Esports",
-      "game": "Counter-Strike: B8 vs Betclic Apogee Esports",
-      "startTs": 1796407200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC041300APOGEEB8-B8",
-      "yesNo": "Yes",
-      "side": "B8",
       "game": "Counter-Strike: B8 vs Betclic Apogee Esports",
       "startTs": 1796407200,
       "bt": "moneyline",
@@ -337,6 +328,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
+      "yesNo": "Yes",
+      "side": "Utah",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
       "yesNo": "Yes",
       "side": "Utah wins by over 2.5 points",
@@ -424,6 +424,15 @@
       "game": "Al Nassr vs Al Qadsiah",
       "startTs": 1796405400,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXATPCHALLENGERMATCH-26DEC04ABOAGA-AGA",
+      "yesNo": "Yes",
+      "side": "Franco Agamenone",
+      "game": "Bogota 2: Valerio Aboian vs Franco Agamenone",
+      "startTs": 1796406900,
+      "bt": "moneyline",
       "n": 1
     },
     {
