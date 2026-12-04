@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796357005,
-  "updatedAt": "Thu Dec 3 \u00b7 8:03 PM PT",
+  "ts": 1796357344,
+  "updatedAt": "Thu Dec 3 \u00b7 8:09 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC03UTAPOR-UTA",
@@ -10,6 +10,15 @@
       "game": "Portland Trail Blazers vs Utah Jazz",
       "startTs": 1796353200,
       "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC03UTAPOR-POR11",
+      "yesNo": "No",
+      "side": "Jazz +10.5",
+      "game": "Portland Trail Blazers vs Utah Jazz",
+      "startTs": 1796353200,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -34,6 +43,15 @@
       "ticker": "KXCS2GAME-26DEC040130LGCG2-LGC",
       "yesNo": "Yes",
       "side": "Legacy",
+      "game": "Counter-Strike: G2 vs Legacy",
+      "startTs": 1796365800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2MAP-26DEC040130LGCG2-1-G2",
+      "yesNo": "Yes",
+      "side": "G2",
       "game": "Counter-Strike: G2 vs Legacy",
       "startTs": 1796365800,
       "bt": "moneyline",
@@ -189,15 +207,6 @@
       "side": "Buffalo Bulls +7.5",
       "game": "Buffalo Bulls vs Toledo Rockets",
       "startTs": 1796490000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC8",
-      "yesNo": "Yes",
-      "side": "Kansas City wins by over 7.5 points",
-      "game": "Los Angeles Rams vs Kansas City Chiefs",
-      "startTs": 1796346900,
       "bt": "spread",
       "n": 1
     },
