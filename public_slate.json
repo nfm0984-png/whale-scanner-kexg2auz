@@ -1,6 +1,6 @@
 {
   "source": "whale",
-  "ts": 1796413592,
+  "ts": 1796413561,
   "updatedAt": "Fri Dec 4 \u00b7 11:46 AM PT",
   "picks": [
     {
@@ -212,7 +212,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05BOUHUL-BOU",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "AFC Bournemouth not to win",
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
@@ -266,7 +266,7 @@
     },
     {
       "ticker": "KXSERIEAGAME-26DEC06ACMPAR-ACM",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "AC Milan not to win",
       "game": "AC Milan vs Parma",
       "startTs": 1796586300,
@@ -284,7 +284,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -316,6 +316,42 @@
       "game": "Seattle Seahawks vs Dallas Cowboys",
       "startTs": 1796692500,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
+      "yesNo": "Yes",
+      "side": "Texas Tech",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
+      "yesNo": "Yes",
+      "side": "Utah",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
+      "yesNo": "Yes",
+      "side": "Utah wins by over 2.5 points",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-62",
+      "yesNo": "No",
+      "side": "Under 61.5",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "total",
       "n": 1
     },
     {
@@ -361,33 +397,6 @@
       "game": "Chicago Bears vs Jacksonville Jaguars",
       "startTs": 1796580000,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
-      "yesNo": "Yes",
-      "side": "Texas Tech",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
-      "yesNo": "Yes",
-      "side": "Utah",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
-      "yesNo": "Yes",
-      "side": "Utah wins by over 2.5 points",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -463,30 +472,12 @@
       "n": 1
     },
     {
-      "ticker": "KXLIGUE1GAME-26DEC05ASMANG-ANG",
-      "yesNo": "Yes",
-      "side": "Angers SCO not to win",
-      "game": "AS Monaco FC vs Angers SCO",
-      "startTs": 1796499900,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXLALIGAGAME-26DEC05VILRSO-VIL",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Villarreal CF not to win",
       "game": "Villarreal vs Real Sociedad",
       "startTs": 1796491800,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-62",
-      "yesNo": "No",
-      "side": "Under 61.5",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "total",
       "n": 1
     },
     {
@@ -514,24 +505,6 @@
       "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
       "startTs": 1796428800,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
-      "yesNo": "Yes",
-      "side": "Hawks",
-      "game": "Atlanta Hawks vs Philadelphia 76ers",
-      "startTs": 1796428800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXITFMATCH-26DEC04DEDBIN-DED",
-      "yesNo": "Yes",
-      "side": "Felipe De Dios",
-      "game": "Felipe De Dios vs Victor Bini",
-      "startTs": 1796418000,
-      "bt": "moneyline",
       "n": 1
     },
     {
