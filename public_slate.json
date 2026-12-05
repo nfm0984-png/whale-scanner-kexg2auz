@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796447265,
-  "updatedAt": "Fri Dec 4 \u00b7 9:07 PM PT",
+  "ts": 1796447550,
+  "updatedAt": "Fri Dec 4 \u00b7 9:12 PM PT",
   "picks": [
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -67,6 +67,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNBASPREAD-26DEC04SASDAL-SAS9",
+      "yesNo": "Yes",
+      "side": "San Antonio wins by over 8.5 points",
+      "game": "Dallas Mavericks vs San Antonio Spurs",
+      "startTs": 1796437800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC04SASDAL-SAS10",
+      "yesNo": "Yes",
+      "side": "San Antonio wins by over 9.5 points",
+      "game": "Dallas Mavericks vs San Antonio Spurs",
+      "startTs": 1796437800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLGAME-26DEC06GBNO-GB",
       "yesNo": "Yes",
       "side": "Packers",
@@ -100,6 +118,24 @@
       "game": "New Orleans Saints vs Green Bay Packers",
       "startTs": 1796580000,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26DEC04SEAANA-ANA",
+      "yesNo": "Yes",
+      "side": "Ducks",
+      "game": "Anaheim Ducks vs Seattle Kraken",
+      "startTs": 1796439600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLGAME-26DEC04SEAANA-SEA",
+      "yesNo": "Yes",
+      "side": "Kraken",
+      "game": "Anaheim Ducks vs Seattle Kraken",
+      "startTs": 1796439600,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -265,6 +301,24 @@
       "n": 1
     },
     {
+      "ticker": "KXLALIGAGAME-26DEC05BARRCC-BAR",
+      "yesNo": "Yes",
+      "side": "FC Barcelona to win",
+      "game": "Barcelona vs Celta Vigo",
+      "startTs": 1796500800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGATOTAL-26DEC05BARRCC-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Barcelona vs Celta Vigo",
+      "startTs": 1796500800,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC050100VITNIP-VIT",
       "yesNo": "Yes",
       "side": "Vitality",
@@ -283,21 +337,12 @@
       "n": 1
     },
     {
-      "ticker": "KXLALIGAGAME-26DEC05BARRCC-BAR",
+      "ticker": "KXCS2MAP-26DEC050100VITNIP-1-VIT",
       "yesNo": "Yes",
-      "side": "FC Barcelona to win",
-      "game": "Barcelona vs Celta Vigo",
-      "startTs": 1796500800,
+      "side": "Vitality",
+      "game": "Counter-Strike: NIP vs Vitality",
+      "startTs": 1796450400,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGATOTAL-26DEC05BARRCC-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Barcelona vs Celta Vigo",
-      "startTs": 1796500800,
-      "bt": "total",
       "n": 1
     },
     {
@@ -508,6 +553,15 @@
       "n": 1
     },
     {
+      "ticker": "KXKLEAGUETOTAL-26DEC05JEJBUC-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Jeju SK FC vs Bucheon FC 1995 - More Markets",
+      "startTs": 1796446800,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXLALIGAGAME-26DEC05VILRSO-VIL",
       "yesNo": "Yes",
       "side": "Villarreal CF not to win",
@@ -612,15 +666,6 @@
       "side": "B8",
       "game": "Counter-Strike: SAW vs B8",
       "startTs": 1796479200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLGAME-26DEC04SEAANA-SEA",
-      "yesNo": "Yes",
-      "side": "Kraken",
-      "game": "Anaheim Ducks vs Seattle Kraken",
-      "startTs": 1796439600,
       "bt": "moneyline",
       "n": 1
     },
