@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796452531,
-  "updatedAt": "Fri Dec 4 \u00b7 10:35 PM PT",
+  "ts": 1796452974,
+  "updatedAt": "Fri Dec 4 \u00b7 10:42 PM PT",
   "picks": [
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -41,7 +41,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -54,6 +54,24 @@
       "side": "NO DRAW",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC050100LGCNEMI-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: Nemiga vs Legacy",
+      "startTs": 1796450400,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXCS2MAP-26DEC050100LGCNEMI-2-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: Nemiga vs Legacy",
+      "startTs": 1796450400,
       "bt": "moneyline",
       "n": 1
     },
@@ -190,7 +208,7 @@
       "game": "Counter-Strike: NIP vs Vitality",
       "startTs": 1796450400,
       "bt": "moneyline",
-      "n": 2
+      "n": 1
     },
     {
       "ticker": "KXNCAAFSPREAD-26DEC05TEXUGA-UGA8",
@@ -391,6 +409,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC050600BIGFNC-BIG",
+      "yesNo": "Yes",
+      "side": "BIG",
+      "game": "Counter-Strike: fnatic vs BIG",
+      "startTs": 1796468400,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
       "ticker": "KXCS2GAME-26DEC050600FALAUR-AUR",
       "yesNo": "Yes",
       "side": "Aurora Gaming",
@@ -541,15 +568,6 @@
       "game": "Seattle Seahawks vs Dallas Cowboys",
       "startTs": 1796692500,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC050600BIGFNC-BIG",
-      "yesNo": "Yes",
-      "side": "BIG",
-      "game": "Counter-Strike: fnatic vs BIG",
-      "startTs": 1796468400,
-      "bt": "moneyline",
       "n": 1
     },
     {
