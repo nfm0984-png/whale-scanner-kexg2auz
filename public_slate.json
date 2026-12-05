@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796446364,
-  "updatedAt": "Fri Dec 4 \u00b7 8:52 PM PT",
+  "ts": 1796446647,
+  "updatedAt": "Fri Dec 4 \u00b7 8:57 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
@@ -284,7 +284,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -361,51 +361,6 @@
       "game": "Tampa Bay Buccaneers vs Los Angeles Chargers",
       "startTs": 1796580000,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
-      "yesNo": "Yes",
-      "side": "Utah",
-      "game": "Texas Tech vs Utah",
-      "startTs": 1796432400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU5",
-      "yesNo": "No",
-      "side": "Utah +4.5",
-      "game": "Texas Tech vs Utah",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU5",
-      "yesNo": "Yes",
-      "side": "Texas Tech wins by over 4.5 points",
-      "game": "Texas Tech vs Utah",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
-      "yesNo": "Yes",
-      "side": "Utah wins by over 2.5 points",
-      "game": "Texas Tech vs Utah",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH4",
-      "yesNo": "Yes",
-      "side": "Utah wins by over 3.5 points",
-      "game": "Texas Tech vs Utah",
-      "startTs": 1796432400,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -531,6 +486,24 @@
       "side": "San Francisco wins by over 10.5 points",
       "game": "New York Giants vs San Francisco 49ers",
       "startTs": 1796580000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU5",
+      "yesNo": "Yes",
+      "side": "Texas Tech wins by over 4.5 points",
+      "game": "Texas Tech vs Utah",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
+      "yesNo": "Yes",
+      "side": "Utah wins by over 2.5 points",
+      "game": "Texas Tech vs Utah",
+      "startTs": 1796432400,
       "bt": "spread",
       "n": 1
     },
