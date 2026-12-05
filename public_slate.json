@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796429053,
-  "updatedAt": "Fri Dec 4 \u00b7 4:04 PM PT",
+  "ts": 1796429360,
+  "updatedAt": "Fri Dec 4 \u00b7 4:09 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
@@ -162,6 +162,24 @@
       "side": "Green Bay wins by over 7.5 points",
       "game": "New Orleans Saints vs Green Bay Packers",
       "startTs": 1796580000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-LIB",
+      "yesNo": "Yes",
+      "side": "Liberty",
+      "game": "Liberty Flames vs Jacksonville State Gamecocks",
+      "startTs": 1796425200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB21",
+      "yesNo": "No",
+      "side": "Jacksonville State Gamecocks +20.5",
+      "game": "Liberty Flames vs Jacksonville State Gamecocks",
+      "startTs": 1796425200,
       "bt": "spread",
       "n": 1
     },
@@ -328,15 +346,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-LIB",
-      "yesNo": "Yes",
-      "side": "Liberty",
-      "game": "Liberty Flames vs Jacksonville State Gamecocks",
-      "startTs": 1796425200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXSERIEAGAME-26DEC06ACMPAR-ACM",
       "yesNo": "Yes",
       "side": "AC Milan not to win",
@@ -497,15 +506,6 @@
       "startTs": 1796500800,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC050600BIGFNC-BIG",
-      "yesNo": "Yes",
-      "side": "BIG",
-      "game": "Counter-Strike: fnatic vs BIG",
-      "startTs": 1796468400,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXNHLTOTAL-26DEC04BUFVAN-7",
@@ -670,6 +670,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC041000LTBTF-LT",
+      "yesNo": "Yes",
+      "side": "Lunacy Team",
+      "game": "Counter-Strike: Butterfly vs Lunacy Team",
+      "startTs": 1796396400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC041700CHAMAALKAA-ALKAA",
       "yesNo": "Yes",
       "side": "ALKA",
@@ -684,6 +693,15 @@
       "side": "Iowa Stormboar",
       "game": "Counter-Strike: Wanted Goons vs Iowa Stormboar",
       "startTs": 1796436000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC050600BIGFNC-BIG",
+      "yesNo": "Yes",
+      "side": "BIG",
+      "game": "Counter-Strike: fnatic vs BIG",
+      "startTs": 1796468400,
       "bt": "moneyline",
       "n": 1
     },
@@ -707,7 +725,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
