@@ -1,17 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796429555,
-  "updatedAt": "Fri Dec 4 \u00b7 4:12 PM PT",
+  "ts": 1796430608,
+  "updatedAt": "Fri Dec 4 \u00b7 4:30 PM PT",
   "picks": [
-    {
-      "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
-      "yesNo": "Yes",
-      "side": "76ers",
-      "game": "Atlanta Hawks vs Philadelphia 76ers",
-      "startTs": 1796428800,
-      "bt": "moneyline",
-      "n": 1
-    },
     {
       "ticker": "KXNBASPREAD-26DEC04PHIATL-PHI2",
       "yesNo": "No",
@@ -22,31 +13,40 @@
       "n": 2
     },
     {
-      "ticker": "KXNBASPREAD-26DEC04PHIATL-ATL2",
+      "ticker": "KXNBATOTAL-26DEC04PHIATL-227",
       "yesNo": "No",
-      "side": "76ers +1.5",
-      "game": "Atlanta Hawks vs Philadelphia 76ers",
-      "startTs": 1796428800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC04PHIATL-225",
-      "yesNo": "Yes",
-      "side": "Over 224.5",
+      "side": "Under 226.5",
       "game": "Atlanta Hawks vs Philadelphia 76ers",
       "startTs": 1796428800,
       "bt": "total",
       "n": 1
     },
     {
-      "ticker": "KXNHLGAME-26DEC04SJNYI-NYI",
+      "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-LIB",
       "yesNo": "Yes",
-      "side": "Islanders",
-      "game": "New York Islanders vs San Jose Sharks",
-      "startTs": 1796428800,
+      "side": "Liberty",
+      "game": "Liberty Flames vs Jacksonville State Gamecocks",
+      "startTs": 1796425200,
       "bt": "moneyline",
-      "n": 2
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB14",
+      "yesNo": "No",
+      "side": "Jacksonville State Gamecocks +13.5",
+      "game": "Liberty Flames vs Jacksonville State Gamecocks",
+      "startTs": 1796425200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB21",
+      "yesNo": "No",
+      "side": "Jacksonville State Gamecocks +20.5",
+      "game": "Liberty Flames vs Jacksonville State Gamecocks",
+      "startTs": 1796425200,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
@@ -55,6 +55,15 @@
       "game": "Dallas Mavericks vs San Antonio Spurs",
       "startTs": 1796437800,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC04SASDAL-SAS9",
+      "yesNo": "Yes",
+      "side": "San Antonio wins by over 8.5 points",
+      "game": "Dallas Mavericks vs San Antonio Spurs",
+      "startTs": 1796437800,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -157,24 +166,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-LIB",
-      "yesNo": "Yes",
-      "side": "Liberty",
-      "game": "Liberty Flames vs Jacksonville State Gamecocks",
-      "startTs": 1796425200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB21",
-      "yesNo": "No",
-      "side": "Jacksonville State Gamecocks +20.5",
-      "game": "Liberty Flames vs Jacksonville State Gamecocks",
-      "startTs": 1796425200,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNHLGAME-26DEC04SEAANA-SEA",
       "yesNo": "Yes",
       "side": "Kraken",
@@ -203,7 +194,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -217,6 +208,60 @@
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
+      "yesNo": "Yes",
+      "side": "Texas Tech",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
+      "yesNo": "Yes",
+      "side": "Utah",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
+      "yesNo": "No",
+      "side": "Texas Tech Red Raiders +2.5",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
+      "yesNo": "Yes",
+      "side": "Utah wins by over 2.5 points",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH4",
+      "yesNo": "Yes",
+      "side": "Utah wins by over 3.5 points",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-64",
+      "yesNo": "Yes",
+      "side": "Over 63.5",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "total",
       "n": 1
     },
     {
@@ -364,24 +409,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLGAME-26DEC07DALSEA-SEA",
-      "yesNo": "Yes",
-      "side": "Seahawks",
-      "game": "Seattle Seahawks vs Dallas Cowboys",
-      "startTs": 1796692500,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC07DALSEA-SEA7",
-      "yesNo": "No",
-      "side": "Cowboys +6.5",
-      "game": "Seattle Seahawks vs Dallas Cowboys",
-      "startTs": 1796692500,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLGAME-26DEC06BUFNE-BUF",
       "yesNo": "Yes",
       "side": "Bills",
@@ -436,51 +463,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
-      "yesNo": "Yes",
-      "side": "Texas Tech",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
-      "yesNo": "Yes",
-      "side": "Utah",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
-      "yesNo": "Yes",
-      "side": "Utah wins by over 2.5 points",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH4",
-      "yesNo": "Yes",
-      "side": "Utah wins by over 3.5 points",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-64",
-      "yesNo": "Yes",
-      "side": "Over 63.5",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26DEC050100VITNIP-VIT",
       "yesNo": "Yes",
       "side": "Vitality",
@@ -499,6 +481,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26DEC04SDSUBSU-BSU",
+      "yesNo": "Yes",
+      "side": "Boise State",
+      "game": "Liberty Flames vs Jacksonville State Gamecocks",
+      "startTs": 1796425200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC05WEBSDST-SDST17",
+      "yesNo": "No",
+      "side": "State +16.5",
+      "game": "Liberty Flames vs Jacksonville State Gamecocks",
+      "startTs": 1796425200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNHLTOTAL-26DEC04BUFVAN-7",
       "yesNo": "Yes",
       "side": "Over 6.5",
@@ -514,7 +514,7 @@
       "game": "Counter-Strike: Aurora Gaming vs Team Falcons",
       "startTs": 1796468400,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXUCLGAME-26DEC08BARMCI-BAR",
@@ -616,6 +616,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLSPREAD-26DEC07DALSEA-SEA7",
+      "yesNo": "No",
+      "side": "Cowboys +6.5",
+      "game": "Seattle Seahawks vs Dallas Cowboys",
+      "startTs": 1796692500,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
       "yesNo": "Yes",
       "side": "Hawks",
@@ -634,29 +643,11 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26DEC05WEBSDST-SDST17",
-      "yesNo": "No",
-      "side": "State +16.5",
-      "game": "San Diego State vs Boise State",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26DEC05UNTUTSA-UNT",
       "yesNo": "Yes",
       "side": "North Texas",
       "game": "UTSA Roadrunners vs North Texas Mean Green",
       "startTs": 1796518800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC041700CHAMAALKAA-ALKAA",
-      "yesNo": "Yes",
-      "side": "ALKA",
-      "game": "Counter-Strike: BORRACHEIROS vs ALKA",
-      "startTs": 1796421600,
       "bt": "moneyline",
       "n": 1
     },
@@ -698,7 +689,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
