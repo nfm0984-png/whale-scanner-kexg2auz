@@ -1,8 +1,44 @@
 {
   "source": "whale",
-  "ts": 1796446060,
-  "updatedAt": "Fri Dec 4 \u00b7 8:47 PM PT",
+  "ts": 1796446364,
+  "updatedAt": "Fri Dec 4 \u00b7 8:52 PM PT",
   "picks": [
+    {
+      "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
+      "yesNo": "Yes",
+      "side": "Spurs",
+      "game": "Dallas Mavericks vs San Antonio Spurs",
+      "startTs": 1796437800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC04SASDAL-DAL",
+      "yesNo": "Yes",
+      "side": "Mavericks",
+      "game": "Dallas Mavericks vs San Antonio Spurs",
+      "startTs": 1796437800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC04SASDAL-SAS9",
+      "yesNo": "Yes",
+      "side": "San Antonio wins by over 8.5 points",
+      "game": "Dallas Mavericks vs San Antonio Spurs",
+      "startTs": 1796437800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC04SASDAL-SAS10",
+      "yesNo": "Yes",
+      "side": "San Antonio wins by over 9.5 points",
+      "game": "Dallas Mavericks vs San Antonio Spurs",
+      "startTs": 1796437800,
+      "bt": "spread",
+      "n": 1
+    },
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
@@ -37,15 +73,6 @@
       "game": "Cleveland Browns vs Cincinnati Bengals",
       "startTs": 1796580000,
       "bt": "total",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC04SASDAL-DAL",
-      "yesNo": "Yes",
-      "side": "Mavericks",
-      "game": "Dallas Mavericks vs San Antonio Spurs",
-      "startTs": 1796437800,
-      "bt": "moneyline",
       "n": 2
     },
     {
@@ -127,6 +154,24 @@
       "game": "Paris FC vs Le Mans",
       "startTs": 1796499900,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC04SASDAL-DAL",
+      "yesNo": "Yes",
+      "side": "Mavericks",
+      "game": "Dallas Mavericks vs San Antonio Spurs",
+      "startTs": 1796437800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
+      "yesNo": "Yes",
+      "side": "Spurs",
+      "game": "Dallas Mavericks vs San Antonio Spurs",
+      "startTs": 1796437800,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -239,7 +284,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -254,15 +299,6 @@
       "startTs": 1796482800,
       "bt": "moneyline",
       "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC04SASDAL-DAL",
-      "yesNo": "Yes",
-      "side": "Mavericks",
-      "game": "Dallas Mavericks vs San Antonio Spurs",
-      "startTs": 1796437800,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXCS2GAME-26DEC050100VITNIP-VIT",
@@ -358,24 +394,6 @@
       "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
       "yesNo": "Yes",
       "side": "Utah wins by over 2.5 points",
-      "game": "Texas Tech vs Utah",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU3",
-      "yesNo": "No",
-      "side": "Utah +2.5",
-      "game": "Texas Tech vs Utah",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU2",
-      "yesNo": "No",
-      "side": "Utah +1.5",
       "game": "Texas Tech vs Utah",
       "startTs": 1796432400,
       "bt": "spread",
