@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796491184,
-  "updatedAt": "Sat Dec 5 \u00b7 9:19 AM PT",
+  "ts": 1796491295,
+  "updatedAt": "Sat Dec 5 \u00b7 9:21 AM PT",
   "picks": [
     {
       "ticker": "KXDOTA2MAP-26DEC050930LGDTS-2-TS",
@@ -22,12 +22,129 @@
       "n": 1
     },
     {
+      "ticker": "KXLALIGAGAME-26DEC05BARRCC-BAR",
+      "yesNo": "Yes",
+      "side": "FC Barcelona to win",
+      "game": "Barcelona vs Celta Vigo",
+      "startTs": 1796500800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26DEC05BARRCC-BAR",
+      "yesNo": "No",
+      "side": "FC Barcelona not to win",
+      "game": "Barcelona vs Celta Vigo",
+      "startTs": 1796500800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGASPREAD-26DEC05BARRCC-BAR2",
+      "yesNo": "Yes",
+      "side": "Barcelona wins by over 1.5",
+      "game": "Barcelona vs Celta Vigo",
+      "startTs": 1796500800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGATOTAL-26DEC05BARRCC-4",
+      "yesNo": "No",
+      "side": "Under 3.5",
+      "game": "Barcelona vs Celta Vigo",
+      "startTs": 1796500800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXLALIGATOTAL-26DEC05BARRCC-4",
+      "yesNo": "Yes",
+      "side": "Over 3.5",
+      "game": "Barcelona vs Celta Vigo",
+      "startTs": 1796500800,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXUFCFIGHT-26DEC05ADEKOP-ADE",
       "yesNo": "Yes",
       "side": "Israel Adesanya",
       "game": "Israel Adesanya vs Roman Kopylov",
       "startTs": 1796493600,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-MIA",
+      "yesNo": "Yes",
+      "side": "Miami (FL)",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC05WAKEMIA-MIA6",
+      "yesNo": "Yes",
+      "side": "Miami (FL) wins by over 5.5 points",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC05WAKEMIA-MIA4",
+      "yesNo": "Yes",
+      "side": "Miami (FL) wins by over 3.5 points",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26DEC05WAKEMIA-58",
+      "yesNo": "No",
+      "side": "Under 57.5",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC05BOSDET-DET",
+      "yesNo": "Yes",
+      "side": "Pistons",
+      "game": "Detroit Pistons vs Boston Celtics",
+      "startTs": 1796517000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC05BOSDET-BOS",
+      "yesNo": "Yes",
+      "side": "Celtics",
+      "game": "Detroit Pistons vs Boston Celtics",
+      "startTs": 1796517000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC05BOSDET-BOS6",
+      "yesNo": "Yes",
+      "side": "Boston wins by over 5.5 points",
+      "game": "Detroit Pistons vs Boston Celtics",
+      "startTs": 1796517000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC05BOSDET-209",
+      "yesNo": "Yes",
+      "side": "Over 208.5",
+      "game": "Detroit Pistons vs Boston Celtics",
+      "startTs": 1796517000,
+      "bt": "total",
       "n": 1
     },
     {
@@ -112,85 +229,31 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-MIA",
-      "yesNo": "Yes",
-      "side": "Miami (FL)",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC05WAKEMIA-MIA6",
-      "yesNo": "Yes",
-      "side": "Miami (FL) wins by over 5.5 points",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
+      "ticker": "KXNFLSPREAD-26DEC06DETATL-DET6",
+      "yesNo": "No",
+      "side": "Falcons +5.5",
+      "game": "Atlanta Falcons vs Detroit Lions",
+      "startTs": 1796580000,
       "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26DEC05WAKEMIA-58",
+      "ticker": "KXNFLSPREAD-26DEC06DETATL-DET3",
       "yesNo": "No",
-      "side": "Under 57.5",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
-      "bt": "total",
+      "side": "Falcons +2.5",
+      "game": "Atlanta Falcons vs Detroit Lions",
+      "startTs": 1796580000,
+      "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXLALIGAGAME-26DEC05VILRSO-VIL",
+      "ticker": "KXNFLTOTAL-26DEC06DETATL-57",
       "yesNo": "Yes",
-      "side": "Villarreal CF not to win",
-      "game": "Villarreal vs Real Sociedad",
-      "startTs": 1796491800,
-      "bt": "moneyline",
+      "side": "Over 56.5",
+      "game": "Atlanta Falcons vs Detroit Lions",
+      "startTs": 1796580000,
+      "bt": "total",
       "n": 2
-    },
-    {
-      "ticker": "KXSERIEAGAME-26DEC05FROINT-INT",
-      "yesNo": "Yes",
-      "side": "FC Internazionale Milano to win",
-      "game": "Frosinone vs Internazionale",
-      "startTs": 1796490000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEATOTAL-26DEC05FROINT-5",
-      "yesNo": "No",
-      "side": "Under 4.5",
-      "game": "Frosinone vs Internazionale",
-      "startTs": 1796490000,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGAGAME-26DEC05BARRCC-BAR",
-      "yesNo": "Yes",
-      "side": "FC Barcelona to win",
-      "game": "Barcelona vs Celta Vigo",
-      "startTs": 1796500800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGASPREAD-26DEC05BARRCC-BAR2",
-      "yesNo": "Yes",
-      "side": "Barcelona wins by over 1.5",
-      "game": "Barcelona vs Celta Vigo",
-      "startTs": 1796500800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGATOTAL-26DEC05BARRCC-4",
-      "yesNo": "No",
-      "side": "Under 3.5",
-      "game": "Barcelona vs Celta Vigo",
-      "startTs": 1796500800,
-      "bt": "total",
-      "n": 1
     },
     {
       "ticker": "KXNFLGAME-26DEC06JACCHI-CHI",
@@ -229,22 +292,40 @@
       "n": 2
     },
     {
-      "ticker": "KXEPLTOTAL-26DEC05MUNCOV-7",
+      "ticker": "KXLALIGA2TOTAL-26DEC05ANDOVI-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "FC Andorra vs Real Oviedo",
+      "startTs": 1796491800,
+      "bt": "total",
+      "n": 2
+    },
+    {
+      "ticker": "KXLALIGA2TOTAL-26DEC05ANDOVI-3",
       "yesNo": "No",
-      "side": "Under 6.5",
-      "game": "Manchester United FC vs Coventry City FC - More Markets",
-      "startTs": 1796488500,
+      "side": "Under 2.5",
+      "game": "FC Andorra vs Real Oviedo",
+      "startTs": 1796491800,
       "bt": "total",
       "n": 1
     },
     {
-      "ticker": "KXEPLTOTAL-26DEC05MUNCOV-5",
-      "yesNo": "No",
-      "side": "Under 4.5",
-      "game": "Manchester United FC vs Coventry City FC - More Markets",
-      "startTs": 1796488500,
+      "ticker": "KXLALIGA2TOTAL-26DEC05ANDOVI-2",
+      "yesNo": "Yes",
+      "side": "Over 1.5",
+      "game": "FC Andorra vs Real Oviedo",
+      "startTs": 1796491800,
       "bt": "total",
       "n": 1
+    },
+    {
+      "ticker": "KXLALIGAGAME-26DEC05VILRSO-VIL",
+      "yesNo": "No",
+      "side": "Villarreal CF not to win",
+      "game": "Villarreal vs Real Sociedad",
+      "startTs": 1796491800,
+      "bt": "moneyline",
+      "n": 2
     },
     {
       "ticker": "KXNFLGAME-26DEC06LACTB-TB",
@@ -274,29 +355,20 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26DEC06DETATL-DET6",
-      "yesNo": "No",
-      "side": "Falcons +5.5",
-      "game": "Atlanta Falcons vs Detroit Lions",
-      "startTs": 1796580000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC06DETATL-DET3",
-      "yesNo": "No",
-      "side": "Falcons +2.5",
-      "game": "Atlanta Falcons vs Detroit Lions",
-      "startTs": 1796580000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26DEC06DETATL-57",
+      "ticker": "KXSERIEAGAME-26DEC05FROINT-INT",
       "yesNo": "Yes",
-      "side": "Over 56.5",
-      "game": "Atlanta Falcons vs Detroit Lions",
-      "startTs": 1796580000,
+      "side": "FC Internazionale Milano to win",
+      "game": "Frosinone vs Internazionale",
+      "startTs": 1796490000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEATOTAL-26DEC05FROINT-5",
+      "yesNo": "No",
+      "side": "Under 4.5",
+      "game": "Frosinone vs Internazionale",
+      "startTs": 1796490000,
       "bt": "total",
       "n": 1
     },
@@ -337,6 +409,24 @@
       "n": 1
     },
     {
+      "ticker": "KXEPLTOTAL-26DEC05MUNCOV-5",
+      "yesNo": "No",
+      "side": "Under 4.5",
+      "game": "Manchester United FC vs Coventry City FC - More Markets",
+      "startTs": 1796488500,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLTOTAL-26DEC05MUNCOV-7",
+      "yesNo": "No",
+      "side": "Under 6.5",
+      "game": "Manchester United FC vs Coventry City FC - More Markets",
+      "startTs": 1796488500,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFGAME-26DEC05TEXUGA-TEX",
       "yesNo": "Yes",
       "side": "Texas",
@@ -364,6 +454,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNHLGAME-26DEC05TBOTT-TB",
+      "yesNo": "Yes",
+      "side": "Lightning",
+      "game": "Ottawa Senators vs Tampa Bay Lightning",
+      "startTs": 1796515200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFGAME-26DEC05INDUCLA-UCLA",
       "yesNo": "Yes",
       "side": "UCLA",
@@ -382,20 +481,11 @@
       "n": 1
     },
     {
-      "ticker": "KXLALIGA2TOTAL-26DEC05ANDOVI-3",
-      "yesNo": "No",
-      "side": "Under 2.5",
-      "game": "FC Andorra vs Real Oviedo",
-      "startTs": 1796491800,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXLALIGA2TOTAL-26DEC05ANDOVI-3",
+      "ticker": "KXNCAAFTOTAL-26DEC05INDUCLA-38",
       "yesNo": "Yes",
-      "side": "Over 2.5",
-      "game": "FC Andorra vs Real Oviedo",
-      "startTs": 1796491800,
+      "side": "Over 37.5",
+      "game": "Indiana Hoosiers vs UCLA Bruins",
+      "startTs": 1796518800,
       "bt": "total",
       "n": 1
     },
@@ -405,6 +495,24 @@
       "side": "SSC Napoli to win",
       "game": "Napoli vs Lecce",
       "startTs": 1796499900,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXSERIEATOTAL-26DEC05NAPLEC-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Napoli vs Lecce",
+      "startTs": 1796499900,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXUCLGAME-26DEC08BARMCI-BAR",
+      "yesNo": "Yes",
+      "side": "FC Barcelona to win",
+      "game": "Barcelona vs Manchester City",
+      "startTs": 1796760000,
       "bt": "moneyline",
       "n": 2
     },
@@ -436,37 +544,10 @@
       "n": 1
     },
     {
-      "ticker": "KXLIGUE1GAME-26DEC05LILAUX-LIL",
-      "yesNo": "Yes",
-      "side": "Lille OSC not to win",
-      "game": "Lille OSC vs AJ Auxerre",
-      "startTs": 1796487300,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2GAME-26DEC050930LYNXRES-RES",
-      "yesNo": "Yes",
-      "side": "Team Resilience",
-      "game": "Team Resilience vs Team Lynx",
-      "startTs": 1796481000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXNHLGAME-26DEC06WPGANA-ANA",
       "yesNo": "Yes",
       "side": "Golden Knights",
       "game": "Vegas Golden Knights vs Winnipeg Jets",
-      "startTs": 1796515200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLGAME-26DEC05TBOTT-TB",
-      "yesNo": "Yes",
-      "side": "Lightning",
-      "game": "Ottawa Senators vs Tampa Bay Lightning",
       "startTs": 1796515200,
       "bt": "moneyline",
       "n": 1
@@ -607,21 +688,48 @@
       "n": 1
     },
     {
-      "ticker": "KXLIGAPORTUGALTOTAL-26DEC05CDNBEN-5",
-      "yesNo": "No",
-      "side": "Under 4.5",
-      "game": "C.D. Nacional vs Benfica",
-      "startTs": 1796484600,
-      "bt": "total",
+      "ticker": "KXDOTA2GAME-26DEC050930LYNXRES-RES",
+      "yesNo": "Yes",
+      "side": "Team Resilience",
+      "game": "Team Resilience vs Team Lynx",
+      "startTs": 1796481000,
+      "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXUCLGAME-26DEC08BARMCI-BAR",
+      "ticker": "KXLIGUE1GAME-26DEC05LILAUX-LIL",
       "yesNo": "Yes",
-      "side": "FC Barcelona to win",
-      "game": "Barcelona vs Manchester City",
-      "startTs": 1796760000,
+      "side": "Lille OSC not to win",
+      "game": "Lille OSC vs AJ Auxerre",
+      "startTs": 1796487300,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLGAME-26DEC06SFNYG-SF",
+      "yesNo": "Yes",
+      "side": "49ers",
+      "game": "New York Giants vs San Francisco 49ers",
+      "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC06SFNYG-SF8",
+      "yesNo": "Yes",
+      "side": "San Francisco wins by over 7.5 points",
+      "game": "New York Giants vs San Francisco 49ers",
+      "startTs": 1796580000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC06SFNYG-SF6",
+      "yesNo": "Yes",
+      "side": "San Francisco wins by over 5.5 points",
+      "game": "New York Giants vs San Francisco 49ers",
+      "startTs": 1796580000,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -630,15 +738,6 @@
       "side": "Lakers",
       "game": "Oklahoma City Thunder vs Los Angeles Lakers",
       "startTs": 1796601600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGUE1GAME-26DEC05ASMANG-ANG",
-      "yesNo": "Yes",
-      "side": "Angers SCO not to win",
-      "game": "AS Monaco FC vs Angers SCO",
-      "startTs": 1796499900,
       "bt": "moneyline",
       "n": 1
     },
@@ -657,6 +756,15 @@
       "side": "Magomed Tuchalov (Light Heavyweight, Main Card)",
       "game": "Ion Cutelaba vs Magomed Tuchalov",
       "startTs": 1796493600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXITFWMATCH-26DEC05CHAHUX-HUX",
+      "yesNo": "Yes",
+      "side": "Victoria Hu",
+      "game": "W35 Boca Raton, FL: Hanna Chang vs Victoria Hu",
+      "startTs": 1796486948,
       "bt": "moneyline",
       "n": 1
     },
@@ -688,15 +796,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26DEC05INDUCLA-38",
-      "yesNo": "Yes",
-      "side": "Over 37.5",
-      "game": "Indiana Hoosiers vs UCLA Bruins",
-      "startTs": 1796518800,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26DEC05UNTUTSA-UNT",
       "yesNo": "Yes",
       "side": "North Texas",
@@ -715,15 +814,6 @@
       "n": 1
     },
     {
-      "ticker": "KXITFWMATCH-26DEC05AMARUS-RUS",
-      "yesNo": "Yes",
-      "side": "Arantxa Rus",
-      "game": "W50 Punta Cana: Ilinca Dalina Amariei vs Arantxa Rus",
-      "startTs": 1796483326,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXCS2GAME-26DEC051300SAWBIG-BIG",
       "yesNo": "Yes",
       "side": "BIG",
@@ -738,6 +828,15 @@
       "side": "Low Cortisol",
       "game": "Counter-Strike: Procyon Gaming vs Low Cortisol",
       "startTs": 1796508000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXITFWMATCH-26DEC05AMARUS-RUS",
+      "yesNo": "Yes",
+      "side": "Arantxa Rus",
+      "game": "W50 Punta Cana: Ilinca Dalina Amariei vs Arantxa Rus",
+      "startTs": 1796483326,
       "bt": "moneyline",
       "n": 1
     },
