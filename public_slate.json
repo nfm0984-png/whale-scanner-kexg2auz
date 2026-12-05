@@ -1,44 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796436979,
-  "updatedAt": "Fri Dec 4 \u00b7 6:16 PM PT",
+  "ts": 1796441928,
+  "updatedAt": "Fri Dec 4 \u00b7 7:38 PM PT",
   "picks": [
-    {
-      "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
-      "yesNo": "Yes",
-      "side": "76ers",
-      "game": "Atlanta Hawks vs Philadelphia 76ers",
-      "startTs": 1796428800,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC04PHIATL-ATL6",
-      "yesNo": "No",
-      "side": "76ers +5.5",
-      "game": "Atlanta Hawks vs Philadelphia 76ers",
-      "startTs": 1796428800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBASPREAD-26DEC04PHIATL-ATL2",
-      "yesNo": "No",
-      "side": "76ers +1.5",
-      "game": "Atlanta Hawks vs Philadelphia 76ers",
-      "startTs": 1796428800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC04PHIATL-225",
-      "yesNo": "Yes",
-      "side": "Over 224.5",
-      "game": "Atlanta Hawks vs Philadelphia 76ers",
-      "startTs": 1796428800,
-      "bt": "total",
-      "n": 1
-    },
     {
       "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
       "yesNo": "Yes",
@@ -55,7 +19,7 @@
       "game": "Dallas Mavericks vs San Antonio Spurs",
       "startTs": 1796437800,
       "bt": "moneyline",
-      "n": 1
+      "n": 4
     },
     {
       "ticker": "KXNBASPREAD-26DEC04SASDAL-SAS9",
@@ -76,21 +40,21 @@
       "n": 1
     },
     {
-      "ticker": "KXNHLGAME-26DEC04SJNYI-NYI",
+      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
-      "side": "Islanders",
-      "game": "New York Islanders vs San Jose Sharks",
-      "startTs": 1796428800,
+      "side": "Wake Forest",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
       "bt": "moneyline",
       "n": 2
     },
     {
-      "ticker": "KXNHLGAME-26DEC04SJNYI-SJ",
+      "ticker": "KXNCAAFTOTAL-26DEC05WAKEMIA-56",
       "yesNo": "Yes",
-      "side": "Sharks",
-      "game": "New York Islanders vs San Jose Sharks",
-      "startTs": 1796428800,
-      "bt": "moneyline",
+      "side": "Over 55.5",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
+      "bt": "total",
       "n": 1
     },
     {
@@ -130,13 +94,94 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
-      "yesNo": "Yes",
-      "side": "Wake Forest",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
-      "bt": "moneyline",
+      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM8",
+      "yesNo": "No",
+      "side": "North Dakota State Bison +7.5",
+      "game": "New Mexico Lobos vs North Dakota State Bison",
+      "startTs": 1796436000,
+      "bt": "spread",
       "n": 2
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM10",
+      "yesNo": "Yes",
+      "side": "New Mexico wins by over 9.5 points",
+      "game": "New Mexico Lobos vs North Dakota State Bison",
+      "startTs": 1796436000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM5",
+      "yesNo": "No",
+      "side": "North Dakota State Bison +4.5",
+      "game": "New Mexico Lobos vs North Dakota State Bison",
+      "startTs": 1796436000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
+      "yesNo": "Yes",
+      "side": "Utah",
+      "game": "Texas Tech vs Utah",
+      "startTs": 1796432400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU6",
+      "yesNo": "No",
+      "side": "Utah +5.5",
+      "game": "Texas Tech vs Utah",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU5",
+      "yesNo": "No",
+      "side": "Utah +4.5",
+      "game": "Texas Tech vs Utah",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
+      "yesNo": "Yes",
+      "side": "Utah wins by over 2.5 points",
+      "game": "Texas Tech vs Utah",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU3",
+      "yesNo": "No",
+      "side": "Utah +2.5",
+      "game": "Texas Tech vs Utah",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU2",
+      "yesNo": "No",
+      "side": "Utah +1.5",
+      "game": "Texas Tech vs Utah",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH4",
+      "yesNo": "Yes",
+      "side": "Utah wins by over 3.5 points",
+      "game": "Texas Tech vs Utah",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
     },
     {
       "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
@@ -154,24 +199,6 @@
       "game": "Paris FC vs Le Mans",
       "startTs": 1796499900,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC050100VITNIP-VIT",
-      "yesNo": "Yes",
-      "side": "Vitality",
-      "game": "Counter-Strike: NIP vs Vitality",
-      "startTs": 1796450400,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC050100VITNIP-NIP",
-      "yesNo": "Yes",
-      "side": "NIP",
-      "game": "Counter-Strike: NIP vs Vitality",
-      "startTs": 1796450400,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -211,112 +238,13 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC04LTGASO-GASO",
+      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-AMO",
       "yesNo": "Yes",
-      "side": "Georgia Southern",
-      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
-      "startTs": 1796428800,
+      "side": "Yaroslav Amosov",
+      "game": "Yaroslav Amosov vs Ian Machado Garry",
+      "startTs": 1796493600,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO5",
-      "yesNo": "No",
-      "side": "Louisiana Tech Bulldogs +4.5",
-      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
-      "startTs": 1796428800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO7",
-      "yesNo": "No",
-      "side": "Louisiana Tech Bulldogs +6.5",
-      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
-      "startTs": 1796428800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO3",
-      "yesNo": "No",
-      "side": "Louisiana Tech Bulldogs +2.5",
-      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
-      "startTs": 1796428800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO2",
-      "yesNo": "No",
-      "side": "Louisiana Tech Bulldogs +1.5",
-      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
-      "startTs": 1796428800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-LT2",
-      "yesNo": "Yes",
-      "side": "Louisiana Tech wins by over 1.5 points",
-      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
-      "startTs": 1796428800,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLGAME-26DEC04SEAANA-SEA",
-      "yesNo": "Yes",
-      "side": "Kraken",
-      "game": "Anaheim Ducks vs Seattle Kraken",
-      "startTs": 1796439600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM8",
-      "yesNo": "No",
-      "side": "North Dakota State Bison +7.5",
-      "game": "New Mexico Lobos vs North Dakota State Bison",
-      "startTs": 1796436000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM10",
-      "yesNo": "Yes",
-      "side": "New Mexico wins by over 9.5 points",
-      "game": "New Mexico Lobos vs North Dakota State Bison",
-      "startTs": 1796436000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM10",
-      "yesNo": "No",
-      "side": "North Dakota State Bison +9.5",
-      "game": "New Mexico Lobos vs North Dakota State Bison",
-      "startTs": 1796436000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM7",
-      "yesNo": "No",
-      "side": "North Dakota State Bison +6.5",
-      "game": "New Mexico Lobos vs North Dakota State Bison",
-      "startTs": 1796436000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM5",
-      "yesNo": "No",
-      "side": "North Dakota State Bison +4.5",
-      "game": "New Mexico Lobos vs North Dakota State Bison",
-      "startTs": 1796436000,
-      "bt": "spread",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXUFCFIGHT-26DEC05RILSAN-SAN",
@@ -355,6 +283,24 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC050100VITNIP-VIT",
+      "yesNo": "Yes",
+      "side": "Vitality",
+      "game": "Counter-Strike: NIP vs Vitality",
+      "startTs": 1796450400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC050100VITNIP-NIP",
+      "yesNo": "Yes",
+      "side": "NIP",
+      "game": "Counter-Strike: NIP vs Vitality",
+      "startTs": 1796450400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLTOTAL-26DEC06CARMIN-47",
       "yesNo": "Yes",
       "side": "Over 46.5",
@@ -388,33 +334,6 @@
       "game": "Atlanta Falcons vs Detroit Lions",
       "startTs": 1796580000,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLGAME-26DEC04BUFVAN-BUF",
-      "yesNo": "Yes",
-      "side": "Sabres",
-      "game": "Vancouver Canucks vs Buffalo Sabres",
-      "startTs": 1796436000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLTOTAL-26DEC04BUFVAN-7",
-      "yesNo": "Yes",
-      "side": "Over 6.5",
-      "game": "Vancouver Canucks vs Buffalo Sabres",
-      "startTs": 1796436000,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-AMO",
-      "yesNo": "Yes",
-      "side": "Yaroslav Amosov",
-      "game": "Yaroslav Amosov vs Ian Machado Garry",
-      "startTs": 1796493600,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -463,8 +382,17 @@
       "n": 1
     },
     {
-      "ticker": "KXSERIEAGAME-26DEC06ACMPAR-ACM",
+      "ticker": "KXNFLSPREAD-26DEC06HOUPIT-HOU4",
       "yesNo": "Yes",
+      "side": "Houston wins by over 3.5 points",
+      "game": "Pittsburgh Steelers vs Houston Texans",
+      "startTs": 1796606400,
+      "bt": "spread",
+      "n": 2
+    },
+    {
+      "ticker": "KXSERIEAGAME-26DEC06ACMPAR-ACM",
+      "yesNo": "No",
       "side": "AC Milan not to win",
       "game": "AC Milan vs Parma",
       "startTs": 1796586300,
@@ -481,66 +409,21 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
-      "yesNo": "Yes",
-      "side": "Utah",
-      "game": "Texas Tech vs Utah",
-      "startTs": 1796432400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU6",
-      "yesNo": "No",
-      "side": "Utah +5.5",
-      "game": "Texas Tech vs Utah",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
-      "yesNo": "Yes",
-      "side": "Utah wins by over 2.5 points",
-      "game": "Texas Tech vs Utah",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU3",
-      "yesNo": "No",
-      "side": "Utah +2.5",
-      "game": "Texas Tech vs Utah",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH4",
-      "yesNo": "Yes",
-      "side": "Utah wins by over 3.5 points",
-      "game": "Texas Tech vs Utah",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU2",
-      "yesNo": "No",
-      "side": "Utah +1.5",
-      "game": "Texas Tech vs Utah",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLGAME-26DEC06WASTEN-WAS",
       "yesNo": "Yes",
       "side": "Commanders",
       "game": "Tennessee Titans vs Washington Commanders",
       "startTs": 1796580000,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC06SFNYG-SF11",
+      "yesNo": "Yes",
+      "side": "San Francisco wins by over 10.5 points",
+      "game": "New York Giants vs San Francisco 49ers",
+      "startTs": 1796580000,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -598,11 +481,29 @@
       "n": 1
     },
     {
+      "ticker": "KXNHLSPREAD-26DEC04BUFVAN-BUF2",
+      "yesNo": "No",
+      "side": "Canucks +1.5",
+      "game": "Vancouver Canucks vs Buffalo Sabres",
+      "startTs": 1796436000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXLALIGAGAME-26DEC05BARRCC-BAR",
       "yesNo": "Yes",
       "side": "FC Barcelona to win",
       "game": "Barcelona vs Celta Vigo",
       "startTs": 1796500800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
+      "yesNo": "Yes",
+      "side": "Spurs",
+      "game": "Dallas Mavericks vs San Antonio Spurs",
+      "startTs": 1796437800,
       "bt": "moneyline",
       "n": 1
     },
@@ -643,6 +544,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26DEC05TEXUGA-UGA21",
+      "yesNo": "No",
+      "side": "Texas +20.5",
+      "game": "Texas vs Georgia",
+      "startTs": 1796504400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
       "side": "Wake Forest",
@@ -667,15 +577,6 @@
       "game": "FC Andorra vs Real Oviedo",
       "startTs": 1796491800,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXLIGUE1GAME-26DEC05ASMANG-ANG",
-      "yesNo": "Yes",
-      "side": "Angers SCO not to win",
-      "game": "AS Monaco FC vs Angers SCO",
-      "startTs": 1796499900,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -715,6 +616,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNHLTOTAL-26DEC04BUFVAN-7",
+      "yesNo": "Yes",
+      "side": "Over 6.5",
+      "game": "Vancouver Canucks vs Buffalo Sabres",
+      "startTs": 1796436000,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXUFCFIGHT-26DEC05ADEKOP-ADE",
+      "yesNo": "Yes",
+      "side": "Israel Adesanya",
+      "game": "Israel Adesanya vs Roman Kopylov",
+      "startTs": 1796493600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXUFCFIGHT-26DEC05TUCCUT-TUC",
       "yesNo": "Yes",
       "side": "Magomed Tuchalov (Light Heavyweight, Main Card)",
@@ -733,21 +652,21 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC050100VITNIP-VIT",
+      "yesNo": "Yes",
+      "side": "Vitality",
+      "game": "Counter-Strike: NIP vs Vitality",
+      "startTs": 1796450400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLSPREAD-26DEC07DALSEA-SEA7",
       "yesNo": "No",
       "side": "Cowboys +6.5",
       "game": "Seattle Seahawks vs Dallas Cowboys",
       "startTs": 1796692500,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
-      "yesNo": "Yes",
-      "side": "Spurs",
-      "game": "Dallas Mavericks vs San Antonio Spurs",
-      "startTs": 1796437800,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -765,15 +684,6 @@
       "side": "North Texas",
       "game": "UTSA Roadrunners vs North Texas Mean Green",
       "startTs": 1796518800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC042100IOWWG-IOW",
-      "yesNo": "Yes",
-      "side": "Iowa Stormboar",
-      "game": "Counter-Strike: Wanted Goons vs Iowa Stormboar",
-      "startTs": 1796436000,
       "bt": "moneyline",
       "n": 1
     },
@@ -796,12 +706,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26DEC06HOUPIT-HOU4",
+      "ticker": "KXNHLGAME-26DEC04SEAANA-SEA",
       "yesNo": "Yes",
-      "side": "Houston wins by over 3.5 points",
-      "game": "Pittsburgh Steelers vs Houston Texans",
-      "startTs": 1796606400,
-      "bt": "spread",
+      "side": "Kraken",
+      "game": "Anaheim Ducks vs Seattle Kraken",
+      "startTs": 1796439600,
+      "bt": "moneyline",
       "n": 1
     },
     {
