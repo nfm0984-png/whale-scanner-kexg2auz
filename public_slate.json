@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796432275,
-  "updatedAt": "Fri Dec 4 \u00b7 4:57 PM PT",
+  "ts": 1796432561,
+  "updatedAt": "Fri Dec 4 \u00b7 5:02 PM PT",
   "picks": [
     {
       "ticker": "KXNBASPREAD-26DEC04PHIATL-PHI2",
@@ -139,21 +139,57 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC04LTGASO-GASO",
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
       "yesNo": "Yes",
-      "side": "Georgia Southern",
-      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
-      "startTs": 1796428800,
+      "side": "Texas Tech",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO2",
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
       "yesNo": "Yes",
-      "side": "Georgia Southern wins by over 1.5 points",
-      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
-      "startTs": 1796428800,
+      "side": "Utah",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
+      "yesNo": "No",
+      "side": "Texas Tech Red Raiders +2.5",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
+      "yesNo": "Yes",
+      "side": "Utah wins by over 2.5 points",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH4",
+      "yesNo": "Yes",
+      "side": "Utah wins by over 3.5 points",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-64",
+      "yesNo": "Yes",
+      "side": "Over 63.5",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "total",
       "n": 1
     },
     {
@@ -199,6 +235,69 @@
       "game": "Anaheim Ducks vs Seattle Kraken",
       "startTs": 1796439600,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM8",
+      "yesNo": "No",
+      "side": "North Dakota State Bison +7.5",
+      "game": "New Mexico Lobos vs North Dakota State Bison",
+      "startTs": 1796436000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM10",
+      "yesNo": "Yes",
+      "side": "New Mexico wins by over 9.5 points",
+      "game": "New Mexico Lobos vs North Dakota State Bison",
+      "startTs": 1796436000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM10",
+      "yesNo": "No",
+      "side": "North Dakota State Bison +9.5",
+      "game": "New Mexico Lobos vs North Dakota State Bison",
+      "startTs": 1796436000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM7",
+      "yesNo": "No",
+      "side": "North Dakota State Bison +6.5",
+      "game": "New Mexico Lobos vs North Dakota State Bison",
+      "startTs": 1796436000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM5",
+      "yesNo": "No",
+      "side": "North Dakota State Bison +4.5",
+      "game": "New Mexico Lobos vs North Dakota State Bison",
+      "startTs": 1796436000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC04LTGASO-GASO",
+      "yesNo": "Yes",
+      "side": "Georgia Southern",
+      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
+      "startTs": 1796428800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO2",
+      "yesNo": "Yes",
+      "side": "Georgia Southern wins by over 1.5 points",
+      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
+      "startTs": 1796428800,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -256,60 +355,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
-      "yesNo": "Yes",
-      "side": "Texas Tech",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
-      "yesNo": "Yes",
-      "side": "Utah",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
-      "yesNo": "No",
-      "side": "Texas Tech Red Raiders +2.5",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
-      "yesNo": "Yes",
-      "side": "Utah wins by over 2.5 points",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH4",
-      "yesNo": "Yes",
-      "side": "Utah wins by over 3.5 points",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-64",
-      "yesNo": "Yes",
-      "side": "Over 63.5",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLTOTAL-26DEC06CARMIN-47",
       "yesNo": "Yes",
       "side": "Over 46.5",
@@ -346,39 +391,21 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM8",
-      "yesNo": "No",
-      "side": "North Dakota State Bison +7.5",
-      "game": "New Mexico Lobos vs North Dakota State Bison",
+      "ticker": "KXNHLGAME-26DEC04BUFVAN-BUF",
+      "yesNo": "Yes",
+      "side": "Sabres",
+      "game": "Vancouver Canucks vs Buffalo Sabres",
       "startTs": 1796436000,
-      "bt": "spread",
+      "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM7",
-      "yesNo": "No",
-      "side": "North Dakota State Bison +6.5",
-      "game": "New Mexico Lobos vs North Dakota State Bison",
+      "ticker": "KXNHLTOTAL-26DEC04BUFVAN-7",
+      "yesNo": "Yes",
+      "side": "Over 6.5",
+      "game": "Vancouver Canucks vs Buffalo Sabres",
       "startTs": 1796436000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM10",
-      "yesNo": "No",
-      "side": "North Dakota State Bison +9.5",
-      "game": "New Mexico Lobos vs North Dakota State Bison",
-      "startTs": 1796436000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM5",
-      "yesNo": "No",
-      "side": "North Dakota State Bison +4.5",
-      "game": "New Mexico Lobos vs North Dakota State Bison",
-      "startTs": 1796436000,
-      "bt": "spread",
+      "bt": "total",
       "n": 1
     },
     {
@@ -541,15 +568,6 @@
       "game": "Liberty Flames vs Jacksonville State Gamecocks",
       "startTs": 1796425200,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLTOTAL-26DEC04BUFVAN-7",
-      "yesNo": "Yes",
-      "side": "Over 6.5",
-      "game": "Vancouver Canucks vs Buffalo Sabres",
-      "startTs": 1796436000,
-      "bt": "total",
       "n": 1
     },
     {
