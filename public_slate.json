@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796454805,
-  "updatedAt": "Fri Dec 4 \u00b7 11:13 PM PT",
+  "ts": 1796456990,
+  "updatedAt": "Fri Dec 4 \u00b7 11:49 PM PT",
   "picks": [
     {
       "ticker": "KXCS2GAME-26DEC050100LGCNEMI-NEMI",
@@ -10,16 +10,25 @@
       "game": "Counter-Strike: Nemiga vs Legacy",
       "startTs": 1796450400,
       "bt": "moneyline",
-      "n": 6
+      "n": 5
     },
     {
-      "ticker": "KXCS2MAP-26DEC050100LGCNEMI-2-NEMI",
+      "ticker": "KXCS2GAME-26DEC050100LGCNEMI-LGC",
       "yesNo": "Yes",
-      "side": "Nemiga",
+      "side": "Legacy",
       "game": "Counter-Strike: Nemiga vs Legacy",
       "startTs": 1796450400,
       "bt": "moneyline",
-      "n": 2
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2MAP-26DEC050100LGCNEMI-2-LGC",
+      "yesNo": "Yes",
+      "side": "Legacy",
+      "game": "Counter-Strike: Nemiga vs Legacy",
+      "startTs": 1796450400,
+      "bt": "moneyline",
+      "n": 3
     },
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -59,7 +68,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -73,6 +82,33 @@
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC06DETATL-DET6",
+      "yesNo": "No",
+      "side": "Falcons +5.5",
+      "game": "Atlanta Falcons vs Detroit Lions",
+      "startTs": 1796580000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC06DETATL-DET3",
+      "yesNo": "No",
+      "side": "Falcons +2.5",
+      "game": "Atlanta Falcons vs Detroit Lions",
+      "startTs": 1796580000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLTOTAL-26DEC06DETATL-57",
+      "yesNo": "Yes",
+      "side": "Over 56.5",
+      "game": "Atlanta Falcons vs Detroit Lions",
+      "startTs": 1796580000,
+      "bt": "total",
       "n": 1
     },
     {
@@ -157,33 +193,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26DEC06DETATL-DET6",
-      "yesNo": "No",
-      "side": "Falcons +5.5",
-      "game": "Atlanta Falcons vs Detroit Lions",
-      "startTs": 1796580000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC06DETATL-DET3",
-      "yesNo": "No",
-      "side": "Falcons +2.5",
-      "game": "Atlanta Falcons vs Detroit Lions",
-      "startTs": 1796580000,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLTOTAL-26DEC06DETATL-57",
-      "yesNo": "Yes",
-      "side": "Over 56.5",
-      "game": "Atlanta Falcons vs Detroit Lions",
-      "startTs": 1796580000,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXUFCFIGHT-26DEC05RILSAN-SAN",
       "yesNo": "Yes",
       "side": "Gabriel Santos",
@@ -199,24 +208,6 @@
       "game": "Gabriel Santos vs Luke Riley",
       "startTs": 1796493600,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC05TEXUGA-UGA8",
-      "yesNo": "No",
-      "side": "Texas +7.5",
-      "game": "Texas vs Georgia",
-      "startTs": 1796504400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC05TEXUGA-UGA21",
-      "yesNo": "No",
-      "side": "Texas +20.5",
-      "game": "Texas vs Georgia",
-      "startTs": 1796504400,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -274,29 +265,20 @@
       "n": 2
     },
     {
-      "ticker": "KXNFLGAME-26DEC06BUFNE-BUF",
-      "yesNo": "Yes",
-      "side": "Bills",
-      "game": "New England Patriots vs Buffalo Bills",
-      "startTs": 1796592300,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
-      "yesNo": "Yes",
-      "side": "Buffalo wins by over 9.5 points",
-      "game": "New England Patriots vs Buffalo Bills",
-      "startTs": 1796592300,
+      "ticker": "KXNCAAFSPREAD-26DEC05TEXUGA-UGA7",
+      "yesNo": "No",
+      "side": "Texas +6.5",
+      "game": "Texas vs Georgia",
+      "startTs": 1796504400,
       "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
+      "ticker": "KXNCAAFSPREAD-26DEC05TEXUGA-UGA8",
       "yesNo": "No",
-      "side": "Patriots +9.5",
-      "game": "New England Patriots vs Buffalo Bills",
-      "startTs": 1796592300,
+      "side": "Texas +7.5",
+      "game": "Texas vs Georgia",
+      "startTs": 1796504400,
       "bt": "spread",
       "n": 1
     },
@@ -409,6 +391,33 @@
       "n": 1
     },
     {
+      "ticker": "KXNFLGAME-26DEC06BUFNE-BUF",
+      "yesNo": "Yes",
+      "side": "Bills",
+      "game": "New England Patriots vs Buffalo Bills",
+      "startTs": 1796592300,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
+      "yesNo": "Yes",
+      "side": "Buffalo wins by over 9.5 points",
+      "game": "New England Patriots vs Buffalo Bills",
+      "startTs": 1796592300,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
+      "yesNo": "No",
+      "side": "Patriots +9.5",
+      "game": "New England Patriots vs Buffalo Bills",
+      "startTs": 1796592300,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC050600BIGFNC-BIG",
       "yesNo": "Yes",
       "side": "BIG",
@@ -416,6 +425,15 @@
       "startTs": 1796468400,
       "bt": "moneyline",
       "n": 2
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC05BOSDET-209",
+      "yesNo": "Yes",
+      "side": "Over 208.5",
+      "game": "Detroit Pistons vs Boston Celtics",
+      "startTs": 1796517000,
+      "bt": "total",
+      "n": 1
     },
     {
       "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
@@ -481,6 +499,15 @@
       "n": 1
     },
     {
+      "ticker": "KXLIGUE1GAME-26DEC05ASMANG-ANG",
+      "yesNo": "Yes",
+      "side": "Angers SCO not to win",
+      "game": "AS Monaco FC vs Angers SCO",
+      "startTs": 1796499900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXBUNDESLIGA2GAME-26DEC05FCNBOC-TIE",
       "yesNo": "No",
       "side": "NO DRAW",
@@ -496,15 +523,6 @@
       "game": "Arizona Cardinals vs Philadelphia Eagles",
       "startTs": 1796591100,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC05BOSDET-209",
-      "yesNo": "Yes",
-      "side": "Over 208.5",
-      "game": "Detroit Pistons vs Boston Celtics",
-      "startTs": 1796517000,
-      "bt": "total",
       "n": 1
     },
     {
@@ -563,7 +581,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
