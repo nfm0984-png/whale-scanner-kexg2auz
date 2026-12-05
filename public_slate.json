@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796436090,
-  "updatedAt": "Fri Dec 4 \u00b7 6:01 PM PT",
+  "ts": 1796436372,
+  "updatedAt": "Fri Dec 4 \u00b7 6:06 PM PT",
   "picks": [
     {
       "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
@@ -70,6 +70,15 @@
       "ticker": "KXNBASPREAD-26DEC04SASDAL-SAS9",
       "yesNo": "Yes",
       "side": "San Antonio wins by over 8.5 points",
+      "game": "Dallas Mavericks vs San Antonio Spurs",
+      "startTs": 1796437800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBASPREAD-26DEC04SASDAL-SAS10",
+      "yesNo": "Yes",
+      "side": "San Antonio wins by over 9.5 points",
       "game": "Dallas Mavericks vs San Antonio Spurs",
       "startTs": 1796437800,
       "bt": "spread",
@@ -220,18 +229,18 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO7",
+      "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO5",
       "yesNo": "No",
-      "side": "Louisiana Tech Bulldogs +6.5",
+      "side": "Louisiana Tech Bulldogs +4.5",
       "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
       "startTs": 1796428800,
       "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO5",
+      "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO7",
       "yesNo": "No",
-      "side": "Louisiana Tech Bulldogs +4.5",
+      "side": "Louisiana Tech Bulldogs +6.5",
       "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
       "startTs": 1796428800,
       "bt": "spread",
@@ -319,6 +328,69 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
+      "yesNo": "Yes",
+      "side": "Texas Tech",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
+      "yesNo": "Yes",
+      "side": "Utah",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
+      "yesNo": "Yes",
+      "side": "Utah wins by over 2.5 points",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH4",
+      "yesNo": "Yes",
+      "side": "Utah wins by over 3.5 points",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU3",
+      "yesNo": "No",
+      "side": "Utah +2.5",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU2",
+      "yesNo": "No",
+      "side": "Utah +1.5",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-64",
+      "yesNo": "Yes",
+      "side": "Over 63.5",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXUFCFIGHT-26DEC05RILSAN-SAN",
       "yesNo": "Yes",
       "side": "Gabriel Santos",
@@ -355,18 +427,18 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB21",
-      "yesNo": "No",
-      "side": "Jacksonville State Gamecocks +20.5",
+      "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-LIB",
+      "yesNo": "Yes",
+      "side": "Liberty",
       "game": "Liberty Flames vs Jacksonville State Gamecocks",
       "startTs": 1796425200,
-      "bt": "spread",
+      "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB11",
+      "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB14",
       "yesNo": "No",
-      "side": "Jacksonville State Gamecocks +10.5",
+      "side": "Jacksonville State Gamecocks +13.5",
       "game": "Liberty Flames vs Jacksonville State Gamecocks",
       "startTs": 1796425200,
       "bt": "spread",
@@ -508,15 +580,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC04LTGASO-GASO",
-      "yesNo": "Yes",
-      "side": "Georgia Southern",
-      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
-      "startTs": 1796428800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLGAME-26DEC06BUFNE-BUF",
       "yesNo": "Yes",
       "side": "Bills",
@@ -589,6 +652,24 @@
       "n": 2
     },
     {
+      "ticker": "KXCS2GAME-26DEC050100LGCNEMI-LGC",
+      "yesNo": "Yes",
+      "side": "Legacy",
+      "game": "Counter-Strike: Nemiga vs Legacy",
+      "startTs": 1796450400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC050100LGCNEMI-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: Nemiga vs Legacy",
+      "startTs": 1796450400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXUCLGAME-26DEC08BARMCI-BAR",
       "yesNo": "Yes",
       "side": "FC Barcelona to win",
@@ -634,30 +715,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-62",
-      "yesNo": "No",
-      "side": "Under 61.5",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
       "yesNo": "No",
       "side": "Buffalo Bulls +7.5",
       "game": "Buffalo Bulls vs Toledo Rockets",
       "startTs": 1796490000,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC050100LGCNEMI-LGC",
-      "yesNo": "Yes",
-      "side": "Legacy",
-      "game": "Counter-Strike: Nemiga vs Legacy",
-      "startTs": 1796450400,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -724,60 +787,6 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
-      "yesNo": "Yes",
-      "side": "Utah",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
-      "yesNo": "Yes",
-      "side": "Utah wins by over 2.5 points",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU2",
-      "yesNo": "No",
-      "side": "Utah +1.5",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU3",
-      "yesNo": "No",
-      "side": "Utah +2.5",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH4",
-      "yesNo": "Yes",
-      "side": "Utah wins by over 3.5 points",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-64",
-      "yesNo": "Yes",
-      "side": "Over 63.5",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFSPREAD-26DEC05WEBSDST-SDST17",
       "yesNo": "No",
       "side": "State +16.5",
@@ -792,15 +801,6 @@
       "side": "North Texas",
       "game": "UTSA Roadrunners vs North Texas Mean Green",
       "startTs": 1796518800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-LIB",
-      "yesNo": "Yes",
-      "side": "Liberty",
-      "game": "Liberty Flames vs Jacksonville State Gamecocks",
-      "startTs": 1796425200,
       "bt": "moneyline",
       "n": 1
     },
