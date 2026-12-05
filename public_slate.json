@@ -1,41 +1,32 @@
 {
   "source": "whale",
-  "ts": 1796485949,
-  "updatedAt": "Sat Dec 5 \u00b7 7:52 AM PT",
+  "ts": 1796487436,
+  "updatedAt": "Sat Dec 5 \u00b7 8:17 AM PT",
   "picks": [
-    {
-      "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "Yes",
-      "side": "Manchester United FC to win",
-      "game": "Manchester United FC vs Coventry City FC",
-      "startTs": 1796482800,
-      "bt": "moneyline",
-      "n": 6
-    },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
       "yesNo": "Yes",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
-      "startTs": 1796482800,
+      "startTs": 1796488500,
       "bt": "moneyline",
       "n": 3
     },
     {
-      "ticker": "KXEPLGAME-26DEC05MUNCOV-TIE",
+      "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
       "yesNo": "Yes",
-      "side": "DRAW",
+      "side": "Manchester United FC to win",
       "game": "Manchester United FC vs Coventry City FC",
-      "startTs": 1796482800,
+      "startTs": 1796488500,
       "bt": "moneyline",
-      "n": 2
+      "n": 3
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-COV",
       "yesNo": "Yes",
       "side": "Coventry City FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
-      "startTs": 1796482800,
+      "startTs": 1796488500,
       "bt": "moneyline",
       "n": 2
     },
@@ -44,7 +35,7 @@
       "yesNo": "Yes",
       "side": "Coventry City FC to win",
       "game": "Manchester United FC vs Coventry City FC",
-      "startTs": 1796482800,
+      "startTs": 1796488500,
       "bt": "moneyline",
       "n": 1
     },
@@ -76,19 +67,37 @@
       "n": 1
     },
     {
-      "ticker": "KXBUNDESLIGAGAME-26DEC05RBLM05-RBL",
+      "ticker": "KXDOTA2MAP-26DEC050930TTNEM-2-TT",
       "yesNo": "Yes",
-      "side": "RB Leipzig to win",
-      "game": "RB Leipzig vs Mainz",
+      "side": "Team Tidebound",
+      "game": "Team Nemesis vs Team Tidebound",
       "startTs": 1796481000,
+      "bt": "moneyline",
+      "n": 5
+    },
+    {
+      "ticker": "KXDOTA2GAME-26DEC050930TTNEM-TT",
+      "yesNo": "Yes",
+      "side": "Team Tidebound",
+      "game": "Team Nemesis vs Team Tidebound",
+      "startTs": 1796481000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXUFCFIGHT-26DEC05RILSAN-SAN",
+      "yesNo": "Yes",
+      "side": "Gabriel Santos",
+      "game": "Gabriel Santos vs Luke Riley",
+      "startTs": 1796493600,
       "bt": "moneyline",
       "n": 3
     },
     {
-      "ticker": "KXUFCFIGHT-26DEC05ADEKOP-ADE",
+      "ticker": "KXUFCFIGHT-26DEC05RILSAN-RIL",
       "yesNo": "Yes",
-      "side": "Israel Adesanya",
-      "game": "Israel Adesanya vs Roman Kopylov",
+      "side": "Luke Riley (Featherweight, Main Card)",
+      "game": "Gabriel Santos vs Luke Riley",
       "startTs": 1796493600,
       "bt": "moneyline",
       "n": 1
@@ -99,6 +108,15 @@
       "side": "Bengals",
       "game": "Cleveland Browns vs Cincinnati Bengals",
       "startTs": 1796580000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXUFCFIGHT-26DEC05ADEKOP-ADE",
+      "yesNo": "Yes",
+      "side": "Israel Adesanya",
+      "game": "Israel Adesanya vs Roman Kopylov",
+      "startTs": 1796493600,
       "bt": "moneyline",
       "n": 1
     },
@@ -117,51 +135,6 @@
       "side": "Ian Machado Garry (Welterweight, Main Card)",
       "game": "Yaroslav Amosov vs Ian Machado Garry",
       "startTs": 1796493600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXUFCFIGHT-26DEC05RILSAN-SAN",
-      "yesNo": "Yes",
-      "side": "Gabriel Santos",
-      "game": "Gabriel Santos vs Luke Riley",
-      "startTs": 1796493600,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXUFCFIGHT-26DEC05RILSAN-RIL",
-      "yesNo": "Yes",
-      "side": "Luke Riley (Featherweight, Main Card)",
-      "game": "Gabriel Santos vs Luke Riley",
-      "startTs": 1796493600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC050930NAVITY-2-NAVI",
-      "yesNo": "Yes",
-      "side": "Natus Vincere",
-      "game": "Team Yandex vs Natus Vincere",
-      "startTs": 1796481000,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC050930NAVITY-2-TY",
-      "yesNo": "Yes",
-      "side": "Team Yandex",
-      "game": "Team Yandex vs Natus Vincere",
-      "startTs": 1796481000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2GAME-26DEC050930NAVITY-NAVI",
-      "yesNo": "Yes",
-      "side": "Natus Vincere",
-      "game": "Team Yandex vs Natus Vincere",
-      "startTs": 1796481000,
       "bt": "moneyline",
       "n": 1
     },
@@ -220,39 +193,30 @@
       "n": 2
     },
     {
-      "ticker": "KXDOTA2GAME-26DEC050930TTNEM-TT",
+      "ticker": "KXNBAGAME-26DEC05BOSDET-DET",
       "yesNo": "Yes",
-      "side": "Team Tidebound",
-      "game": "Team Nemesis vs Team Tidebound",
-      "startTs": 1796481000,
+      "side": "Pistons",
+      "game": "Detroit Pistons vs Boston Celtics",
+      "startTs": 1796517000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC05BOSDET-BOS",
+      "yesNo": "Yes",
+      "side": "Celtics",
+      "game": "Detroit Pistons vs Boston Celtics",
+      "startTs": 1796517000,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXDOTA2GAME-26DEC050930TTNEM-NEM",
+      "ticker": "KXNBATOTAL-26DEC05BOSDET-209",
       "yesNo": "Yes",
-      "side": "Team Nemesis",
-      "game": "Team Nemesis vs Team Tidebound",
-      "startTs": 1796481000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC050930TTNEM-2-NEM",
-      "yesNo": "Yes",
-      "side": "Team Nemesis",
-      "game": "Team Nemesis vs Team Tidebound",
-      "startTs": 1796481000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXDOTA2MAP-26DEC050930TTNEM-2-TT",
-      "yesNo": "Yes",
-      "side": "Team Tidebound",
-      "game": "Team Nemesis vs Team Tidebound",
-      "startTs": 1796481000,
-      "bt": "moneyline",
+      "side": "Over 208.5",
+      "game": "Detroit Pistons vs Boston Celtics",
+      "startTs": 1796517000,
+      "bt": "total",
       "n": 1
     },
     {
@@ -346,30 +310,21 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC05BOSDET-DET",
+      "ticker": "KXLOLGAME-26DEC051100ESPFRA-FRA",
       "yesNo": "Yes",
-      "side": "Pistons",
-      "game": "Detroit Pistons vs Boston Celtics",
-      "startTs": 1796517000,
+      "side": "France",
+      "game": "France vs Spain",
+      "startTs": 1796486400,
       "bt": "moneyline",
       "n": 2
     },
     {
-      "ticker": "KXNBAGAME-26DEC05BOSDET-BOS",
+      "ticker": "KXNHLGAME-26DEC05FLAMTL-MTL",
       "yesNo": "Yes",
-      "side": "Celtics",
-      "game": "Detroit Pistons vs Boston Celtics",
-      "startTs": 1796517000,
+      "side": "Canadiens",
+      "game": "Montreal Canadiens vs Florida Panthers",
+      "startTs": 1796493600,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC05BOSDET-209",
-      "yesNo": "Yes",
-      "side": "Over 208.5",
-      "game": "Detroit Pistons vs Boston Celtics",
-      "startTs": 1796517000,
-      "bt": "total",
       "n": 1
     },
     {
@@ -379,6 +334,15 @@
       "game": "Minnesota Vikings vs Carolina Panthers",
       "startTs": 1796592300,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLSPREAD-26DEC05LEEIPS-LEE2",
+      "yesNo": "Yes",
+      "side": "Leeds United wins by over 1.5",
+      "game": "Leeds United vs Ipswich Town",
+      "startTs": 1796482800,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -454,6 +418,15 @@
       "n": 1
     },
     {
+      "ticker": "KXEPLGAME-26DEC05MUNCOV-TIE",
+      "yesNo": "Yes",
+      "side": "DRAW",
+      "game": "Manchester United FC vs Coventry City FC",
+      "startTs": 1796482800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
       "ticker": "KXNFLGAME-26DEC06WASTEN-WAS",
       "yesNo": "Yes",
       "side": "Commanders",
@@ -508,24 +481,6 @@
       "n": 1
     },
     {
-      "ticker": "KXBUNDESLIGAGAME-26DEC05SCFTSG-SCF",
-      "yesNo": "Yes",
-      "side": "SC Freiburg to win",
-      "game": "SC Freiburg vs TSG Hoffenheim",
-      "startTs": 1796481000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXBUNDESLIGATOTAL-26DEC05UNIHSV-3",
-      "yesNo": "No",
-      "side": "Under 2.5",
-      "game": "1. FC Union Berlin vs Hamburg SV",
-      "startTs": 1796481000,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXLALIGAGAME-26DEC05VILRSO-VIL",
       "yesNo": "Yes",
       "side": "Villarreal CF not to win",
@@ -535,11 +490,11 @@
       "n": 1
     },
     {
-      "ticker": "KXNHLGAME-26DEC05FLAMTL-MTL",
+      "ticker": "KXDOTA2MAP-26DEC050930LYNXRES-2-RES",
       "yesNo": "Yes",
-      "side": "Canadiens",
-      "game": "Montreal Canadiens vs Florida Panthers",
-      "startTs": 1796493600,
+      "side": "Team Resilience",
+      "game": "Team Resilience vs Team Lynx",
+      "startTs": 1796481000,
       "bt": "moneyline",
       "n": 1
     },
@@ -571,6 +526,24 @@
       "n": 1
     },
     {
+      "ticker": "KXLALIGA2TOTAL-26DEC05SABEIB-1",
+      "yesNo": "Yes",
+      "side": "Over 0.5",
+      "game": "CE Sabadell FC vs SD Eibar - More Markets",
+      "startTs": 1796483700,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXUFCFIGHT-26DEC05RODDUC-ROD",
+      "yesNo": "Yes",
+      "side": "Modestino Rodrigues (Middleweight, Prelims)",
+      "game": "Matthieu Letho Duclos vs Modestino Rodrigues",
+      "startTs": 1796482200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXLALIGA2TOTAL-26DEC05ANDOVI-3",
       "yesNo": "Yes",
       "side": "Over 2.5",
@@ -580,11 +553,29 @@
       "n": 1
     },
     {
+      "ticker": "KXLIGUE1GAME-26DEC05ASMANG-ANG",
+      "yesNo": "Yes",
+      "side": "Angers SCO not to win",
+      "game": "AS Monaco FC vs Angers SCO",
+      "startTs": 1796499900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNBAGAME-26DEC05MEMPOR-POR",
       "yesNo": "Yes",
       "side": "Trail Blazers",
       "game": "Portland Trail Blazers vs Memphis Grizzlies",
       "startTs": 1796526000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC05BREMCI-MCI",
+      "yesNo": "Yes",
+      "side": "Manchester City FC to win",
+      "game": "Brentford FC vs Manchester City FC",
+      "startTs": 1796500800,
       "bt": "moneyline",
       "n": 1
     },
@@ -616,6 +607,15 @@
       "n": 1
     },
     {
+      "ticker": "KXBUNDESLIGAGAME-26DEC05SCFTSG-SCF",
+      "yesNo": "Yes",
+      "side": "SC Freiburg to win",
+      "game": "SC Freiburg vs TSG Hoffenheim",
+      "startTs": 1796481000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXUFCFIGHT-26DEC05TUCCUT-TUC",
       "yesNo": "Yes",
       "side": "Magomed Tuchalov (Light Heavyweight, Main Card)",
@@ -634,18 +634,18 @@
       "n": 1
     },
     {
-      "ticker": "KXBUNDESLIGAGAME-26DEC05FCAKOE-KOE",
-      "yesNo": "Yes",
-      "side": "1. FC K\u00f6ln to win",
-      "game": "FC Augsburg vs 1. FC K\u00f6ln",
-      "startTs": 1796481000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFTOTAL-26DEC05INDUCLA-38",
       "yesNo": "Yes",
       "side": "Over 37.5",
+      "game": "Indiana Hoosiers vs UCLA Bruins",
+      "startTs": 1796518800,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26DEC05INDUCLA-40",
+      "yesNo": "Yes",
+      "side": "Over 39.5",
       "game": "Indiana Hoosiers vs UCLA Bruins",
       "startTs": 1796518800,
       "bt": "total",
@@ -661,30 +661,12 @@
       "n": 1
     },
     {
-      "ticker": "KXLALIGA2TOTAL-26DEC05SABEIB-1",
-      "yesNo": "Yes",
-      "side": "Over 0.5",
-      "game": "CE Sabadell FC vs SD Eibar - More Markets",
-      "startTs": 1796483700,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLSPREAD-26DEC07DALSEA-SEA7",
       "yesNo": "No",
       "side": "Cowboys +6.5",
       "game": "Seattle Seahawks vs Dallas Cowboys",
       "startTs": 1796692500,
       "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC050900JSINN-JS",
-      "yesNo": "Yes",
-      "side": "Johnny Speeds",
-      "game": "Counter-Strike: Johnny Speeds vs Inner Circle Academy",
-      "startTs": 1796479200,
-      "bt": "moneyline",
       "n": 1
     },
     {
