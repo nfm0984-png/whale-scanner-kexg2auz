@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796430916,
-  "updatedAt": "Fri Dec 4 \u00b7 4:35 PM PT",
+  "ts": 1796431371,
+  "updatedAt": "Fri Dec 4 \u00b7 4:42 PM PT",
   "picks": [
     {
       "ticker": "KXNBASPREAD-26DEC04PHIATL-PHI2",
@@ -13,9 +13,9 @@
       "n": 2
     },
     {
-      "ticker": "KXNBATOTAL-26DEC04PHIATL-227",
-      "yesNo": "No",
-      "side": "Under 226.5",
+      "ticker": "KXNBATOTAL-26DEC04PHIATL-225",
+      "yesNo": "Yes",
+      "side": "Over 224.5",
       "game": "Atlanta Hawks vs Philadelphia 76ers",
       "startTs": 1796428800,
       "bt": "total",
@@ -52,6 +52,15 @@
       "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB14",
       "yesNo": "No",
       "side": "Jacksonville State Gamecocks +13.5",
+      "game": "Liberty Flames vs Jacksonville State Gamecocks",
+      "startTs": 1796425200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB11",
+      "yesNo": "No",
+      "side": "Jacksonville State Gamecocks +10.5",
       "game": "Liberty Flames vs Jacksonville State Gamecocks",
       "startTs": 1796425200,
       "bt": "spread",
@@ -185,7 +194,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -352,6 +361,24 @@
       "game": "New Mexico Lobos vs North Dakota State Bison",
       "startTs": 1796436000,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04NDSUUNM-UNM5",
+      "yesNo": "No",
+      "side": "North Dakota State Bison +4.5",
+      "game": "New Mexico Lobos vs North Dakota State Bison",
+      "startTs": 1796436000,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-AMO",
+      "yesNo": "Yes",
+      "side": "Yaroslav Amosov",
+      "game": "Yaroslav Amosov vs Ian Machado Garry",
+      "startTs": 1796493600,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -531,6 +558,15 @@
       "side": "FC Barcelona to win",
       "game": "Barcelona vs Manchester City",
       "startTs": 1796760000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
+      "yesNo": "Yes",
+      "side": "Wake Forest",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
       "bt": "moneyline",
       "n": 1
     },
