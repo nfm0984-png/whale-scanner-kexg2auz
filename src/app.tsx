@@ -1,5 +1,6 @@
 import { Page, Section, Rows, Properties, Segmented, Select, Input, Toggle, Grid, NumberedList, Floating, Text, Button, CardGrid, Fragment, useState, useEffect, useGrokTheme } from "./kit";
 import type { ReactNode } from "./kit";
+import LearnerTab from "./learner";
 import { resolvePickArrays, resolveMarketSides, buildSideIndex, pickLosesSplit, buildRowIndex, rowsOpposing } from "./splits";
 
 interface SizeInfo { tag: "high" | "normal" | "fun" | "thin"; mult: number | null; usual: number | null; n: number; pct: number | null; via: "similar" | "all" | null; label: string }
@@ -7384,14 +7385,14 @@ export default function App() {
       if (q === "coming" || q === "starting" || q === "soon") return "coming";
       if (q === "money" || q === "big" || q === "biggest" || q === "bigmoney") return "money";
       if (q === "golden" || q === "hot") return "hot";
-      if (q === "double" || q === "cappers" || q === "scorecard" || q === "soccer" || q === "alerts" || q === "pe" || q === "picks") return q;
+      if (q === "double" || q === "cappers" || q === "scorecard" || q === "learner" || q === "soccer" || q === "alerts" || q === "pe" || q === "picks") return q;
     } catch (e) { /* ignore */ }
     return "elite";
   });
   const [moreOpen, setMoreOpen] = useState<boolean>(() => {
     try {
       const q = new URLSearchParams(window.location.search).get("tab") || "";
-      return ["hot", "golden", "double", "soccer", "alerts", "cappers", "pe", "picks"].indexOf(q) >= 0;
+      return ["hot", "golden", "double", "soccer", "alerts", "cappers", "pe", "picks", "learner"].indexOf(q) >= 0;
     } catch (e) { return false; }
   });
   const [bigOnly, setBigOnly] = useState<boolean>(false);
@@ -7746,7 +7747,7 @@ export default function App() {
         </div>
         {(moreOpen) ? (
           <div className="ws-tabs ws-tabs-more" data-more-tabs="1">
-            {[{ value: "hot", label: "Golden Picks", count: hotTabCount(now) }, { value: "double", label: "Double", count: bestDoubleCount(now) || undefined }, { value: "soccer", label: "Soccer", count: soccerTabCount(now) || undefined }, { value: "alerts", label: "Alerts", count: ((((DATA as any).alerts || {}).alerts || []).length) || undefined }, { value: "cappers", label: "Cappers", count: ((DATA as any).topCappers && (DATA as any).topCappers.cappers ? (DATA as any).topCappers.cappers.length : capRows.length) }, { value: "pe", label: "Politics & Econ", count: peTabCount(now) }, { value: "picks", label: "All Picks", count: combinedPicks(now).length }].map((tb) => {
+            {[{ value: "learner", label: "Learner" }, { value: "hot", label: "Golden Picks", count: hotTabCount(now) }, { value: "double", label: "Double", count: bestDoubleCount(now) || undefined }, { value: "soccer", label: "Soccer", count: soccerTabCount(now) || undefined }, { value: "alerts", label: "Alerts", count: ((((DATA as any).alerts || {}).alerts || []).length) || undefined }, { value: "cappers", label: "Cappers", count: ((DATA as any).topCappers && (DATA as any).topCappers.cappers ? (DATA as any).topCappers.cappers.length : capRows.length) }, { value: "pe", label: "Politics & Econ", count: peTabCount(now) }, { value: "picks", label: "All Picks", count: combinedPicks(now).length }].map((tb) => {
               const on = tab === tb.value;
               return (
                 <button key={tb.value} type="button" data-tab={tb.value} onClick={() => { setTab(tb.value); setSportFilter(""); setMoreOpen(true); }} style={{ flex: "0 0 auto", display: "inline-flex", alignItems: "center", gap: 7, padding: "8px 14px", borderRadius: 999, border: "0", background: on ? "#1D4ED8" : "transparent", color: on ? "#FFFFFF" : "#BFDBFE", fontWeight: 800, fontSize: 14, cursor: "pointer", fontFamily: "inherit", whiteSpace: "nowrap", touchAction: "manipulation" }}>
@@ -7853,6 +7854,7 @@ export default function App() {
       {tab === "double" ? <DoubleTab now={now} /> : null}
       {tab === "pe" ? <PoliticsEconTab now={now} /> : null}
       {tab === "scorecard" ? <ScorecardTab /> : null}
+      {tab === "learner" ? <LearnerTab /> : null}
       {tab === "soccer" ? <SoccerTab now={now} /> : null}
       {tab === "alerts" ? <AlertsTab now={now} /> : null}
 
@@ -7967,7 +7969,7 @@ export default function App() {
           {(moreOpen) ? (
             <div data-more-tabs="1" data-tab-group="more" style={{ marginTop: 6 }}>
               <PillTabs bare
-                options={[{ value: "hot", label: "Golden Picks", count: hotTabCount(now) }, { value: "double", label: "Double", count: bestDoubleCount(now) || undefined }, { value: "soccer", label: "Soccer", count: soccerTabCount(now) || undefined }, { value: "alerts", label: "Alerts", count: ((((DATA as any).alerts || {}).alerts || []).length) || undefined }, { value: "cappers", label: "Cappers", count: ((DATA as any).topCappers && (DATA as any).topCappers.cappers ? (DATA as any).topCappers.cappers.length : capRows.length) }, { value: "pe", label: "Politics & Econ", count: peTabCount(now) }, { value: "picks", label: "All Picks", count: combinedPicks(now).length }]}
+                options={[{ value: "learner", label: "Learner" }, { value: "hot", label: "Golden Picks", count: hotTabCount(now) }, { value: "double", label: "Double", count: bestDoubleCount(now) || undefined }, { value: "soccer", label: "Soccer", count: soccerTabCount(now) || undefined }, { value: "alerts", label: "Alerts", count: ((((DATA as any).alerts || {}).alerts || []).length) || undefined }, { value: "cappers", label: "Cappers", count: ((DATA as any).topCappers && (DATA as any).topCappers.cappers ? (DATA as any).topCappers.cappers.length : capRows.length) }, { value: "pe", label: "Politics & Econ", count: peTabCount(now) }, { value: "picks", label: "All Picks", count: combinedPicks(now).length }]}
                 value={tab}
                 onChange={(v: string) => { setTab(v); setSportFilter(""); setMoreOpen(true); }}
               />
