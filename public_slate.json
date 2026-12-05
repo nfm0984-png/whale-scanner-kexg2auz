@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796451931,
-  "updatedAt": "Fri Dec 4 \u00b7 10:25 PM PT",
+  "ts": 1796452219,
+  "updatedAt": "Fri Dec 4 \u00b7 10:30 PM PT",
   "picks": [
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -32,7 +32,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -103,6 +103,24 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC050100VITNIP-NIP",
+      "yesNo": "Yes",
+      "side": "NIP",
+      "game": "Counter-Strike: NIP vs Vitality",
+      "startTs": 1796450400,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXCS2MAP-26DEC050100VITNIP-1-NIP",
+      "yesNo": "Yes",
+      "side": "NIP",
+      "game": "Counter-Strike: NIP vs Vitality",
+      "startTs": 1796450400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC050100LGCNEMI-NEMI",
       "yesNo": "Yes",
       "side": "Nemiga",
@@ -126,24 +144,6 @@
       "side": "Ian Machado Garry (Welterweight, Main Card)",
       "game": "Yaroslav Amosov vs Ian Machado Garry",
       "startTs": 1796493600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC050100VITNIP-NIP",
-      "yesNo": "Yes",
-      "side": "NIP",
-      "game": "Counter-Strike: NIP vs Vitality",
-      "startTs": 1796450400,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC050100VITNIP-VIT",
-      "yesNo": "Yes",
-      "side": "Vitality",
-      "game": "Counter-Strike: NIP vs Vitality",
-      "startTs": 1796450400,
       "bt": "moneyline",
       "n": 1
     },
@@ -365,7 +365,7 @@
     },
     {
       "ticker": "KXSERIEAGAME-26DEC06ACMPAR-ACM",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "AC Milan not to win",
       "game": "AC Milan vs Parma",
       "startTs": 1796586300,
@@ -563,7 +563,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
