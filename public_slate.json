@@ -1,26 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796457263,
-  "updatedAt": "Fri Dec 4 \u00b7 11:54 PM PT",
+  "ts": 1796457573,
+  "updatedAt": "Fri Dec 4 \u00b7 11:59 PM PT",
   "picks": [
-    {
-      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
-      "yesNo": "Yes",
-      "side": "Wake Forest",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
-      "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-MIA",
-      "yesNo": "Yes",
-      "side": "Miami (FL)",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
-      "bt": "moneyline",
-      "n": 1
-    },
     {
       "ticker": "KXCS2GAME-26DEC050100LGCNEMI-NEMI",
       "yesNo": "Yes",
@@ -36,6 +18,24 @@
       "side": "Nemiga",
       "game": "Counter-Strike: Nemiga vs Legacy",
       "startTs": 1796450400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
+      "yesNo": "Yes",
+      "side": "Wake Forest",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-MIA",
+      "yesNo": "Yes",
+      "side": "Miami (FL)",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
       "bt": "moneyline",
       "n": 1
     },
@@ -275,7 +275,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05BOUHUL-BOU",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "AFC Bournemouth not to win",
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
@@ -337,6 +337,15 @@
       "n": 2
     },
     {
+      "ticker": "KXLALIGAGAME-26DEC05VILRSO-VIL",
+      "yesNo": "Yes",
+      "side": "Villarreal CF not to win",
+      "game": "Villarreal vs Real Sociedad",
+      "startTs": 1796491800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
       "ticker": "KXSERIEAGAME-26DEC05NAPLEC-NAP",
       "yesNo": "Yes",
       "side": "SSC Napoli to win",
@@ -356,7 +365,7 @@
     },
     {
       "ticker": "KXSERIEAGAME-26DEC06ACMPAR-ACM",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "AC Milan not to win",
       "game": "AC Milan vs Parma",
       "startTs": 1796586300,
@@ -445,24 +454,6 @@
       "n": 2
     },
     {
-      "ticker": "KXCS2GAME-26DEC050900B8SAW-B8",
-      "yesNo": "Yes",
-      "side": "B8",
-      "game": "Counter-Strike: SAW vs B8",
-      "startTs": 1796479200,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXNBATOTAL-26DEC05BOSDET-209",
-      "yesNo": "Yes",
-      "side": "Over 208.5",
-      "game": "Detroit Pistons vs Boston Celtics",
-      "startTs": 1796517000,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
       "yesNo": "No",
       "side": "Buffalo Bulls +7.5",
@@ -490,11 +481,11 @@
       "n": 1
     },
     {
-      "ticker": "KXLALIGAGAME-26DEC05VILRSO-VIL",
-      "yesNo": "No",
-      "side": "Villarreal CF not to win",
-      "game": "Villarreal vs Real Sociedad",
-      "startTs": 1796491800,
+      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
+      "yesNo": "Yes",
+      "side": "Wake Forest",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
       "bt": "moneyline",
       "n": 1
     },
@@ -571,12 +562,30 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC050900B8SAW-B8",
+      "yesNo": "Yes",
+      "side": "B8",
+      "game": "Counter-Strike: SAW vs B8",
+      "startTs": 1796479200,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLSPREAD-26DEC07DALSEA-SEA7",
       "yesNo": "No",
       "side": "Cowboys +6.5",
       "game": "Seattle Seahawks vs Dallas Cowboys",
       "startTs": 1796692500,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC050900B8SAW-B8",
+      "yesNo": "Yes",
+      "side": "B8",
+      "game": "Counter-Strike: SAW vs B8",
+      "startTs": 1796479200,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -590,10 +599,19 @@
     },
     {
       "ticker": "KXUCLGAME-26DEC08MUNRBL-RBL",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "RB Leipzig not to win",
       "game": "Manchester United vs RB Leipzig",
       "startTs": 1796760000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2MAP-26DEC050100LGCNEMI-2-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: Nemiga vs Legacy",
+      "startTs": 1796450400,
       "bt": "moneyline",
       "n": 1
     },
