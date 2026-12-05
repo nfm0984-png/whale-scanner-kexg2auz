@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796430608,
-  "updatedAt": "Fri Dec 4 \u00b7 4:30 PM PT",
+  "ts": 1796430756,
+  "updatedAt": "Fri Dec 4 \u00b7 4:32 PM PT",
   "picks": [
     {
       "ticker": "KXNBASPREAD-26DEC04PHIATL-PHI2",
@@ -194,7 +194,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -207,6 +207,15 @@
       "side": "NO DRAW",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC04LTGASO-GASO",
+      "yesNo": "Yes",
+      "side": "Georgia Southern",
+      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
+      "startTs": 1796428800,
       "bt": "moneyline",
       "n": 1
     },
@@ -297,6 +306,15 @@
       "side": "Over 56.5",
       "game": "Atlanta Falcons vs Detroit Lions",
       "startTs": 1796580000,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNHLTOTAL-26DEC04SJNYI-9",
+      "yesNo": "No",
+      "side": "Under 8.5",
+      "game": "New York Islanders vs San Jose Sharks",
+      "startTs": 1796428800,
       "bt": "total",
       "n": 1
     },
