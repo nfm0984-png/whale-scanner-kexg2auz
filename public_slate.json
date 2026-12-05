@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796449000,
-  "updatedAt": "Fri Dec 4 \u00b7 9:36 PM PT",
+  "ts": 1796451931,
+  "updatedAt": "Fri Dec 4 \u00b7 10:25 PM PT",
   "picks": [
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -28,6 +28,24 @@
       "game": "Cleveland Browns vs Cincinnati Bengals",
       "startTs": 1796580000,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
+      "yesNo": "No",
+      "side": "Manchester United FC not to win",
+      "game": "Manchester United FC vs Coventry City FC",
+      "startTs": 1796482800,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXEPLGAME-26DEC05MUNCOV-TIE",
+      "yesNo": "No",
+      "side": "NO DRAW",
+      "game": "Manchester United FC vs Coventry City FC",
+      "startTs": 1796482800,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -85,6 +103,15 @@
       "n": 1
     },
     {
+      "ticker": "KXCS2GAME-26DEC050100LGCNEMI-NEMI",
+      "yesNo": "Yes",
+      "side": "Nemiga",
+      "game": "Counter-Strike: Nemiga vs Legacy",
+      "startTs": 1796450400,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
       "ticker": "KXUFCFIGHT-26DEC05MGIAMO-AMO",
       "yesNo": "Yes",
       "side": "Yaroslav Amosov",
@@ -109,19 +136,10 @@
       "game": "Counter-Strike: NIP vs Vitality",
       "startTs": 1796450400,
       "bt": "moneyline",
-      "n": 1
+      "n": 2
     },
     {
       "ticker": "KXCS2GAME-26DEC050100VITNIP-VIT",
-      "yesNo": "Yes",
-      "side": "Vitality",
-      "game": "Counter-Strike: NIP vs Vitality",
-      "startTs": 1796450400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2MAP-26DEC050100VITNIP-1-VIT",
       "yesNo": "Yes",
       "side": "Vitality",
       "game": "Counter-Strike: NIP vs Vitality",
@@ -184,39 +202,21 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC050100LGCNEMI-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: Nemiga vs Legacy",
-      "startTs": 1796450400,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC050100LGCNEMI-LGC",
-      "yesNo": "Yes",
-      "side": "Legacy",
-      "game": "Counter-Strike: Nemiga vs Legacy",
-      "startTs": 1796450400,
-      "bt": "moneyline",
+      "ticker": "KXNCAAFSPREAD-26DEC05TEXUGA-UGA8",
+      "yesNo": "No",
+      "side": "Texas +7.5",
+      "game": "Texas vs Georgia",
+      "startTs": 1796504400,
+      "bt": "spread",
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
+      "ticker": "KXNCAAFSPREAD-26DEC05TEXUGA-UGA21",
       "yesNo": "No",
-      "side": "Manchester United FC not to win",
-      "game": "Manchester United FC vs Coventry City FC",
-      "startTs": 1796482800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXEPLGAME-26DEC05MUNCOV-TIE",
-      "yesNo": "No",
-      "side": "NO DRAW",
-      "game": "Manchester United FC vs Coventry City FC",
-      "startTs": 1796482800,
-      "bt": "moneyline",
+      "side": "Texas +20.5",
+      "game": "Texas vs Georgia",
+      "startTs": 1796504400,
+      "bt": "spread",
       "n": 1
     },
     {
@@ -293,7 +293,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05BOUHUL-BOU",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "AFC Bournemouth not to win",
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
@@ -307,15 +307,6 @@
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC05TEXUGA-UGA21",
-      "yesNo": "No",
-      "side": "Texas +20.5",
-      "game": "Texas vs Georgia",
-      "startTs": 1796504400,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -374,7 +365,7 @@
     },
     {
       "ticker": "KXSERIEAGAME-26DEC06ACMPAR-ACM",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "AC Milan not to win",
       "game": "AC Milan vs Parma",
       "startTs": 1796586300,
@@ -448,14 +439,14 @@
       "ticker": "KXKLEAGUETOTAL-26DEC05JEJBUC-3",
       "yesNo": "Yes",
       "side": "Over 2.5",
-      "game": "Jeju SK FC vs Bucheon FC 1995 - More Markets",
-      "startTs": 1796446800,
+      "game": "Jeju SK FC vs Bucheon FC 1995: O/U 2.5",
+      "startTs": 1796461200,
       "bt": "total",
       "n": 1
     },
     {
       "ticker": "KXLALIGAGAME-26DEC05VILRSO-VIL",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Villarreal CF not to win",
       "game": "Villarreal vs Real Sociedad",
       "startTs": 1796491800,
@@ -469,6 +460,24 @@
       "game": "FC Andorra vs Real Oviedo",
       "startTs": 1796491800,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGUE1GAME-26DEC05RCSFCL-RCS",
+      "yesNo": "Yes",
+      "side": "RC Strasbourg Alsace not to win",
+      "game": "Strasbourg vs Lorient",
+      "startTs": 1796499900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGUE1GAME-26DEC05ASMANG-ANG",
+      "yesNo": "Yes",
+      "side": "Angers SCO not to win",
+      "game": "AS Monaco FC vs Angers SCO",
+      "startTs": 1796499900,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -514,6 +523,15 @@
       "game": "Ion Cutelaba vs Magomed Tuchalov",
       "startTs": 1796493600,
       "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXJLEAGUETOTAL-26DEC05VERKYO-2",
+      "yesNo": "No",
+      "side": "Under 1.5",
+      "game": "T\u014dky\u014d Verdy vs Ky\u014dto Sanga FC - More Markets",
+      "startTs": 1796446800,
+      "bt": "total",
       "n": 1
     },
     {
