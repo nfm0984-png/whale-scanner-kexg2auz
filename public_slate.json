@@ -1,6 +1,6 @@
 {
   "source": "whale",
-  "ts": 1796487436,
+  "ts": 1796487462,
   "updatedAt": "Sat Dec 5 \u00b7 8:17 AM PT",
   "picks": [
     {
@@ -40,6 +40,15 @@
       "n": 1
     },
     {
+      "ticker": "KXEPLGAME-26DEC05MUNCOV-TIE",
+      "yesNo": "Yes",
+      "side": "DRAW",
+      "game": "Manchester United FC vs Coventry City FC",
+      "startTs": 1796488500,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
       "side": "Wake Forest",
@@ -67,20 +76,29 @@
       "n": 1
     },
     {
-      "ticker": "KXDOTA2MAP-26DEC050930TTNEM-2-TT",
+      "ticker": "KXUFCFIGHT-26DEC05ADEKOP-ADE",
       "yesNo": "Yes",
-      "side": "Team Tidebound",
-      "game": "Team Nemesis vs Team Tidebound",
-      "startTs": 1796481000,
+      "side": "Luke Riley (Featherweight, Main Card)",
+      "game": "Gabriel Santos vs Luke Riley",
+      "startTs": 1796493600,
       "bt": "moneyline",
-      "n": 5
+      "n": 1
     },
     {
-      "ticker": "KXDOTA2GAME-26DEC050930TTNEM-TT",
+      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-AMO",
       "yesNo": "Yes",
-      "side": "Team Tidebound",
-      "game": "Team Nemesis vs Team Tidebound",
-      "startTs": 1796481000,
+      "side": "Yaroslav Amosov",
+      "game": "Yaroslav Amosov vs Ian Machado Garry",
+      "startTs": 1796493600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-MGI",
+      "yesNo": "Yes",
+      "side": "Ian Machado Garry (Welterweight, Main Card)",
+      "game": "Yaroslav Amosov vs Ian Machado Garry",
+      "startTs": 1796493600,
       "bt": "moneyline",
       "n": 1
     },
@@ -103,38 +121,29 @@
       "n": 1
     },
     {
+      "ticker": "KXDOTA2MAP-26DEC050930TTNEM-2-TT",
+      "yesNo": "Yes",
+      "side": "Team Tidebound",
+      "game": "Team Nemesis vs Team Tidebound",
+      "startTs": 1796481000,
+      "bt": "moneyline",
+      "n": 4
+    },
+    {
+      "ticker": "KXDOTA2GAME-26DEC050930TTNEM-TT",
+      "yesNo": "Yes",
+      "side": "Team Tidebound",
+      "game": "Team Nemesis vs Team Tidebound",
+      "startTs": 1796481000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLGAME-26DEC06CINCLE-CIN",
       "yesNo": "Yes",
       "side": "Bengals",
       "game": "Cleveland Browns vs Cincinnati Bengals",
       "startTs": 1796580000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXUFCFIGHT-26DEC05ADEKOP-ADE",
-      "yesNo": "Yes",
-      "side": "Israel Adesanya",
-      "game": "Israel Adesanya vs Roman Kopylov",
-      "startTs": 1796493600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-AMO",
-      "yesNo": "Yes",
-      "side": "Yaroslav Amosov",
-      "game": "Yaroslav Amosov vs Ian Machado Garry",
-      "startTs": 1796493600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-MGI",
-      "yesNo": "Yes",
-      "side": "Ian Machado Garry (Welterweight, Main Card)",
-      "game": "Yaroslav Amosov vs Ian Machado Garry",
-      "startTs": 1796493600,
       "bt": "moneyline",
       "n": 1
     },
@@ -383,7 +392,7 @@
     },
     {
       "ticker": "KXSERIEAGAME-26DEC06ACMPAR-ACM",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "AC Milan not to win",
       "game": "AC Milan vs Parma",
       "startTs": 1796586300,
@@ -418,13 +427,13 @@
       "n": 1
     },
     {
-      "ticker": "KXEPLGAME-26DEC05MUNCOV-TIE",
-      "yesNo": "Yes",
-      "side": "DRAW",
-      "game": "Manchester United FC vs Coventry City FC",
-      "startTs": 1796482800,
+      "ticker": "KXBUNDESLIGAGAME-26DEC05FCAKOE-FCA",
+      "yesNo": "No",
+      "side": "FC Augsburg not to win",
+      "game": "FC Augsburg vs FC Cologne",
+      "startTs": 1796481000,
       "bt": "moneyline",
-      "n": 2
+      "n": 1
     },
     {
       "ticker": "KXNFLGAME-26DEC06WASTEN-WAS",
@@ -482,7 +491,7 @@
     },
     {
       "ticker": "KXLALIGAGAME-26DEC05VILRSO-VIL",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Villarreal CF not to win",
       "game": "Villarreal vs Real Sociedad",
       "startTs": 1796491800,
@@ -517,21 +526,21 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC06LALOKC-LAL",
-      "yesNo": "Yes",
-      "side": "Lakers",
-      "game": "Oklahoma City Thunder vs Los Angeles Lakers",
-      "startTs": 1796601600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXLALIGA2TOTAL-26DEC05SABEIB-1",
       "yesNo": "Yes",
       "side": "Over 0.5",
       "game": "CE Sabadell FC vs SD Eibar - More Markets",
       "startTs": 1796483700,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC06LALOKC-LAL",
+      "yesNo": "Yes",
+      "side": "Lakers",
+      "game": "Oklahoma City Thunder vs Los Angeles Lakers",
+      "startTs": 1796601600,
+      "bt": "moneyline",
       "n": 1
     },
     {
@@ -598,10 +607,10 @@
       "n": 1
     },
     {
-      "ticker": "KXBUNDESLIGAGAME-26DEC05LEVBMG-LEV",
+      "ticker": "KXBUNDESLIGAGAME-26DEC05SCFTSG-SCF",
       "yesNo": "Yes",
-      "side": "Bayer 04 Leverkusen to win",
-      "game": "Bayer Leverkusen vs Borussia M\u00f6nchengladbach",
+      "side": "SC Freiburg to win",
+      "game": "SC Freiburg vs TSG Hoffenheim",
       "startTs": 1796481000,
       "bt": "moneyline",
       "n": 1
@@ -631,6 +640,15 @@
       "game": "Rayo Vallecano vs Levante",
       "startTs": 1796483700,
       "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXLNBELITESPREAD-26DEC051230ROALMS-LMS7",
+      "yesNo": "Yes",
+      "side": "Le Mans Sarthe Basket wins by over 6.5 points",
+      "game": "Spread: Le Mans (-6.5)",
+      "startTs": 1796491800,
+      "bt": "spread",
       "n": 1
     },
     {
