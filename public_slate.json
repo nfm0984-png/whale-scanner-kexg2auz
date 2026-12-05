@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796431371,
-  "updatedAt": "Fri Dec 4 \u00b7 4:42 PM PT",
+  "ts": 1796431659,
+  "updatedAt": "Fri Dec 4 \u00b7 4:47 PM PT",
   "picks": [
     {
       "ticker": "KXNBASPREAD-26DEC04PHIATL-PHI2",
@@ -38,15 +38,6 @@
       "startTs": 1796437800,
       "bt": "spread",
       "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
-      "yesNo": "Yes",
-      "side": "Wake Forest",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
-      "bt": "moneyline",
-      "n": 3
     },
     {
       "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB14",
@@ -112,6 +103,33 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
+      "yesNo": "Yes",
+      "side": "Wake Forest",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
+      "bt": "moneyline",
+      "n": 2
+    },
+    {
+      "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
+      "yesNo": "Yes",
+      "side": "Paris Saint-Germain FC to win",
+      "game": "Paris FC vs Le Mans",
+      "startTs": 1796499900,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
+      "ticker": "KXLIGUE1TOTAL-26DEC04TFCPSG-4",
+      "yesNo": "Yes",
+      "side": "Over 3.5",
+      "game": "Paris FC vs Le Mans",
+      "startTs": 1796499900,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLGAME-26DEC06GBNO-GB",
       "yesNo": "Yes",
       "side": "Packers",
@@ -157,24 +175,6 @@
       "n": 1
     },
     {
-      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-AMO",
-      "yesNo": "Yes",
-      "side": "Yaroslav Amosov",
-      "game": "Yaroslav Amosov vs Ian Machado Garry",
-      "startTs": 1796493600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-MGI",
-      "yesNo": "Yes",
-      "side": "Ian Machado Garry (Welterweight, Main Card)",
-      "game": "Yaroslav Amosov vs Ian Machado Garry",
-      "startTs": 1796493600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXUFCFIGHT-26DEC05RILSAN-SAN",
       "yesNo": "Yes",
       "side": "Gabriel Santos",
@@ -207,6 +207,33 @@
       "side": "NO DRAW",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC04LTGASO-GASO",
+      "yesNo": "Yes",
+      "side": "Georgia Southern",
+      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
+      "startTs": 1796428800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC050100VITNIP-VIT",
+      "yesNo": "Yes",
+      "side": "Vitality",
+      "game": "Counter-Strike: NIP vs Vitality",
+      "startTs": 1796450400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC050100VITNIP-NIP",
+      "yesNo": "Yes",
+      "side": "NIP",
+      "game": "Counter-Strike: NIP vs Vitality",
+      "startTs": 1796450400,
       "bt": "moneyline",
       "n": 1
     },
@@ -256,39 +283,12 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-62",
-      "yesNo": "No",
-      "side": "Under 61.5",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "total",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-64",
       "yesNo": "Yes",
       "side": "Over 63.5",
       "game": "Utah Utes vs Texas Tech Red Raiders",
       "startTs": 1796432400,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC050100VITNIP-VIT",
-      "yesNo": "Yes",
-      "side": "Vitality",
-      "game": "Counter-Strike: NIP vs Vitality",
-      "startTs": 1796450400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC050100VITNIP-NIP",
-      "yesNo": "Yes",
-      "side": "NIP",
-      "game": "Counter-Strike: NIP vs Vitality",
-      "startTs": 1796450400,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -324,15 +324,6 @@
       "side": "Over 56.5",
       "game": "Atlanta Falcons vs Detroit Lions",
       "startTs": 1796580000,
-      "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXNHLTOTAL-26DEC04SJNYI-9",
-      "yesNo": "No",
-      "side": "Under 8.5",
-      "game": "New York Islanders vs San Jose Sharks",
-      "startTs": 1796428800,
       "bt": "total",
       "n": 1
     },
@@ -383,7 +374,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05BOUHUL-BOU",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "AFC Bournemouth not to win",
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
@@ -598,6 +589,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-62",
+      "yesNo": "No",
+      "side": "Under 61.5",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
       "yesNo": "No",
       "side": "Buffalo Bulls +7.5",
@@ -661,6 +661,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
+      "yesNo": "Yes",
+      "side": "Hawks",
+      "game": "Atlanta Hawks vs Philadelphia 76ers",
+      "startTs": 1796428800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
+      "yesNo": "Yes",
+      "side": "Spurs",
+      "game": "Dallas Mavericks vs San Antonio Spurs",
+      "startTs": 1796437800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
       "ticker": "KXNCAAFGAME-26DEC05UNTUTSA-UNT",
       "yesNo": "Yes",
       "side": "North Texas",
@@ -694,6 +712,15 @@
       "game": "Pittsburgh Steelers vs Houston Texans",
       "startTs": 1796606400,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-MGI",
+      "yesNo": "Yes",
+      "side": "Ian Machado Garry (Welterweight, Main Card)",
+      "game": "Yaroslav Amosov vs Ian Machado Garry",
+      "startTs": 1796493600,
+      "bt": "moneyline",
       "n": 1
     },
     {
