@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796431659,
-  "updatedAt": "Fri Dec 4 \u00b7 4:47 PM PT",
+  "ts": 1796431970,
+  "updatedAt": "Fri Dec 4 \u00b7 4:52 PM PT",
   "picks": [
     {
       "ticker": "KXNBASPREAD-26DEC04PHIATL-PHI2",
@@ -130,6 +130,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26DEC04LTGASO-GASO",
+      "yesNo": "Yes",
+      "side": "Georgia Southern",
+      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
+      "startTs": 1796428800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04LTGASO-GASO2",
+      "yesNo": "Yes",
+      "side": "Georgia Southern wins by over 1.5 points",
+      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
+      "startTs": 1796428800,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXNFLGAME-26DEC06GBNO-GB",
       "yesNo": "Yes",
       "side": "Packers",
@@ -194,7 +212,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -207,15 +225,6 @@
       "side": "NO DRAW",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC04LTGASO-GASO",
-      "yesNo": "Yes",
-      "side": "Georgia Southern",
-      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
-      "startTs": 1796428800,
       "bt": "moneyline",
       "n": 1
     },
