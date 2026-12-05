@@ -1,6 +1,6 @@
 {
   "source": "whale",
-  "ts": 1796456990,
+  "ts": 1796456956,
   "updatedAt": "Fri Dec 4 \u00b7 11:49 PM PT",
   "picks": [
     {
@@ -31,13 +31,22 @@
       "n": 3
     },
     {
+      "ticker": "KXCS2MAP-26DEC050100LGCNEMI-2-LGC",
+      "yesNo": "Yes",
+      "side": "Legacy",
+      "game": "Counter-Strike: Nemiga vs Legacy",
+      "startTs": 1796450400,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
       "side": "Wake Forest",
       "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
       "startTs": 1796490000,
       "bt": "moneyline",
-      "n": 2
+      "n": 3
     },
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-MIA",
@@ -284,7 +293,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05BOUHUL-BOU",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "AFC Bournemouth not to win",
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
@@ -297,6 +306,15 @@
       "side": "AFC Bournemouth to win",
       "game": "AFC Bournemouth vs Hull City",
       "startTs": 1796482800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC050600TSG2-TS",
+      "yesNo": "Yes",
+      "side": "Spirit",
+      "game": "Counter-Strike: G2 vs Spirit",
+      "startTs": 1796468400,
       "bt": "moneyline",
       "n": 1
     },
@@ -356,7 +374,7 @@
     },
     {
       "ticker": "KXSERIEAGAME-26DEC06ACMPAR-ACM",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "AC Milan not to win",
       "game": "AC Milan vs Parma",
       "startTs": 1796586300,
@@ -418,6 +436,24 @@
       "n": 1
     },
     {
+      "ticker": "KXNBAGAME-26DEC05BOSDET-BOS",
+      "yesNo": "Yes",
+      "side": "Celtics",
+      "game": "Detroit Pistons vs Boston Celtics",
+      "startTs": 1796517000,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNBATOTAL-26DEC05BOSDET-209",
+      "yesNo": "Yes",
+      "side": "Over 208.5",
+      "game": "Detroit Pistons vs Boston Celtics",
+      "startTs": 1796517000,
+      "bt": "total",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC050600BIGFNC-BIG",
       "yesNo": "Yes",
       "side": "BIG",
@@ -463,17 +499,8 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
-      "yesNo": "Yes",
-      "side": "Wake Forest",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXLALIGAGAME-26DEC05VILRSO-VIL",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Villarreal CF not to win",
       "game": "Villarreal vs Real Sociedad",
       "startTs": 1796491800,
@@ -571,11 +598,11 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2MAP-26DEC050100LGCNEMI-2-NEMI",
-      "yesNo": "Yes",
-      "side": "Nemiga",
-      "game": "Counter-Strike: Nemiga vs Legacy",
-      "startTs": 1796450400,
+      "ticker": "KXUCLGAME-26DEC08MUNRBL-RBL",
+      "yesNo": "No",
+      "side": "RB Leipzig not to win",
+      "game": "Manchester United vs RB Leipzig",
+      "startTs": 1796760000,
       "bt": "moneyline",
       "n": 1
     },
