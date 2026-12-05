@@ -1,6 +1,6 @@
 {
   "source": "whale",
-  "ts": 1796436372,
+  "ts": 1796436384,
   "updatedAt": "Fri Dec 4 \u00b7 6:06 PM PT",
   "picks": [
     {
@@ -103,6 +103,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
+      "yesNo": "Yes",
+      "side": "Wake Forest",
+      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+      "startTs": 1796490000,
+      "bt": "moneyline",
+      "n": 3
+    },
+    {
       "ticker": "KXNFLGAME-26DEC06CINCLE-CIN",
       "yesNo": "Yes",
       "side": "Bengals",
@@ -139,30 +148,93 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
       "yesNo": "Yes",
-      "side": "Wake Forest",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
+      "side": "Texas Tech",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
+      "yesNo": "Yes",
+      "side": "Utah",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
+      "yesNo": "Yes",
+      "side": "Utah wins by over 2.5 points",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH4",
+      "yesNo": "Yes",
+      "side": "Utah wins by over 3.5 points",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU3",
+      "yesNo": "No",
+      "side": "Utah +2.5",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU2",
+      "yesNo": "No",
+      "side": "Utah +1.5",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-62",
+      "yesNo": "No",
+      "side": "Under 61.5",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-64",
+      "yesNo": "Yes",
+      "side": "Over 63.5",
+      "game": "Utah Utes vs Texas Tech Red Raiders",
+      "startTs": 1796432400,
+      "bt": "total",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC050100VITNIP-VIT",
+      "yesNo": "Yes",
+      "side": "Vitality",
+      "game": "Counter-Strike: NIP vs Vitality",
+      "startTs": 1796450400,
       "bt": "moneyline",
       "n": 2
     },
     {
-      "ticker": "KXLIGUE1GAME-26DEC05PARMAN-PAR",
+      "ticker": "KXCS2GAME-26DEC050100VITNIP-NIP",
       "yesNo": "Yes",
-      "side": "Paris Saint-Germain FC to win",
-      "game": "Paris FC vs Le Mans",
-      "startTs": 1796499900,
+      "side": "NIP",
+      "game": "Counter-Strike: NIP vs Vitality",
+      "startTs": 1796450400,
       "bt": "moneyline",
-      "n": 3
-    },
-    {
-      "ticker": "KXLIGUE1TOTAL-26DEC04TFCPSG-4",
-      "yesNo": "Yes",
-      "side": "Over 3.5",
-      "game": "Paris FC vs Le Mans",
-      "startTs": 1796499900,
-      "bt": "total",
       "n": 1
     },
     {
@@ -328,66 +400,21 @@
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-TTU",
+      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-AMO",
       "yesNo": "Yes",
-      "side": "Texas Tech",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
+      "side": "Yaroslav Amosov",
+      "game": "Yaroslav Amosov vs Ian Machado Garry",
+      "startTs": 1796493600,
       "bt": "moneyline",
       "n": 1
     },
     {
-      "ticker": "KXNCAAFGAME-26DEC04UTAHTTU-UTAH",
+      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-MGI",
       "yesNo": "Yes",
-      "side": "Utah",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
+      "side": "Ian Machado Garry (Welterweight, Main Card)",
+      "game": "Yaroslav Amosov vs Ian Machado Garry",
+      "startTs": 1796493600,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH3",
-      "yesNo": "Yes",
-      "side": "Utah wins by over 2.5 points",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-UTAH4",
-      "yesNo": "Yes",
-      "side": "Utah wins by over 3.5 points",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU3",
-      "yesNo": "No",
-      "side": "Utah +2.5",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04UTAHTTU-TTU2",
-      "yesNo": "No",
-      "side": "Utah +1.5",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFTOTAL-26DEC04UTAHTTU-64",
-      "yesNo": "Yes",
-      "side": "Over 63.5",
-      "game": "Utah Utes vs Texas Tech Red Raiders",
-      "startTs": 1796432400,
-      "bt": "total",
       "n": 1
     },
     {
@@ -424,24 +451,6 @@
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
       "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-LIB",
-      "yesNo": "Yes",
-      "side": "Liberty",
-      "game": "Liberty Flames vs Jacksonville State Gamecocks",
-      "startTs": 1796425200,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC04JVSTLIB-LIB14",
-      "yesNo": "No",
-      "side": "Jacksonville State Gamecocks +13.5",
-      "game": "Liberty Flames vs Jacksonville State Gamecocks",
-      "startTs": 1796425200,
-      "bt": "spread",
       "n": 1
     },
     {
@@ -496,15 +505,6 @@
       "game": "Vancouver Canucks vs Buffalo Sabres",
       "startTs": 1796436000,
       "bt": "total",
-      "n": 1
-    },
-    {
-      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-AMO",
-      "yesNo": "Yes",
-      "side": "Yaroslav Amosov",
-      "game": "Yaroslav Amosov vs Ian Machado Garry",
-      "startTs": 1796493600,
-      "bt": "moneyline",
       "n": 1
     },
     {
@@ -643,6 +643,15 @@
       "n": 1
     },
     {
+      "ticker": "KXNCAAFSPREAD-26DEC05WEBSDST-SDST17",
+      "yesNo": "No",
+      "side": "State +16.5",
+      "game": "Liberty Flames vs Jacksonville State Gamecocks",
+      "startTs": 1796425200,
+      "bt": "spread",
+      "n": 1
+    },
+    {
       "ticker": "KXCS2GAME-26DEC050600FALAUR-AUR",
       "yesNo": "Yes",
       "side": "Aurora Gaming",
@@ -675,15 +684,6 @@
       "side": "FC Barcelona to win",
       "game": "Barcelona vs Manchester City",
       "startTs": 1796760000,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
-      "yesNo": "Yes",
-      "side": "Wake Forest",
-      "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-      "startTs": 1796490000,
       "bt": "moneyline",
       "n": 1
     },
@@ -769,38 +769,20 @@
       "n": 1
     },
     {
-      "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
-      "yesNo": "Yes",
-      "side": "Hawks",
-      "game": "Atlanta Hawks vs Philadelphia 76ers",
-      "startTs": 1796428800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
-      "yesNo": "Yes",
-      "side": "Spurs",
-      "game": "Dallas Mavericks vs San Antonio Spurs",
-      "startTs": 1796437800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXNCAAFSPREAD-26DEC05WEBSDST-SDST17",
-      "yesNo": "No",
-      "side": "State +16.5",
-      "game": "San Diego State vs Boise State",
-      "startTs": 1796432400,
-      "bt": "spread",
-      "n": 1
-    },
-    {
       "ticker": "KXNCAAFGAME-26DEC05UNTUTSA-UNT",
       "yesNo": "Yes",
       "side": "North Texas",
       "game": "UTSA Roadrunners vs North Texas Mean Green",
       "startTs": 1796518800,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-LIB",
+      "yesNo": "Yes",
+      "side": "Liberty",
+      "game": "Liberty Flames vs Jacksonville State Gamecocks",
+      "startTs": 1796425200,
       "bt": "moneyline",
       "n": 1
     },
@@ -832,15 +814,6 @@
       "n": 1
     },
     {
-      "ticker": "KXUFCFIGHT-26DEC05MGIAMO-MGI",
-      "yesNo": "Yes",
-      "side": "Ian Machado Garry (Welterweight, Main Card)",
-      "game": "Yaroslav Amosov vs Ian Machado Garry",
-      "startTs": 1796493600,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
       "yesNo": "Yes",
       "side": "Stoke City FC not to win",
@@ -864,15 +837,6 @@
       "side": "Queens Park Rangers FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXJBLEAGUEGAME-26DEC042205ALTKOB-ALT",
-      "yesNo": "Yes",
-      "side": "Altiri Chiba",
-      "game": "Kobe Storks vs Altiri Chiba",
-      "startTs": 1796439900,
       "bt": "moneyline",
       "n": 1
     }
