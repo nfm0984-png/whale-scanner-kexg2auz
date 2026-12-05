@@ -1,7 +1,7 @@
 {
   "source": "whale",
-  "ts": 1796454016,
-  "updatedAt": "Fri Dec 4 \u00b7 11:00 PM PT",
+  "ts": 1796454328,
+  "updatedAt": "Fri Dec 4 \u00b7 11:05 PM PT",
   "picks": [
     {
       "ticker": "KXCS2GAME-26DEC050100LGCNEMI-NEMI",
@@ -11,15 +11,6 @@
       "startTs": 1796450400,
       "bt": "moneyline",
       "n": 6
-    },
-    {
-      "ticker": "KXCS2GAME-26DEC050100LGCNEMI-LGC",
-      "yesNo": "Yes",
-      "side": "Legacy",
-      "game": "Counter-Strike: Nemiga vs Legacy",
-      "startTs": 1796450400,
-      "bt": "moneyline",
-      "n": 2
     },
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
@@ -59,7 +50,7 @@
     },
     {
       "ticker": "KXEPLGAME-26DEC05MUNCOV-MUN",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Manchester United FC not to win",
       "game": "Manchester United FC vs Coventry City FC",
       "startTs": 1796482800,
@@ -148,24 +139,6 @@
       "n": 1
     },
     {
-      "ticker": "KXCS2GAME-26DEC050100VITNIP-NIP",
-      "yesNo": "Yes",
-      "side": "NIP",
-      "game": "Counter-Strike: NIP vs Vitality",
-      "startTs": 1796450400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXCS2MAP-26DEC050100VITNIP-2-VIT",
-      "yesNo": "Yes",
-      "side": "Vitality",
-      "game": "Counter-Strike: NIP vs Vitality",
-      "startTs": 1796450400,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
       "ticker": "KXNFLTOTAL-26DEC06CARMIN-47",
       "yesNo": "Yes",
       "side": "Over 46.5",
@@ -216,6 +189,15 @@
       "side": "Luke Riley (Featherweight, Main Card)",
       "game": "Gabriel Santos vs Luke Riley",
       "startTs": 1796493600,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC050100VITNIP-NIP",
+      "yesNo": "Yes",
+      "side": "NIP",
+      "game": "Counter-Strike: NIP vs Vitality",
+      "startTs": 1796450400,
       "bt": "moneyline",
       "n": 1
     },
@@ -281,6 +263,15 @@
       "startTs": 1796580000,
       "bt": "total",
       "n": 1
+    },
+    {
+      "ticker": "KXCS2GAME-26DEC050600FALAUR-AUR",
+      "yesNo": "Yes",
+      "side": "Aurora Gaming",
+      "game": "Counter-Strike: Aurora Gaming vs Team Falcons",
+      "startTs": 1796468400,
+      "bt": "moneyline",
+      "n": 2
     },
     {
       "ticker": "KXNFLGAME-26DEC06BUFNE-BUF",
@@ -427,15 +418,6 @@
       "n": 2
     },
     {
-      "ticker": "KXCS2GAME-26DEC050600FALAUR-AUR",
-      "yesNo": "Yes",
-      "side": "Aurora Gaming",
-      "game": "Counter-Strike: Aurora Gaming vs Team Falcons",
-      "startTs": 1796468400,
-      "bt": "moneyline",
-      "n": 2
-    },
-    {
       "ticker": "KXNCAAFSPREAD-26DEC05TOLBUFF-TOL8",
       "yesNo": "No",
       "side": "Buffalo Bulls +7.5",
@@ -494,6 +476,15 @@
       "yesNo": "Yes",
       "side": "RC Strasbourg Alsace not to win",
       "game": "Strasbourg vs Lorient",
+      "startTs": 1796499900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXLIGUE1GAME-26DEC05ASMANG-ANG",
+      "yesNo": "Yes",
+      "side": "Angers SCO not to win",
+      "game": "AS Monaco FC vs Angers SCO",
       "startTs": 1796499900,
       "bt": "moneyline",
       "n": 1
@@ -581,7 +572,7 @@
     },
     {
       "ticker": "KXEFLCHAMPIONSHIPGAME-26DEC05STKQPR-STK",
-      "yesNo": "No",
+      "yesNo": "Yes",
       "side": "Stoke City FC not to win",
       "game": "Stoke City FC vs Queens Park Rangers FC",
       "startTs": 1796482800,
