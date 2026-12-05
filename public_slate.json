@@ -1,17 +1,8 @@
 {
   "source": "whale",
-  "ts": 1796443900,
-  "updatedAt": "Fri Dec 4 \u00b7 8:11 PM PT",
+  "ts": 1796444189,
+  "updatedAt": "Fri Dec 4 \u00b7 8:16 PM PT",
   "picks": [
-    {
-      "ticker": "KXNBAGAME-26DEC04SASDAL-DAL",
-      "yesNo": "Yes",
-      "side": "Mavericks",
-      "game": "Dallas Mavericks vs San Antonio Spurs",
-      "startTs": 1796437800,
-      "bt": "moneyline",
-      "n": 4
-    },
     {
       "ticker": "KXNCAAFGAME-26DEC05WAKEMIA-WAKE",
       "yesNo": "Yes",
@@ -29,6 +20,15 @@
       "startTs": 1796490000,
       "bt": "total",
       "n": 1
+    },
+    {
+      "ticker": "KXNBAGAME-26DEC04SASDAL-DAL",
+      "yesNo": "Yes",
+      "side": "Mavericks",
+      "game": "Dallas Mavericks vs San Antonio Spurs",
+      "startTs": 1796437800,
+      "bt": "moneyline",
+      "n": 4
     },
     {
       "ticker": "KXNFLGAME-26DEC06CINCLE-CIN",
@@ -437,7 +437,7 @@
     },
     {
       "ticker": "KXSERIEAGAME-26DEC05MONCOM-COM",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Como 1907 not to win",
       "game": "Monza vs Como",
       "startTs": 1796479200,
@@ -460,6 +460,24 @@
       "game": "Monza vs Como",
       "startTs": 1796479200,
       "bt": "spread",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEAGAME-26DEC05NAPLEC-NAP",
+      "yesNo": "Yes",
+      "side": "SSC Napoli to win",
+      "game": "Napoli vs Lecce",
+      "startTs": 1796499900,
+      "bt": "moneyline",
+      "n": 1
+    },
+    {
+      "ticker": "KXSERIEATOTAL-26DEC05NAPLEC-3",
+      "yesNo": "Yes",
+      "side": "Over 2.5",
+      "game": "Napoli vs Lecce",
+      "startTs": 1796499900,
+      "bt": "total",
       "n": 1
     },
     {
@@ -572,7 +590,7 @@
     },
     {
       "ticker": "KXLALIGAGAME-26DEC05VILRSO-VIL",
-      "yesNo": "Yes",
+      "yesNo": "No",
       "side": "Villarreal CF not to win",
       "game": "Villarreal vs Real Sociedad",
       "startTs": 1796491800,
@@ -612,15 +630,6 @@
       "side": "Eagles",
       "game": "Arizona Cardinals vs Philadelphia Eagles",
       "startTs": 1796591100,
-      "bt": "moneyline",
-      "n": 1
-    },
-    {
-      "ticker": "KXSERIEAGAME-26DEC05NAPLEC-NAP",
-      "yesNo": "Yes",
-      "side": "SSC Napoli to win",
-      "game": "Napoli vs Lecce",
-      "startTs": 1796499900,
       "bt": "moneyline",
       "n": 1
     },
